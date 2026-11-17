@@ -22,7 +22,26 @@
  * IN THE SOFTWARE.
  */
 
-import consola from 'consola'
+import type { Logger } from '@yamlresume/core'
+import { consola } from 'consola'
+
+/**
+ * Logger that routes errors and warnings through consola's log-object API with
+ * `badge: false`.
+ *
+ * consola's badge formatting surrounds every error and warning with blank
+ * lines, so consecutive failures end up separated by two empty lines. Disabling
+ * the badge for these two levels keeps them single-spaced.
+ */
+export const cliLogger: Logger = {
+  start: (message) => consola.start(message),
+  success: (message) => consola.success(message),
+  debug: (message) => consola.debug(message),
+  info: (message) => consola.info(message),
+  log: (message) => consola.log(message),
+  warn: (message) => consola.warn({ badge: false, message }),
+  error: (message) => consola.error({ badge: false, message }),
+}
 
 /**
  * Set the verbose mode for consola

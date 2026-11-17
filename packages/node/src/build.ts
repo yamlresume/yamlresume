@@ -27,6 +27,7 @@ import path from 'node:path'
 import {
   ACCENT_LOW_CONTRAST_THRESHOLD,
   DEFAULT_RESUME_LAYOUTS,
+  getErrorMessage,
   getLayoutAccentColor,
   getResumeRenderer,
   isLowContrastOnWhite,
@@ -66,15 +67,27 @@ export interface BuildResumeFileOptions {
 }
 
 /**
+ * A layout that could not be built.
+ *
+ * Builds are best-effort: one failing layout never prevents the others from
+ * being written, so failures are reported alongside the outputs that succeeded.
+ */
+export interface BuildFailure {
+  engine: BuildEngine
+  error: unknown
+}
+
+/**
  * Result of building resume outputs.
  */
 export interface BuildResumeResult {
   outputs: string[]
+  failures: BuildFailure[]
 }
 
 const BUILD_ENGINES = ['docx', 'html', 'latex', 'markdown', 'typst'] as const
 
-type BuildEngine = (typeof BUILD_ENGINES)[number]
+export type BuildEngine = (typeof BUILD_ENGINES)[number]
 
 type BuildLayout = NonNullable<Resume['layouts']>[number]
 
@@ -270,15 +283,57 @@ async function generateOutput(
 }
 
 /**
- * Build a YAML resume to LaTeX & PDF and/or Markdown
+ * Report the layouts that failed to build through a logger.
+ *
+ * Each failure is logged on its own so every engine is surfaced, followed by a
+ * one-line summary. The summary is aware of whether anything else was written,
+ * so it never claims other layouts succeeded when the build produced nothing.
+ *
+ * @param failures - The layouts that failed, in build order.
+ * @param outputs - The files that were written successfully.
+ * @param logger - Optional logger for error and warning messages.
+ */
+export function logBuildFailures(
+  failures: BuildFailure[],
+  outputs: string[],
+  logger?: Logger
+): void {
+  if (failures.length === 0) {
+    return
+  }
+
+  for (const failure of failures) {
+    logger?.error(getErrorMessage(failure.error))
+  }
+
+  logger?.warn(
+    joinNonEmptyString(
+      [
+        `${failures.length} layout(s) failed to build:`,
+        `${failures.map((failure) => failure.engine).join(', ')}.`,
+        outputs.length > 0
+          ? 'The other layouts were written successfully.'
+          : 'No layouts were written.',
+      ],
+      ' '
+    )
+  )
+}
+
+/**
+ * Build a YAML resume into its configured layouts and optional PDFs
  *
  * It first validates the resume against the schema (unless validation is
  * disabled), then iterates through configured layouts to generate outputs.
  *
+ * Building is best-effort: a layout that fails is collected in `failures` and
+ * the remaining layouts still run, so a missing TeX engine never costs you the
+ * HTML, DOCX, or Markdown output.
+ *
  * @param resumePath - The source resume file path (YAML, YML, or JSON).
  * @param options - Build options including validation, PDF generation flags,
  * output directory, and LaTeX compilation timeout.
- * @returns The list of generated output file paths.
+ * @returns The generated output paths and any layouts that failed.
  */
 export async function buildResumeFile(
   resumePath: string,
@@ -343,9 +398,13 @@ export async function buildResumeFile(
   // LaTeX and Typst PDFs) are resolved before anything is written.
   const plannedOutputs = planOutputs(resumePath, allLayouts, options.output)
   const outputs: string[] = []
+  const failures: BuildFailure[] = []
 
+  // Best effort: a layout that fails must not stop the remaining layouts. A
+  // missing TeX engine, for example, should still leave the HTML, DOCX, and
+  // Markdown outputs on disk.
   for (const output of plannedOutputs) {
-    outputs.push(
+    try {
       await generateOutput(
         resume,
         output.layoutIndex,
@@ -353,32 +412,40 @@ export async function buildResumeFile(
         output.sourceExtension,
         logger
       )
-    )
+      outputs.push(output.sourcePath)
+    } catch (error) {
+      failures.push({ engine: output.engine, error })
+      continue
+    }
 
     if (pdf !== true || !output.pdfPath) {
       continue
     }
 
-    if (output.engine === 'latex') {
-      await compileLaTeX(
-        output.sourcePath,
-        options.output,
-        timeout,
-        logger,
-        output.pdfPath
-      )
-    } else {
-      await compileTypst(
-        output.sourcePath,
-        options.output,
-        timeout,
-        logger,
-        output.pdfPath
-      )
-    }
+    try {
+      if (output.engine === 'latex') {
+        await compileLaTeX(
+          output.sourcePath,
+          options.output,
+          timeout,
+          logger,
+          output.pdfPath
+        )
+      } else {
+        await compileTypst(
+          output.sourcePath,
+          options.output,
+          timeout,
+          logger,
+          output.pdfPath
+        )
+      }
 
-    outputs.push(output.pdfPath)
+      outputs.push(output.pdfPath)
+    } catch (error) {
+      failures.push({ engine: output.engine, error })
+    }
   }
 
-  return { outputs }
+  return { outputs, failures }
 }

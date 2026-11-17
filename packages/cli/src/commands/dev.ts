@@ -24,7 +24,8 @@
 
 import { watchResumeFile } from '@yamlresume/node'
 import { Command } from 'commander'
-import { consola } from 'consola'
+
+import { cliLogger } from '../utils/consola'
 
 /**
  * Create a command instance to run in watch mode
@@ -40,9 +41,13 @@ export function createDevCommand() {
     .action(
       (
         resumePath: string,
-        options: { pdf: boolean; validate: boolean; output?: string }
+        options: {
+          pdf: boolean
+          validate: boolean
+          output?: string
+        }
       ) => {
-        watchResumeFile(resumePath, { ...options, logger: consola })
+        watchResumeFile(resumePath, { ...options, logger: cliLogger })
       }
     )
 }

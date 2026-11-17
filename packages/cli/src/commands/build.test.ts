@@ -41,7 +41,12 @@ import {
   type MockedFunction,
   vi,
 } from 'vitest'
-import { createBuildCommand, handleBuildCommand, parseTimeout } from './build'
+import {
+  createBuildCommand,
+  handleBuildCommand,
+  parseTimeout,
+  reportBuildFailures,
+} from './build'
 
 vi.mock('@yamlresume/node', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@yamlresume/node')>()
@@ -61,7 +66,9 @@ describe(createBuildCommand, () => {
   beforeEach(() => {
     vi.clearAllMocks()
     buildCommand = createBuildCommand()
-    buildSpy = vi.mocked(buildResumeFile).mockResolvedValue({ outputs: [] })
+    buildSpy = vi
+      .mocked(buildResumeFile)
+      .mockResolvedValue({ outputs: [], failures: [] })
     readSpy = vi.mocked(readResumeFile).mockReturnValue({
       // @ts-expect-error
       resume: {},
@@ -267,7 +274,9 @@ describe(handleBuildCommand, () => {
 
   beforeEach(() => {
     vi.clearAllMocks()
-    buildSpy = vi.mocked(buildResumeFile).mockResolvedValue({ outputs: [] })
+    buildSpy = vi
+      .mocked(buildResumeFile)
+      .mockResolvedValue({ outputs: [], failures: [] })
     readSpy = vi.mocked(readResumeFile).mockReturnValue({
       // @ts-expect-error
       resume: {},
@@ -356,6 +365,99 @@ describe(handleBuildCommand, () => {
       validate: true,
       timeout: LATEX_COMPILE_TIMEOUT,
     })
+
+    expect(processExitSpy).toHaveBeenCalledWith(1)
+  })
+
+  it('should report failed layouts and exit with their errno', async () => {
+    const resumePath = getFixture(__dirname, 'software-engineer.yml')
+    const latexError = new YAMLResumeError('LATEX_NOT_FOUND', {})
+    const typstError = new YAMLResumeError('TYPST_NOT_FOUND', {})
+    buildSpy.mockResolvedValue({
+      outputs: ['resume.html'],
+      failures: [
+        { engine: 'latex', error: latexError },
+        { engine: 'typst', error: typstError },
+      ],
+    })
+
+    const processExitSpy = vi
+      .spyOn(process, 'exit')
+      // @ts-expect-error
+      .mockImplementation(vi.fn())
+    const errorSpy = vi.spyOn(consola, 'error').mockImplementation(vi.fn())
+    const warnSpy = vi.spyOn(consola, 'warn').mockImplementation(vi.fn())
+
+    await handleBuildCommand(resumePath, {
+      pdf: true,
+      validate: true,
+      timeout: LATEX_COMPILE_TIMEOUT,
+    })
+
+    // Every failure is surfaced, not just the first.
+    expect(errorSpy).toHaveBeenCalledWith({
+      badge: false,
+      message: latexError.message,
+    })
+    expect(errorSpy).toHaveBeenCalledWith({
+      badge: false,
+      message: typstError.message,
+    })
+    expect(warnSpy).toHaveBeenCalledWith({
+      badge: false,
+      message: expect.stringContaining(
+        '2 layout(s) failed to build: latex, typst.'
+      ),
+    })
+
+    // The exit code mirrors the first failure so scripts keep working.
+    expect(processExitSpy).toHaveBeenCalledWith(ErrorType.LATEX_NOT_FOUND.errno)
+  })
+
+  it('should not exit when no layout fails', async () => {
+    const resumePath = getFixture(__dirname, 'software-engineer.yml')
+    const processExitSpy = vi
+      .spyOn(process, 'exit')
+      // @ts-expect-error
+      .mockImplementation(vi.fn())
+
+    await handleBuildCommand(resumePath, {
+      pdf: true,
+      validate: true,
+      timeout: LATEX_COMPILE_TIMEOUT,
+    })
+
+    expect(processExitSpy).not.toHaveBeenCalled()
+  })
+})
+
+describe(reportBuildFailures, () => {
+  afterEach(() => {
+    vi.restoreAllMocks()
+  })
+
+  it('should do nothing when there are no failures', () => {
+    const processExitSpy = vi
+      .spyOn(process, 'exit')
+      // @ts-expect-error
+      .mockImplementation(vi.fn())
+    const errorSpy = vi.spyOn(consola, 'error').mockImplementation(vi.fn())
+
+    reportBuildFailures([], [])
+
+    expect(processExitSpy).not.toHaveBeenCalled()
+    expect(errorSpy).not.toHaveBeenCalled()
+  })
+
+  it('should exit with code 1 for non-YAMLResumeError failures', () => {
+    const processExitSpy = vi
+      .spyOn(process, 'exit')
+      // @ts-expect-error
+      .mockImplementation(vi.fn())
+    vi.spyOn(consola, 'error').mockImplementation(vi.fn())
+    vi.spyOn(consola, 'warn').mockImplementation(vi.fn())
+
+    reportBuildFailures([{ engine: 'latex', error: new Error('boom') }], [])
 
     expect(processExitSpy).toHaveBeenCalledWith(1)
   })

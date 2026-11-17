@@ -23,8 +23,40 @@
  */
 
 import consola from 'consola'
-import { describe, expect, it } from 'vitest'
-import { setVerboseLog } from './consola'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { cliLogger, setVerboseLog } from './consola'
+
+describe(cliLogger, () => {
+  afterEach(() => {
+    vi.restoreAllMocks()
+  })
+
+  it('should delegate logs and emit badge-free errors and warnings', () => {
+    const start = vi.spyOn(consola, 'start').mockImplementation(vi.fn())
+    const success = vi.spyOn(consola, 'success').mockImplementation(vi.fn())
+    const debug = vi.spyOn(consola, 'debug').mockImplementation(vi.fn())
+    const info = vi.spyOn(consola, 'info').mockImplementation(vi.fn())
+    const log = vi.spyOn(consola, 'log').mockImplementation(vi.fn())
+    const warn = vi.spyOn(consola, 'warn').mockImplementation(vi.fn())
+    const error = vi.spyOn(consola, 'error').mockImplementation(vi.fn())
+
+    cliLogger.start('start')
+    cliLogger.success('success')
+    cliLogger.debug('debug')
+    cliLogger.info('info')
+    cliLogger.log('log')
+    cliLogger.warn('warn')
+    cliLogger.error('error')
+
+    expect(start).toHaveBeenCalledWith('start')
+    expect(success).toHaveBeenCalledWith('success')
+    expect(debug).toHaveBeenCalledWith('debug')
+    expect(info).toHaveBeenCalledWith('info')
+    expect(log).toHaveBeenCalledWith('log')
+    expect(warn).toHaveBeenCalledWith({ badge: false, message: 'warn' })
+    expect(error).toHaveBeenCalledWith({ badge: false, message: 'error' })
+  })
+})
 
 describe('setVerbose', () => {
   it('should set the verbose mode', () => {

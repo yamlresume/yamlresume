@@ -22,6 +22,7 @@
  * IN THE SOFTWARE.
  */
 
+import { YAMLResumeError } from '@yamlresume/core'
 import { createMockLogger, getFixture } from '@yamlresume/testing'
 import chokidar, { type ChokidarOptions, type FSWatcher } from 'chokidar'
 import {
@@ -71,7 +72,7 @@ describe(watchResumeFile, () => {
     logger = createMockLogger()
     buildResumeFileSpy = vi
       .spyOn(build, 'buildResumeFile')
-      .mockImplementation(vi.fn() as unknown as typeof build.buildResumeFile)
+      .mockResolvedValue({ outputs: [], failures: [] })
 
     handlers = {
       change: [],
@@ -84,7 +85,7 @@ describe(watchResumeFile, () => {
     vi.clearAllMocks()
   })
 
-  it('should perform initial build and start watching', () => {
+  it('should perform initial build and start watching', async () => {
     const watcher = watchResumeFile(resumePath, {
       pdf: false,
       validate: true,
@@ -93,7 +94,9 @@ describe(watchResumeFile, () => {
     })
 
     // initial build
-    expect(buildResumeFileSpy).toHaveBeenCalledTimes(1)
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(1)
+    })
     expect(buildResumeFileSpy).toHaveBeenCalledWith(resumePath, {
       pdf: false,
       validate: true,
@@ -107,30 +110,46 @@ describe(watchResumeFile, () => {
     for (const h of handlers.change) {
       h('software-engineer.yml')
     }
-    expect(buildResumeFileSpy).toHaveBeenCalledTimes(2)
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(2)
+    })
 
     // cleanup
     watcher.close()
   })
 
-  it('should trigger on add events (atomic saves)', () => {
-    watchResumeFile(resumePath, { pdf: true, validate: true, logger })
+  it('should trigger on add events (atomic saves)', async () => {
+    const watcher = watchResumeFile(resumePath, {
+      pdf: true,
+      validate: true,
+      logger,
+    })
 
-    expect(buildResumeFileSpy).toHaveBeenCalledTimes(1) // initial build
+    // initial build
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(1)
+    })
 
     // Simulate add event to reflect atomic save behavior with chokidar
     for (const h of handlers.add) {
       h('software-engineer.yml')
     }
-    expect(buildResumeFileSpy).toHaveBeenCalledTimes(2) // triggered by add
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(2)
+    })
+
+    watcher.close()
   })
 
-  it('should coalesce events during a build into a single follow-up build', () => {
+  it('should coalesce events during a build into a single follow-up build', async () => {
     // initial build (no events since watcher not yet registered)
-    buildResumeFileSpy.mockImplementationOnce(() => {})
+    buildResumeFileSpy.mockImplementationOnce(async () => ({
+      outputs: [],
+      failures: [],
+    }))
 
-    // second call: during active build, emit multiple events → one follow-up
-    buildResumeFileSpy.mockImplementationOnce(() => {
+    // second call: during active build, emit multiple events -> one follow-up
+    buildResumeFileSpy.mockImplementationOnce(async () => {
       for (const h of handlers.change) {
         h('software-engineer.yml')
       }
@@ -140,28 +159,111 @@ describe(watchResumeFile, () => {
       for (const h of handlers.change) {
         h('software-engineer.yml')
       }
+
+      return { outputs: [], failures: [] }
     })
 
-    watchResumeFile(resumePath, { pdf: true, validate: true, logger })
+    const watcher = watchResumeFile(resumePath, {
+      pdf: true,
+      validate: true,
+      logger,
+    })
+
+    // Calls: 1 (initial) + 1 (triggered) + 1 (coalesced follow-up) = 3
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(1)
+    })
 
     // trigger the second build
     for (const h of handlers.change) {
       h('software-engineer.yml')
     }
-
-    // Calls: 1 (initial) + 1 (triggered) + 1 (coalesced follow-up) = 3
-    expect(buildResumeFileSpy).toHaveBeenCalledTimes(3)
-  })
-
-  it('should throw when initial build fails', () => {
-    buildResumeFileSpy.mockImplementationOnce(() => {
-      throw new Error('boom')
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(3)
     })
 
-    expect(() =>
-      watchResumeFile(resumePath, { pdf: true, validate: true, logger })
-    ).toThrow('boom')
+    watcher.close()
+  })
 
-    expect(logger.start).not.toBeCalled()
+  it('should log layout failures and keep watching', async () => {
+    const failure = new YAMLResumeError('LATEX_NOT_FOUND', {})
+    buildResumeFileSpy.mockResolvedValueOnce({
+      outputs: [],
+      failures: [{ engine: 'latex', error: failure }],
+    })
+
+    const watcher = watchResumeFile(resumePath, {
+      pdf: true,
+      validate: true,
+      logger,
+    })
+
+    await vi.waitFor(() => {
+      expect(logger.error).toHaveBeenCalledWith(failure.message)
+    })
+    expect(logger.warn).toHaveBeenCalledWith(
+      expect.stringContaining(
+        '1 layout(s) failed to build: latex. No layouts were written.'
+      )
+    )
+
+    // the watcher survives the failure
+    for (const h of handlers.change) {
+      h('software-engineer.yml')
+    }
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(2)
+    })
+
+    watcher.close()
+  })
+
+  it('should log a thrown YAMLResumeError and keep watching', async () => {
+    const error = new YAMLResumeError('INVALID_YAML', { error: 'boom' })
+    buildResumeFileSpy.mockRejectedValueOnce(error)
+
+    const watcher = watchResumeFile(resumePath, {
+      pdf: true,
+      validate: true,
+      logger,
+    })
+
+    await vi.waitFor(() => {
+      expect(logger.error).toHaveBeenCalledWith(error.message)
+    })
+    expect(logger.start).toHaveBeenCalledTimes(1)
+    expect(chokidarWatchSpy).toHaveBeenCalledTimes(1)
+
+    for (const h of handlers.change) {
+      h('software-engineer.yml')
+    }
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(2)
+    })
+
+    watcher.close()
+  })
+
+  it('should log non-YAMLResumeError errors and keep watching', async () => {
+    buildResumeFileSpy.mockRejectedValueOnce(new Error('boom'))
+
+    const watcher = watchResumeFile(resumePath, {
+      pdf: true,
+      validate: true,
+      logger,
+    })
+
+    await vi.waitFor(() => {
+      expect(logger.error).toHaveBeenCalledWith('boom')
+    })
+
+    for (const h of handlers.add) {
+      h('software-engineer.yml')
+    }
+    await vi.waitFor(() => {
+      expect(buildResumeFileSpy).toHaveBeenCalledTimes(2)
+    })
+
+    watcher.close()
   })
 })

@@ -25,7 +25,7 @@ npm install @yamlresume/node
 import { buildResumeFile, readResumeFile } from '@yamlresume/node'
 
 const { resume, validated } = readResumeFile('resume.yaml')
-const { outputs } = await buildResumeFile('resume.yaml')
+const { outputs, failures } = await buildResumeFile('resume.yaml')
 ```
 
 For command-line usage, see the
@@ -81,15 +81,38 @@ function buildResumeFile(
 Build a YAML resume into one or more outputs (`docx`, `html`, `markdown`,
 `tex`/`pdf`, or `typ`/`pdf`) by iterating through the layouts configured in the
 resume's `layouts` field. Options include PDF generation, validation, output
-directory, LaTeX and Typst compilation timeout, and an optional logger. Returns
-the list of generated file paths.
+directory, LaTeX and Typst compilation timeout, and an optional logger.
+
+Building is best-effort. A layout that fails is collected in `failures` (each
+entry has the `engine` and the `error`) and the remaining layouts still run, so
+a machine without a TeX or Typst engine still produces the HTML, DOCX, and
+Markdown outputs. `outputs` lists every file that was written.
 
 ```typescript
-const { outputs } = await buildResumeFile('resume.yaml', {
+const { outputs, failures } = await buildResumeFile('resume.yaml', {
   pdf: true,
   output: 'dist',
 })
+
+for (const failure of failures) {
+  console.error(`${failure.engine}: ${failure.error}`)
+}
 ```
+
+### `logBuildFailures`
+
+```typescript
+function logBuildFailures(
+  failures: BuildFailure[],
+  outputs: string[],
+  logger?: Logger
+): void
+```
+
+Log each failed layout and a one-line summary through the given logger. The
+summary notes whether the other layouts were written or nothing was produced. A
+missing engine names the `engine` in `BuildFailure` so you can decide whether a
+partial build is acceptable.
 
 ### `newResumeFile`
 
@@ -152,14 +175,20 @@ for robust watching (handles atomic saves from editors like vim), runs only
 one build at a time, and coalesces bursts of change events into a single
 follow-up build.
 
-All functions throw `YAMLResumeError`s from `@yamlresume/core` on failure,
-so you can catch and inspect them uniformly:
+Functions throw `YAMLResumeError`s from `@yamlresume/core` for problems that
+prevent a build from starting (a missing source file, invalid YAML), so you can
+catch and inspect them uniformly. Per-layout build failures such as a missing
+TeX engine are returned in `failures` instead:
 
 ```typescript
 import { YAMLResumeError } from '@yamlresume/core'
 
 try {
-  await buildResumeFile('missing.yaml')
+  const { failures } = await buildResumeFile('resume.yaml')
+
+  if (failures.length > 0) {
+    console.error('Some layouts failed:', failures.map((f) => f.engine))
+  }
 } catch (error) {
   if (error instanceof YAMLResumeError) {
     console.error(error.code, error.message)

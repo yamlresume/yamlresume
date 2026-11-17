@@ -29,13 +29,15 @@ import {
   YAMLResumeError,
 } from '@yamlresume/core'
 import {
+  type BuildFailure,
   buildResumeFile,
   LATEX_COMPILE_TIMEOUT,
+  logBuildFailures,
   readResumeFile,
 } from '@yamlresume/node'
 import { Command } from 'commander'
 import { consola } from 'consola'
-
+import { cliLogger } from '../utils/consola'
 import {
   prettifySchemaValidationError,
   prettifyYamlParseError,
@@ -70,6 +72,34 @@ export function parseTimeout(value: string): number {
 }
 
 /**
+ * Report layouts that failed to build, then exit non-zero if any did.
+ *
+ * Builds are best-effort, so failures are surfaced only after every other
+ * layout has been attempted. The exit code mirrors the first failure's errno so
+ * scripts can still distinguish a missing TeX engine from a broken one.
+ *
+ * @param failures - The layouts that failed, in build order.
+ * @param outputs - The files that were written successfully.
+ */
+export function reportBuildFailures(
+  failures: BuildFailure[],
+  outputs: string[]
+): void {
+  if (failures.length === 0) {
+    return
+  }
+
+  logBuildFailures(failures, outputs, cliLogger)
+
+  const [first] = failures
+  if (first?.error instanceof YAMLResumeError) {
+    process.exit(first.error.errno)
+  }
+
+  process.exit(1)
+}
+
+/**
  * Options passed to the build command action.
  */
 export interface BuildCommandOptions {
@@ -101,11 +131,13 @@ export async function handleBuildCommand(
       }
     }
 
-    await buildResumeFile(resumePath, {
+    const { outputs, failures } = await buildResumeFile(resumePath, {
       ...options,
       validate: false,
       logger: consola,
     })
+
+    reportBuildFailures(failures, outputs)
   } catch (error) {
     if (error instanceof YAMLResumeError) {
       if (error.code === 'INVALID_YAML') {

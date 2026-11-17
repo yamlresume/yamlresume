@@ -42,7 +42,7 @@ import {
   vi,
 } from 'vitest'
 import which from 'which'
-import { buildResumeFile, normalizeExtension } from './build'
+import { buildResumeFile, logBuildFailures, normalizeExtension } from './build'
 import { readResumeFile } from './read'
 import {
   getAuxPath,
@@ -80,6 +80,62 @@ describe(normalizeExtension, () => {
     tests.forEach(({ extension, expected }) => {
       expect(normalizeExtension(extension)).toBe(expected)
     })
+  })
+})
+
+describe(logBuildFailures, () => {
+  it('should do nothing when there are no failures', () => {
+    const logger = createMockLogger()
+
+    logBuildFailures([], ['resume.html'], logger)
+
+    expect(logger.error).not.toHaveBeenCalled()
+    expect(logger.warn).not.toHaveBeenCalled()
+  })
+
+  it('should report every failure and note the successful layouts', () => {
+    const logger = createMockLogger()
+    const latexError = new YAMLResumeError('LATEX_NOT_FOUND', {})
+    const typstError = new YAMLResumeError('TYPST_NOT_FOUND', {})
+
+    logBuildFailures(
+      [
+        { engine: 'latex', error: latexError },
+        { engine: 'typst', error: typstError },
+      ],
+      ['resume.html'],
+      logger
+    )
+
+    expect(logger.error).toHaveBeenCalledWith(latexError.message)
+    expect(logger.error).toHaveBeenCalledWith(typstError.message)
+    expect(logger.warn).toHaveBeenCalledWith(
+      expect.stringContaining(
+        '2 layout(s) failed to build: latex, typst. The other layouts were written successfully.'
+      )
+    )
+  })
+
+  it('should note when no layouts were written', () => {
+    const logger = createMockLogger()
+
+    logBuildFailures(
+      [{ engine: 'latex', error: new Error('boom') }],
+      [],
+      logger
+    )
+
+    expect(logger.warn).toHaveBeenCalledWith(
+      expect.stringContaining(
+        '1 layout(s) failed to build: latex. No layouts were written.'
+      )
+    )
+  })
+
+  it('should not require a logger', () => {
+    expect(() =>
+      logBuildFailures([{ engine: 'latex', error: new Error('boom') }], [])
+    ).not.toThrow()
   })
 })
 
@@ -299,14 +355,17 @@ describe(buildResumeFile, () => {
     expect(execSpy).toHaveBeenCalledTimes(1)
   })
 
-  it('should handle error when generating pdf', async () => {
+  it('should record a failure instead of throwing when generating pdf fails', async () => {
     execSpy.mockRejectedValue(new Error('Mock error'))
 
-    await expect(buildResumeFile(resumePath, { logger })).rejects.toThrow(
-      YAMLResumeError
-    )
+    const result = await buildResumeFile(resumePath, { logger })
 
     expect(execSpy).toHaveBeenCalledTimes(1)
+    expect(result.failures).toHaveLength(1)
+    expect(result.failures[0]?.engine).toBe('latex')
+    expect(result.failures[0]?.error).toBeInstanceOf(YAMLResumeError)
+    // the .tex source is still reported as an output
+    expect(result.outputs).toContain(path.join(tempDir, 'resume.tex'))
   })
 
   it('should handle timeout when generating pdf', async () => {
@@ -317,11 +376,13 @@ describe(buildResumeFile, () => {
     })
     execSpy.mockRejectedValue(timeoutError)
 
-    await expect(buildResumeFile(resumePath, { logger })).rejects.toThrow(
-      YAMLResumeError
-    )
+    const result = await buildResumeFile(resumePath, { logger })
 
     expect(execSpy).toHaveBeenCalledTimes(1)
+    expect(result.failures).toHaveLength(1)
+    expect(result.failures[0]?.error).toMatchObject({
+      code: 'LATEX_COMPILE_TIMEOUT',
+    })
   })
 
   it('should handle timeout without stdout or stderr', async () => {
@@ -330,11 +391,13 @@ describe(buildResumeFile, () => {
     })
     execSpy.mockRejectedValue(timeoutError)
 
-    await expect(buildResumeFile(resumePath, { logger })).rejects.toThrow(
-      YAMLResumeError
-    )
+    const result = await buildResumeFile(resumePath, { logger })
 
     expect(execSpy).toHaveBeenCalledTimes(1)
+    expect(result.failures).toHaveLength(1)
+    expect(result.failures[0]?.error).toMatchObject({
+      code: 'LATEX_COMPILE_TIMEOUT',
+    })
   })
 
   it('should disable timeout when set to 0', async () => {
@@ -379,6 +442,97 @@ describe(buildResumeFile, () => {
     )
 
     expect(result.outputs).toContain(texFile)
+  })
+
+  it('should keep building other layouts when a PDF engine is missing', async () => {
+    // No TeX and no Typst on this machine.
+    vi.mocked(which.sync).mockImplementation(() => {
+      throw new Error('not found')
+    })
+    vi.mocked(readResumeFile).mockReturnValue({
+      resume: {
+        // @ts-expect-error
+        content: {},
+        layouts: [
+          { engine: 'html', template: 'calm' },
+          { engine: 'latex', template: 'jake' },
+          { engine: 'docx', template: 'calm' },
+          { engine: 'markdown' },
+          { engine: 'typst', template: 'jake' },
+        ],
+      },
+      validated: 'success',
+    })
+
+    const result = await buildResumeFile(resumePath, { logger })
+
+    // The engine-independent layouts still land on disk.
+    expect(result.outputs).toEqual([
+      path.join(tempDir, 'resume.html'),
+      path.join(tempDir, 'resume.tex'),
+      path.join(tempDir, 'resume.docx'),
+      path.join(tempDir, 'resume.md'),
+      path.join(tempDir, 'resume.typ'),
+    ])
+
+    // Both PDF engines are reported, and the error explains what is missing.
+    expect(result.failures).toHaveLength(2)
+    expect(result.failures.map((failure) => failure.engine)).toEqual([
+      'latex',
+      'typst',
+    ])
+    expect(result.failures[0]?.error).toMatchObject({
+      code: 'LATEX_NOT_FOUND',
+    })
+    expect(result.failures[1]?.error).toMatchObject({
+      code: 'TYPST_NOT_FOUND',
+    })
+
+    expect(fs.existsSync(path.join(tempDir, 'resume.docx'))).toBe(true)
+    expect(fs.existsSync(path.join(tempDir, 'resume.md'))).toBe(true)
+  })
+
+  it('should keep building later layouts when an earlier one fails', async () => {
+    execSpy.mockImplementation((async (command: string, args: string[]) => {
+      if (command === 'typst' && args[0] === '--version') {
+        return createExecaResult({ stdout: 'typst 0.13.0 (test)' })
+      }
+
+      // LaTeX blows up, Typst succeeds.
+      if (command === 'xelatex') {
+        throw new Error('LaTeX exploded')
+      }
+
+      const cwd = tempDir
+      const output = args[2] ?? path.basename(getTypstPdfPath(args[1] ?? ''))
+      fs.writeFileSync(path.resolve(cwd, output), 'pdf')
+
+      return createExecaResult()
+    }) as never)
+
+    vi.mocked(readResumeFile).mockReturnValue({
+      resume: {
+        // @ts-expect-error
+        content: {},
+        layouts: [
+          { engine: 'latex', template: 'jake' },
+          { engine: 'markdown' },
+          { engine: 'typst', template: 'jake' },
+        ],
+      },
+      validated: 'success',
+    })
+
+    const result = await buildResumeFile(resumePath, { logger })
+
+    expect(result.failures).toHaveLength(1)
+    expect(result.failures[0]?.engine).toBe('latex')
+    expect(result.outputs).toEqual([
+      path.join(tempDir, 'resume.tex'),
+      path.join(tempDir, 'resume.md'),
+      path.join(tempDir, 'resume.typ'),
+      path.join(tempDir, 'resume.typ.pdf'),
+    ])
   })
 
   it('should use multiple layouts when provided', async () => {
@@ -613,14 +767,16 @@ describe(buildResumeFile, () => {
     expect(result.outputs.length).toBeGreaterThan(0)
   })
 
-  it('should handle file write error', async () => {
+  it('should record a failure when generating a source file fails', async () => {
     const writeSpy = vi.spyOn(fs, 'writeFileSync').mockImplementation(() => {
       throw new Error('Write error')
     })
 
-    await expect(buildResumeFile(resumePath, { logger })).rejects.toThrow(
-      YAMLResumeError
-    )
+    const result = await buildResumeFile(resumePath, { logger })
+
+    expect(result.outputs).toHaveLength(0)
+    expect(result.failures.length).toBeGreaterThan(0)
+    expect(result.failures[0]?.error).toBeInstanceOf(YAMLResumeError)
 
     writeSpy.mockRestore()
   })

@@ -22,10 +22,15 @@
  * IN THE SOFTWARE.
  */
 
+import { getErrorMessage } from '@yamlresume/core'
 import chokidar from 'chokidar'
 import { coalesce } from 'coalescifn'
 
-import { type BuildResumeFileOptions, buildResumeFile } from './build'
+import {
+  type BuildResumeFileOptions,
+  buildResumeFile,
+  logBuildFailures,
+} from './build'
 
 /**
  * Watch a resume source file and rebuild on changes.
@@ -34,6 +39,8 @@ import { type BuildResumeFileOptions, buildResumeFile } from './build'
  * - If multiple events arrive during a build, run exactly one more build after
  *   it finishes (coalesce bursts).
  * - Uses chokidar for robust file watching that handles editor operations.
+ * - Build errors are logged and watching continues, so a missing TeX engine or
+ *   a syntax error mid-edit never stops the watcher.
  *
  * @param resumePath - The resume file to watch
  * @param options - Build and watch options
@@ -45,10 +52,26 @@ export function watchResumeFile(
 ) {
   const { pdf, validate, output, logger } = options
 
+  // Never let a failure escape: `coalesce` swallows promise rejections, which
+  // would otherwise hide build errors entirely, and a watch loop should stay
+  // alive across bad states anyway.
+  const build = async () => {
+    try {
+      const { outputs, failures } = await buildResumeFile(resumePath, {
+        pdf,
+        validate,
+        output,
+        logger,
+      })
+
+      logBuildFailures(failures, outputs, logger)
+    } catch (error) {
+      logger?.error(getErrorMessage(error))
+    }
+  }
+
   // there should be only one build running at a time
-  const exclusiveBuild = coalesce(() =>
-    buildResumeFile(resumePath, { pdf, validate, output, logger })
-  )
+  const exclusiveBuild = coalesce(build)
 
   // initial build
   exclusiveBuild()

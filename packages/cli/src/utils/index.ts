@@ -23,4 +23,4 @@
  */
 
 export { showBanner } from './banner'
-export { setVerboseLog } from './consola'
+export { cliLogger, setVerboseLog } from './consola'
