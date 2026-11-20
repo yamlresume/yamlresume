@@ -33,7 +33,7 @@ import type {
   ParagraphNode,
   TextNode,
 } from '@/compiler'
-import { escapeLatex } from '@/utils'
+import { escapeLatexText, escapeLatexUrl } from '@/utils'
 import type { CodeGenerationContext, CodeGenerator } from './interface'
 
 /**
@@ -155,7 +155,7 @@ function paragraphNodeToTeX(node: ParagraphNode): string {
  * @returns The generated LaTeX code.
  */
 function textNodeToTeX(node: TextNode): string {
-  const escapedText = escapeLatex(node.text)
+  const escapedText = escapeLatexText(node.text)
 
   if (node.marks === undefined) {
     return escapedText
@@ -180,7 +180,7 @@ function applyMarkToText(text: string, mark: Mark) {
     case 'italic':
       return `\\textit{${text}}`
     case 'link':
-      return `\\href{${mark.attrs.href}}{${text}}`
+      return `\\href{${escapeLatexUrl(mark.attrs.href)}}{${text}}`
   }
 }
 

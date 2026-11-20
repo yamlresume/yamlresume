@@ -22,12 +22,14 @@
  * IN THE SOFTWARE.
  */
 
-import rawEscapeLatex from 'escape-latex'
+import escapeLatex from 'escape-latex'
 import { describe, expect, it } from 'vitest'
 
 import {
   escapeHtml,
-  escapeLatex,
+  escapeLatexText,
+  escapeLatexUrl,
+  escapeLatexValue,
   getErrorMessage,
   isEmptyString,
   joinNonEmptyString,
@@ -52,7 +54,7 @@ describe(escapeHtml, () => {
   })
 })
 
-describe(escapeLatex, () => {
+describe(escapeLatexText, () => {
   it('returns empty values as original', () => {
     const tests = [
       {
@@ -70,7 +72,7 @@ describe(escapeLatex, () => {
     ]
 
     for (const { value, expected } of tests) {
-      expect(escapeLatex(value)).toBe(expected)
+      expect(escapeLatexText(value)).toBe(expected)
     }
   })
 
@@ -85,8 +87,90 @@ describe(escapeLatex, () => {
     ]
 
     for (const { value } of tests) {
-      expect(escapeLatex(value)).toBe(rawEscapeLatex(value))
+      expect(escapeLatexText(value)).toBe(escapeLatex(value))
     }
+  })
+})
+
+describe(escapeLatexUrl, () => {
+  it('returns empty values as original', () => {
+    const tests = [
+      {
+        value: null,
+        expected: null,
+      },
+      {
+        value: undefined,
+        expected: undefined,
+      },
+      {
+        value: '',
+        expected: '',
+      },
+    ]
+
+    for (const { value, expected } of tests) {
+      expect(escapeLatexUrl(value)).toBe(expected)
+    }
+  })
+
+  it('escapes URL-significant LaTeX special characters', () => {
+    const tests = [
+      {
+        value: 'https://example.com/a%20b',
+        expected: 'https://example.com/a\\%20b',
+      },
+      {
+        value: 'https://example.com/a#frag',
+        expected: 'https://example.com/a\\#frag',
+      },
+      {
+        value: 'https://example.com/a&b=1',
+        expected: 'https://example.com/a\\&b=1',
+      },
+      {
+        value: 'https://example.com/a_b',
+        expected: 'https://example.com/a\\_b',
+      },
+      {
+        value: 'https://example.com/a%20b#frag&x=1_y',
+        expected: 'https://example.com/a\\%20b\\#frag\\&x=1\\_y',
+      },
+    ]
+
+    for (const { value, expected } of tests) {
+      expect(escapeLatexUrl(value)).toBe(expected)
+    }
+  })
+
+  it('leaves characters that must stay raw in URLs untouched', () => {
+    const tests = [
+      'https://example.com/~user/',
+      'https://example.com/a$b^c',
+      'https://example.com/a{b}c',
+      'https://example.com/a\\b',
+    ]
+
+    for (const value of tests) {
+      expect(escapeLatexUrl(value)).toBe(value)
+    }
+  })
+})
+
+describe(escapeLatexValue, () => {
+  it('should escape URL fields with URL escaping', () => {
+    expect(
+      escapeLatexValue('https://example.com/~user/a%20b#frag&x=1_y', 'url')
+    ).toBe('https://example.com/~user/a\\%20b\\#frag\\&x=1\\_y')
+  })
+
+  it('should escape other fields with text escaping', () => {
+    expect(escapeLatexValue('Again & Again', 'headline')).toBe(
+      'Again \\& Again'
+    )
+    expect(escapeLatexValue('123 ~Main Street')).toBe(
+      '123 \\textasciitilde{}Main Street'
+    )
   })
 })
 

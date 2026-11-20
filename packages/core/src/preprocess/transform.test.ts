@@ -50,7 +50,7 @@ import {
 } from '@/models'
 import { findLayoutIndex } from '@/renderer/test-utils'
 import { getOptionTranslation, getTemplateTranslations } from '@/translations'
-import { escapeHtml, escapeLatex } from '@/utils'
+import { escapeHtml, escapeLatexText, escapeLatexValue } from '@/utils'
 import {
   normalizedResumeContent,
   normalizeResumeContentSections,
@@ -1208,7 +1208,7 @@ describe(transformSectionNames, () => {
   })
 
   const escapeCases: Array<[string, (input: string) => string]> = [
-    ['LaTeX', escapeLatex],
+    ['LaTeX', escapeLatexText],
     ['HTML', escapeHtml],
     ['Typst', escapeTypst],
   ]
@@ -1277,7 +1277,7 @@ describe(transformSectionNames, () => {
       resume,
       layoutIndex,
       summaryParser,
-      escapeLatex
+      escapeLatexText
     )
 
     // Check that section aliases are used in the final transformed resume
@@ -1330,7 +1330,7 @@ describe(transformResumeValues, () => {
     resume.content.certificates[0].issuer = 'AWS%Amazon'
 
     transformLocation(resume)
-    transformResumeValues(resume, escapeLatex)
+    transformResumeValues(resume, escapeLatexText)
 
     expect(resume.content.basics.headline).toEqual('Again \\& Again')
     expect(resume.content.basics.email).toEqual('again\\_again@yamlresume.com')
@@ -1344,6 +1344,18 @@ describe(transformResumeValues, () => {
       'AWS\\textasciicircum{}Amazon'
     )
     expect(resume.content.certificates[0].issuer).toEqual('AWS\\%Amazon')
+  })
+
+  it('should pass the field name to the escape function', () => {
+    const resume = cloneDeep(FILLED_RESUME)
+
+    resume.content.basics.url = 'https://example.com/~user/a%20b'
+    resume.content.basics.headline = 'Again & Again'
+
+    transformResumeValues(resume, escapeLatexValue)
+
+    expect(resume.content.basics.url).toBe('https://example.com/~user/a\\%20b')
+    expect(resume.content.basics.headline).toBe('Again \\& Again')
   })
 
   it('should use custom escape function', () => {
@@ -1372,7 +1384,7 @@ describe(transformResumeContent, () => {
       resume,
       layoutIndex,
       summaryParser,
-      escapeLatex
+      escapeLatexText
     )
 
     expect(transformedResume.content).toHaveProperty('computed')

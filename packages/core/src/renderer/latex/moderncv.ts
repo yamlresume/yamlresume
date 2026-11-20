@@ -28,7 +28,7 @@ import type { LatexLayout, Resume } from '@/models'
 import { transformResume } from '@/preprocess'
 import { getTemplateTranslations } from '@/translations'
 import {
-  escapeLatex,
+  escapeLatexValue,
   isColorPreset,
   isEmptyValue,
   joinNonEmptyString,
@@ -61,7 +61,7 @@ class ModerncvBase extends LatexRenderer {
     summaryParser: Parser
   ) {
     super(
-      transformResume(resume, layoutIndex, summaryParser, escapeLatex),
+      transformResume(resume, layoutIndex, summaryParser, escapeLatexValue),
       layoutIndex
     )
     this.style = style

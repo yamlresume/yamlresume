@@ -590,6 +590,27 @@ describe('JakeLatexRenderer', () => {
       expect(result).toContain(`{${name}}`)
       expect(result).toContain(`\\url{${url}}`)
     })
+
+    it('should escape URL special characters in work url', () => {
+      resume.content.work = [
+        {
+          name: 'Company',
+          position: 'Software Engineer',
+          startDate: 'Jan 1, 2020',
+          endDate: 'Jan 1, 2024',
+          url: 'https://example.com/~user/a%20b#frag&x=1_y',
+          summary: '',
+          keywords: [],
+        },
+      ]
+
+      renderer = new JakeLatexRenderer(resume, findLayoutIndex(resume, 'latex'))
+      const result = renderer.renderWork()
+
+      expect(result).toContain(
+        '\\url{https://example.com/~user/a\\%20b\\#frag\\&x=1\\_y}'
+      )
+    })
   })
 
   describe('renderLanguages', () => {

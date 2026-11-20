@@ -399,6 +399,20 @@ describe(nodeToTeX, () => {
       }
     })
 
+    it('should escape link URLs as LaTeX URLs', () => {
+      const href = 'https://example.com/~user/a%20b#frag&x=1_y'
+
+      const node: TextNode = {
+        marks: [{ type: 'link', attrs: { href, class: '', target: '' } }],
+        text,
+        type: 'text',
+      }
+
+      expect(nodeToTeX(node)).toBe(
+        `\\href{https://example.com/~user/a\\%20b\\#frag\\&x=1\\_y}{${text}}`
+      )
+    })
+
     it('should render links without document-level underline styling', () => {
       const linkMark: Mark = {
         type: 'link',

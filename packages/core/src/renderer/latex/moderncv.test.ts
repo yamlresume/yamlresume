@@ -485,6 +485,22 @@ describe('ModerncvBase', () => {
       expect(result).toContain(`\\homepage{${url}}`)
     })
 
+    it('should escape URL special characters in homepage', () => {
+      const url = 'https://example.com/~user/a%20b#frag&x=1_y'
+
+      resume.content.basics.url = url
+
+      renderer = new ModerncvBankingLatexRenderer(
+        resume,
+        findLayoutIndex(resume, 'latex')
+      )
+      const result = renderer.renderBasics()
+
+      expect(result).toContain(
+        '\\homepage{https://example.com/~user/a\\%20b\\#frag\\&x=1\\_y}'
+      )
+    })
+
     it('should render name field even name is empty', () => {
       const name = ''
 

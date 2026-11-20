@@ -52,6 +52,16 @@ import {
 } from '@/utils'
 
 /**
+ * Escape a value for the target output engine.
+ *
+ * @param input - The value to escape.
+ * @param field - The resume field the value belongs to (e.g. `url`), so an
+ *   engine can apply a field-specific escaping. Engines that do not need such
+ *   a distinction can ignore it.
+ */
+export type EscapeFunc = (input: string, field?: string) => string
+
+/**
  * Replaces consecutive blank lines with a single LaTeX comment character (`%`).
  *
  * Useful for preventing LaTeX errors in environments sensitive to blank lines.
@@ -172,7 +182,7 @@ export function normalizedResumeContent(resume: Resume): Resume {
  */
 export function transformResumeValues(
   resume: Resume,
-  escapeFunc: (input: string) => string
+  escapeFunc: EscapeFunc
 ): Resume {
   Object.entries(resume.content).forEach(([key, value]) => {
     // only resume.basics and resume.location are objects, others are all arrays
@@ -198,7 +208,7 @@ function transformResumeSectionComputedValues(
   sectionResumeComputed: {
     [key: string]: string
   },
-  escapeFunc: (input: string) => string
+  escapeFunc: EscapeFunc
 ): void {
   Object.entries(sectionResumeComputed).forEach(([key, value]) => {
     sectionResumeComputed[key] = escapeFunc(value)
@@ -215,7 +225,7 @@ function transformResumeSectionComputedValues(
  */
 function transformResumeSectionValues(
   sectionResumeItem: Record<string, unknown>,
-  escapeFunc: (input: string) => string
+  escapeFunc: EscapeFunc
 ): void {
   Object.entries(sectionResumeItem).forEach(([key, value]) => {
     if (key === 'summary') {
@@ -241,7 +251,7 @@ function transformResumeSectionValues(
       return
     }
 
-    sectionResumeItem[key] = escapeFunc(value as string)
+    sectionResumeItem[key] = escapeFunc(value as string, key)
   })
 }
 
@@ -609,7 +619,7 @@ export function transformSectionNames(
   resume: Resume,
   layoutIndex: number,
   _summaryParser: Parser,
-  escapeFunc: (input: string) => string = (input) => input
+  escapeFunc: EscapeFunc = (input) => input
 ): Resume {
   resume.content.computed = {
     ...resume.content.computed,
@@ -777,7 +787,7 @@ export function transformResumeContent(
   resume: Resume,
   layoutIndex: number,
   summaryParser: Parser,
-  escapeFunc: (input: string) => string
+  escapeFunc: EscapeFunc
 ): Resume {
   const transformedResume = [
     normalizedResumeContent,
@@ -960,7 +970,7 @@ export function transformResume(
   resume: Resume,
   layoutIndex: number,
   summaryParser: Parser,
-  escapeFunc: (input: string) => string
+  escapeFunc: EscapeFunc
 ): Resume {
   return [transformResumeLayout, transformResumeContent].reduce(
     (resume, tranformFunc) =>

@@ -22,7 +22,7 @@
  * IN THE SOFTWARE.
  */
 
-import rawEscapeLatex from 'escape-latex'
+import escapeLatex from 'escape-latex'
 import { isEmptyValue } from './object'
 
 /**
@@ -49,12 +49,51 @@ export function escapeHtml(text: string): string {
  * @param value - value to be escaped
  * @returns escaped value
  */
-export function escapeLatex(value: string | null | undefined) {
+export function escapeLatexText(value: string | null | undefined) {
   if (isEmptyValue(value)) {
     return value
   }
 
-  return rawEscapeLatex(value)
+  return escapeLatex(value)
+}
+
+/**
+ * Escape a value for use as a URL argument of LaTeX macros such as `\url` or
+ * `\href`.
+ *
+ * URLs cannot use the text-mode `escapeLatex`: `~` must stay raw because
+ * `\url` is verbatim-like (escaping it yields a literal `\textasciitilde{}`
+ * in the link target), while `%` and `#` must be escaped because they are
+ * tokenized before the macro sees them (a raw `%` starts a comment and a raw
+ * `#` is a parameter token). `&` and `_` are escaped as well so that URLs
+ * nested in macro arguments (e.g. `\url` inside moderncv's `\cvline` or a
+ * `tabular`) cannot be mistaken for alignment tabs or subscripts. hyperref
+ * turns every escaped character back into the literal character when it
+ * builds the link target.
+ *
+ * @param value - value to be escaped
+ * @returns escaped value
+ */
+export function escapeLatexUrl(value: string | null | undefined) {
+  if (isEmptyValue(value)) {
+    return value
+  }
+
+  return value.replace(/[%#&_]/g, (char) => `\\${char}`)
+}
+
+/**
+ * Escape a resume value for LaTeX.
+ *
+ * URLs reach `\url` and `\href` almost verbatim, so they need URL-specific
+ * escaping, while every other field is escaped as prose text.
+ *
+ * @param input - The value to escape.
+ * @param field - The resume field the value belongs to.
+ * @returns The escaped value.
+ */
+export function escapeLatexValue(input: string, field?: string) {
+  return field === 'url' ? escapeLatexUrl(input) : escapeLatexText(input)
 }
 
 /**
