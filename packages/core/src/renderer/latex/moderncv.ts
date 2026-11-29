@@ -29,6 +29,7 @@ import { transformResume } from '@/preprocess'
 import { getTemplateTranslations } from '@/translations'
 import {
   escapeLatex,
+  escapeLatexUrl,
   isColorPreset,
   isEmptyValue,
   joinNonEmptyString,
@@ -61,7 +62,7 @@ class ModerncvBase extends LatexRenderer {
     summaryParser: Parser
   ) {
     super(
-      transformResume(resume, layoutIndex, summaryParser, escapeLatex),
+      transformResume(resume, layoutIndex, summaryParser, escapeLatex, ['url']),
       layoutIndex
     )
     this.style = style
@@ -306,7 +307,7 @@ ${joinNonEmptyString([`\\moderncvcolor{${moderncvColor}}`, colorOverride], '\n')
         showIfNotEmpty(headline, `\\title{${headline}}`),
         showIfNotEmpty(phone, `\\phone[mobile]{${phone}}`),
         showIfNotEmpty(email, `\\email{${email}}`),
-        showIfNotEmpty(url, `\\homepage{${url}}`),
+        showIfNotEmpty(url, `\\homepage{${escapeLatexUrl(url)}}`),
       ],
       '\n'
     )
@@ -347,7 +348,7 @@ ${joinNonEmptyString([`\\moderncvcolor{${moderncvColor}}`, colorOverride], '\n')
       const icon = this.getFaIcon(network)
       return isEmptyValue(username) || isEmptyValue(network)
         ? ''
-        : `${icon}\\href{${url}}{@${username}}`
+        : `${icon}\\href{${escapeLatexUrl(url)}}{@${username}}`
     })
 
     const urls = profileLinks

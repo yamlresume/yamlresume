@@ -464,7 +464,7 @@ describe('ModerncvBase', () => {
       const headline = 'Software Engineer'
       const email = 'john@example.com'
       const phone = '+1234567890'
-      const url = 'https://example.com'
+      const url = 'https://example.com/a%20b#frag'
 
       resume.content.basics.name = name
       resume.content.basics.headline = headline
@@ -482,7 +482,7 @@ describe('ModerncvBase', () => {
       expect(result).toContain(`\\title{${headline}}`)
       expect(result).toContain(`\\email{${email}}`)
       expect(result).toContain(`\\phone[mobile]{${phone}}`)
-      expect(result).toContain(`\\homepage{${url}}`)
+      expect(result).toContain('\\homepage{https://example.com/a\\%20b\\#frag}')
     })
 
     it('should render name field even name is empty', () => {
@@ -687,7 +687,7 @@ describe('ModerncvBase', () => {
       const degree = 'Bachelor'
       const startDate = 'Jan 1, 2020'
       const endDate = 'Jan 1, 2024'
-      const url = 'https://university.edu'
+      const url = 'https://university.edu/~user/#frag'
       const summary = ''
 
       resume.content.education = [
@@ -712,7 +712,7 @@ describe('ModerncvBase', () => {
       expect(result).toContain('\\cventry{Jan 2020–Jan 2024}')
       expect(result).toContain(`{${degree}, ${area}}`)
       expect(result).toContain(institution)
-      expect(result).toContain(`{\\url{${url}}}`)
+      expect(result).toContain('{\\url{https://university.edu/~user/\\#frag}}')
     })
   })
 

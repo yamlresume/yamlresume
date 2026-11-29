@@ -25,7 +25,7 @@
 import { capitalize } from 'lodash-es'
 
 import type { LatexLayout } from '@/models'
-import { joinNonEmptyString, showIf } from '@/utils'
+import { escapeLatexUrl, joinNonEmptyString, showIf } from '@/utils'
 import { Renderer } from '../base'
 import { DEFAULT_LINE_SPACING, LINE_SPACING_MAP } from './constants'
 import { normalizeUnit } from './preamble'
@@ -347,7 +347,7 @@ ${renderCJKFont('Sans', 'sans', regions)}`
       return ''
     }
     if (this.showUrls) {
-      return `\\url{${url}}`
+      return `\\url{${escapeLatexUrl(url)}}`
     }
     return ''
   }
@@ -366,7 +366,7 @@ ${renderCJKFont('Sans', 'sans', regions)}`
     if (!url || this.showUrls) {
       return text
     }
-    return `\\href{${url}}{${text}}`
+    return `\\href{${escapeLatexUrl(url)}}{${text}}`
   }
 
   /**

@@ -33,7 +33,7 @@ import type {
   ParagraphNode,
   TextNode,
 } from '@/compiler'
-import { escapeLatex } from '@/utils'
+import { escapeLatex, escapeLatexUrl } from '@/utils'
 import type { CodeGenerationContext, CodeGenerator } from './interface'
 
 /**
@@ -180,7 +180,7 @@ function applyMarkToText(text: string, mark: Mark) {
     case 'italic':
       return `\\textit{${text}}`
     case 'link':
-      return `\\href{${mark.attrs.href}}{${text}}`
+      return `\\href{${escapeLatexUrl(mark.attrs.href)}}{${text}}`
   }
 }
 

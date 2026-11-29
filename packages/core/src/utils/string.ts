@@ -58,6 +58,16 @@ export function escapeLatex(value: string | null | undefined) {
 }
 
 /**
+ * Escape characters in a URL that are active in LaTeX macro arguments.
+ *
+ * @param value - URL to escape
+ * @returns escaped URL
+ */
+export function escapeLatexUrl(value: string): string {
+  return value.replace(/[\\%#]/g, (char) => `\\${char}`)
+}
+
+/**
  * Check if a string is empty or only contains whitespace
  *
  * @param value - string to check

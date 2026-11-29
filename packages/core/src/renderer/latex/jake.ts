@@ -29,6 +29,7 @@ import { transformResume } from '@/preprocess'
 import { getTemplateTranslations } from '@/translations'
 import {
   escapeLatex,
+  escapeLatexUrl,
   isEmptyValue,
   joinNonEmptyString,
   showIf,
@@ -74,7 +75,7 @@ class JakeLatexRenderer extends LatexRenderer {
     summaryParser: Parser = new MarkdownParser()
   ) {
     super(
-      transformResume(resume, layoutIndex, summaryParser, escapeLatex),
+      transformResume(resume, layoutIndex, summaryParser, escapeLatex, ['url']),
       layoutIndex
     )
 
@@ -300,7 +301,10 @@ class JakeLatexRenderer extends LatexRenderer {
               `\\href{mailto:${email}}{${email}}`
             )
           ),
-          showIfNotEmpty(url, this.iconedString('\\faGlobe', `\\url{${url}}`)),
+          showIfNotEmpty(
+            url,
+            this.iconedString('\\faGlobe', `\\url{${escapeLatexUrl(url)}}`)
+          ),
         ],
         this.separator
       ),
@@ -343,7 +347,7 @@ class JakeLatexRenderer extends LatexRenderer {
         const icon = this.getFaIcon(network)
         return isEmptyValue(username) || isEmptyValue(network)
           ? ''
-          : `${icon}\\href{${url}}{${username}}`
+          : `${icon}\\href{${escapeLatexUrl(url)}}{${username}}`
       })
       .filter((link) => !isEmptyValue(link))
 

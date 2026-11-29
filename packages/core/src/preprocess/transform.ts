@@ -167,22 +167,29 @@ export function normalizedResumeContent(resume: Resume): Resume {
  * relevant string fields and array elements using helper functions.
  *
  * @param resume - The resume object to process.
+ * @param skipKeys - Content field names to leave unescaped.
  * @returns The processed resume object.
  * @remarks Modifies the `resume.content` object and its children directly.
  */
 export function transformResumeValues(
   resume: Resume,
-  escapeFunc: (input: string) => string
+  escapeFunc: (input: string) => string,
+  skipKeys: string[] = []
 ): Resume {
   Object.entries(resume.content).forEach(([key, value]) => {
     // only resume.basics and resume.location are objects, others are all arrays
     if (key === 'basics' || key === 'location') {
-      transformResumeSectionValues(value as Record<string, unknown>, escapeFunc)
+      transformResumeSectionValues(
+        value as Record<string, unknown>,
+        escapeFunc,
+        skipKeys
+      )
     } else {
       resume.content[key]?.forEach((_, index: number) => {
         transformResumeSectionValues(
           value[index] as Record<string, unknown>,
-          escapeFunc
+          escapeFunc,
+          skipKeys
         )
       })
     }
@@ -215,9 +222,14 @@ function transformResumeSectionComputedValues(
  */
 function transformResumeSectionValues(
   sectionResumeItem: Record<string, unknown>,
-  escapeFunc: (input: string) => string
+  escapeFunc: (input: string) => string,
+  skipKeys: string[]
 ): void {
   Object.entries(sectionResumeItem).forEach(([key, value]) => {
+    if (skipKeys.includes(key)) {
+      return
+    }
+
     if (key === 'summary') {
       // we will handle the `summary` field in a `textNodeToTeX` function
       // separately
@@ -770,6 +782,7 @@ export function transformSummary(
  * @param layoutIndex - The index of the selected layout.
  * @param summaryParser - The parser for handling summary fields.
  * @param escapeFunc - The function to escape string values
+ * @param skipKeys - Content field names to leave unescaped.
  * @returns The transformed resume object.
  * @remarks Modifies the `resume.content` object and its children in place.
  */
@@ -777,14 +790,15 @@ export function transformResumeContent(
   resume: Resume,
   layoutIndex: number,
   summaryParser: Parser,
-  escapeFunc: (input: string) => string
+  escapeFunc: (input: string) => string,
+  skipKeys: string[] = []
 ): Resume {
   const transformedResume = [
     normalizedResumeContent,
     // The order of the following functions matters, `transformResumeValues`
     // should be called as the first transformXXX function to process all leaf
     // values properly with proper engine-specific escape functions
-    (resume: Resume) => transformResumeValues(resume, escapeFunc),
+    (resume: Resume) => transformResumeValues(resume, escapeFunc, skipKeys),
     transformEducationCourses,
     transformEducationDegreeAreaAndScore,
     transformDate,
@@ -952,6 +966,7 @@ export function transformResumeLayout(resume: Resume): Resume {
  * @param summaryParser - The parser instance for handling summary fields.
  * @param escapeFunc - The function to escape string values, i.e, `escapeLatex`
  * or `escapeHtml`
+ * @param skipKeys - Content field names to leave unescaped.
  * @returns A new, transformed resume object ready for rendering.
  * @remarks This function operates on and returns a deep clone of the original
  * resume.
@@ -960,11 +975,12 @@ export function transformResume(
   resume: Resume,
   layoutIndex: number,
   summaryParser: Parser,
-  escapeFunc: (input: string) => string
+  escapeFunc: (input: string) => string,
+  skipKeys: string[] = []
 ): Resume {
   return [transformResumeLayout, transformResumeContent].reduce(
     (resume, tranformFunc) =>
-      tranformFunc(resume, layoutIndex, summaryParser, escapeFunc),
+      tranformFunc(resume, layoutIndex, summaryParser, escapeFunc, skipKeys),
     cloneDeep(resume)
   )
 }

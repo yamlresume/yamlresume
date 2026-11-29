@@ -371,7 +371,7 @@ describe('JakeLatexRenderer', () => {
       const headline = 'Software Engineer'
       const phone = '123-456-7890'
       const email = 'john@example.com'
-      const url = 'https://johndoe.com'
+      const url = 'https://johndoe.com/a%20b#frag'
 
       resume.content.basics.name = name
       resume.content.basics.headline = headline
@@ -392,7 +392,7 @@ describe('JakeLatexRenderer', () => {
       expect(result).toContain('\\faEnvelope[regular]')
       expect(result).toContain(`\\href{mailto:${email}}{${email}}`)
       expect(result).toContain('\\faGlobe')
-      expect(result).toContain(`\\url{${url}}`)
+      expect(result).toContain('\\url{https://johndoe.com/a\\%20b\\#frag}')
     })
 
     it('should NOT render name when name is empty', () => {
@@ -452,7 +452,7 @@ describe('JakeLatexRenderer', () => {
 
   describe('renderProfiles', () => {
     it('should render one social profile', () => {
-      const url = 'https://github.com/username'
+      const url = 'https://github.com/user%20name#frag'
       const username = 'username'
 
       resume.content.profiles = [
@@ -466,7 +466,9 @@ describe('JakeLatexRenderer', () => {
       renderer = new JakeLatexRenderer(resume, findLayoutIndex(resume, 'latex'))
       const result = renderer.renderProfiles()
 
-      expect(result).toContain(`\\href{${url}}{${username}}`)
+      expect(result).toContain(
+        '\\href{https://github.com/user\\%20name\\#frag}{username}'
+      )
       expect(result).toContain('\\faGithub')
     })
 
@@ -532,7 +534,7 @@ describe('JakeLatexRenderer', () => {
       const degree = 'Bachelor'
       const startDate = 'Jan 1, 2020'
       const endDate = 'Jan 1, 2024'
-      const url = 'https://university.edu'
+      const url = 'https://university.edu/~user/#frag'
       const summary = ''
 
       resume.content.education = [
@@ -553,7 +555,7 @@ describe('JakeLatexRenderer', () => {
       expect(result).toMatch(/^\\section{Education}/)
       expect(result).toContain('\\resumeSubheading')
       expect(result).toContain(institution)
-      expect(result).toContain(`\\url{${url}}`)
+      expect(result).toContain('\\url{https://university.edu/~user/\\#frag}')
     })
   })
 

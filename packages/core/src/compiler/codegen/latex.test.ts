@@ -399,6 +399,27 @@ describe(nodeToTeX, () => {
       }
     })
 
+    it('should escape active LaTeX characters in link URLs', () => {
+      const node: TextNode = {
+        marks: [
+          {
+            type: 'link',
+            attrs: {
+              href: 'https://example.com/a%20b#frag',
+              class: '',
+              target: '',
+            },
+          },
+        ],
+        text,
+        type: 'text',
+      }
+
+      expect(nodeToTeX(node)).toBe(
+        '\\href{https://example.com/a\\%20b\\#frag}{Hello, world!}'
+      )
+    })
+
     it('should render links without document-level underline styling', () => {
       const linkMark: Mark = {
         type: 'link',
