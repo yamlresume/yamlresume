@@ -79,7 +79,7 @@ describe(createDevCommand, () => {
     expect(watchSpy).toHaveBeenCalledTimes(1)
     expect(watchSpy).toHaveBeenCalledWith(
       resumePath,
-      expect.objectContaining({ pdf: true, validate: true })
+      expect.objectContaining({ pdf: true, validate: true, engines: [] })
     )
   })
 
@@ -107,6 +107,16 @@ describe(createDevCommand, () => {
     expect(watchSpy).toHaveBeenCalledWith(
       resumePath,
       expect.objectContaining({ timeout: 60 })
+    )
+  })
+
+  it('should pass --engine option', () => {
+    const resumePath = getFixture(__dirname, 'software-engineer.yml')
+    devCommand.parse(['yamlresume', 'dev', '--engine', 'markdown', resumePath])
+
+    expect(watchSpy).toHaveBeenCalledWith(
+      resumePath,
+      expect.objectContaining({ engines: ['markdown'] })
     )
   })
 })

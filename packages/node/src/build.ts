@@ -61,6 +61,9 @@ export interface BuildResumeFileOptions {
   // Timeout in seconds for LaTeX/Typst compilation. Defaults to 30 seconds.
   // Set to 0 to disable timeout.
   timeout?: number
+  // Only build layouts using these engines. Defaults to every layout configured
+  // in the resume. Throws `NO_MATCHING_LAYOUT` when nothing matches.
+  engines?: BuildEngine[]
   // Optional logger for progress messages. If not provided, no logs will be
   // shown.
   logger?: Logger
@@ -85,7 +88,16 @@ export interface BuildResumeResult {
   failures: BuildFailure[]
 }
 
-const BUILD_ENGINES = ['docx', 'html', 'latex', 'markdown', 'typst'] as const
+/**
+ * The engines a resume layout can be built with.
+ */
+export const BUILD_ENGINES = [
+  'docx',
+  'html',
+  'latex',
+  'markdown',
+  'typst',
+] as const
 
 export type BuildEngine = (typeof BUILD_ENGINES)[number]
 
@@ -107,7 +119,13 @@ const SOURCE_EXTENSIONS: Record<BuildEngine, string> = {
   typst: '.typ',
 }
 
-function isBuildEngine(engine: string): engine is BuildEngine {
+/**
+ * Check whether a value is a supported build engine.
+ *
+ * @param engine - The candidate engine name.
+ * @returns True if the value is a supported engine.
+ */
+export function isBuildEngine(engine: string): engine is BuildEngine {
   return (BUILD_ENGINES as readonly string[]).includes(engine)
 }
 
@@ -142,6 +160,7 @@ function getOutputBaseName(
 function planOutputs(
   resumePath: string,
   layouts: BuildLayout[],
+  allLayouts: BuildLayout[],
   outputDir?: string
 ): PlannedOutput[] {
   const totals: Record<BuildEngine, number> = {
@@ -163,6 +182,13 @@ function planOutputs(
   for (const layout of layouts) {
     if (!isBuildEngine(layout.engine)) continue
     totals[layout.engine]++
+  }
+
+  // PDF disambiguation depends on every layout the resume configures, not just
+  // the ones being built. Otherwise `--engine latex` would rename
+  // `resume.tex.pdf` to `resume.pdf` and leave the previous full build's file
+  // behind as a stale duplicate.
+  for (const layout of allLayouts) {
     if (layout.engine === 'latex' || layout.engine === 'typst') {
       pdfEngines.add(layout.engine)
     }
@@ -332,7 +358,7 @@ export function logBuildFailures(
  *
  * @param resumePath - The source resume file path (YAML, YML, or JSON).
  * @param options - Build options including validation, PDF generation flags,
- * output directory, and LaTeX compilation timeout.
+ * output directory, engine selection, and LaTeX compilation timeout.
  * @returns The generated output paths and any layouts that failed.
  */
 export async function buildResumeFile(
@@ -343,6 +369,7 @@ export async function buildResumeFile(
     pdf = true,
     validate = true,
     timeout = LATEX_COMPILE_TIMEOUT,
+    engines = [],
     logger,
   } = options
 
@@ -366,15 +393,31 @@ export async function buildResumeFile(
 
   // Fallback to default layout if none provided
   const allLayouts = resume.layouts ?? DEFAULT_RESUME_LAYOUTS
-  // Ensure resume has layouts for the renderer to use
-  if (!resume.layouts) {
-    resume.layouts = allLayouts
+
+  // Filter before planning outputs so only the requested layouts are rendered.
+  // Naming deliberately still looks at `allLayouts`, so output names do not
+  // depend on the engine filter.
+  const layouts =
+    engines.length === 0
+      ? allLayouts
+      : allLayouts.filter(
+          (layout) =>
+            isBuildEngine(layout.engine) && engines.includes(layout.engine)
+        )
+
+  if (engines.length > 0 && layouts.length === 0) {
+    throw new YAMLResumeError('NO_MATCHING_LAYOUT', {
+      engines: engines.join(', '),
+    })
   }
+
+  // Ensure resume has layouts for the renderer to use
+  resume.layouts = layouts
 
   // Warn (never error) when a layout's accent color may be hard to read on a
   // white background. The vscode HTML template has a dark background, so the
   // check is skipped for it.
-  for (const layout of allLayouts) {
+  for (const layout of layouts) {
     if (layout.engine === 'markdown') continue
     if (layout.engine === 'html' && layout.template === 'vscode') continue
 
@@ -396,7 +439,12 @@ export async function buildResumeFile(
 
   // Plan all output paths up front so cross-engine collisions (notably the
   // LaTeX and Typst PDFs) are resolved before anything is written.
-  const plannedOutputs = planOutputs(resumePath, allLayouts, options.output)
+  const plannedOutputs = planOutputs(
+    resumePath,
+    layouts,
+    allLayouts,
+    options.output
+  )
   const outputs: string[] = []
   const failures: BuildFailure[] = []
 

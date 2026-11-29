@@ -42,7 +42,13 @@ import {
   vi,
 } from 'vitest'
 import which from 'which'
-import { buildResumeFile, logBuildFailures, normalizeExtension } from './build'
+import {
+  BUILD_ENGINES,
+  buildResumeFile,
+  isBuildEngine,
+  logBuildFailures,
+  normalizeExtension,
+} from './build'
 import { readResumeFile } from './read'
 import {
   getAuxPath,
@@ -80,6 +86,19 @@ describe(normalizeExtension, () => {
     tests.forEach(({ extension, expected }) => {
       expect(normalizeExtension(extension)).toBe(expected)
     })
+  })
+})
+
+describe(isBuildEngine, () => {
+  it('should accept supported engines', () => {
+    for (const engine of BUILD_ENGINES) {
+      expect(isBuildEngine(engine)).toBe(true)
+    }
+  })
+
+  it('should reject unsupported engines', () => {
+    expect(isBuildEngine('pdf')).toBe(false)
+    expect(isBuildEngine('Latex')).toBe(false)
   })
 })
 
@@ -765,6 +784,125 @@ describe(buildResumeFile, () => {
 
     expect(execSpy).toHaveBeenCalledTimes(3)
     expect(result.outputs.length).toBeGreaterThan(0)
+  })
+
+  it('should only build the requested engine', async () => {
+    const result = await buildResumeFile(resumePath, {
+      pdf: false,
+      engines: ['markdown'],
+      logger,
+    })
+
+    expect(execSpy).not.toBeCalled()
+    expect(result.outputs).toEqual([path.join(tempDir, 'resume.md')])
+  })
+
+  it('should build multiple requested engines', async () => {
+    const result = await buildResumeFile(resumePath, {
+      pdf: false,
+      engines: ['markdown', 'html'],
+      logger,
+    })
+
+    expect(result.outputs).toEqual([
+      path.join(tempDir, 'resume.md'),
+      path.join(tempDir, 'resume.html'),
+    ])
+  })
+
+  it('should keep pdf names stable when selecting one of two pdf engines', async () => {
+    vi.mocked(readResumeFile).mockReturnValue({
+      resume: {
+        // @ts-expect-error
+        content: {},
+        layouts: [
+          { engine: 'latex', template: 'jake' },
+          { engine: 'typst', template: 'jake' },
+        ],
+      },
+      validated: 'success',
+    })
+    mockPdfCompiler()
+
+    const result = await buildResumeFile(resumePath, {
+      engines: ['latex'],
+      logger,
+    })
+
+    // Both engines stay configured, so the filtered build keeps the
+    // disambiguated name instead of reintroducing a plain `resume.pdf` that
+    // would sit next to the previous full build's outputs.
+    expect(result.outputs).toEqual([
+      path.join(tempDir, 'resume.tex'),
+      path.join(tempDir, 'resume.tex.pdf'),
+    ])
+    expect(execSpy).toHaveBeenCalledTimes(1)
+  })
+
+  it('should keep pdf names stable when selecting the only pdf engine', async () => {
+    vi.mocked(readResumeFile).mockReturnValue({
+      resume: {
+        // @ts-expect-error
+        content: {},
+        layouts: [
+          { engine: 'html', template: 'calm' },
+          { engine: 'latex', template: 'jake' },
+        ],
+      },
+      validated: 'success',
+    })
+    mockPdfCompiler()
+
+    const result = await buildResumeFile(resumePath, {
+      engines: ['latex'],
+      logger,
+    })
+
+    // Only one PDF engine is configured, so the plain name is the stable one
+    // whether or not `--engine` narrows the build.
+    expect(result.outputs).toEqual([
+      path.join(tempDir, 'resume.tex'),
+      path.join(tempDir, 'resume.pdf'),
+    ])
+  })
+
+  it('should throw when no layout matches the requested engines', async () => {
+    vi.mocked(readResumeFile).mockReturnValue({
+      resume: {
+        // @ts-expect-error
+        content: {},
+        layouts: [{ engine: 'latex', template: 'jake' }],
+      },
+      validated: 'success',
+    })
+
+    await expect(
+      buildResumeFile(resumePath, { pdf: false, engines: ['typst'], logger })
+    ).rejects.toMatchObject({ code: 'NO_MATCHING_LAYOUT' })
+
+    expect(execSpy).not.toBeCalled()
+  })
+
+  it('should ignore unknown engines when filtering', async () => {
+    vi.mocked(readResumeFile).mockReturnValue({
+      resume: {
+        // @ts-expect-error
+        content: {},
+        layouts: [
+          { engine: 'unknown', template: 'jake' },
+          { engine: 'markdown' },
+        ],
+      },
+      validated: 'success',
+    })
+
+    const result = await buildResumeFile(resumePath, {
+      pdf: false,
+      engines: ['markdown', 'html'],
+      logger,
+    })
+
+    expect(result.outputs).toEqual([path.join(tempDir, 'resume.md')])
   })
 
   it('should record a failure when generating a source file fails', async () => {

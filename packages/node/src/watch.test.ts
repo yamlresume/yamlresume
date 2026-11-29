@@ -91,6 +91,7 @@ describe(watchResumeFile, () => {
       validate: true,
       output: '/tmp/foo',
       timeout: 42,
+      engines: ['latex'],
       logger,
     })
 
@@ -103,6 +104,7 @@ describe(watchResumeFile, () => {
       validate: true,
       output: '/tmp/foo',
       timeout: 42,
+      engines: ['latex'],
       logger,
     })
     expect(logger.start).toHaveBeenCalledTimes(1)

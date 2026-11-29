@@ -143,11 +143,23 @@ $ yamlresume build resume.yml
 Deux PDF parce que les mises en page par défaut activent les deux moteurs PDF ;
 désactivez-en un dans `layouts:` et l'autre conserve le nom simple `resume.pdf`.
 
+Besoin d'un seul format ? Choisissez les moteurs à compiler :
+
+```sh
+yamlresume build resume.yml --engine latex    # seulement resume.tex (+ resume.tex.pdf)
+yamlresume build resume.yml -e markdown,html  # seulement resume.md et resume.html
+```
+
+`--engine` accepte `docx`, `html`, `latex`, `markdown` et `typst`, soit de façon
+répétée (`-e latex -e typst`), soit séparés par des virgules. Les sorties des
+autres moteurs ne sont pas touchées : les fichiers déjà générés ne sont donc pas
+supprimés.
+
 Ou une recompilation à chaque enregistrement, comme un serveur de développement
 web :
 
 ```sh
-yamlresume dev resume.yml
+yamlresume dev resume.yml --engine latex
 ```
 
 Voir le résultat : [PDF](../docs/static/images/resume.pdf) ·

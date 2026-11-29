@@ -141,10 +141,21 @@ $ yamlresume build resume.yml
 Dua PDF karena tata letak default mengaktifkan kedua mesin PDF; nonaktifkan salah
 satu di `layouts:` dan yang lain mempertahankan nama sederhana `resume.pdf`.
 
+Hanya butuh satu format? Pilih mesin yang ingin dibangun:
+
+```sh
+yamlresume build resume.yml --engine latex    # hanya resume.tex (+ resume.tex.pdf)
+yamlresume build resume.yml -e markdown,html  # hanya resume.md dan resume.html
+```
+
+`--engine` menerima `docx`, `html`, `latex`, `markdown`, dan `typst`, baik
+diulang (`-e latex -e typst`) maupun dipisahkan koma. Keluaran mesin lain tidak
+disentuh, jadi berkas yang sudah dibuat sebelumnya tidak dihapus.
+
 Atau bangun ulang setiap kali menyimpan, seperti server pengembangan web:
 
 ```sh
-yamlresume dev resume.yml
+yamlresume dev resume.yml --engine latex
 ```
 
 Lihat hasilnya: [PDF](../docs/static/images/resume.pdf) ·

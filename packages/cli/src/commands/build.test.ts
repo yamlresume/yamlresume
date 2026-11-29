@@ -42,6 +42,7 @@ import {
   vi,
 } from 'vitest'
 import {
+  collectEngines,
   createBuildCommand,
   handleBuildCommand,
   parseTimeout,
@@ -104,6 +105,7 @@ describe(createBuildCommand, () => {
     expect(buildSpy).toHaveBeenCalledWith(resumePath, {
       pdf: true,
       validate: false,
+      engines: [],
       logger: consola,
     })
   })
@@ -173,6 +175,42 @@ describe(createBuildCommand, () => {
     expect(buildSpy).toHaveBeenCalledWith(
       resumePath,
       expect.objectContaining({ timeout: 60 })
+    )
+  })
+
+  it('should pass --engine option', async () => {
+    const resumePath = getFixture(__dirname, 'software-engineer.yml')
+
+    await buildCommand.parseAsync([
+      'yamlresume',
+      'build',
+      '--engine',
+      'latex',
+      resumePath,
+    ])
+
+    expect(buildSpy).toHaveBeenCalledWith(
+      resumePath,
+      expect.objectContaining({ engines: ['latex'] })
+    )
+  })
+
+  it('should accept repeated and comma separated --engine values', async () => {
+    const resumePath = getFixture(__dirname, 'software-engineer.yml')
+
+    await buildCommand.parseAsync([
+      'yamlresume',
+      'build',
+      '-e',
+      'latex',
+      '-e',
+      'html,markdown',
+      resumePath,
+    ])
+
+    expect(buildSpy).toHaveBeenCalledWith(
+      resumePath,
+      expect.objectContaining({ engines: ['latex', 'html', 'markdown'] })
     )
   })
 
@@ -295,13 +333,16 @@ describe(handleBuildCommand, () => {
       pdf: true,
       validate: true,
       timeout: LATEX_COMPILE_TIMEOUT,
+      engine: [],
     })
 
     expect(readSpy).toHaveBeenCalledWith(resumePath, { validate: true })
     expect(buildSpy).toHaveBeenCalledWith(resumePath, {
       pdf: true,
       validate: false,
+      output: undefined,
       timeout: LATEX_COMPILE_TIMEOUT,
+      engines: [],
       logger: consola,
     })
   })
@@ -314,6 +355,7 @@ describe(handleBuildCommand, () => {
       validate: false,
       output: '/tmp/output',
       timeout: 60,
+      engine: ['latex'],
     })
 
     expect(buildSpy).toHaveBeenCalledWith(
@@ -323,6 +365,7 @@ describe(handleBuildCommand, () => {
         validate: false,
         output: '/tmp/output',
         timeout: 60,
+        engines: ['latex'],
       })
     )
   })
@@ -343,6 +386,7 @@ describe(handleBuildCommand, () => {
       pdf: true,
       validate: true,
       timeout: LATEX_COMPILE_TIMEOUT,
+      engine: [],
     })
 
     expect(processExitSpy).toHaveBeenCalledWith(
@@ -364,6 +408,7 @@ describe(handleBuildCommand, () => {
       pdf: true,
       validate: true,
       timeout: LATEX_COMPILE_TIMEOUT,
+      engine: [],
     })
 
     expect(processExitSpy).toHaveBeenCalledWith(1)
@@ -461,6 +506,39 @@ describe(reportBuildFailures, () => {
 
     expect(processExitSpy).toHaveBeenCalledWith(1)
   })
+})
+
+describe(collectEngines, () => {
+  it('should collect a single engine', () => {
+    expect(collectEngines('latex')).toEqual(['latex'])
+  })
+
+  it('should collect comma separated engines', () => {
+    expect(collectEngines('latex,typst')).toEqual(['latex', 'typst'])
+  })
+
+  it('should append to previously collected engines', () => {
+    expect(collectEngines('typst', ['latex'])).toEqual(['latex', 'typst'])
+  })
+
+  it('should trim whitespace and ignore empty entries', () => {
+    expect(collectEngines(' latex , , html ')).toEqual(['latex', 'html'])
+  })
+
+  it('should reject an unsupported engine', () => {
+    expect(() => collectEngines('pdf')).toThrow(
+      'Invalid engine: "pdf". Supported engines are: docx, html, latex, markdown, typst.'
+    )
+  })
+
+  it.each(['', ',', ' , '])(
+    'should reject a value that names no engine: %j',
+    (value) => {
+      expect(() => collectEngines(value)).toThrow(
+        `No engine specified in "${value}". Supported engines are: docx, html, latex, markdown, typst.`
+      )
+    }
+  )
 })
 
 describe(parseTimeout, () => {

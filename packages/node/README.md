@@ -81,7 +81,14 @@ function buildResumeFile(
 Build a YAML resume into one or more outputs (`docx`, `html`, `markdown`,
 `tex`/`pdf`, or `typ`/`pdf`) by iterating through the layouts configured in the
 resume's `layouts` field. Options include PDF generation, validation, output
-directory, LaTeX and Typst compilation timeout, and an optional logger.
+directory, LaTeX and Typst compilation timeout, engine selection, and an
+optional logger.
+
+`engines` narrows the build to layouts using those engines. Output names depend
+only on the layouts the resume configures, never on the filter, so a partial
+build writes the same files a full build would and never leaves a stale copy
+under a second name. Requesting an engine the resume does not configure throws
+`NO_MATCHING_LAYOUT`.
 
 Building is best-effort. A layout that fails is collected in `failures` (each
 entry has the `engine` and the `error`) and the remaining layouts still run, so
@@ -92,6 +99,7 @@ Markdown outputs. `outputs` lists every file that was written.
 const { outputs, failures } = await buildResumeFile('resume.yaml', {
   pdf: true,
   output: 'dist',
+  engines: ['latex'],
 })
 
 for (const failure of failures) {

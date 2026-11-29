@@ -143,10 +143,21 @@ $ yamlresume build resume.yml
 Dos PDF porque los diseños por defecto habilitan ambos motores PDF; desactive uno
 en `layouts:` y el otro conserva el nombre simple `resume.pdf`.
 
+¿Solo necesita un formato? Elija los motores que desea compilar:
+
+```sh
+yamlresume build resume.yml --engine latex    # solo resume.tex (+ resume.tex.pdf)
+yamlresume build resume.yml -e markdown,html  # solo resume.md y resume.html
+```
+
+`--engine` acepta `docx`, `html`, `latex`, `markdown` y `typst`, ya sea repetido
+(`-e latex -e typst`) o separado por comas. Las salidas de otros motores no se
+tocan, por lo que los archivos generados previamente no se eliminan.
+
 O una recompilación en cada guardado, como un servidor de desarrollo web:
 
 ```sh
-yamlresume dev resume.yml
+yamlresume dev resume.yml --engine latex
 ```
 
 Vea el resultado: [PDF](../docs/static/images/resume.pdf) ·

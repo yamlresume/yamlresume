@@ -23,11 +23,15 @@
  */
 
 import { joinNonEmptyString } from '@yamlresume/core'
-import { LATEX_COMPILE_TIMEOUT, watchResumeFile } from '@yamlresume/node'
+import {
+  type BuildEngine,
+  LATEX_COMPILE_TIMEOUT,
+  watchResumeFile,
+} from '@yamlresume/node'
 import { Command } from 'commander'
 
 import { cliLogger } from '../utils/consola'
-import { parseTimeout } from './build'
+import { createEngineOption, parseTimeout } from './build'
 
 /**
  * Create a command instance to run in watch mode
@@ -39,6 +43,7 @@ export function createDevCommand() {
     .argument('<resume-path>', 'the resume file path')
     .option('--no-pdf', 'only generate TeX file without PDF')
     .option('--no-validate', 'skip resume schema validation')
+    .addOption(createEngineOption())
     .option('-o, --output <dir>', 'output directory for generated files')
     .option(
       '-t, --timeout <seconds>',
@@ -59,9 +64,16 @@ export function createDevCommand() {
           validate: boolean
           output?: string
           timeout: number
+          engine?: BuildEngine[]
         }
       ) => {
-        watchResumeFile(resumePath, { ...options, logger: cliLogger })
+        const { engine, ...buildOptions } = options
+
+        watchResumeFile(resumePath, {
+          ...buildOptions,
+          engines: engine ?? [],
+          logger: cliLogger,
+        })
       }
     )
 }

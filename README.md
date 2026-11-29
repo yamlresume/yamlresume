@@ -168,10 +168,21 @@ $ yamlresume build resume.yml
 Two PDFs because the default layouts enable both PDF engines; disable one in
 `layouts:` and the other keeps the plain `resume.pdf` name.
 
+Need just one format? Pick the engines to build:
+
+```sh
+yamlresume build resume.yml --engine latex    # only resume.tex (+ resume.tex.pdf)
+yamlresume build resume.yml -e markdown,html  # only resume.md and resume.html
+```
+
+`--engine` accepts `docx`, `html`, `latex`, `markdown`, and `typst`, either
+repeated (`-e latex -e typst`) or comma separated. Outputs from other engines
+are left untouched, so previously generated files are not deleted.
+
 Or get a rebuild on every save, like a web dev server:
 
 ```sh
-yamlresume dev resume.yml
+yamlresume dev resume.yml --engine latex
 ```
 
 Check out the result: [PDF](./docs/static/images/resume.pdf) ·

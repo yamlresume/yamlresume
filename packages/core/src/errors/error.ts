@@ -119,6 +119,18 @@ export const ErrorType = {
     message: 'Resume schema validation failed for {path}',
     path: '',
   },
+  NO_MATCHING_LAYOUT: {
+    code: 'NO_MATCHING_LAYOUT',
+    errno: ErrorCategory.FORMAT | 0x04,
+    message: joinNonEmptyString(
+      [
+        'No layouts match the requested engine(s): {engines}.',
+        'Check the layouts configured in your resume file.',
+      ],
+      ' '
+    ),
+    engines: '',
+  },
 
   // LaTeX related errors (0x40 - 0x5F)
   LATEX_NOT_FOUND: {

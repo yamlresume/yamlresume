@@ -143,10 +143,21 @@ $ yamlresume build resume.yml
 `layouts:` で一方を無効にすると、もう一方が `resume.pdf` というシンプルな名前を
 保ちます。
 
+1 つの形式だけ必要な場合は、ビルドするエンジンを選べます：
+
+```sh
+yamlresume build resume.yml --engine latex    # resume.tex のみ (+ resume.tex.pdf)
+yamlresume build resume.yml -e markdown,html  # resume.md と resume.html のみ
+```
+
+`--engine` は `docx`、`html`、`latex`、`markdown`、`typst` を受け付け、繰り返し
+指定 (`-e latex -e typst`) またはカンマ区切りで記述できます。他のエンジンの出力は
+そのまま残るため、以前に生成したファイルが削除されることはありません。
+
 または、Web の開発サーバーのように、保存のたびに再ビルドします：
 
 ```sh
-yamlresume dev resume.yml
+yamlresume dev resume.yml --engine latex
 ```
 
 結果を確認：[PDF](../docs/static/images/resume.pdf) ·

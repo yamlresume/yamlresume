@@ -29,13 +29,16 @@ import {
   YAMLResumeError,
 } from '@yamlresume/core'
 import {
+  BUILD_ENGINES,
+  type BuildEngine,
   type BuildFailure,
   buildResumeFile,
+  isBuildEngine,
   LATEX_COMPILE_TIMEOUT,
   logBuildFailures,
   readResumeFile,
 } from '@yamlresume/node'
-import { Command } from 'commander'
+import { Command, InvalidArgumentError, Option } from 'commander'
 import { consola } from 'consola'
 import { cliLogger } from '../utils/consola'
 import {
@@ -100,6 +103,70 @@ export function reportBuildFailures(
 }
 
 /**
+ * Collect engine names from repeated or comma-separated `--engine` values.
+ *
+ * Accepts `-e latex -e typst` and `-e latex,typst`. Commander calls this
+ * reducer once per flag occurrence with the accumulated list. Invalid engines
+ * and values that name no engine at all are rejected, so a typo — or an empty
+ * variable like `-e "$ENGINES"` — never silently builds everything.
+ *
+ * @param value - The raw flag value, optionally comma-separated.
+ * @param previous - Engines collected so far.
+ * @returns The accumulated engine list.
+ */
+export function collectEngines(
+  value: string,
+  previous: BuildEngine[] = []
+): BuildEngine[] {
+  const engines: BuildEngine[] = []
+
+  for (const raw of value.split(',')) {
+    const engine = raw.trim()
+    if (engine.length === 0) continue
+
+    if (!isBuildEngine(engine)) {
+      throw new InvalidArgumentError(
+        joinNonEmptyString(
+          [
+            `Invalid engine: "${engine}".`,
+            `Supported engines are: ${BUILD_ENGINES.join(', ')}.`,
+          ],
+          ' '
+        )
+      )
+    }
+
+    engines.push(engine)
+  }
+
+  if (engines.length === 0) {
+    throw new InvalidArgumentError(
+      joinNonEmptyString(
+        [
+          `No engine specified in "${value}".`,
+          `Supported engines are: ${BUILD_ENGINES.join(', ')}.`,
+        ],
+        ' '
+      )
+    )
+  }
+
+  return [...previous, ...engines]
+}
+
+/**
+ * Build the `--engine` option shared by the `build` and `dev` commands.
+ *
+ * @returns The configured commander option.
+ */
+export function createEngineOption() {
+  return new Option(
+    '-e, --engine <engine>',
+    `only build the given engine(s): ${BUILD_ENGINES.join(', ')}`
+  ).argParser(collectEngines)
+}
+
+/**
  * Options passed to the build command action.
  */
 export interface BuildCommandOptions {
@@ -107,6 +174,7 @@ export interface BuildCommandOptions {
   validate: boolean
   output?: string
   timeout: number
+  engine?: BuildEngine[]
 }
 
 /**
@@ -131,9 +199,12 @@ export async function handleBuildCommand(
       }
     }
 
+    const { engine, ...buildOptions } = options
+
     const { outputs, failures } = await buildResumeFile(resumePath, {
-      ...options,
+      ...buildOptions,
       validate: false,
+      engines: engine ?? [],
       logger: consola,
     })
 
@@ -169,6 +240,7 @@ export function createBuildCommand() {
     .argument('<resume-path>', 'the resume file path')
     .option('--no-pdf', 'only generate source files (TeX/Typst) without PDF')
     .option('--no-validate', 'skip resume schema validation')
+    .addOption(createEngineOption())
     .option('-o, --output <dir>', 'output directory for generated files')
     .option(
       '-t, --timeout <seconds>',

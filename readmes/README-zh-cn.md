@@ -134,10 +134,21 @@ $ yamlresume build resume.yml
 产生两个 PDF 是因为默认布局同时启用了两个 PDF 引擎；在 `layouts:` 中停用其中一个，
 另一个就会保留简单的 `resume.pdf` 名称。
 
+只需要一种格式？可以选择要构建的引擎：
+
+```sh
+yamlresume build resume.yml --engine latex    # 仅 resume.tex（+ resume.tex.pdf）
+yamlresume build resume.yml -e markdown,html  # 仅 resume.md 和 resume.html
+```
+
+`--engine` 接受 `docx`、`html`、`latex`、`markdown` 和 `typst`，可重复指定
+（`-e latex -e typst`）或用逗号分隔。其他引擎的输出不会被改动，因此之前生成的文件
+不会被删除。
+
 或者像 Web 开发服务器那样，每次保存都重新构建：
 
 ```sh
-yamlresume dev resume.yml
+yamlresume dev resume.yml --engine latex
 ```
 
 查看结果：[PDF](../docs/static/images/resume.pdf) ·

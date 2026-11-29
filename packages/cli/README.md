@@ -73,6 +73,18 @@ yamlresume build my-resume.yml
 
 This generates `my-resume.tex` and `my-resume.pdf` in the same directory.
 
+Pass `--engine` (or `-e`) to build only the formats you need. It accepts
+`docx`, `html`, `latex`, `markdown`, and `typst`, repeated or comma separated:
+
+```sh
+yamlresume build my-resume.yml --engine latex
+yamlresume build my-resume.yml -e markdown,html
+```
+
+Output names depend only on the layouts in the resume, not on the flag, so
+`--engine` never introduces a second name for the same PDF. The same flag works
+with `yamlresume dev`.
+
 ## Documentation
 
 For more detailed information, please visit our official documentation:

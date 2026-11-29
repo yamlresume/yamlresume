@@ -23,11 +23,13 @@
  */
 
 export {
+  BUILD_ENGINES,
   type BuildEngine,
   type BuildFailure,
   type BuildResumeFileOptions,
   type BuildResumeResult,
   buildResumeFile,
+  isBuildEngine,
   logBuildFailures,
 } from './build'
 export { type GenerateResumeFileOptions, generateResumeFile } from './generate'
