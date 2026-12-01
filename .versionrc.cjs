@@ -41,6 +41,10 @@ module.exports = {
       type: 'json',
     },
     {
+      filename: 'packages/rendercv2yamlresume/package.json',
+      type: 'json',
+    },
+    {
       filename: 'packages/testing/package.json',
       type: 'json',
     },

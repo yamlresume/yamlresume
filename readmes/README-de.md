@@ -340,6 +340,7 @@ Niederländisch, Japanisch, Deutsch, Indonesisch und brasilianisches Portugiesis
 | [`@yamlresume/samples`](https://www.npmjs.com/package/@yamlresume/samples) | Kuratierte Beispiel-Lebensläufe in 13 Locales. |
 | [`create-yamlresume`](https://yamlresume.dev/docs/ecosystem/create-yamlresume) | Ein neues Projekt mit einem Befehl erstellen. |
 | [`json2yamlresume`](https://yamlresume.dev/docs/ecosystem/json2yamlresume) | [JSON Resume](https://jsonresume.org/)-Dateien in YAML umwandeln. |
+| [`rendercv2yamlresume`](https://yamlresume.dev/docs/ecosystem/rendercv2yamlresume) | [RenderCV](https://rendercv.com/)-Dateien in YAML umwandeln. Siehe, wie die [beiden sich vergleichen](https://yamlresume.dev/docs/comparisons/rendercv). |
 | [`yamlresume/action`](https://github.com/marketplace/actions/yamlresume) | Lebensläufe in GitHub Actions bauen. |
 | [Docker](https://hub.docker.com/r/yamlresume/yamlresume) / [Homebrew](https://formulae.brew.sh/formula/yamlresume) | Ohne lokale Toolchain installieren. |
 
@@ -368,6 +369,18 @@ entfernen Sie das LaTeX-Layout und bauen Sie stattdessen mit Typst.
 
 Ja — `npx json2yamlresume` konvertiert eine
 [JSON Resume](https://jsonresume.org/)-Datei in das YAMLResume-Format.
+</details>
+
+<details>
+<summary>Wie schneidet YAMLResume im Vergleich zu RenderCV ab?</summary>
+
+Beide behandeln einen Lebenslauf als Textdatei, modellieren ihn aber
+unterschiedlich. Lesen Sie den
+[Vergleich YAMLResume vs RenderCV](https://yamlresume.dev/docs/comparisons/rendercv)
+und den Beitrag
+[YAMLResume vs RenderCV: record or document](https://yamlresume.dev/blog/yamlresume-vs-rendercv-record-or-document)
+für die Abwägungen. Kommen Sie von RenderCV? `npx rendercv2yamlresume` migriert
+Ihre Datei.
 </details>
 
 <details>

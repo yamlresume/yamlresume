@@ -332,6 +332,7 @@ locale:
 | [`@yamlresume/samples`](https://www.npmjs.com/package/@yamlresume/samples) | 13 のロケール向けにキュレーションされたサンプル履歴書。 |
 | [`create-yamlresume`](https://yamlresume.dev/ja/docs/ecosystem/create-yamlresume) | 1 コマンドで新規プロジェクトを作成。 |
 | [`json2yamlresume`](https://yamlresume.dev/ja/docs/ecosystem/json2yamlresume) | [JSON Resume](https://jsonresume.org/) ファイルを YAML に変換。 |
+| [`rendercv2yamlresume`](https://yamlresume.dev/ja/docs/ecosystem/rendercv2yamlresume) | [RenderCV](https://rendercv.com/) ファイルを YAML に変換。両者の[比較](https://yamlresume.dev/ja/docs/comparisons/rendercv)もご覧ください。 |
 | [`yamlresume/action`](https://github.com/marketplace/actions/yamlresume) | GitHub Actions で履歴書をビルド。 |
 | [Docker](https://hub.docker.com/r/yamlresume/yamlresume) / [Homebrew](https://formulae.brew.sh/formula/yamlresume) | ローカルツールチェーンなしでインストール。 |
 
@@ -360,6 +361,18 @@ LaTeX レイアウトを外して Typst でビルドしてください。
 
 はい — `npx json2yamlresume` が
 [JSON Resume](https://jsonresume.org/) ファイルを YAMLResume 形式に変換します。
+</details>
+
+<details>
+<summary>YAMLResume は RenderCV とどう違いますか？</summary>
+
+どちらも履歴書をテキストファイルとして扱いますが、モデル化の方法が異なります。
+トレードオフについては
+[YAMLResume と RenderCV の比較](https://yamlresume.dev/ja/docs/comparisons/rendercv)
+と記事
+[YAMLResume vs RenderCV: record or document](https://yamlresume.dev/blog/yamlresume-vs-rendercv-record-or-document)
+をご覧ください。RenderCV から移行する場合は `npx rendercv2yamlresume` でファイルを
+移行できます。
 </details>
 
 <details>

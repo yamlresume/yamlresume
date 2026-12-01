@@ -1,0 +1,74 @@
+{
+  "name": "rendercv2yamlresume",
+  "version": "0.18.2",
+  "description": "Convert a RenderCV YAML file to YAMLResume format",
+  "license": "MIT",
+  "author": {
+    "name": "YAMLResume",
+    "email": "support@yamlresume.com",
+    "url": "https://yamlresume.dev"
+  },
+  "keywords": [
+    "YAMLResume",
+    "RenderCV",
+    "CV",
+    "Resume",
+    "Converter",
+    "Migration",
+    "YAML"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "rendercv2yamlresume": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "build:clean": "rm -rf dist",
+    "build:prod": "tsup --dts --minify --sourcemap",
+    "prepublishOnly": "pnpm test",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest --run",
+    "test:cov": "vitest --coverage --run",
+    "test:watch": "vitest",
+    "typedoc": "typedoc"
+  },
+  "dependencies": {
+    "@yamlresume/core": "workspace:*",
+    "chalk": "^6.0.1",
+    "commander": "^15.0.0",
+    "consola": "^3.4.2",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yamlresume/yamlresume.git",
+    "directory": "packages/rendercv2yamlresume"
+  },
+  "bugs": {
+    "url": "https://github.com/yamlresume/yamlresume/issues"
+  },
+  "homepage": "https://yamlresume.dev/docs/ecosystem/rendercv2yamlresume",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

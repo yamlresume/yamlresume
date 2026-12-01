@@ -330,6 +330,7 @@ dan Portugis Brasil — 11 bahasa dalam 13 kode locale. Lihat
 | [`@yamlresume/samples`](https://www.npmjs.com/package/@yamlresume/samples) | Contoh resume terkurasi dalam 13 locale. |
 | [`create-yamlresume`](https://yamlresume.dev/docs/ecosystem/create-yamlresume) | Membuat proyek baru dalam satu perintah. |
 | [`json2yamlresume`](https://yamlresume.dev/docs/ecosystem/json2yamlresume) | Mengonversi berkas [JSON Resume](https://jsonresume.org/) ke YAML. |
+| [`rendercv2yamlresume`](https://yamlresume.dev/docs/ecosystem/rendercv2yamlresume) | Mengonversi berkas [RenderCV](https://rendercv.com/) ke YAML. Lihat bagaimana keduanya [dibandingkan](https://yamlresume.dev/docs/comparisons/rendercv). |
 | [`yamlresume/action`](https://github.com/marketplace/actions/yamlresume) | Membangun resume di GitHub Actions. |
 | [Docker](https://hub.docker.com/r/yamlresume/yamlresume) / [Homebrew](https://formulae.brew.sh/formula/yamlresume) | Memasang tanpa toolchain lokal. |
 
@@ -358,6 +359,18 @@ letak LaTeX dan bangun dengan Typst.
 
 Bisa — `npx json2yamlresume` mengonversi berkas
 [JSON Resume](https://jsonresume.org/) ke format YAMLResume.
+</details>
+
+<details>
+<summary>Bagaimana YAMLResume dibandingkan dengan RenderCV?</summary>
+
+Keduanya memperlakukan resume sebagai berkas teks, tetapi memodelkannya secara
+berbeda. Baca
+[perbandingan YAMLResume vs RenderCV](https://yamlresume.dev/docs/comparisons/rendercv)
+dan artikel
+[YAMLResume vs RenderCV: record or document](https://yamlresume.dev/blog/yamlresume-vs-rendercv-record-or-document)
+untuk memahami trade-off-nya. Berasal dari RenderCV? `npx rendercv2yamlresume`
+memigrasikan berkas Anda.
 </details>
 
 <details>

@@ -315,6 +315,7 @@ locale:
 | [`@yamlresume/samples`](https://www.npmjs.com/package/@yamlresume/samples) | 涵蓋 13 個語言環境的精選履歷範本。 |
 | [`create-yamlresume`](https://yamlresume.dev/zh-tw/docs/ecosystem/create-yamlresume) | 一條命令建立新專案。 |
 | [`json2yamlresume`](https://yamlresume.dev/zh-tw/docs/ecosystem/json2yamlresume) | 將 [JSON Resume](https://jsonresume.org/) 檔案轉換為 YAML。 |
+| [`rendercv2yamlresume`](https://yamlresume.dev/zh-tw/docs/ecosystem/rendercv2yamlresume) | 將 [RenderCV](https://rendercv.com/) 檔案轉換為 YAML。瞭解兩者的[對比](https://yamlresume.dev/zh-tw/docs/comparisons/rendercv)。 |
 | [`yamlresume/action`](https://github.com/marketplace/actions/yamlresume) | 在 GitHub Actions 中建置履歷。 |
 | [Docker](https://hub.docker.com/r/yamlresume/yamlresume) / [Homebrew](https://formulae.brew.sh/formula/yamlresume) | 無需本機工具鏈即可安裝。 |
 
@@ -341,6 +342,16 @@ locale:
 
 可以——`npx json2yamlresume` 可將
 [JSON Resume](https://jsonresume.org/) 檔案轉換為 YAMLResume 格式。
+</details>
+
+<details>
+<summary>YAMLResume 與 RenderCV 相比如何？</summary>
+
+兩者都將履歷視為文字檔案，但建模方式不同。閱讀
+[YAMLResume 與 RenderCV 對比](https://yamlresume.dev/zh-tw/docs/comparisons/rendercv)
+以及文章
+[YAMLResume vs RenderCV: record or document](https://yamlresume.dev/blog/yamlresume-vs-rendercv-record-or-document)
+瞭解其中的取捨。來自 RenderCV？`npx rendercv2yamlresume` 可遷移你的檔案。
 </details>
 
 <details>

@@ -315,6 +315,7 @@ locale:
 | [`@yamlresume/samples`](https://www.npmjs.com/package/@yamlresume/samples) | 覆盖 13 个语言环境的精选简历样本。 |
 | [`create-yamlresume`](https://yamlresume.dev/zh-cn/docs/ecosystem/create-yamlresume) | 一条命令创建新项目。 |
 | [`json2yamlresume`](https://yamlresume.dev/zh-cn/docs/ecosystem/json2yamlresume) | 将 [JSON Resume](https://jsonresume.org/) 文件转换为 YAML。 |
+| [`rendercv2yamlresume`](https://yamlresume.dev/zh-cn/docs/ecosystem/rendercv2yamlresume) | 将 [RenderCV](https://rendercv.com/) 文件转换为 YAML。了解两者的[对比](https://yamlresume.dev/zh-cn/docs/comparisons/rendercv)。 |
 | [`yamlresume/action`](https://github.com/marketplace/actions/yamlresume) | 在 GitHub Actions 中构建简历。 |
 | [Docker](https://hub.docker.com/r/yamlresume/yamlresume) / [Homebrew](https://formulae.brew.sh/formula/yamlresume) | 无需本地工具链即可安装。 |
 
@@ -341,6 +342,16 @@ locale:
 
 可以——`npx json2yamlresume` 可将
 [JSON Resume](https://jsonresume.org/) 文件转换为 YAMLResume 格式。
+</details>
+
+<details>
+<summary>YAMLResume 与 RenderCV 相比如何？</summary>
+
+两者都将简历视为文本文件，但建模方式不同。阅读
+[YAMLResume 与 RenderCV 对比](https://yamlresume.dev/zh-cn/docs/comparisons/rendercv)
+以及文章
+[YAMLResume vs RenderCV: record or document](https://yamlresume.dev/blog/yamlresume-vs-rendercv-record-or-document)
+了解其中的取舍。来自 RenderCV？`npx rendercv2yamlresume` 可迁移你的文件。
 </details>
 
 <details>

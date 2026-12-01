@@ -338,6 +338,7 @@ la liste complète.
 | [`@yamlresume/samples`](https://www.npmjs.com/package/@yamlresume/samples) | CV d'exemple sélectionnés dans 13 locales. |
 | [`create-yamlresume`](https://yamlresume.dev/fr/docs/ecosystem/create-yamlresume) | Créer un nouveau projet en une commande. |
 | [`json2yamlresume`](https://yamlresume.dev/fr/docs/ecosystem/json2yamlresume) | Convertir des fichiers [JSON Resume](https://jsonresume.org/) en YAML. |
+| [`rendercv2yamlresume`](https://yamlresume.dev/fr/docs/ecosystem/rendercv2yamlresume) | Convertir des fichiers [RenderCV](https://rendercv.com/) en YAML. Voyez comment les [deux se comparent](https://yamlresume.dev/fr/docs/comparisons/rendercv). |
 | [`yamlresume/action`](https://github.com/marketplace/actions/yamlresume) | Générer des CV dans GitHub Actions. |
 | [Docker](https://hub.docker.com/r/yamlresume/yamlresume) / [Homebrew](https://formulae.brew.sh/formula/yamlresume) | Installer sans chaîne d'outils locale. |
 
@@ -366,6 +367,18 @@ la mise en page LaTeX et compilez avec Typst.
 
 Oui — `npx json2yamlresume` convertit un fichier
 [JSON Resume](https://jsonresume.org/) au format YAMLResume.
+</details>
+
+<details>
+<summary>Comment YAMLResume se compare-t-il à RenderCV ?</summary>
+
+Les deux traitent un CV comme un fichier texte, mais le modélisent différemment.
+Lisez la
+[comparaison YAMLResume vs RenderCV](https://yamlresume.dev/fr/docs/comparisons/rendercv)
+et l'article
+[YAMLResume vs RenderCV : record or document](https://yamlresume.dev/blog/yamlresume-vs-rendercv-record-or-document)
+pour les compromis. Vous venez de RenderCV ? `npx rendercv2yamlresume` migre
+votre fichier.
 </details>
 
 <details>

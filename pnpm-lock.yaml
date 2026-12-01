@@ -398,6 +398,28 @@ importers:
         specifier: ^8.3.7
         version: 8.3.7(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
+  packages/rendercv2yamlresume:
+    dependencies:
+      '@yamlresume/core':
+        specifier: workspace:*
+        version: link:../core
+      chalk:
+        specifier: ^6.0.1
+        version: 6.0.1
+      commander:
+        specifier: ^15.0.0
+        version: 15.0.0
+      consola:
+        specifier: ^3.4.2
+        version: 3.4.2
+      yaml:
+        specifier: ^2.9.1
+        version: 2.9.1
+    devDependencies:
+      '@types/node':
+        specifier: ^26.6.4
+        version: 26.6.4
+
   packages/samples:
     dependencies:
       '@yamlresume/core':
