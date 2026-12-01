@@ -22,10 +22,12 @@
  * IN THE SOFTWARE.
  */
 
-import { watchResumeFile } from '@yamlresume/node'
+import { joinNonEmptyString } from '@yamlresume/core'
+import { LATEX_COMPILE_TIMEOUT, watchResumeFile } from '@yamlresume/node'
 import { Command } from 'commander'
 
 import { cliLogger } from '../utils/consola'
+import { parseTimeout } from './build'
 
 /**
  * Create a command instance to run in watch mode
@@ -38,6 +40,17 @@ export function createDevCommand() {
     .option('--no-pdf', 'only generate TeX file without PDF')
     .option('--no-validate', 'skip resume schema validation')
     .option('-o, --output <dir>', 'output directory for generated files')
+    .option(
+      '-t, --timeout <seconds>',
+      joinNonEmptyString(
+        [
+          'timeout for LaTeX/Typst compilation in seconds',
+          `(default: ${LATEX_COMPILE_TIMEOUT}, 0 to disable)`,
+        ],
+        ' '
+      ),
+      (value) => parseTimeout(value)
+    )
     .action(
       (
         resumePath: string,
@@ -45,6 +58,7 @@ export function createDevCommand() {
           pdf: boolean
           validate: boolean
           output?: string
+          timeout: number
         }
       ) => {
         watchResumeFile(resumePath, { ...options, logger: cliLogger })

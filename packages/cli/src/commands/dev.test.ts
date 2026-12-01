@@ -99,4 +99,14 @@ describe(createDevCommand, () => {
       expect.objectContaining({ pdf: false, output: '/tmp/foo' })
     )
   })
+
+  it('should pass --timeout option', () => {
+    const resumePath = getFixture(__dirname, 'software-engineer.yml')
+    devCommand.parse(['yamlresume', 'dev', '--timeout', '60', resumePath])
+
+    expect(watchSpy).toHaveBeenCalledWith(
+      resumePath,
+      expect.objectContaining({ timeout: 60 })
+    )
+  })
 })

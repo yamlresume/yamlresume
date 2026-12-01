@@ -90,6 +90,7 @@ describe(watchResumeFile, () => {
       pdf: false,
       validate: true,
       output: '/tmp/foo',
+      timeout: 42,
       logger,
     })
 
@@ -101,6 +102,7 @@ describe(watchResumeFile, () => {
       pdf: false,
       validate: true,
       output: '/tmp/foo',
+      timeout: 42,
       logger,
     })
     expect(logger.start).toHaveBeenCalledTimes(1)

@@ -50,7 +50,7 @@ export function watchResumeFile(
   resumePath: string,
   options: BuildResumeFileOptions = { pdf: true, validate: true }
 ) {
-  const { pdf, validate, output, logger } = options
+  const { pdf, validate, output, timeout, logger } = options
 
   // Never let a failure escape: `coalesce` swallows promise rejections, which
   // would otherwise hide build errors entirely, and a watch loop should stay
@@ -61,6 +61,7 @@ export function watchResumeFile(
         pdf,
         validate,
         output,
+        timeout,
         logger,
       })
 
