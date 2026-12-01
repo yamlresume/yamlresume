@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.18.2](https://github.com/yamlresume/yamlresume/compare/v0.18.1...v0.18.2) (2026-12-01)
+
+### Features
+
+* **cli:** add --engine option to build and dev commands ([e7f32cf](https://github.com/yamlresume/yamlresume/commit/e7f32cf66bc3b6548bf28ebc0f69d1ff7e073922)), closes [#285](https://github.com/yamlresume/yamlresume/issues/285)
+
+### Bug Fixes
+
+* **cli:** forward --timeout from the dev command ([617ea6f](https://github.com/yamlresume/yamlresume/commit/617ea6f649218b4b2ba834d88883eb1c530b2d53))
+* **cli:** keep going when a layout fails ([c2f2e72](https://github.com/yamlresume/yamlresume/commit/c2f2e7246d9be519fdfeb764b03a55f694760560))
+* **core:** escape URLs in \url and \href output ([54a21b4](https://github.com/yamlresume/yamlresume/commit/54a21b487eb5194fae61af2736ca28ce74b700a2)), closes [#286](https://github.com/yamlresume/yamlresume/issues/286)
+
 ## [0.18.1](https://github.com/yamlresume/yamlresume/compare/v0.18.0...v0.18.1) (2026-11-17)
 
 ### Features
