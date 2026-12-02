@@ -22,16 +22,14 @@
  * IN THE SOFTWARE.
  */
 
+import type { ModelMessage } from 'ai'
 import { generateText, streamText } from 'ai'
 import consola from 'consola'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 import { AIResumeError } from '../errors'
 import sampleResume from '../resources/resume.yml'
-import {
-  type GenerateWithValidationOptions,
-  generateWithValidation,
-} from './generate-with-validation'
+import { type CallLLMWithValidationOptions, callLLMWithValidation } from './llm'
 
 vi.mock('ai', () => ({
   generateText: vi.fn(),
@@ -52,12 +50,12 @@ function createMockTextStream(chunks: string[]) {
   }
 }
 
-describe(generateWithValidation, () => {
+describe(callLLMWithValidation, () => {
   const mockModel = {} as import('ai').LanguageModel
   const validYaml = sampleResume
   const invalidYaml = 'invalid yaml: ['
 
-  const baseOptions: GenerateWithValidationOptions = {
+  const baseOptions: CallLLMWithValidationOptions = {
     model: mockModel,
     system: 'You are a helpful assistant.',
     prompt: 'Produce a valid resume.',
@@ -77,15 +75,15 @@ describe(generateWithValidation, () => {
       text: validYaml,
     } as Awaited<ReturnType<typeof generateText>>)
 
-    const result = await generateWithValidation(baseOptions, (_text, doc) =>
+    const result = await callLLMWithValidation(baseOptions, (_text, doc) =>
       doc.toString()
     )
 
     expect(result).toContain('content:')
     expect(generateText).toHaveBeenCalledTimes(1)
     expect(consola.debug).toHaveBeenCalledWith(
-      'Attempt 1 prompt:',
-      expect.any(String)
+      'Attempt 1 messages:',
+      expect.any(Array)
     )
     expect(consola.debug).toHaveBeenCalledWith(
       'Attempt 1 model output:',
@@ -98,7 +96,7 @@ describe(generateWithValidation, () => {
       text: validYaml,
     } as Awaited<ReturnType<typeof generateText>>)
 
-    await generateWithValidation(
+    await callLLMWithValidation(
       {
         ...baseOptions,
         temperature: 0.5,
@@ -110,7 +108,7 @@ describe(generateWithValidation, () => {
     expect(generateText).toHaveBeenCalledWith({
       model: mockModel,
       system: baseOptions.system,
-      prompt: baseOptions.prompt,
+      prompt: [{ role: 'user', content: baseOptions.prompt }],
       temperature: 0.5,
       maxOutputTokens: 2048,
     })
@@ -124,7 +122,7 @@ describe(generateWithValidation, () => {
 
     const onChunk = vi.fn()
 
-    const result = await generateWithValidation(
+    const result = await callLLMWithValidation(
       { ...baseOptions, onChunk },
       (_text, doc) => doc.toString()
     )
@@ -142,7 +140,7 @@ describe(generateWithValidation, () => {
       text: validYaml,
     } as Awaited<ReturnType<typeof generateText>>)
 
-    await generateWithValidation(baseOptions, (_text, doc) => doc.toString())
+    await callLLMWithValidation(baseOptions, (_text, doc) => doc.toString())
 
     expect(generateText).toHaveBeenCalledWith(
       expect.objectContaining({
@@ -161,7 +159,7 @@ describe(generateWithValidation, () => {
         text: validYaml,
       } as Awaited<ReturnType<typeof generateText>>)
 
-    const result = await generateWithValidation(
+    const result = await callLLMWithValidation(
       { ...baseOptions, maxRetries: 2 },
       (_text, doc) => doc.toString()
     )
@@ -179,16 +177,18 @@ describe(generateWithValidation, () => {
         text: validYaml,
       } as Awaited<ReturnType<typeof generateText>>)
 
-    await generateWithValidation(
+    await callLLMWithValidation(
       { ...baseOptions, maxRetries: 2 },
       (_text, doc) => doc.toString()
     )
 
-    const secondCall = vi.mocked(generateText).mock.calls[1]
-    expect(secondCall?.[0].prompt).toContain(
+    const secondCall = vi.mocked(generateText).mock.calls[1][0]
+    const retryMessages = secondCall?.prompt as ModelMessage[]
+    expect(retryMessages).toHaveLength(2)
+    expect(retryMessages[1].content).toContain(
       'Your previous response failed validation'
     )
-    expect(secondCall?.[0].prompt).toContain(invalidYaml)
+    expect(retryMessages[1].content).toContain(invalidYaml)
   })
 
   it('throws AIResumeError after exhausting retries', async () => {
@@ -197,7 +197,7 @@ describe(generateWithValidation, () => {
     } as Awaited<ReturnType<typeof generateText>>)
 
     await expect(
-      generateWithValidation({ ...baseOptions, maxRetries: 1 }, (_text, doc) =>
+      callLLMWithValidation({ ...baseOptions, maxRetries: 1 }, (_text, doc) =>
         doc.toString()
       )
     ).rejects.toThrow(AIResumeError)
@@ -211,7 +211,7 @@ describe(generateWithValidation, () => {
     } as Awaited<ReturnType<typeof generateText>>)
 
     await expect(
-      generateWithValidation({ ...baseOptions, maxRetries: 0 }, (_text, doc) =>
+      callLLMWithValidation({ ...baseOptions, maxRetries: 0 }, (_text, doc) =>
         doc.toString()
       )
     ).rejects.toThrow(
@@ -229,7 +229,7 @@ describe(generateWithValidation, () => {
       } as Awaited<ReturnType<typeof generateText>>)
 
     await expect(
-      generateWithValidation({ ...baseOptions, maxRetries: 1 }, (_text, doc) =>
+      callLLMWithValidation({ ...baseOptions, maxRetries: 1 }, (_text, doc) =>
         doc.toString()
       )
     ).rejects.toThrow(/Attempt 1:.*Attempt 2:/s)
@@ -241,11 +241,11 @@ describe(generateWithValidation, () => {
     vi.mocked(generateText).mockRejectedValue(new Error('network error'))
 
     await expect(
-      generateWithValidation(baseOptions, (_text, doc) => doc.toString())
+      callLLMWithValidation(baseOptions, (_text, doc) => doc.toString())
     ).rejects.toThrow(AIResumeError)
 
     await expect(
-      generateWithValidation(baseOptions, (_text, doc) => doc.toString())
+      callLLMWithValidation(baseOptions, (_text, doc) => doc.toString())
     ).rejects.toThrow('LLM provider failed: network error')
   })
 
@@ -253,11 +253,11 @@ describe(generateWithValidation, () => {
     vi.mocked(generateText).mockRejectedValue('raw failure')
 
     await expect(
-      generateWithValidation(baseOptions, (_text, doc) => doc.toString())
+      callLLMWithValidation(baseOptions, (_text, doc) => doc.toString())
     ).rejects.toThrow(AIResumeError)
 
     await expect(
-      generateWithValidation(baseOptions, (_text, doc) => doc.toString())
+      callLLMWithValidation(baseOptions, (_text, doc) => doc.toString())
     ).rejects.toThrow('LLM provider failed: raw failure')
   })
 
@@ -267,7 +267,7 @@ describe(generateWithValidation, () => {
     } as Awaited<ReturnType<typeof generateText>>)
 
     await expect(
-      generateWithValidation({ ...baseOptions, maxRetries: -1 }, (_text, doc) =>
+      callLLMWithValidation({ ...baseOptions, maxRetries: -1 }, (_text, doc) =>
         doc.toString()
       )
     ).rejects.toThrow(AIResumeError)
@@ -281,13 +281,13 @@ describe(generateWithValidation, () => {
     } as Awaited<ReturnType<typeof generateText>>)
 
     await expect(
-      generateWithValidation(baseOptions, () => {
+      callLLMWithValidation(baseOptions, () => {
         throw new Error('post-processing failed')
       })
     ).rejects.toThrow(AIResumeError)
 
     await expect(
-      generateWithValidation(baseOptions, () => {
+      callLLMWithValidation(baseOptions, () => {
         throw new Error('post-processing failed')
       })
     ).rejects.toThrow('LLM provider failed: post-processing failed')
@@ -303,7 +303,7 @@ describe(generateWithValidation, () => {
       } as Awaited<ReturnType<typeof generateText>>)
 
     let calls = 0
-    const result = await generateWithValidation(
+    const result = await callLLMWithValidation(
       { ...baseOptions, maxRetries: 1 },
       (_text, doc) => {
         calls += 1
@@ -316,5 +316,71 @@ describe(generateWithValidation, () => {
 
     expect(result).toContain('content:')
     expect(generateText).toHaveBeenCalledTimes(2)
+  })
+
+  it('accepts a message array as the prompt', async () => {
+    const messages: ModelMessage[] = [
+      { role: 'user', content: 'Extract this resume.' },
+    ]
+
+    vi.mocked(generateText).mockResolvedValue({
+      text: validYaml,
+    } as Awaited<ReturnType<typeof generateText>>)
+
+    const result = await callLLMWithValidation(
+      {
+        model: mockModel,
+        system: baseOptions.system,
+        prompt: messages,
+        task: baseOptions.task,
+      },
+      (_text, doc) => doc.toString()
+    )
+
+    expect(result).toContain('content:')
+    expect(consola.debug).toHaveBeenCalledWith('Attempt 1 messages:', messages)
+    expect(generateText).toHaveBeenCalledWith({
+      model: mockModel,
+      system: baseOptions.system,
+      prompt: messages,
+      temperature: 1,
+      maxOutputTokens: 16384,
+    })
+  })
+
+  it('appends validation feedback to a message-array prompt on retry', async () => {
+    const messages: ModelMessage[] = [
+      { role: 'user', content: 'Extract this resume.' },
+    ]
+
+    vi.mocked(generateText)
+      .mockResolvedValueOnce({
+        text: invalidYaml,
+      } as Awaited<ReturnType<typeof generateText>>)
+      .mockResolvedValueOnce({
+        text: validYaml,
+      } as Awaited<ReturnType<typeof generateText>>)
+
+    await callLLMWithValidation(
+      {
+        model: mockModel,
+        system: baseOptions.system,
+        prompt: messages,
+        task: baseOptions.task,
+        maxRetries: 2,
+      },
+      (_text, doc) => doc.toString()
+    )
+
+    const secondCall = vi.mocked(generateText).mock.calls[1][0] as {
+      prompt: ModelMessage[]
+    }
+    expect(secondCall.prompt).toHaveLength(2)
+    expect(secondCall.prompt[1]).toEqual({
+      role: 'user',
+      content: expect.stringContaining(
+        'Your previous response failed validation'
+      ),
+    })
   })
 })

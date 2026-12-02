@@ -26,6 +26,7 @@ export type { LanguageModel } from 'ai'
 export { generateText } from 'ai'
 export { AIResumeError, type AIResumeErrorCode } from './errors'
 export { generateResume } from './generate'
+export { importResume } from './import'
 export {
   type AIProvider,
   getAIProvider,
@@ -36,10 +37,14 @@ export { translateResume } from './translate'
 export type {
   AIOptions,
   GenerateResumeOptions,
+  ImportAttachment,
+  ImportMediaType,
+  ImportResumeInput,
+  ImportResumeOptions,
   LocaleLanguage,
   TranslateResumeOptions,
 } from './types'
 export {
-  type GenerateWithValidationOptions,
-  generateWithValidation,
-} from './utils/generate-with-validation'
+  type CallLLMWithValidationOptions,
+  callLLMWithValidation,
+} from './utils'

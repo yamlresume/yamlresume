@@ -31,6 +31,10 @@ vi.mock('./generate', () => ({
   createAIGenerateCommand: vi.fn(() => new Command().name('generate')),
 }))
 
+vi.mock('./import', () => ({
+  createAIImportCommand: vi.fn(() => new Command().name('import')),
+}))
+
 vi.mock('./translate', () => ({
   createAITranslateCommand: vi.fn(() => new Command().name('translate')),
 }))
@@ -51,13 +55,14 @@ describe(createAICommand, () => {
     expect(aiCommand.description()).toBe('AI-powered resume commands')
   })
 
-  it('should register generate and translate subcommands', () => {
+  it('should register generate, import and translate subcommands', () => {
     const aiCommand = createAICommand()
     const commands = aiCommand.commands
     const names = commands.map((cmd) => cmd.name())
 
     expect(names).toContain('generate')
+    expect(names).toContain('import')
     expect(names).toContain('translate')
-    expect(commands).toHaveLength(2)
+    expect(commands).toHaveLength(3)
   })
 })

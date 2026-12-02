@@ -305,6 +305,24 @@ describe(compileLaTeX, () => {
     )
   })
 
+  it('should resolve the default pdf next to a relative tex path', async () => {
+    const texFile = path.join(tempDir, 'resume.tex')
+    const pdfFile = path.join(tempDir, 'resume.pdf')
+    fs.writeFileSync(texFile, '')
+    fs.writeFileSync(pdfFile, 'pdf')
+
+    await compileLaTeX(
+      path.relative(process.cwd(), texFile),
+      undefined,
+      LATEX_COMPILE_TIMEOUT,
+      logger
+    )
+
+    expect(logger.success).toHaveBeenCalledWith(
+      expect.stringContaining(pdfFile)
+    )
+  })
+
   it('should surface compiler warnings', async () => {
     const texFile = path.join(tempDir, 'resume.tex')
     fs.writeFileSync(texFile, '')

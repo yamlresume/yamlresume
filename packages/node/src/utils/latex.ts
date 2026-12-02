@@ -269,10 +269,10 @@ export async function compileLaTeX(
     previousAux = currentAux
   }
 
-  const defaultPdfPath = getPdfPath(texFile)
-  const finalPdfPath = pdfPath ?? defaultPdfPath
+  const defaultPdfPath = path.resolve(cwd, path.basename(getPdfPath(texFile)))
+  const finalPdfPath = pdfPath ? path.resolve(pdfPath) : defaultPdfPath
 
-  if (path.resolve(finalPdfPath) !== path.resolve(defaultPdfPath)) {
+  if (finalPdfPath !== defaultPdfPath) {
     try {
       fs.rmSync(finalPdfPath, { force: true })
       fs.renameSync(defaultPdfPath, finalPdfPath)
@@ -281,7 +281,7 @@ export async function compileLaTeX(
     }
   }
 
-  assertPdfGenerated(path.resolve(cwd, finalPdfPath), 'latex')
+  assertPdfGenerated(finalPdfPath, 'latex')
 
   logger?.success(`Generated resume pdf file successfully: ${finalPdfPath}`)
 }

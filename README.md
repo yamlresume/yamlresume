@@ -204,8 +204,9 @@ of 20 curated resumes, and `yamlresume samples list` shows what is available.
 - **Great developer experience.** `yamlresume dev` for watch mode,
   `yamlresume doctor` for environment diagnostics, `yamlresume validate` for
   clang-style errors.
-- **AI-powered generation and translation.** Bootstrap a resume from a job
-  title, or translate an existing one, without hand-editing YAML.
+- **AI-powered generation, translation, and import.** Bootstrap a resume from a
+  job title, translate an existing one, or import one from an image, without
+  hand-editing YAML.
 - **Global by default.** 11 languages across 13 locale codes, plus per-template
   typography, paper size, and section ordering.
 
@@ -327,6 +328,15 @@ Or translate an existing resume into another locale without touching the YAML:
 ```sh
 yamlresume ai translate resume.yml resume-ja.yml --to ja
 ```
+
+Or import an existing resume from an image with a vision-capable model:
+
+```sh
+yamlresume ai import screenshot.png resume.yml
+```
+
+Image import currently supports PNG, JPEG, WebP, and GIF. PDF and DOCX support
+are planned for a later phase.
 
 Supported providers include OpenAI, DeepSeek, Kimi, and Ollama. Read the
 [AI documentation](https://yamlresume.dev/docs/ai) for setup details.

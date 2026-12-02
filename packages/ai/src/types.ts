@@ -92,3 +92,85 @@ export interface GenerateResumeOptions extends AIOptions {
  * Options for translating an existing resume.
  */
 export interface TranslateResumeOptions extends AIOptions {}
+
+/**
+ * Media types supported by resume import attachments.
+ *
+ * Only image types are supported for now; PDF and other visual formats may be
+ * added later without changing the import API.
+ */
+export type ImportMediaType =
+  | 'image/png'
+  | 'image/jpeg'
+  | 'image/webp'
+  | 'image/gif'
+
+/**
+ * A single binary attachment (typically an image) to extract a resume from.
+ *
+ * Attachments are sent to the model as file parts, so the configured model must
+ * accept the given media type.
+ */
+export interface ImportAttachment {
+  /**
+   * The raw bytes of the attachment.
+   */
+  data: Uint8Array
+
+  /**
+   * The IANA media type of the attachment.
+   */
+  mediaType: ImportMediaType
+
+  /**
+   * Optional filename hint passed to the model. When omitted, a deterministic
+   * `resume-page-<n>.<ext>` name is derived from the media type.
+   */
+  filename?: string
+}
+
+/**
+ * A normalized import source.
+ *
+ * The source may carry extracted text (for text-based formats), binary
+ * attachments (for images or scanned documents), or both. At least one must be
+ * provided. Keeping this shape stable lets callers add new formats without
+ * changing the AI layer.
+ */
+export interface ImportResumeInput {
+  /**
+   * Plain text extracted from a text-based source, e.g. plain text, Markdown,
+   * a DOCX body, or a PDF text layer.
+   */
+  text?: string
+
+  /**
+   * Binary attachments (images, or scanned documents) sent as file parts.
+   */
+  attachments?: ImportAttachment[]
+}
+
+/**
+ * Options for importing a resume from another format.
+ */
+export interface ImportResumeOptions extends AIOptions {
+  /**
+   * Whether to append the default layouts block to the imported resume.
+   *
+   * @default true
+   */
+  withLayouts?: boolean
+
+  /**
+   * Whether to inject deterministic YAML comments into the imported resume.
+   *
+   * @default true
+   */
+  withComments?: boolean
+
+  /**
+   * Optional locale language override. When omitted, the model infers the
+   * language from the resume content.
+   */
+  language?: LocaleLanguage
+}

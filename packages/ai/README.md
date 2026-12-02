@@ -1,6 +1,6 @@
 # @yamlresume/ai
 
-AI-powered generation and translation for [YAMLResume](https://yamlresume.dev).
+AI-powered generation, translation, and image import for [YAMLResume](https://yamlresume.dev).
 
 ## Installation
 
@@ -57,6 +57,17 @@ export OPENAI_API_KEY=sk-...
 yamlresume ai translate --to zh-hans resume.en.yml resume.zh-hans.yml
 ```
 
+Import a resume from an image:
+
+```bash
+# Phase 1 supports images only: png, jpg/jpeg, webp, gif
+export OPENAI_API_KEY=sk-...
+yamlresume ai import screenshot.png resume.yml
+```
+
+A vision-capable model is required. Use `--model` when the provider default does
+not accept image input. PDF and DOCX import are planned for a later phase.
+
 ## Generate a resume
 
 ```ts
@@ -81,6 +92,32 @@ const yaml = await translateResume(sourceYaml, "en", "zh-hans", {
 });
 ```
 
+## Import a resume from an image
+
+```ts
+import { importResume } from "@yamlresume/ai";
+import { openai } from "@ai-sdk/openai";
+import { readFileSync } from "node:fs";
+
+const model = openai("gpt-5.6-luna");
+const data = readFileSync("resume.png");
+
+const yaml = await importResume(
+  { attachments: [{ data, mediaType: "image/png" }] },
+  {
+    model,
+    // Optional: override locale detection
+    language: "en",
+  }
+);
+```
+
+Pass multiple attachments to treat them as pages of the same resume. The input
+is normalized as `{ text?, attachments? }`: text-based sources (plain text,
+Markdown, DOCX, PDF text layers) will fill `text`, while images and scanned
+documents are sent as `attachments`. Image import currently supports
+`image/png`, `image/jpeg`, `image/webp`, and `image/gif`.
+
 ## Use Kimi (Moonshot AI)
 
 Kimi exposes an OpenAI-compatible endpoint:
@@ -100,9 +137,20 @@ const yaml = await generateResume("Registered Nurse", "zh-hans", {
 
 ## Validation and retries
 
-Both functions parse the LLM output and validate it against `ResumeSchema` from
-`@yamlresume/core`. If validation fails, the request is retried up to
-`maxRetries` times (default: 2).
+Both generation and translation validate the complete YAMLResume schema. Import
+uses best-effort validation: it requires valid YAML with the YAMLResume document
+shape, but preserves missing fields and value-level schema issues so no source
+information is discarded.
+
+Import also normalizes two common model mapping mistakes before validation.
+`content.basics.profiles` moves to `content.profiles`; if both profile lists
+exist, their entries are merged. Multiline or Markdown-rich project descriptions
+move to `projects[].summary`, or append to an existing summary, while short plain
+`projects[].description` values remain unchanged.
+
+Run `yamlresume validate resume.yml` after import to identify and correct any
+remaining issues. Structural failures are retried up to `maxRetries` times
+(default: 2).
 
 ```ts
 const yaml = await generateResume("Software Engineer", "en", {

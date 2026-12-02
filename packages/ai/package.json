@@ -1,7 +1,7 @@
 {
   "name": "@yamlresume/ai",
   "version": "0.18.2",
-  "description": "AI-powered generation and translation for YAMLResume",
+  "description": "AI-powered generation, translation, and import for YAMLResume",
   "license": "MIT",
   "author": {
     "name": "YAMLResume",
@@ -15,7 +15,8 @@
     "AI",
     "LLM",
     "Generation",
-    "Translation"
+    "Translation",
+    "Import"
   ],
   "type": "module",
   "main": "./dist/index.js",

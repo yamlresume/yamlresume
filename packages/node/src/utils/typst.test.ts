@@ -295,6 +295,24 @@ describe(compileTypst, () => {
     )
   })
 
+  it('should resolve the default pdf next to a relative typ path', async () => {
+    const typFile = path.join(tempDir, 'resume.typ')
+    const pdfFile = path.join(tempDir, 'resume.pdf')
+    fs.writeFileSync(typFile, '')
+    fs.writeFileSync(pdfFile, 'pdf')
+
+    await compileTypst(
+      path.relative(process.cwd(), typFile),
+      undefined,
+      TYPST_COMPILE_TIMEOUT,
+      logger
+    )
+
+    expect(logger.success).toHaveBeenCalledWith(
+      expect.stringContaining(pdfFile)
+    )
+  })
+
   it('should pass a custom output path to typst', async () => {
     const typFile = path.join(tempDir, 'resume.typ')
     const customPdfPath = path.join(tempDir, 'resume.typ.pdf')

@@ -24,7 +24,7 @@
 
 import type { LocaleLanguage } from '@yamlresume/core'
 
-import { RESUME_SCHEMA_INSTRUCTIONS } from './generate'
+import { buildResumeSchemaRules } from '../utils'
 
 /**
  * Build the system and user prompts for resume translation.
@@ -72,8 +72,9 @@ Translation rules:
   omitted in the source.
 - Output ONLY valid YAMLResume YAML with no markdown fences.
 
-${RESUME_SCHEMA_INSTRUCTIONS}`,
-    prompt: `Translate the following YAMLResume from '${fromLanguage}' to '${toLanguage}'.
+${buildResumeSchemaRules()}`,
+    prompt: `Translate the following YAMLResume
+from '${fromLanguage}' to '${toLanguage}'.
 
 Keep the schema enum values (degree, fluency, language, level, network,
 country) in English, keep location fields (address, city, region, postalCode,

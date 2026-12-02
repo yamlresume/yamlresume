@@ -26,7 +26,7 @@ import type { LocaleLanguage } from '@yamlresume/core'
 
 import { buildTranslatePrompt } from './prompts/translate'
 import type { TranslateResumeOptions } from './types'
-import { generateWithValidation } from './utils/generate-with-validation'
+import { callLLMWithValidation } from './utils'
 
 /**
  * Translate a YAMLResume from one locale language to another using an LLM.
@@ -53,7 +53,7 @@ export async function translateResume(
     toLanguage
   )
 
-  return generateWithValidation(
+  return callLLMWithValidation(
     {
       ...options,
       system,

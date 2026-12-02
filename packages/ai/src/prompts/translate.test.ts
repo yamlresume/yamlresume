@@ -80,6 +80,8 @@ locale:
     expect(system).toContain(
       'Preserve any existing layouts block and YAML comments from the source'
     )
+    expect(system).toContain('must be kept')
+    expect(system).not.toContain('Do NOT emit YAML comments')
   })
 
   it('should include the shared schema instructions', () => {

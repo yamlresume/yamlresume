@@ -81,6 +81,12 @@ describe('ErrorUtils', () => {
       'TYPST'
     )
     expect(ErrorUtils.getCategory(ErrorType.INVALID_LANGUAGE.errno)).toBe('AI')
+    expect(
+      ErrorUtils.getCategory(ErrorType.UNSUPPORTED_IMPORT_INPUT.errno)
+    ).toBe('FILE')
+    expect(ErrorUtils.getCategory(ErrorType.IMPORT_INPUT_TOO_LARGE.errno)).toBe(
+      'FILE'
+    )
   })
 
   it('should get the correct subcategory for an error number', () => {
@@ -88,6 +94,12 @@ describe('ErrorUtils', () => {
     expect(ErrorUtils.getSubcategory(ErrorType.FILE_READ_ERROR.errno)).toBe(
       0x02
     )
+    expect(
+      ErrorUtils.getSubcategory(ErrorType.UNSUPPORTED_IMPORT_INPUT.errno)
+    ).toBe(0x06)
+    expect(
+      ErrorUtils.getSubcategory(ErrorType.IMPORT_INPUT_TOO_LARGE.errno)
+    ).toBe(0x07)
     expect(ErrorUtils.getSubcategory(ErrorType.INVALID_YAML.errno)).toBe(0x01)
     expect(ErrorUtils.getSubcategory(ErrorType.INVALID_JSON.errno)).toBe(0x02)
     expect(ErrorUtils.getSubcategory(ErrorType.LATEX_COMPILE_ERROR.errno)).toBe(

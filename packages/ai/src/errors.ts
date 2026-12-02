@@ -29,9 +29,11 @@ export type AIResumeErrorCode =
   | 'GENERATION_FAILED'
   | 'VALIDATION_FAILED'
   | 'PROVIDER_ERROR'
+  | 'INVALID_INPUT'
+  | 'UNSUPPORTED_LANGUAGE'
 
 /**
- * Custom error class for AI resume generation and translation failures.
+ * Custom error class for AI resume generation, translation, and import failures.
  */
 export class AIResumeError extends Error {
   /**

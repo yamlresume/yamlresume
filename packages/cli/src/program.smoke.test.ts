@@ -37,6 +37,7 @@ interface ExpectedCommandTree {
 const EXPECTED_COMMAND_TREE = {
   ai: {
     generate: {},
+    import: {},
     translate: {},
   },
   build: {},

@@ -100,6 +100,26 @@ export const ErrorType = {
     ),
     extname: '',
   },
+  UNSUPPORTED_IMPORT_INPUT: {
+    code: 'UNSUPPORTED_IMPORT_INPUT',
+    errno: ErrorCategory.FILE | 0x06,
+    message: joinNonEmptyString(
+      [
+        'Unsupported import input: {extname}.',
+        'Image import supports: {formats}.',
+      ],
+      ' '
+    ),
+    extname: '',
+    formats: '',
+  },
+  IMPORT_INPUT_TOO_LARGE: {
+    code: 'IMPORT_INPUT_TOO_LARGE',
+    errno: ErrorCategory.FILE | 0x07,
+    message: 'Import input exceeds the maximum size of {maxSize} MB: {path}',
+    maxSize: '',
+    path: '',
+  },
   // Format parsing errors (0x20 - 0x3F)
   INVALID_YAML: {
     code: 'INVALID_YAML',

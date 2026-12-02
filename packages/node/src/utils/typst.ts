@@ -243,11 +243,14 @@ export async function compileTypst(
     })
   }
 
-  const defaultPdfPath = getTypstPdfPath(typFile)
-  const finalPdfPath = pdfPath ?? defaultPdfPath
+  const defaultPdfPath = path.resolve(
+    cwd,
+    path.basename(getTypstPdfPath(typFile))
+  )
+  const finalPdfPath = pdfPath ? path.resolve(pdfPath) : defaultPdfPath
 
-  if (path.resolve(finalPdfPath) !== path.resolve(defaultPdfPath)) {
-    const relativeOutput = path.relative(cwd, path.resolve(finalPdfPath))
+  if (finalPdfPath !== defaultPdfPath) {
+    const relativeOutput = path.relative(cwd, finalPdfPath)
     args.push(relativeOutput || path.basename(finalPdfPath))
   }
 
@@ -291,7 +294,7 @@ export async function compileTypst(
     throw new YAMLResumeError('TYPST_COMPILE_ERROR', { error: error.message })
   }
 
-  assertPdfGenerated(path.resolve(cwd, finalPdfPath), 'typst')
+  assertPdfGenerated(finalPdfPath, 'typst')
 
   logger?.success(`Generated resume pdf file successfully: ${finalPdfPath}`)
 }

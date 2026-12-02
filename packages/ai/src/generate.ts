@@ -22,16 +22,11 @@
  * IN THE SOFTWARE.
  */
 
-import {
-  appendResumeLayouts,
-  clearComments,
-  injectResumeComments,
-  type LocaleLanguage,
-} from '@yamlresume/core'
+import type { LocaleLanguage } from '@yamlresume/core'
 
 import { buildGeneratePrompt } from './prompts/generate'
 import type { GenerateResumeOptions } from './types'
-import { generateWithValidation } from './utils/generate-with-validation'
+import { callLLMWithValidation, finalizeResumeDocument } from './utils'
 
 /**
  * Generate a YAMLResume for a given position and language using an LLM.
@@ -54,24 +49,13 @@ export async function generateResume(
 
   const { system, prompt } = buildGeneratePrompt(position, language)
 
-  return generateWithValidation(
+  return callLLMWithValidation(
     {
       ...aiOptions,
       system,
       prompt,
       task: 'generate a valid resume',
     },
-    (_text, doc) => {
-      const finalDoc = withLayouts ? appendResumeLayouts(doc) : doc
-
-      if (withComments) {
-        return injectResumeComments(finalDoc)
-      }
-
-      clearComments(finalDoc)
-      clearComments(finalDoc.contents)
-      finalDoc.directives.docStart = null
-      return finalDoc.toString()
-    }
+    (_text, doc) => finalizeResumeDocument(doc, { withLayouts, withComments })
   )
 }

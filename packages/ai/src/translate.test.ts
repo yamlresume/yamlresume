@@ -112,8 +112,8 @@ locale:
     expect(result).toContain('name:')
     expect(generateText).toHaveBeenCalledTimes(1)
     expect(consola.debug).toHaveBeenCalledWith(
-      'Attempt 1 prompt:',
-      expect.any(String)
+      'Attempt 1 messages:',
+      expect.any(Array)
     )
     expect(consola.debug).toHaveBeenCalledWith(
       'Attempt 1 model output:',
@@ -193,11 +193,12 @@ locale:
       maxRetries: 2,
     })
 
-    const secondCall = vi.mocked(generateText).mock.calls[1]
-    expect(secondCall?.[0].prompt).toContain(
+    const secondCall = vi.mocked(generateText).mock.calls[1][0]
+    const retryMessages = secondCall?.prompt as Array<{ content: string }>
+    expect(retryMessages[1].content).toContain(
       'Your previous response failed validation'
     )
-    expect(secondCall?.[0].prompt).toContain(invalidText)
+    expect(retryMessages[1].content).toContain(invalidText)
   })
 
   it('throws AIResumeError after exhausting retries', async () => {

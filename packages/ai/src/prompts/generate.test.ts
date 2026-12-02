@@ -42,6 +42,14 @@ describe('buildGeneratePrompt', () => {
     expect(system).toContain(sampleResume)
     expect(system).toContain('Example resume')
   })
+
+  it('tells the model not to emit comments but fill every basics field', () => {
+    const { system } = buildGeneratePrompt('Software Engineer', 'en')
+
+    expect(system).toContain('Do NOT emit YAML comments')
+    expect(system).not.toContain('must be kept')
+    expect(system).toContain('content.basics must include')
+  })
 })
 
 describe('sampleResume', () => {

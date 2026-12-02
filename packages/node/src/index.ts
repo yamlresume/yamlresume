@@ -34,6 +34,14 @@ export {
 } from './build'
 export { type GenerateResumeFileOptions, generateResumeFile } from './generate'
 export {
+  detectImageMediaType,
+  extractImportInput,
+  type ImportResumeFileOptions,
+  importResumeFile,
+  MAX_IMPORT_ATTACHMENT_BYTES,
+  SUPPORTED_IMPORT_FORMATS,
+} from './import'
+export {
   type NewResumeFileOptions,
   newResumeFile,
 } from './new'
