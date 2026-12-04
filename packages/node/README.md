@@ -169,6 +169,32 @@ Translate an existing resume to another supported locale language. The source
 language is read from `locale.language`; model selection, retries, streaming,
 and logging use the same options as AI generation.
 
+### `importResumeFile`
+
+```typescript
+async function importResumeFile(
+  inputPaths: string | string[],
+  outputPath: string,
+  options?: ImportResumeFileOptions
+): Promise<void>
+```
+
+Import a resume from PNG, JPEG, WebP, or GIF images with a vision-capable model.
+Pass multiple paths in page order to import a multi-page resume into one output
+file. Existing single-string callers are unchanged.
+
+```typescript
+await importResumeFile(
+  ['page-01.png', 'page-02.png', 'page-03.png'],
+  'resume.yml',
+  { language: 'en' }
+)
+```
+
+Each image and the combined input are limited to 20 MiB. The output must not
+already exist. Import preserves recoverable source content and logs a warning
+when the generated YAML still has schema issues to review.
+
 ### `watchResumeFile`
 
 ```typescript

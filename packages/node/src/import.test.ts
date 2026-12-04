@@ -127,6 +127,32 @@ describe(importResumeFile, () => {
     )
   })
 
+  it('imports multiple images as ordered pages of one resume', async () => {
+    readFileSync.mockImplementation((filePath) =>
+      String(filePath) === 'page-02.jpg' ? jpeg : png
+    )
+
+    await importResumeFile(
+      ['page-01.png', 'page-02.jpg', 'page-03.png'],
+      'resume.yml',
+      { logger }
+    )
+
+    expect(importResume).toHaveBeenCalledWith(
+      {
+        attachments: [
+          { data: png, mediaType: 'image/png' },
+          { data: jpeg, mediaType: 'image/jpeg' },
+          { data: png, mediaType: 'image/png' },
+        ],
+      },
+      expect.any(Object)
+    )
+    expect(writeFileSync).toHaveBeenCalledWith('resume.yml', 'imported yaml', {
+      flag: 'wx',
+    })
+  })
+
   it('does not warn when the imported resume is schema-valid', async () => {
     vi.mocked(importResume).mockResolvedValue(`content:
   basics:
@@ -208,6 +234,23 @@ describe(importResumeFile, () => {
     expect(importResume).not.toBeCalled()
   })
 
+  it('rejects when any input image is missing', async () => {
+    existsSync.mockImplementation(
+      (filePath) => String(filePath) === 'page-01.png'
+    )
+
+    await expect(
+      importResumeFile(['page-01.png', 'missing.png'], 'resume.yml', {
+        logger,
+      })
+    ).rejects.toMatchObject({
+      code: 'FILE_NOT_FOUND',
+      message: expect.stringContaining('missing.png'),
+    })
+
+    expect(importResume).not.toHaveBeenCalled()
+  })
+
   it('throws an invalid language error for unsupported locales', async () => {
     await expect(
       importResumeFile('resume.png', 'resume.yml', {
@@ -280,6 +323,26 @@ describe(importResumeFile, () => {
     }
 
     expect(importResume).not.toBeCalled()
+  })
+
+  it('rejects when combined image sizes exceed the input limit', async () => {
+    const data = Buffer.concat([
+      png,
+      Buffer.alloc(MAX_IMPORT_ATTACHMENT_BYTES - png.length),
+    ])
+    statSync.mockReturnValue({ size: data.length } as fs.Stats)
+    readFileSync.mockReturnValue(data)
+
+    await expect(
+      importResumeFile(['page-01.png', 'page-02.png'], 'resume.yml', {
+        logger,
+      })
+    ).rejects.toMatchObject({
+      code: 'IMPORT_INPUT_TOO_LARGE',
+      message: expect.stringContaining('page-02.png'),
+    })
+
+    expect(importResume).not.toHaveBeenCalled()
   })
 
   it('throws an unsupported input error for non-image data', async () => {
@@ -406,6 +469,15 @@ describe(extractImportInput, () => {
     expect(input).toEqual({
       attachments: [{ data: png, mediaType: 'image/png' }],
     })
+  })
+
+  it('rejects an empty input path list', async () => {
+    await expect(extractImportInput([])).rejects.toMatchObject({
+      code: 'UNSUPPORTED_IMPORT_INPUT',
+      message: expect.stringContaining('none'),
+    })
+
+    expect(readFileSync).not.toHaveBeenCalled()
   })
 
   it('rejects oversized inputs', async () => {

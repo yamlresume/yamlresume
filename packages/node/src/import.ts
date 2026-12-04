@@ -138,23 +138,10 @@ export function detectImageMediaType(
   return undefined
 }
 
-/**
- * Extract a source file into a normalized import input.
- *
- * Only images are supported for now: they are returned as a single binary
- * attachment. Text-based formats (txt, md, docx, pdf) will map to `text` or
- * `attachments` here without changing the rest of the import pipeline.
- *
- * @param inputPath - The source file path.
- * @param logger - Optional logger for progress messages.
- * @returns The normalized import input.
- * @throws {YAMLResumeError} When the file cannot be read, is too large, or has
- *   an unsupported format.
- */
-export async function extractImportInput(
+function readImportAttachment(
   inputPath: string,
   logger?: Logger
-): Promise<ImportResumeInput> {
+): ImportAttachment {
   const extname = path.extname(inputPath).replace(/^\./, '').toLowerCase()
 
   let data: Buffer
@@ -198,22 +185,65 @@ export async function extractImportInput(
     })
   }
 
-  const attachment: ImportAttachment = { data, mediaType }
+  return { data, mediaType }
+}
 
-  return { attachments: [attachment] }
+/**
+ * Extract source images into a normalized import input.
+ *
+ * Only images are supported for now. Multiple paths are converted to ordered
+ * attachments for pages of the same resume. Text-based formats (txt, md, docx,
+ * pdf) will map to `text` or `attachments` here without changing the pipeline.
+ *
+ * @param inputPaths - One or more source image paths in page order.
+ * @param logger - Optional logger for progress messages.
+ * @returns The normalized import input.
+ * @throws {YAMLResumeError} When a file cannot be read, is too large, or has an
+ *   unsupported format.
+ */
+export async function extractImportInput(
+  inputPaths: string | string[],
+  logger?: Logger
+): Promise<ImportResumeInput> {
+  const normalizedPaths = Array.isArray(inputPaths) ? inputPaths : [inputPaths]
+  if (normalizedPaths.length === 0) {
+    throw new YAMLResumeError('UNSUPPORTED_IMPORT_INPUT', {
+      extname: 'none',
+      formats: SUPPORTED_IMPORT_FORMATS,
+    })
+  }
+
+  const attachments: ImportAttachment[] = []
+  let totalBytes = 0
+
+  for (const inputPath of normalizedPaths) {
+    const attachment = readImportAttachment(inputPath, logger)
+    totalBytes += attachment.data.length
+
+    if (totalBytes > MAX_IMPORT_ATTACHMENT_BYTES) {
+      throw new YAMLResumeError('IMPORT_INPUT_TOO_LARGE', {
+        maxSize: String(MAX_IMPORT_ATTACHMENT_BYTES / (1024 * 1024)),
+        path: inputPath,
+      })
+    }
+
+    attachments.push(attachment)
+  }
+
+  return { attachments }
 }
 
 /**
  * Import a resume from another format with AI.
  *
- * @param inputPath - The source resume path.
+ * @param inputPaths - One or more source image paths in page order.
  * @param outputPath - The output resume file path.
  * @param options - Optional model, base URL, retry, language and logger settings.
- * @throws {YAMLResumeError} When the file is missing, unsupported, too large,
- *   the output already exists, or writing fails.
+ * @throws {YAMLResumeError} When a file is missing, unsupported, too large, the
+ *   output already exists, or writing fails.
  */
 export async function importResumeFile(
-  inputPath: string,
+  inputPaths: string | string[],
   outputPath: string,
   options: ImportResumeFileOptions = {}
 ): Promise<void> {
@@ -236,11 +266,14 @@ export async function importResumeFile(
     validateLocaleLanguage(language)
   }
 
-  if (!fs.existsSync(inputPath)) {
-    throw new YAMLResumeError('FILE_NOT_FOUND', { path: inputPath })
+  const normalizedPaths = Array.isArray(inputPaths) ? inputPaths : [inputPaths]
+  for (const inputPath of normalizedPaths) {
+    if (!fs.existsSync(inputPath)) {
+      throw new YAMLResumeError('FILE_NOT_FOUND', { path: inputPath })
+    }
   }
 
-  const input = await extractImportInput(inputPath, logger)
+  const input = await extractImportInput(normalizedPaths, logger)
 
   logger?.start('Importing resume...')
 

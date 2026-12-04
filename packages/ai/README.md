@@ -63,6 +63,9 @@ Import a resume from an image:
 # Phase 1 supports images only: png, jpg/jpeg, webp, gif
 export OPENAI_API_KEY=sk-...
 yamlresume ai import screenshot.png resume.yml
+
+# Import ordered pages of one resume; the last path is always the output
+yamlresume ai import page-01.png page-02.png page-03.png resume.yml
 ```
 
 A vision-capable model is required. Use `--model` when the provider default does

@@ -39,7 +39,9 @@ import { parseRetryCount } from './utils'
 export const AI_IMPORT_HELP_TEXT = `
 Import notes:
 
-  For now we only supports image files only: .png, .jpg, .jpeg, .webp, .gif.
+  Only image files are supported: .png, .jpg, .jpeg, .webp, .gif.
+  Pass image paths in page order, followed by the output resume filename:
+    yamlresume ai import page-01.png page-02.png resume.yml
   A vision-capable model is required. Use --model to select one when the
   provider default does not accept image input.
 `
@@ -60,13 +62,13 @@ export interface ImportCommandOptions {
  * Handle the `ai import` command.
  *
  * @param this - The Commander command instance.
- * @param input - The source image filename.
+ * @param inputPaths - The source image paths in page order.
  * @param output - The output resume filename.
  * @param options - The command options.
  */
 export async function handleImportCommand(
   this: Command,
-  input: string,
+  inputPaths: string[],
   output: string,
   options: ImportCommandOptions
 ): Promise<void> {
@@ -92,7 +94,7 @@ export async function handleImportCommand(
   }
 
   try {
-    await importResumeFile(input, output, {
+    await importResumeFile(inputPaths, output, {
       model: options.model,
       baseURL: options.baseUrl,
       maxRetries: options.retry,
@@ -137,7 +139,8 @@ export async function handleImportCommand(
 export function createAIImportCommand() {
   return new Command()
     .name('import')
-    .description('import a resume from an image with AI')
+    .description('import a resume from one or more images with AI')
+    .usage('[options] <image-1.png> [image-2.png ...] <output>')
     .option('-m, --model <model>', 'AI provider model to use')
     .option('-b, --base-url <url>', 'AI provider base URL')
     .option(
@@ -148,11 +151,29 @@ export function createAIImportCommand() {
     .option('-l, --language <language>', 'locale language override')
     .option('--no-layouts', 'do not append the default layouts block')
     .option('--no-comments', 'do not inject YAML comments')
-    .argument('<input>', 'source image filename')
-    .argument('<output>', 'output resume filename')
+    .argument(
+      '<paths...>',
+      'ordered image paths followed by the output resume filename'
+    )
     .addHelpText(
       'after',
       AI_ENVIRONMENT_VARIABLES_HELP_TEXT + AI_IMPORT_HELP_TEXT
     )
-    .action(handleImportCommand)
+    .action(
+      (paths: string[], options: ImportCommandOptions, command: Command) => {
+        if (paths.length < 2) {
+          return command.error(
+            'Provide at least one input image and an output filename.',
+            { exitCode: 1 }
+          )
+        }
+
+        return handleImportCommand.call(
+          command,
+          paths.slice(0, -1),
+          paths[paths.length - 1],
+          options
+        )
+      }
+    )
 }

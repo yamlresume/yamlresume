@@ -105,17 +105,18 @@ describe(createAIImportCommand, () => {
   it('should have correct name and description', () => {
     expect(importCommand.name()).toBe('import')
     expect(importCommand.description()).toBe(
-      'import a resume from an image with AI'
+      'import a resume from one or more images with AI'
     )
   })
 
-  it('should require input and output filename arguments', () => {
+  it('should accept ordered image paths and an output filename', () => {
     const args = importCommand.registeredArguments
-    expect(args).toHaveLength(2)
+    expect(args).toHaveLength(1)
     expect(args[0].required).toBe(true)
-    expect(args[0].description).toBe('source image filename')
-    expect(args[1].required).toBe(true)
-    expect(args[1].description).toBe('output resume filename')
+    expect(args[0].variadic).toBe(true)
+    expect(args[0].description).toBe(
+      'ordered image paths followed by the output resume filename'
+    )
   })
 
   it('should expose model, base URL, retry, language and layout options', () => {
@@ -143,6 +144,7 @@ describe(createAIImportCommand, () => {
     expect(helpOutput).toContain('OPENAI_API_KEY')
     expect(helpOutput).toContain('MOONSHOT_API_KEY')
     expect(helpOutput).toContain('Import notes:')
+    expect(helpOutput).toContain('page-01.png page-02.png resume.yml')
     expect(helpOutput).toContain('vision-capable model')
 
     stdoutSpy.mockRestore()
@@ -157,7 +159,7 @@ describe(createAIImportCommand, () => {
     ])
 
     expect(importSpy).toHaveBeenCalledWith(
-      'resume.png',
+      ['resume.png'],
       'resume.yml',
       expect.objectContaining({
         model: undefined,
@@ -173,6 +175,30 @@ describe(createAIImportCommand, () => {
     expect(consolaSpies.success).toHaveBeenCalledWith(
       'Imported resume.yml successfully.'
     )
+  })
+
+  it('should pass all input images in argument order', async () => {
+    await importCommand.parseAsync([
+      'yamlresume',
+      'import',
+      'page-01.png',
+      'page-02.png',
+      'page-03.png',
+      'resume.yml',
+    ])
+
+    expect(importSpy).toHaveBeenCalledWith(
+      ['page-01.png', 'page-02.png', 'page-03.png'],
+      'resume.yml',
+      expect.any(Object)
+    )
+  })
+
+  it('should require an output filename after the input images', async () => {
+    await importCommand.parseAsync(['yamlresume', 'import', 'resume.png'])
+
+    expect(processExitSpy).toHaveBeenCalledWith(1)
+    expect(importSpy).not.toHaveBeenCalled()
   })
 
   it('should pass model, base URL, retry and language options', async () => {
@@ -192,7 +218,7 @@ describe(createAIImportCommand, () => {
     ])
 
     expect(importSpy).toHaveBeenCalledWith(
-      'resume.png',
+      ['resume.png'],
       'resume.yml',
       expect.objectContaining({
         model: 'gpt-5',
@@ -214,7 +240,7 @@ describe(createAIImportCommand, () => {
     ])
 
     expect(importSpy).toHaveBeenCalledWith(
-      'resume.png',
+      ['resume.png'],
       'resume.yml',
       expect.objectContaining({
         withLayouts: false,
@@ -429,7 +455,7 @@ describe(handleImportCommand, () => {
   })
 
   it('should call importResumeFile with parsed options', async () => {
-    await handleImportCommand.call(fakeCommand, 'resume.png', 'resume.yml', {
+    await handleImportCommand.call(fakeCommand, ['resume.png'], 'resume.yml', {
       model: 'gpt-5',
       baseUrl: 'https://custom.example.com/v1',
       retry: 3,
@@ -439,7 +465,7 @@ describe(handleImportCommand, () => {
     })
 
     expect(importSpy).toHaveBeenCalledWith(
-      'resume.png',
+      ['resume.png'],
       'resume.yml',
       expect.objectContaining({
         model: 'gpt-5',
@@ -460,7 +486,7 @@ describe(handleImportCommand, () => {
       })
     )
 
-    await handleImportCommand.call(fakeCommand, 'resume.png', 'resume.yml', {
+    await handleImportCommand.call(fakeCommand, ['resume.png'], 'resume.yml', {
       layouts: true,
       comments: true,
     })
@@ -476,7 +502,7 @@ describe(handleImportCommand, () => {
   it('should report non-YAMLResumeError with exit code 1', async () => {
     importSpy.mockRejectedValue('AI failed')
 
-    await handleImportCommand.call(fakeCommand, 'resume.png', 'resume.yml', {
+    await handleImportCommand.call(fakeCommand, ['resume.png'], 'resume.yml', {
       layouts: true,
       comments: true,
     })
