@@ -24,12 +24,13 @@
 
 import { getErrorMessage, type Logger, YAMLResumeError } from '@yamlresume/core'
 import { translateResumeFile } from '@yamlresume/node'
-import { Command, InvalidArgumentError } from 'commander'
+import { Command } from 'commander'
 import { consola } from 'consola'
 import type { Ora } from 'ora'
 import ora from 'ora'
 
 import { AI_ENVIRONMENT_VARIABLES_HELP_TEXT } from './const'
+import { parseRetryCount } from './utils'
 
 /**
  * Options passed to the translate command action.
@@ -117,15 +118,7 @@ export function createAITranslateCommand() {
     .option(
       '-r, --retry <count>',
       'maximum retries when validation fails (default: 2)',
-      (value) => {
-        const parsed = Number.parseInt(value, 10)
-        if (Number.isNaN(parsed) || parsed < 0) {
-          throw new InvalidArgumentError(
-            'Retry count must be a non-negative integer.'
-          )
-        }
-        return parsed
-      }
+      parseRetryCount
     )
     .argument('<input>', 'source resume filename')
     .argument('<output>', 'output resume filename')

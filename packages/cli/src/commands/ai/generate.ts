@@ -24,12 +24,13 @@
 
 import { getErrorMessage, type Logger, YAMLResumeError } from '@yamlresume/core'
 import { generateResumeFile } from '@yamlresume/node'
-import { Command, InvalidArgumentError } from 'commander'
+import { Command } from 'commander'
 import { consola } from 'consola'
 import type { Ora } from 'ora'
 import ora from 'ora'
 
 import { AI_ENVIRONMENT_VARIABLES_HELP_TEXT } from './const'
+import { parseRetryCount } from './utils'
 
 /**
  * Options passed to the generate command action.
@@ -115,15 +116,7 @@ export function createAIGenerateCommand() {
     .option(
       '-r, --retry <count>',
       'maximum retries when validation fails (default: 2)',
-      (value) => {
-        const parsed = Number.parseInt(value, 10)
-        if (Number.isNaN(parsed) || parsed < 0) {
-          throw new InvalidArgumentError(
-            'Retry count must be a non-negative integer.'
-          )
-        }
-        return parsed
-      }
+      parseRetryCount
     )
     .argument('<filename>', 'output filename')
     .addHelpText('after', AI_ENVIRONMENT_VARIABLES_HELP_TEXT)

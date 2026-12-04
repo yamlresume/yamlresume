@@ -25,12 +25,13 @@
 import { AIResumeError } from '@yamlresume/ai'
 import { getErrorMessage, type Logger, YAMLResumeError } from '@yamlresume/core'
 import { importResumeFile } from '@yamlresume/node'
-import { Command, InvalidArgumentError } from 'commander'
+import { Command } from 'commander'
 import { consola } from 'consola'
 import type { Ora } from 'ora'
 import ora from 'ora'
 
 import { AI_ENVIRONMENT_VARIABLES_HELP_TEXT } from './const'
+import { parseRetryCount } from './utils'
 
 /**
  * Help text describing image import limitations for the CLI.
@@ -142,15 +143,7 @@ export function createAIImportCommand() {
     .option(
       '-r, --retry <count>',
       'maximum retries when validation fails (default: 2)',
-      (value) => {
-        const parsed = Number.parseInt(value, 10)
-        if (Number.isNaN(parsed) || parsed < 0) {
-          throw new InvalidArgumentError(
-            'Retry count must be a non-negative integer.'
-          )
-        }
-        return parsed
-      }
+      parseRetryCount
     )
     .option('-l, --language <language>', 'locale language override')
     .option('--no-layouts', 'do not append the default layouts block')
