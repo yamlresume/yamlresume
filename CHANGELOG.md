@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.19.0](https://github.com/yamlresume/yamlresume/compare/v0.18.2...v0.19.0) (2026-12-04)
+
+### Features
+
+* **ai:** add image-based resume import with a format-agnostic pipeline ([1d07223](https://github.com/yamlresume/yamlresume/commit/1d07223fe99c50db60d621691d28238176304d6e))
+* **ai:** import multi-page resumes from ordered images ([af593f7](https://github.com/yamlresume/yamlresume/commit/af593f72fa08ddccd0961e5e8195f21f345ec621))
+* **rendercv2yamlresume:** convert RenderCV documents to YAMLResume ([dbd4f80](https://github.com/yamlresume/yamlresume/commit/dbd4f80d359d49ffda52e4f8dd746fe465c1e1cc))
+* **samples:** add 10 new resume samples ([1a5433e](https://github.com/yamlresume/yamlresume/commit/1a5433e8439326409662f05023ad7c76c912acf9))
+
+### Bug Fixes
+
+* **cli:** validate retry counts strictly ([7ac4982](https://github.com/yamlresume/yamlresume/commit/7ac49823b4ae2131a111e821ef56a86bb50d79a0))
+
 ## [0.18.2](https://github.com/yamlresume/yamlresume/compare/v0.18.1...v0.18.2) (2026-12-01)
 
 ### Features
