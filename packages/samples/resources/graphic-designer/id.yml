@@ -1,0 +1,216 @@
+content:
+  basics:
+    name: Nadia Prameswari
+    headline: Desainer Grafis Senior & Spesialis Identitas Visual
+    phone: "+62 812-3456-7890"
+    email: nadia.prameswari@example.com
+    url: https://nadiaprameswari.design
+    summary: |
+      - Desainer grafis dengan pengalaman 8+ tahun dalam identitas visual, desain editorial, dan kampanye merek.
+      - Terbiasa memimpin proyek dari riset, konsep kreatif, hingga produksi cetak dan aset digital.
+      - Kuat dalam tipografi, sistem grid, dan penyusunan panduan merek yang konsisten.
+      - Kolaboratif, teliti, dan mampu mengelola beberapa proyek sekaligus.
+  location:
+    address: Jalan Cipaganti No. 45
+    city: Bandung
+    region: Jawa Barat
+    country: Indonesia
+    postalCode: "40161"
+  profiles:
+    - network: Behance
+      url: https://www.behance.net/nadiaprameswari
+      username: nadiaprameswari
+    - network: Dribbble
+      url: https://dribbble.com/nadiaprameswari
+      username: nadiaprameswari
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/nadiaprameswari
+      username: nadiaprameswari
+    - network: Instagram
+      url: https://www.instagram.com/nadia.prameswari
+      username: nadia.prameswari
+  education:
+    - institution: Institut Teknologi Bandung
+      url: https://www.itb.ac.id
+      degree: Bachelor
+      area: Desain Komunikasi Visual
+      score: "3.72"
+      startDate: Aug 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - Tipografi Dasar
+        - Desain Identitas Visual
+        - Metodologi Desain
+        - Fotografi Komersial
+        - Desain Editorial
+        - Sejarah Desain Grafis
+        - Komunikasi Merek
+        - Produksi Cetak
+      summary: |
+        - Menempuh pendidikan desain komunikasi visual dengan fokus pada identitas merek dan tipografi.
+        - Menyelesaikan tugas akhir tentang sistem identitas visual untuk usaha kuliner lokal.
+        - Aktif dalam organisasi mahasiswa desain dan pameran karya tahunan.
+  work:
+    - name: Studio Cahaya Visual
+      url: https://studiocahayavisual.id
+      position: Senior Graphic Designer
+      startDate: Mar 1, 2021
+      summary: |
+        - Memimpin pengembangan identitas visual untuk klien ritel, kuliner, dan lembaga budaya.
+        - Menyusun panduan merek, sistem tipografi, dan aset desain yang digunakan lintas kanal.
+        - Mengarahkan desainer junior serta berkoordinasi dengan tim pemasaran dan percetakan.
+        - Meningkatkan efisiensi produksi desain melalui template dan pustaka komponen yang terstandar.
+      keywords:
+        - Identitas Visual
+        - Strategi Merek
+        - Arahan Seni
+    - name: Aksara Kreatif
+      url: https://aksarakreatif.co.id
+      position: Graphic Designer
+      startDate: Jun 1, 2017
+      endDate: Feb 1, 2021
+      summary: |
+        - Merancang materi kampanye, katalog, kemasan, dan konten visual media sosial untuk berbagai merek.
+        - Mengembangkan konsep kreatif berdasarkan riset audiens dan kebutuhan komunikasi klien.
+        - Bekerja sama dengan fotografer, copywriter, dan vendor cetak untuk menjaga kualitas hasil akhir.
+      keywords:
+        - Desain Kampanye
+        - Kemasan
+        - Media Sosial
+    - name: Percetakan Ideku
+      url: https://percetakanideku.id
+      position: Junior Graphic Designer
+      startDate: Aug 1, 2016
+      endDate: May 1, 2017
+      summary: |
+        - Menyiapkan file siap cetak untuk brosur, kartu nama, banner, dan materi promosi.
+        - Melakukan pengecekan warna, resolusi, dan tata letak sebelum produksi.
+        - Membantu tim desain dalam revisi desain dan koordinasi dengan pelanggan.
+      keywords:
+        - Pra-cetak
+        - Tata Letak
+        - Produksi Cetak
+  skills:
+    - name: Identitas Visual
+      level: Expert
+      keywords:
+        - Logo
+        - Panduan Merek
+        - Sistem Tipografi
+        - Palet Warna
+    - name: Desain Editorial
+      level: Advanced
+      keywords:
+        - Tata Letak Editorial
+        - Sistem Grid
+        - Tipografi
+        - Adobe InDesign
+    - name: Perangkat Desain
+      level: Expert
+      keywords:
+        - Adobe Illustrator
+        - Adobe Photoshop
+        - Adobe InDesign
+        - Figma
+        - Affinity Designer
+    - name: Desain Digital
+      level: Intermediate
+      keywords:
+        - Media Sosial
+        - Banner Digital
+        - Prototipe Figma
+        - Grafis Gerak
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+    - language: Japanese
+      fluency: Limited Working Proficiency
+      keywords:
+        - JLPT N4
+  awards:
+    - title: Juara 2 Lomba Desain Poster Nusantara
+      date: Oct 2019
+      awarder: Asosiasi Desainer Grafis Indonesia
+      summary: |
+        - Merancang poster seri budaya Nusantara dengan pendekatan tipografi eksperimental.
+        - Karya dipamerkan dalam pameran desain nasional di Jakarta.
+    - title: Karya Terpilih Pameran Tipografi Bandung
+      date: May 2018
+      awarder: Komunitas Tipografi Bandung
+      summary: |
+        - Karya eksplorasi huruf dipilih untuk dipamerkan bersama desainer nasional.
+  certificates:
+    - name: Adobe Certified Professional in Graphic Design & Illustration
+      issuer: Adobe
+      date: Feb 2020
+      url: https://www.adobe.com/certification.html
+    - name: Sertifikasi Desain Merek
+      issuer: Asosiasi Desainer Grafis Indonesia
+      date: Sep 2021
+      url: https://adgi.org/sertifikasi
+  publications:
+    - name: "Tipografi Kota: Membaca Identitas Visual Ruang Publik"
+      publisher: Jurnal Desain Visual Indonesia
+      releaseDate: Nov 2022
+      url: https://jurnaldesainvisual.id/artikel/tipografi-kota
+      summary: |
+        - Artikel membahas peran tipografi pada signage dan identitas visual ruang publik di Bandung.
+        - Mengulas keterbacaan, konteks budaya, dan konsistensi sistem visual kota.
+  projects:
+    - name: Rebranding Kopi Lereng
+      url: https://www.behance.net/gallery/kopi-lereng
+      description: Proyek identitas visual dan kemasan untuk kedai kopi lokal.
+      startDate: Jan 2023
+      endDate: Apr 2023
+      summary: |
+        - Mengembangkan logo, sistem warna, tipografi, dan aplikasi merek untuk kedai kopi.
+        - Merancang kemasan biji kopi dan materi promosi yang konsisten dengan cerita merek.
+        - Hasil rebranding meningkatkan pengenalan merek dan penjualan daring.
+      keywords:
+        - Rebranding
+        - Kemasan
+        - Identitas Visual
+        - Fotografi Produk
+    - name: Kampanye Visual Festival Budaya Sunda
+      url: https://www.behance.net/gallery/festival-budaya-sunda
+      description: Kampanye visual untuk festival budaya tahunan di Bandung.
+      startDate: Jun 2022
+      endDate: Sep 2022
+      summary: |
+        - Merancang poster utama, spanduk, dan aset media sosial dengan pendekatan tipografi vernakular.
+        - Menyusun panduan visual agar konsisten di berbagai titik sentuh festival.
+        - Berkolaborasi dengan fotografer dan tim acara untuk produksi materi promosi.
+      keywords:
+        - Poster
+        - Media Sosial
+        - Tipografi
+        - Festival Budaya
+  interests:
+    - name: Fotografi
+      keywords:
+        - Fotografi jalanan
+        - Potret
+        - Arsitektur
+    - name: Tipografi
+      keywords:
+        - Letterpress
+        - Kaligrafi
+        - Sejarah Desain
+  volunteer:
+    - organization: Komunitas Desain Bandung
+      url: https://komunitadesainbandung.id
+      position: Mentor Desain
+      startDate: Feb 2020
+      summary: |
+        - Mendampingi desainer muda dalam membangun portofolio dan menyiapkan karya untuk klien.
+        - Menjadi narasumber lokakarya tipografi dan identitas visual.
+        - Membantu kurasi pameran karya anggota komunitas.
+
+locale:
+  language: id

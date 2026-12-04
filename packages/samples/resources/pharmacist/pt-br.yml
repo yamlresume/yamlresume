@@ -1,0 +1,208 @@
+content:
+  basics:
+    name: Mariana Costa Almeida
+    headline: 'Farmacêutica Clínica e Hospitalar | Atenção Farmacêutica'
+    phone: '+55 11 98765-4321'
+    email: mariana.almeida@farmaclinica.com.br
+    url: https://www.linkedin.com/in/marianacalmeida
+    summary: |
+      - Farmacêutica com mais de 10 anos de experiência em farmácia clínica, hospitalar e comunitária.
+      - Especialista em conciliação medicamentosa, acompanhamento farmacoterapêutico e segurança do paciente.
+      - Experiência na implantação de protocolos, treinamento de equipes multiprofissionais e indicadores de qualidade.
+      - Comprometida com o uso racional de medicamentos e a melhoria contínua dos cuidados ao paciente.
+  location:
+    address: Rua das Acácias, 245
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: '04567-000'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marianacalmeida
+      username: marianacalmeida
+    - network: Instagram
+      url: https://www.instagram.com/farmaclinica.mariana
+      username: farmaclinica.mariana
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Farmácia
+      score: '8.9/10'
+      startDate: Feb 2010
+      endDate: Dec 2014
+      courses:
+        - Farmacologia Clínica
+        - Farmacotécnica
+        - Química Farmacêutica
+        - Microbiologia
+        - Atenção Farmacêutica
+        - Farmacovigilância
+        - Saúde Pública
+        - Bioestatística
+      summary: |
+        - Formação sólida em farmacologia, farmacotécnica e atenção farmacêutica.
+        - Participação em projetos de extensão voltados à educação em saúde e uso racional de medicamentos.
+        - Iniciação científica na área de farmacovigilância e reações adversas.
+    - institution: Universidade Federal de São Paulo
+      url: https://www.unifesp.br
+      degree: Master
+      area: Farmácia Clínica
+      startDate: Mar 2016
+      endDate: Feb 2018
+      summary: |
+        - Especialização em farmácia clínica com foco em pacientes hospitalizados.
+        - Desenvolvimento de protocolos de conciliação medicamentosa e seguimento farmacoterapêutico.
+        - Pesquisa aplicada à segurança do paciente e otimização da farmacoterapia.
+  work:
+    - name: Hospital Santa Clara
+      url: https://www.hospitalsantaclara.com.br
+      position: Farmacêutica Clínica Sênior
+      startDate: Jan 2021
+      summary: |
+        - Realizo revisão da farmacoterapia e conciliação medicamentosa na admissão, transferência e alta hospitalar.
+        - Atuo em equipe multiprofissional na definição de condutas e prevenção de interações medicamentosas.
+        - Implantei indicadores de segurança do paciente e reduzi eventos adversos evitáveis em 28%.
+        - Conduzo treinamentos para enfermagem e residentes sobre administração segura de medicamentos.
+      keywords:
+        - Farmácia Clínica
+        - Segurança do Paciente
+        - Conciliação Medicamentosa
+        - Indicadores de Qualidade
+    - name: Drogaria Bem Viver
+      url: https://www.drogariabemviver.com.br
+      position: Farmacêutica Responsável
+      startDate: Jan 2015
+      endDate: Dec 2020
+      summary: |
+        - Responsável técnica pela dispensação, orientação farmacêutica e cumprimento das normas sanitárias.
+        - Desenvolvi campanhas de uso racional de medicamentos e acompanhamento de pacientes crônicos.
+        - Gerenciei estoque, controle de validade e rastreabilidade de medicamentos controlados.
+        - Treinei equipe de balcão em boas práticas de atendimento e farmacovigilância.
+      keywords:
+        - Atenção Farmacêutica
+        - Gestão de Estoque
+        - Farmacovigilância
+        - Atendimento ao Paciente
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Comunicação clínica
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Leitura de artigos científicos
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Atendimento ao paciente
+  skills:
+    - name: Farmácia Clínica
+      level: Expert
+      keywords:
+        - Conciliação Medicamentosa
+        - Seguimento Farmacoterapêutico
+        - Prescrição Farmacêutica
+        - Interações Medicamentosas
+    - name: Segurança do Paciente
+      level: Advanced
+      keywords:
+        - Farmacovigilância
+        - Notificação de Eventos Adversos
+        - Protocolos Assistenciais
+        - Indicadores de Qualidade
+    - name: Gestão Farmacêutica
+      level: Advanced
+      keywords:
+        - Gestão de Estoque
+        - Auditoria de Prontuários
+        - Treinamento de Equipes
+        - Boas Práticas de Dispensação
+    - name: Pesquisa e Educação
+      level: Intermediate
+      keywords:
+        - Pesquisa Clínica
+        - Educação em Saúde
+        - Leitura de Artigos Científicos
+        - Redação Científica
+  awards:
+    - title: Prêmio Excelência em Atenção Farmacêutica
+      date: Nov 2022
+      awarder: Hospital Santa Clara
+      summary: |
+        - Reconhecimento pelo impacto do programa de conciliação medicamentosa na redução de eventos adversos.
+        - Destaque pela liderança de equipes multiprofissionais e melhoria dos indicadores de segurança.
+  certificates:
+    - name: Certificação em Farmacovigilância
+      issuer: Sociedade Brasileira de Farmácia Hospitalar
+      date: Aug 2020
+      url: https://www.sbfh.org.br/certificacoes/farmacovigilancia
+    - name: Curso de Prescrição Farmacêutica
+      issuer: Conselho Federal de Farmácia
+      date: May 2019
+      url: https://www.cff.org.br/cursos/prescricao-farmaceutica
+  publications:
+    - name: Impacto da conciliação medicamentosa na redução de eventos adversos em
+        pacientes idosos
+      publisher: Revista Brasileira de Farmácia Hospitalar
+      releaseDate: Jun 2022
+      url: https://www.rbfh.org.br/artigos/conciliacao-idosos
+      summary: |
+        - Estudo retrospectivo com 320 pacientes internados em hospital terciário.
+        - Observou-se redução de 31% nas discrepâncias medicamentosas após implantação do protocolo.
+        - Resultados subsidiaram a padronização da conciliação medicamentosa na instituição.
+  projects:
+    - name: Programa de Conciliação Medicamentosa
+      url: https://www.hospitalsantaclara.com.br/programas/conciliacao
+      description: Programa multiprofissional para revisar medicamentos na admissão,
+        transferência e alta hospitalar.
+      startDate: Mar 2021
+      summary: |
+        - Estruturei fluxo de conciliação medicamentosa com enfermagem, medicina e farmácia.
+        - Desenvolvi formulário eletrônico e painel de indicadores para monitoramento.
+        - Reduzi discrepâncias medicamentosas não intencionais em 31% no primeiro ano.
+      keywords:
+        - Conciliação Medicamentosa
+        - Segurança do Paciente
+        - Equipe Multiprofissional
+    - name: Campanha de Uso Racional de Antibióticos
+      url: https://www.drogariabemviver.com.br/campanhas/antibioticos
+      description: Iniciativa educativa para prescritores e equipe de enfermagem sobre
+        uso racional de antibióticos.
+      startDate: Feb 2019
+      endDate: Nov 2020
+      summary: |
+        - Elaborei materiais educativos e treinamentos sobre indicação e duração de antibióticos.
+        - Apoiei a revisão de prescrições e o monitoramento de dispensação de antimicrobianos.
+        - Promovi maior adesão às boas práticas de uso racional de antimicrobianos.
+      keywords:
+        - Uso Racional de Medicamentos
+        - Antimicrobianos
+        - Educação em Saúde
+  interests:
+    - name: Saúde Pública
+      keywords:
+        - Prevenção de doenças
+        - Educação em saúde
+    - name: Leitura Científica
+      keywords:
+        - Farmacologia
+        - Ensaios clínicos
+    - name: Corrida
+      keywords:
+        - Maratonas
+        - Bem-estar
+  volunteer:
+    - organization: Farmácia Solidária São Paulo
+      url: https://www.farmaciasolidariasp.org.br
+      position: Farmacêutica Voluntária
+      startDate: Jan 2018
+      endDate: Dec 2022
+      summary: |
+        - Prestei orientação farmacêutica a pacientes de baixa renda em regime ambulatorial.
+        - Apoiei a organização de estoque e a dispensação de medicamentos doados.
+        - Participei de ações educativas sobre adesão ao tratamento e descarte correto de medicamentos.
+
+locale:
+  language: pt-br

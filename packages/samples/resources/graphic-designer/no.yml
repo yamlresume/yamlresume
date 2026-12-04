@@ -1,0 +1,242 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Grafisk designer med fokus på merkevare og digital design
+    phone: "+47 912 34 567"
+    email: ingrid.solberg@example.no
+    url: https://www.ingridsolberg.no
+    summary: |
+      Grafisk designer med over seks års erfaring fra byrå og studio. Jeg skaper tydelige visuelle identiteter og brukervennlige digitale opplevelser som støtter kundens mål.
+
+      - Sterk kompetanse i merkevarebygging, typografi og layout
+      - Erfaren med Figma, Adobe Creative Cloud og tverrfaglige designprosesser
+      - Opptatt av bærekraftig design, tilgjengelighet og god brukeropplevelse
+
+  location:
+    address: Storgata 14
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0155"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingridsolberg
+      username: ingridsolberg
+    - network: Behance
+      url: https://www.behance.net/ingridsolberg
+      username: ingridsolberg
+    - network: Dribbble
+      url: https://dribbble.com/ingridsolberg
+      username: ingridsolberg
+
+  education:
+    - institution: Westerdals Oslo School of Arts, Communication and Technology
+      url: https://www.kristiania.no
+      degree: Bachelor
+      area: Grafisk design
+      score: "4.5"
+      startDate: Aug 2015
+      endDate: Jun 2018
+      courses:
+        - Typografi og layout
+        - Merkevarestrategi
+        - Digital design
+        - Visuell kommunikasjon
+        - Fotografi og bildebehandling
+        - Trykk og produksjon
+      summary: |
+        - Utviklet et solid fundament i visuell kommunikasjon, typografi og merkevarebygging
+        - Arbeidet med reelle kundecase gjennom prosjektbaserte emner og tverrfaglige grupper
+        - Fordypet meg i digital design, prototypning og produksjon for både skjerm og trykk
+
+  work:
+    - name: Studio Nordlys
+      url: https://www.studionordlys.no
+      position: Senior grafisk designer
+      startDate: Jan 2022
+      summary: |
+        - Leder designprosessen fra idé til ferdig leveranse for merkevarer innen kultur, handel og teknologi
+        - Utvikler visuelle identiteter, designmanualer og kampanjemateriell som styrker kundenes posisjon
+        - Samarbeider tett med strateger, utviklere og tekstforfattere i tverrfaglige prosjekter
+        - Veileder yngre designere og bidrar til å heve fagmiljøet internt
+      keywords:
+        - Merkevarebygging
+        - Visuell identitet
+        - Kreativ ledelse
+        - Figma
+        - Tverrfaglig samarbeid
+
+    - name: Merkehuset AS
+      url: https://www.merkehuset.no
+      position: Grafisk designer
+      startDate: Aug 2018
+      endDate: Dec 2021
+      summary: |
+        - Designet trykksaker, digitale annonser og innhold for sosiale medier for nasjonale og lokale kunder
+        - Bygget opp og vedlikeholdt designmaler i Adobe Creative Cloud og Figma
+        - Bidro til konseptutvikling og presentasjoner for kunder i ulike bransjer
+        - Kvalitetssikret filer for trykk og digital publisering
+      keywords:
+        - Trykkdesign
+        - Digital design
+        - Adobe CC
+        - Konseptutvikling
+        - Kvalitetssikring
+
+    - name: Kreativt Byrå
+      url: https://www.kreativtbyra.no
+      position: Designassistent
+      startDate: Jun 2017
+      endDate: Jul 2018
+      summary: |
+        - Støttet designere med produksjon av trykk- og webmateriale
+        - Laget utkast til logoer, ikoner og layout under veiledning
+        - Forberedte bilder og filer for publisering
+      keywords:
+        - Produksjon
+        - Layout
+        - Bilderedigering
+        - Webdesign
+
+  skills:
+    - name: Merkevaredesign
+      level: Expert
+      keywords:
+        - Logo
+        - Visuell identitet
+        - Merkevarestrategi
+        - Typografi
+        - Farge
+    - name: Digital design
+      level: Advanced
+      keywords:
+        - Figma
+        - Adobe XD
+        - Webdesign
+        - Prototyping
+        - Responsivt design
+    - name: Adobe Creative Cloud
+      level: Expert
+      keywords:
+        - Photoshop
+        - Illustrator
+        - InDesign
+        - After Effects
+        - Lightroom
+    - name: Kreativ ledelse
+      level: Advanced
+      keywords:
+        - Konseptutvikling
+        - Fotostyling
+        - Kampanje
+        - Presentasjon
+
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Arbeidsspråk
+        - Skriftlig og muntlig
+    - language: Spanish
+      fluency: Elementary Proficiency
+
+  awards:
+    - title: Årets visuelle identitet
+      awarder: Norsk Designråd
+      date: Nov 2023
+      summary: |
+        Pris for en helhetlig visuell identitet som kombinerer tydelig typografi, bærekraftige materialvalg og sterk digital tilstedeværelse.
+    - title: Utmerkelse for bærekraftig emballasje
+      awarder: Emballasjeforum
+      date: May 2021
+      summary: |
+        Anerkjennelse for emballasjedesign med redusert materialbruk og tydelig kommunikasjon av produktets opprinnelse.
+
+  certificates:
+    - name: 'Adobe Certified Professional – Illustrator'
+      issuer: Adobe
+      date: Mar 2021
+      url: https://www.adobe.com/certification.html
+    - name: Google UX Design Certificate
+      issuer: Coursera
+      date: Sep 2022
+      url: https://www.coursera.org/professional-certificates/google-ux-design
+
+  publications:
+    - name: Visuell identitet i en digital hverdag
+      publisher: Designmagasinet
+      releaseDate: Apr 2023
+      url: https://www.designmagasinet.no/artikler/visuell-identitet
+      summary: |
+        - Artikkel om hvordan merkevarer kan bygge gjenkjennelse på tvers av digitale flater
+        - Diskuterer balansen mellom et sterkt visuelt uttrykk og tilgjengelighet
+        - Deler erfaringer fra arbeid med identitetsprosjekter i kultur- og teknologibransjen
+
+  projects:
+    - name: Fjordlys Festival
+      url: https://www.fjordlysfestival.no
+      description: Visuell identitet og kampanjemateriell for musikkfestival
+      startDate: Jan 2023
+      endDate: Jun 2023
+      summary: |
+        - Utviklet en fleksibel visuell identitet som fungerer på alt fra plakater til sosiale medier
+        - Laget kampanjemateriell, programhefte og skilt for festivalområdet
+        - Sikret et tydelig og gjenkjennelig uttrykk på tvers av digitale og fysiske flater
+      keywords:
+        - Merkevare
+        - Festival
+        - Kampanje
+        - Typografi
+    - name: Grønn Hverdag
+      url: https://www.gronnhverdag.no
+      description: Digital tjeneste for bærekraftige matvaner
+      startDate: Sep 2021
+      endDate: Mar 2022
+      summary: |
+        - Designet brukervennlige skjermbilder og prototyper i Figma
+        - Bidro til å gjøre bærekraftig matinformasjon enklere å forstå og ta i bruk
+        - Testet løsningen med brukere og forbedret flyt, lesbarhet og tilgjengelighet
+      keywords:
+        - UX
+        - UI
+        - Bærekraft
+        - Prototyping
+
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Ski
+        - Kajakk
+        - Turmat
+    - name: Kultur
+      keywords:
+        - Fotografi
+        - Arkitektur
+        - Utstillinger
+        - Film
+
+  volunteer:
+    - organization: Visuell ungdom
+      url: https://www.visuellungdom.no
+      position: Mentor
+      startDate: Sep 2020
+      endDate: Jun 2023
+      summary: |
+        - Veiledet unge designere i porteføljearbeid og faglig utvikling
+        - Ledet workshoper i typografi, layout og presentasjonsteknikk
+        - Bidro til et trygt og inkluderende fagmiljø for unge visuelle talenter
+
+  references:
+    - name: Anders Lie
+      relationship: Kreativ leder, Studio Nordlys
+      email: anders.lie@studionordlys.no
+      phone: "+47 934 56 789"
+      summary: |
+        Ingrid er en trygg og kreativ designer som kombinerer sterkt visuelt håndverk med god forståelse for kundens behov. Hun er en pådriver i prosjekter og en tydelig stemme i faglige diskusjoner.
+
+locale:
+  language: no

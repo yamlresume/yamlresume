@@ -1,0 +1,206 @@
+content:
+  basics:
+    name: Aditya Pratama Nugroho
+    headline: Advokat Korporasi dan Litigasi Bisnis
+    phone: "+62 21 555 0187"
+    email: aditya.nugroho@example.co.id
+    url: https://www.adityanugroho.law
+    summary: |
+      - Advokat dengan pengalaman lebih dari 8 tahun dalam hukum korporasi, kontrak komersial, dan penyelesaian sengketa bisnis.
+      - Terbiasa menangani uji tuntas, restrukturisasi perusahaan, serta perizinan sektor energi dan teknologi.
+      - Berhasil mewakili klien dalam negosiasi kontrak bernilai tinggi dan mediasi sengketa di luar pengadilan.
+      - Memiliki kemampuan analisis hukum yang kuat, komunikasi persuasif, dan manajemen tim lintas fungsi.
+  location:
+    address: Jl. Jenderal Sudirman Kav. 52-53
+    city: Jakarta Selatan
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: "12190"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/adityanugroho-law
+      username: adityanugroho-law
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Ilmu Hukum
+      score: "3.72"
+      startDate: Aug 1, 2008
+      endDate: Jul 1, 2012
+      courses:
+        - Hukum Kontrak
+        - Hukum Perusahaan
+        - Hukum Acara Perdata
+        - Hukum Internasional
+        - Hukum Pasar Modal
+      summary: |
+        - Lulus dengan predikat cum laude dan aktif di lembaga bantuan hukum kampus.
+        - Meraih juara dalam kompetisi peradilan semu tingkat nasional.
+    - institution: Universitas Gadjah Mada
+      url: https://www.ugm.ac.id
+      degree: Master
+      area: Hukum Bisnis
+      score: "3.85"
+      startDate: Aug 1, 2013
+      endDate: Jul 1, 2015
+      courses:
+        - Hukum Persaingan Usaha
+        - Arbitrase dan Mediasi
+        - Hukum Investasi
+        - Tata Kelola Perusahaan
+      summary: |
+        - Fokus pada penyelesaian sengketa komersial dan regulasi investasi.
+        - Menyusun tesis tentang efektivitas mediasi dalam sengketa kontrak.
+  work:
+    - name: 'Kantor Hukum Harahap & Rekan'
+      url: https://www.harahaprekan.co.id
+      position: Advokat Senior
+      startDate: Jan 1, 2019
+      summary: |
+        - Memimpin tim dalam uji tuntas hukum untuk akuisisi perusahaan energi senilai Rp2,5 triliun.
+        - Menyusun dan menegosiasikan kontrak komersial, perjanjian pemegang saham, dan perjanjian pinjaman.
+        - Mewakili klien dalam mediasi sengketa kontrak dan arbitrase di BANI.
+        - Mengawasi dua advokat junior dan menyusun strategi litigasi bisnis.
+      keywords:
+        - Uji Tuntas
+        - Arbitrase
+        - Kontrak Komersial
+        - Kepatuhan
+    - name: 'Kantor Hukum Arya Wibisono & Rekan'
+      url: https://www.aryawibisono.law
+      position: Advokat
+      startDate: Mar 1, 2015
+      endDate: Dec 1, 2018
+      summary: |
+        - Menangani perkara sengketa perdata dan kepailitan di pengadilan negeri.
+        - Melakukan riset hukum dan menyusun opini hukum untuk klien korporasi.
+        - Membantu proses perizinan usaha dan kepatuhan perusahaan teknologi.
+        - Berpartisipasi dalam negosiasi penyelesaian sengketa di luar pengadilan.
+      keywords:
+        - Litigasi
+        - Kepailitan
+        - Opini Hukum
+        - Perizinan
+    - name: PT Nusantara Energi
+      url: https://www.nusantaraenergi.co.id
+      position: Penasihat Hukum
+      startDate: Aug 1, 2012
+      endDate: Feb 1, 2015
+      summary: |
+        - Menyusun dan mengkaji kontrak pengadaan, jasa, dan kerja sama operasi.
+        - Memberikan nasihat hukum kepada divisi operasional dan sumber daya manusia.
+        - Mengelola dokumentasi kepatuhan dan perizinan sektor energi.
+        - Mendukung proses penyelesaian sengketa dengan pemasok.
+      keywords:
+        - Hukum Korporasi
+        - Kepatuhan
+        - Kontrak
+        - Energi
+  skills:
+    - name: Hukum Korporasi
+      level: Expert
+      keywords:
+        - Uji Tuntas
+        - Merger dan Akuisisi
+        - Tata Kelola
+        - Restrukturisasi
+    - name: Litigasi dan Sengketa
+      level: Advanced
+      keywords:
+        - Arbitrase
+        - Mediasi
+        - Peradilan
+        - Kepailitan
+    - name: Kepatuhan dan Regulasi
+      level: Advanced
+      keywords:
+        - Perizinan
+        - Anti Pencucian Uang
+        - Persaingan Usaha
+        - Perlindungan Data
+    - name: Keterampilan Pendukung
+      level: Advanced
+      keywords:
+        - Negosiasi
+        - Riset Hukum
+        - Penulisan Hukum
+        - Manajemen Tim
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa Ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 620
+        - Penulisan Hukum
+    - language: Mandarin
+      fluency: Limited Working Proficiency
+      keywords:
+        - HSK 3
+  awards:
+    - title: Advokat Terbaik Tahun 2022
+      awarder: Asosiasi Advokat Indonesia
+      date: Dec 2022
+      summary: |
+        Diberikan kepada advokat dengan kinerja luar biasa dalam penyelesaian sengketa komersial dan kontribusi pada pengembangan hukum bisnis.
+    - title: Juara 1 Peradilan Semu Nasional
+      awarder: Universitas Indonesia
+      date: Oct 2011
+      summary: |
+        Kompetisi peradilan semu tingkat nasional yang diikuti oleh fakultas hukum dari seluruh Indonesia.
+  certificates:
+    - name: Surat Izin Advokat
+      issuer: Perhimpunan Advokat Indonesia
+      date: Mar 2014
+      url: https://www.peradi.or.id
+    - name: Sertifikasi Auditor Hukum
+      issuer: Lembaga Sertifikasi Profesi Hukum
+      date: Jun 2021
+      url: https://www.lsphukum.co.id
+  publications:
+    - name: Efektivitas Mediasi dalam Penyelesaian Sengketa Kontrak Bisnis
+      publisher: Jurnal Hukum Bisnis Indonesia
+      releaseDate: Nov 2018
+      url: https://www.jurnalhukumbisnis.co.id/mediasi-kontrak
+      summary: |
+        - Menganalisis peran mediasi sebagai alternatif penyelesaian sengketa kontrak di Indonesia.
+        - Memberikan rekomendasi praktis bagi pelaku usaha dan praktisi hukum.
+  projects:
+    - name: Uji Tuntas Akuisisi PT Energi Hijau
+      description: Proyek uji tuntas hukum untuk akuisisi perusahaan energi terbarukan.
+      startDate: Feb 2021
+      endDate: Aug 2021
+      summary: |
+        - Memimpin tim hukum dalam pemeriksaan dokumen korporasi, perizinan, dan kontrak material.
+        - Mengidentifikasi risiko hukum dan menyusun laporan rekomendasi bagi klien.
+      keywords:
+        - Uji Tuntas
+        - Energi Terbarukan
+        - Merger dan Akuisisi
+      url: https://www.harahaprekan.co.id/proyek/energi-hijau
+  interests:
+    - name: Olahraga
+      keywords:
+        - Lari
+        - Renang
+    - name: Membaca
+      keywords:
+        - Buku Hukum
+        - Sejarah
+        - Biografi
+  volunteer:
+    - organization: Lembaga Bantuan Hukum Jakarta
+      url: https://www.lbhjakarta.org
+      position: Advokat Relawan
+      startDate: Jan 2016
+      endDate: Dec 2020
+      summary: |
+        - Memberikan pendampingan hukum pro bono bagi masyarakat kurang mampu.
+        - Membantu penyuluhan hukum di komunitas marginal.
+        - Berpartisipasi dalam advokasi kebijakan perlindungan konsumen.
+
+locale:
+  language: id

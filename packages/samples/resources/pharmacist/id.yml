@@ -1,0 +1,226 @@
+content:
+  basics:
+    name: Rina Kusumawardhani
+    headline: Apoteker Klinis dan Manajer Farmasi Rumah Sakit
+    phone: '+62 812 3456 7890'
+    email: rina.kusumawardhani@example.co.id
+    url: https://rinakusumawardhani.id
+    summary: |
+      Apoteker klinis dengan pengalaman lebih dari tujuh tahun di rumah sakit dan layanan primer, berfokus pada keselamatan pasien dan optimalisasi terapi obat.
+
+      - Memimpin pelayanan farmasi klinis, rekonsiliasi obat, dan pemantauan terapi obat untuk pasien rawat inap dan rawat jalan.
+      - Berpengalaman dalam manajemen stok, pengadaan, pelaporan narkotika dan psikotropika, serta kesiapan akreditasi rumah sakit.
+      - Terampil berkomunikasi dengan tim multidisiplin, pasien, dan keluarga untuk meningkatkan kepatuhan dan hasil terapi.
+      - Aktif dalam edukasi masyarakat, farmakovigilans, dan pengembangan staf apoteker muda.
+  location:
+    address: Jalan Cikini Raya No. 45
+    city: Jakarta Pusat
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: '10330'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/rinakusumawardhani
+      username: rinakusumawardhani
+    - network: Instagram
+      url: https://www.instagram.com/rina.apt
+      username: rina.apt
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Master
+      area: Profesi Apoteker
+      score: '3.85'
+      startDate: '2016-08-01'
+      endDate: '2018-07-31'
+      courses:
+        - Farmasi Klinis
+        - Farmakoterapi Lanjut
+        - Manajemen Farmasi Rumah Sakit
+        - Farmakovigilans
+        - Etika dan Hukum Kefarmasian
+        - Komunikasi Kesehatan
+      summary: |
+        - Menyelesaikan pendidikan profesi apoteker dengan predikat cum laude.
+        - Menjalani rotasi klinis di rumah sakit pendidikan dan apotek komunitas.
+        - Menyusun kajian penggunaan antibiotik dan rekomendasi perbaikan terapi.
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Farmasi
+      score: '3.78'
+      startDate: '2012-08-01'
+      endDate: '2016-07-31'
+      courses:
+        - Kimia Farmasi
+        - Farmakologi
+        - Teknologi Sediaan Farmasi
+        - Analisis Farmasi
+        - Mikrobiologi Farmasi
+        - Biostatistika
+      summary: |
+        - Memperoleh dasar kuat dalam ilmu farmasi, farmakologi, dan analisis obat.
+        - Aktif dalam organisasi mahasiswa dan kegiatan penyuluhan kesehatan.
+        - Menyelesaikan tugas akhir tentang stabilitas sediaan cair.
+  work:
+    - name: Rumah Sakit Umum Pusat Nasional Dr. Cipto Mangunkusumo
+      url: https://www.rscm.co.id
+      position: Apoteker Klinis Senior
+      startDate: '2021-01-01'
+      summary: |
+        - Mengelola pelayanan farmasi klinis untuk bangsal penyakit dalam, kardiologi, dan perawatan intensif.
+        - Memimpin rekonsiliasi obat saat admisi dan pulang pasien untuk mengurangi kesalahan obat.
+        - Melakukan pemantauan terapi obat, telaah resep, dan konseling pasien berisiko tinggi.
+        - Berkolaborasi dengan dokter dan perawat dalam program stewardship antimikroba.
+        - Menyusun laporan indikator mutu farmasi dan berkontribusi pada survei akreditasi.
+      keywords:
+        - Farmasi Klinis
+        - Rekonsiliasi Obat
+        - Keselamatan Pasien
+        - Stewardship Antimikroba
+        - Konseling Pasien
+    - name: Klinik Pratama Sehat Sentosa
+      position: Apoteker Penanggung Jawab
+      startDate: '2018-08-01'
+      endDate: '2020-12-31'
+      summary: |
+        - Bertanggung jawab atas pengelolaan apotek, pengadaan obat, dan kendali stok.
+        - Memberikan pelayanan resep, konseling, dan edukasi penggunaan obat kepada pasien.
+        - Menyusun pelaporan narkotika, psikotropika, dan obat tertentu secara berkala.
+        - Meningkatkan kepatuhan dokumentasi dan efisiensi waktu layanan resep.
+      keywords:
+        - Manajemen Apotek
+        - Pengadaan Obat
+        - Kendali Stok
+        - Pelayanan Resep
+        - Edukasi Pasien
+    - name: Apotek Kimia Farma
+      position: Apoteker Pendamping
+      startDate: '2018-01-01'
+      endDate: '2018-07-31'
+      summary: |
+        - Melayani resep dokter dan memberikan informasi obat kepada pasien.
+        - Membantu pengelolaan stok serta penataan obat sesuai standar penyimpanan.
+        - Mendukung program layanan kesehatan masyarakat di sekitar apotek.
+      keywords:
+        - Pelayanan Farmasi
+        - Informasi Obat
+        - Penyimpanan Obat
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa Ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL ITP 603
+        - IELTS 7.0
+  skills:
+    - name: Farmasi Klinis
+      level: Expert
+      keywords:
+        - Konseling Obat
+        - Telaah Resep
+        - Rekonsiliasi Obat
+        - Pemantauan Terapi Obat
+        - Stewardship Antimikroba
+    - name: Manajemen Farmasi
+      level: Advanced
+      keywords:
+        - Pengadaan Obat
+        - Kendali Stok
+        - Pelaporan Narkotika
+        - Standar Akreditasi
+        - Manajemen Risiko
+    - name: Sistem Informasi Farmasi
+      level: Advanced
+      keywords:
+        - SIMRS
+        - E-Prescribing
+        - Excel
+        - Analisis Data
+  awards:
+    - title: Apoteker Teladan
+      awarder: Ikatan Apoteker Indonesia
+      date: '2023-08-01'
+      summary: |
+        Diberikan atas kontribusi dalam peningkatan keselamatan pasien dan program edukasi obat di rumah sakit.
+    - title: Juara 2 Lomba Poster Farmasi Klinis
+      awarder: Kongres Nasional Farmasi Klinis
+      date: '2022-11-01'
+      summary: |
+        Poster tentang implementasi rekonsiliasi obat elektronik untuk pasien rawat inap.
+  certificates:
+    - name: Sertifikat Kompetensi Apoteker
+      issuer: Konsil Tenaga Kesehatan Indonesia
+      date: '2018-09-01'
+      url: https://ktki.kemkes.go.id
+    - name: Pelatihan Stewardship Antimikroba
+      issuer: Kementerian Kesehatan Republik Indonesia
+      date: '2022-05-01'
+    - name: Pelatihan Praktik Kefarmasian yang Baik
+      issuer: Ikatan Apoteker Indonesia
+      date: '2020-03-01'
+  publications:
+    - name: Evaluasi Penggunaan Antibiotik pada Pasien Rawat Inap Penyakit Dalam
+      publisher: Jurnal Farmasi Klinik Indonesia
+      releaseDate: '2022-11-01'
+      url: https://jfki.farmasi.ac.id
+      summary: |
+        - Menganalisis pola penggunaan antibiotik dan kesesuaiannya dengan pedoman terapi.
+        - Memberikan rekomendasi untuk meningkatkan kualitas penggunaan antibiotik di rumah sakit.
+  projects:
+    - name: Implementasi Rekonsiliasi Obat Elektronik
+      startDate: '2022-02-01'
+      endDate: '2022-11-30'
+      description: Digitalisasi proses rekonsiliasi obat di rumah sakit.
+      summary: |
+        - Merancang alur rekonsiliasi obat yang terintegrasi dengan SIMRS.
+        - Melatih apoteker dan perawat dalam penggunaan formulir elektronik.
+        - Menurunkan kelalaian pencatatan obat dari 12% menjadi 4% dalam sembilan bulan.
+      keywords:
+        - Rekonsiliasi Obat
+        - SIMRS
+        - Keselamatan Pasien
+    - name: Kampanye Gerakan Masyarakat Cerdas Menggunakan Obat
+      startDate: '2021-06-01'
+      endDate: '2021-12-31'
+      description: Program edukasi obat untuk masyarakat di pusat kesehatan primer.
+      summary: |
+        - Menyusun materi edukasi tentang penggunaan antibiotik dan obat bebas.
+        - Mengadakan sesi konseling dan pemeriksaan penggunaan obat bersama kader kesehatan.
+        - Menjangkau lebih dari 300 peserta dalam enam kegiatan.
+      keywords:
+        - Edukasi Obat
+        - Kesehatan Masyarakat
+        - Antibiotik
+  interests:
+    - name: Kesehatan Masyarakat
+      keywords:
+        - Edukasi Obat
+        - Farmakovigilans
+    - name: Literasi
+      keywords:
+        - Menulis
+        - Membaca
+        - Fotografi
+  volunteer:
+    - organization: Ikatan Apoteker Indonesia Cabang Jakarta
+      position: Relawan Edukasi Obat
+      startDate: '2019-01-01'
+      summary: |
+        - Memberikan penyuluhan tentang penggunaan obat rasional di komunitas.
+        - Membantu kegiatan pemeriksaan kesehatan dan konseling obat gratis.
+        - Mendukung kampanye vaksinasi dan informasi kesehatan publik.
+    - organization: Yayasan Peduli Kesehatan Masyarakat
+      url: https://www.yapkesmas.or.id
+      position: Fasilitator Kesehatan
+      startDate: '2017-01-01'
+      endDate: '2018-12-31'
+      summary: |
+        - Memfasilitasi diskusi kelompok tentang kepatuhan minum obat.
+        - Menyusun leaflet edukasi sederhana untuk pasien hipertensi dan diabetes.
+
+locale:
+  language: id

@@ -1,0 +1,182 @@
+content:
+  basics:
+    name: 张思远
+    headline: 资深招聘专员
+    phone: +86 138 0013 8000
+    email: siyuan.zhang@example.com
+    url: https://www.linkedin.com/in/siyuanzhang
+    summary: |
+      - 拥有6年互联网及人力资源服务行业招聘经验，擅长技术、产品、运营等岗位的全流程招聘
+      - 熟悉校园招聘、社会招聘及猎头合作，累计完成200+中高端职位交付
+      - 熟练使用主流招聘系统及数据分析工具，善于通过数据驱动招聘效率提升
+      - 具备优秀的沟通协调能力，能够与业务部门建立紧密合作关系
+  location:
+    address: 朝阳区建国路88号
+    city: 北京
+    region: 北京市
+    country: China
+    postalCode: '100022'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/siyuanzhang
+      username: siyuanzhang
+    - network: WeChat
+      url: https://weixin.qq.com
+      username: siyuan_zhang
+  education:
+    - institution: 北京大学
+      url: https://www.pku.edu.cn
+      degree: Bachelor
+      area: 心理学
+      score: '3.8'
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - 组织行为学
+        - 人力资源开发
+        - 心理测量
+        - 社会心理学
+        - 劳动法
+        - 统计学
+      summary: |
+        - 主修心理学，系统学习组织行为与人力资源管理相关课程
+        - 参与多项校园招聘调研项目，积累了人才测评与面试的实践经验
+        - 担任学院职业发展协会干事，组织多场企业宣讲与模拟面试活动
+  work:
+    - name: 云创科技有限公司
+      url: https://www.yunchuang-tech.com
+      position: 高级招聘专员
+      startDate: Dec 1, 2020
+      summary: |
+        - 负责技术中心（研发、算法、测试）及产品运营团队的全流程招聘工作
+        - 与业务负责人密切沟通，梳理岗位画像，制定招聘策略并推动落地
+        - 开拓并维护招聘渠道，包括猎头、内推、招聘平台及校园渠道
+        - 优化面试流程与候选人体验，将平均招聘周期缩短20%
+        - 定期输出招聘数据分析报告，为人才决策提供支持
+      keywords:
+        - 技术招聘
+        - 全流程招聘
+        - 招聘渠道
+        - 数据分析
+    - name: 北京人才咨询有限公司
+      url: https://www.bjrc.com
+      position: 招聘顾问
+      startDate: Jul 1, 2016
+      endDate: Nov 30, 2020
+      summary: |
+        - 为互联网、金融等行业客户提供中高端人才寻访服务
+        - 独立完成职位分析、人才地图绘制、候选人筛选及面试推荐
+        - 维护候选人数据库，建立长期人才关系网络
+        - 协助团队完成年度校园招聘项目，覆盖北京地区10余所高校
+      keywords:
+        - 人才寻访
+        - 客户对接
+        - 校园招聘
+        - 人才库
+  skills:
+    - name: 招聘与选拔
+      level: Expert
+      keywords:
+        - 职位分析
+        - 面试技巧
+        - 人才测评
+        - 薪酬谈判
+    - name: 人力资源系统
+      level: Advanced
+      keywords:
+        - Workday
+        - SAP SuccessFactors
+        - 北森
+        - 智联招聘
+    - name: 数据分析
+      level: Intermediate
+      keywords:
+        - Excel
+        - SQL
+        - Tableau
+    - name: 项目管理
+      level: Intermediate
+      keywords:
+        - 敏捷
+        - 跨部门协作
+        - 时间管理
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话二级甲等
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - CET-6
+        - 商务英语
+  certificates:
+    - name: 人力资源管理师（二级）
+      issuer: 人力资源和社会保障部
+      date: May 2018
+    - name: LinkedIn Recruiter Certification
+      issuer: LinkedIn
+      date: Mar 2021
+      url: https://www.linkedin.com/learning/certificates/recruiter-certification
+  awards:
+    - title: 年度优秀员工
+      awarder: 云创科技有限公司
+      date: Dec 2022
+      summary: |
+        因在技术团队招聘中超额完成年度目标，并显著缩短招聘周期而获奖。
+    - title: 校园招聘最佳项目奖
+      awarder: 北京人才咨询有限公司
+      date: Sep 2019
+      summary: |
+        作为核心成员参与北京地区校园招聘项目，覆盖10余所高校，入职转化率提升15%。
+  projects:
+    - name: 技术人才校园招聘项目
+      url: https://www.yunchuang-tech.com/campus
+      description: 面向重点高校的技术人才校园招聘专项
+      startDate: Aug 2021
+      endDate: Dec 2021
+      summary: |
+        - 统筹北京、上海、杭州三地高校宣讲会及笔试面试安排
+        - 设计并实施技术笔试与群面流程，提升候选人匹配度
+        - 项目共收到简历2000+份，最终入职60余人
+      keywords:
+        - 校园招聘
+        - 技术人才
+        - 项目管理
+    - name: 招聘流程数字化优化
+      url: https://www.yunchuang-tech.com/hr-digital
+      description: 招聘流程线上化与数据看板建设
+      startDate: Mar 2022
+      endDate: Sep 2022
+      summary: |
+        - 推动招聘系统与内部HR系统对接，实现简历自动解析与流程流转
+        - 搭建招聘数据看板，实时监控渠道转化率与招聘周期
+        - 流程上线后招聘事务性工作量减少30%
+      keywords:
+        - 数字化
+        - 流程优化
+        - 数据看板
+  interests:
+    - name: 阅读
+      keywords:
+        - 心理学
+        - 人力资源管理
+        - 传记
+    - name: 户外运动
+      keywords:
+        - 徒步
+        - 骑行
+        - 羽毛球
+  volunteer:
+    - organization: 高校职业发展协会
+      url: https://www.pku.edu.cn/career
+      position: 职业发展志愿者
+      startDate: Sep 2014
+      endDate: Jun 2016
+      summary: |
+        - 为在校学生提供简历修改与面试技巧辅导
+        - 协助组织企业宣讲会与行业分享活动
+        - 参与编写《大学生求职指南》手册
+
+locale:
+  language: zh-hans

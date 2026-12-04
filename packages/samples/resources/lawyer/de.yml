@@ -1,0 +1,262 @@
+content:
+  basics:
+    name: Katharina Albrecht
+    headline: Rechtsanwältin und Partnerin für Arbeits- und Wirtschaftsrecht
+    phone: '+49 30 5557 2841'
+    email: katharina.albrecht@albrecht-partner.de
+    url: https://www.albrecht-partner.de
+    summary: |
+      Rechtsanwältin mit langjähriger Erfahrung im Arbeits- und Wirtschaftsrecht. Schwerpunkt auf strategischer Beratung von Unternehmen bei Restrukturierungen, Betriebsübergängen und komplexen Kündigungsschutzverfahren.
+
+      - Fachanwältin für Arbeitsrecht mit ausgeprägter forensischer Praxis
+      - Beratung von Vorständen, Geschäftsführungen und Personalabteilungen in allen personalrechtlichen Fragen
+      - Erfahrung in nationalen und grenzüberschreitenden Mandaten sowie in der Führung interdisziplinärer Teams
+      - Verhandlungssichere Kommunikation auf Deutsch und Englisch, ausgeprägte Mandantenorientierung
+  location:
+    address: Friedrichstraße 118
+    city: Berlin
+    region: Berlin
+    country: Germany
+    postalCode: '10117'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/katharina-albrecht-recht
+      username: katharina-albrecht-recht
+    - network: Twitter
+      url: https://twitter.com/katharina_recht
+      username: katharina_recht
+  education:
+    - institution: King's College London
+      url: https://www.kcl.ac.uk
+      degree: Master
+      area: Arbeitsrecht und Europäisches Sozialrecht
+      score: Mit Auszeichnung
+      startDate: '2015-09-01'
+      endDate: '2016-08-31'
+      courses:
+        - Europäisches Arbeitsrecht
+        - Vergleichendes Arbeitsrecht
+        - Sozialrecht
+      summary: |
+        - Vertiefung im europäischen und internationalen Arbeitsrecht
+        - Analyse grenzüberschreitender Beschäftigungsmodelle und Sozialversicherungsfragen
+        - Ausgezeichnete Studienleistungen mit Schwerpunkt auf Kollektivarbeitsrecht
+    - institution: Oberlandesgericht Frankfurt am Main
+      degree: Diploma
+      area: Rechtsreferendariat (Zweites Staatsexamen)
+      score: '10,4 Punkte'
+      startDate: '2013-08-01'
+      endDate: '2015-06-30'
+      courses:
+        - Zivilrecht
+        - Arbeitsrecht
+        - Verwaltungsrecht
+      summary: |
+        - Stationen in einer arbeitsrechtlichen Kanzlei, bei der Staatsanwaltschaft und im Verwaltungsgericht
+        - Eigenständige Bearbeitung von Kündigungsschutz- und Betriebsverfassungsverfahren
+        - Vorbereitung von Schriftsätzen, Vermerken und Verhandlungsstrategien
+    - institution: Universität Heidelberg
+      url: https://www.uni-heidelberg.de
+      degree: Diploma
+      area: Rechtswissenschaften (Erstes Staatsexamen)
+      score: '9,2 Punkte'
+      startDate: '2008-10-01'
+      endDate: '2013-07-15'
+      courses:
+        - Bürgerliches Recht
+        - Strafrecht
+        - Öffentliches Recht
+        - Arbeitsrecht
+        - Handels- und Gesellschaftsrecht
+        - Europäisches Wirtschaftsrecht
+      summary: |
+        - Schwerpunkt im Arbeits- und Wirtschaftsrecht
+        - Mitglied der Studierendenvertretung der Juristischen Fakultät
+        - Praktika bei einer Arbeitsrechtskanzlei und beim Landesarbeitsgericht
+  work:
+    - name: 'Albrecht & Partner Rechtsanwälte PartG mbB'
+      url: https://www.albrecht-partner.de
+      position: Partnerin, Fachanwältin für Arbeitsrecht
+      startDate: '2021-01-01'
+      summary: |
+        - Leitung des Bereichs Arbeitsrecht mit einem Team aus fünf Berufsträgern
+        - Strategische Beratung von Unternehmen bei Restrukturierungen, Betriebsübergängen und Interessenausgleich
+        - Vertretung von Arbeitgebern vor Arbeitsgerichten und Landesarbeitsgerichten
+        - Entwicklung von Regeltreue- und Weiterbildungsprogrammen für Personalabteilungen
+        - Akquisition und Betreuung nationaler und internationaler Mandanten
+      keywords:
+        - Arbeitsrecht
+        - Restrukturierung
+        - Betriebsübergang
+        - Prozessführung
+        - Regeltreue
+    - name: 'Bergmann & Cie. Rechtsanwälte PartG mbB'
+      url: https://www.bergmann-cie.de
+      position: Senior Associate Arbeitsrecht
+      startDate: '2017-03-01'
+      endDate: '2020-12-31'
+      summary: |
+        - Beratung mittelständischer Unternehmen in allen individual- und kollektivarbeitsrechtlichen Fragen
+        - Führung von Kündigungsschutzverfahren und Verhandlungen mit Betriebsräten
+        - Sorgfaltsprüfungen im Rahmen von Unternehmenskaufstransaktionen
+        - Erstellung von Verträgen, Betriebsvereinbarungen und Richtlinien
+      keywords:
+        - Kündigungsschutz
+        - Betriebsrat
+        - Sorgfaltsprüfung
+        - Vertragsrecht
+    - name: 'Weber & Kollegen Rechtsanwälte'
+      url: https://www.weber-kollegen.de
+      position: Rechtsanwältin
+      startDate: '2016-09-01'
+      endDate: '2017-02-28'
+      summary: |
+        - Bearbeitung arbeitsrechtlicher Mandate für Arbeitgeber und Führungskräfte
+        - Erstellung von Schriftsätzen und Teilnahme an Gerichtsverhandlungen
+        - Rechtliche Recherche und Erstellung von Gutachten
+      keywords:
+        - Arbeitsrecht
+        - Schriftsätze
+        - Recherche
+  skills:
+    - name: Arbeitsrecht
+      level: Expert
+      keywords:
+        - Kündigungsschutz
+        - Betriebsverfassungsrecht
+        - Tarifrecht
+        - Arbeitszeitmodelle
+        - Betriebsübergang
+    - name: Wirtschaftsrecht
+      level: Advanced
+      keywords:
+        - Gesellschaftsrecht
+        - Handelsrecht
+        - Vertragsgestaltung
+        - Unternehmenskauf
+    - name: Prozessführung
+      level: Advanced
+      keywords:
+        - Arbeitsgerichte
+        - Kammerverhandlung
+        - Schriftsätze
+        - Vergleichsverhandlungen
+    - name: Kanzleimanagement
+      level: Advanced
+      keywords:
+        - Mandatsführung
+        - Teamleitung
+        - Mandantenentwicklung
+        - Rechtstechnologie
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+        - Verhandlungssicher
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Wirtschaftsenglisch
+        - Verhandlungssicher
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B2
+        - Grundkenntnisse
+  awards:
+    - title: Fachanwältin für Arbeitsrecht
+      awarder: Rechtsanwaltskammer Berlin
+      date: '2020-03-01'
+      summary: |
+        Anerkennung der besonderen theoretischen Kenntnisse und praktischen Erfahrungen im Arbeitsrecht nach erfolgreichem Fachanwaltslehrgang.
+    - title: Preis für herausragende Examensleistung
+      awarder: Juristische Fakultät der Universität Heidelberg
+      date: '2013-07-01'
+      summary: |
+        Auszeichnung für eine überdurchschnittliche Leistung im Ersten Staatsexamen und im Schwerpunktbereich Arbeits- und Wirtschaftsrecht.
+  certificates:
+    - name: Fachanwaltslehrgang Arbeitsrecht
+      issuer: Deutsche AnwaltAkademie
+      date: '2019-11-01'
+      url: https://www.anwaltakademie.de
+    - name: Zertifikat Wirtschaftsenglisch
+      issuer: Cambridge Institute
+      date: '2014-06-01'
+      url: https://www.cambridgeenglish.org
+  publications:
+    - name: 'Betriebsübergang und Arbeitsverhältnis: Praxisleitfaden für Arbeitgeber'
+      publisher: Nomos Verlag
+      releaseDate: '2022-09-01'
+      url: https://www.nomos.de
+      summary: |
+        - Praxisorientierte Darstellung der Rechte und Pflichten bei Betriebsübergängen
+        - Checklisten und Musterformulierungen für Personalabteilungen und Geschäftsführungen
+        - Berücksichtigung aktueller Rechtsprechung des Bundesarbeitsgerichts
+    - name: Die Reform des Betriebsverfassungsgesetzes in der Praxis
+      publisher: Neue Zeitschrift für Arbeitsrecht
+      releaseDate: '2023-05-01'
+      url: https://www.nza.de
+      summary: |
+        - Analyse der Auswirkungen auf Betriebsratsgründungen und Mitbestimmungsrechte
+        - Handlungsempfehlungen für Arbeitgeber und Betriebsräte
+        - Diskussion praxisrelevanter Entscheidungen der Arbeitsgerichtsbarkeit
+  projects:
+    - name: Arbeitsrecht 4.0 – Regeltreue-Programm
+      description: Aufbau eines arbeitsrechtlichen Regeltreue-Programms für einen
+        Industriekonzern
+      startDate: '2022-01-01'
+      endDate: '2023-06-30'
+      url: https://www.albrecht-partner.de/projekte/regeltreue
+      summary: |
+        - Bestandsaufnahme arbeitsrechtlicher Risiken in sieben Landesgesellschaften
+        - Erstellung von Richtlinien zu Arbeitszeit, mobiler Arbeit und Hinweisgebersystemen
+        - Schulung von Führungskräften und Personalabteilungen
+        - Begleitung der Implementierung und Durchführung von Audits
+      keywords:
+        - Arbeitsrecht
+        - Regeltreue
+        - Richtlinien
+        - Schulung
+    - name: Kanzlei-Digitalisierung
+      description: Einführung eines dokumentenbasierten Fallmanagementsystems
+      startDate: '2021-09-01'
+      endDate: '2022-12-31'
+      url: https://www.albrecht-partner.de/projekte/digitalisierung
+      summary: |
+        - Analyse bestehender Mandatsprozesse und Definition von Anforderungen
+        - Auswahl und Einführung eines datenschutzkonformen Fallmanagementsystems
+        - Schulung der Mitarbeitenden und Erstellung von Prozesshandbüchern
+        - Messung der Effizienzgewinne und laufende Optimierung
+      keywords:
+        - Digitalisierung
+        - Fallmanagement
+        - Datenschutz
+        - Prozessoptimierung
+  interests:
+    - name: Berufsverbände
+      keywords:
+        - Deutscher Anwaltverein
+        - Arbeitsgemeinschaft Arbeitsrecht
+        - Frauen im Recht
+    - name: Sport
+      keywords:
+        - Laufen
+        - Rudern
+        - Wandern
+    - name: Musik
+      keywords:
+        - Klavier
+        - Kammermusik
+  volunteer:
+    - organization: Berliner Anwaltsverein
+      url: https://www.berliner-anwaltsverein.de
+      position: Mitglied im Ausschuss Arbeitsrecht
+      startDate: '2018-01-01'
+      summary: |
+        - Mitwirkung an Stellungnahmen zu arbeitsrechtlichen Gesetzgebungsverfahren
+        - Organisation von Fachveranstaltungen und Fortbildungen für Berufsträger
+        - Mentoring von Referendarinnen und Referendaren
+
+locale:
+  language: de

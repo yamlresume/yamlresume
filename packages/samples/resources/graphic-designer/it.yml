@@ -1,0 +1,230 @@
+content:
+  basics:
+    name: Giulia Moretti
+    headline: Graphic Designer senior specializzata in branding e comunicazione visiva
+    phone: '+39 02 5550 1234'
+    email: giulia.moretti@example.com
+    url: https://www.giuliamoretti.design
+    summary: |
+      - Graphic designer con oltre otto anni di esperienza nella progettazione di identità visive, materiali editoriali e campagne digitali
+      - Specializzata in branding, packaging e art direction, con forte attenzione alla tipografia e alla sostenibilità dei progetti
+      - Abituata a lavorare in team multidisciplinari, coordinando fornitori, stampatori e sviluppatori
+      - Cerco nuove sfide in studi o aziende che valorizzino la cultura del progetto e la qualità visiva
+  location:
+    address: Via Tortona 27
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: '20144'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/giuliamoretti-design
+      username: giuliamoretti-design
+    - network: Behance
+      url: https://www.behance.net/giuliamoretti
+      username: giuliamoretti
+    - network: Instagram
+      url: https://www.instagram.com/giuliamoretti.design
+      username: giuliamoretti.design
+  education:
+    - institution: IED Istituto Europeo di Design
+      url: https://www.ied.it
+      degree: Bachelor
+      area: Graphic Design
+      score: '110/110 e lode'
+      startDate: Sep 1, 2014
+      endDate: Jul 15, 2017
+      courses:
+        - Tipografia e composizione
+        - Identità visiva e branding
+        - Design editoriale
+        - Packaging design
+        - Storia della grafica
+        - Fotografia e immagine digitale
+      summary: |
+        - Formazione orientata al progetto, con laboratori tenuti da professionisti del settore
+        - Tesi sperimentale su sistemi di identità visiva per piccoli musei territoriali
+        - Esperienza pratica nella gestione di commesse reali e presentazioni ai clienti
+  work:
+    - name: Studio Aurora Visiva
+      url: https://www.auroravisiva.it
+      position: Senior Graphic Designer
+      startDate: Jan 11, 2021
+      summary: |
+        - Guido progetti di branding dal brief alla consegna, coordinando un team di due designer junior e un illustratore
+        - Sviluppo manuali di identità visiva, linee guida tipografiche e template per clienti nei settori cultura, moda e food
+        - Collaboro con fotografi, stampatori e sviluppatori web per garantire coerenza visiva su tutti i touchpoint
+        - Ho ridotto del 30% i tempi di revisione introducendo un sistema condiviso di gestione dei file e dei feedback
+      keywords:
+        - Branding
+        - Art Direction
+        - Packaging
+        - Tipografia
+        - Adobe Creative Cloud
+    - name: Agenzia Forma
+      url: https://www.agenziaforma.it
+      position: Graphic Designer
+      startDate: Mar 5, 2018
+      endDate: Dec 18, 2020
+      summary: |
+        - Ho progettato campagne stampa e digitali per aziende manifatturiere e servizi professionali
+        - Mi sono occupata di impaginazione editoriale, infografiche e adattamenti multipiattaforma
+        - Ho gestito la produzione online e offline, verificando file finali, colori e proof di stampa
+        - Ho contribuito alla crescita del reparto creativo proponendo nuovi formati e processi di lavoro
+      keywords:
+        - Comunicazione visiva
+        - Editoria
+        - Campagne stampa
+        - Infografica
+    - name: Tipografia Mercurio
+      url: https://www.tipografiamercurio.it
+      position: Junior Graphic Designer
+      startDate: Sep 1, 2017
+      endDate: Feb 28, 2018
+      summary: |
+        - Ho realizzato layout per brochure, cataloghi e materiali promozionali
+        - Ho supportato il reparto prepress nella verifica di bleeding, font e profili colore
+        - Ho curato l'archivio digitale delle commesse e delle risorse grafiche
+      keywords:
+        - Impaginazione
+        - Prepress
+        - Stampa
+        - Adobe InDesign
+  skills:
+    - name: Branding e identità visiva
+      level: Expert
+      keywords:
+        - Strategia di brand
+        - Identità visiva
+        - Progettazione logo
+        - Linee guida brand
+        - Naming
+    - name: Design editoriale
+      level: Advanced
+      keywords:
+        - Adobe InDesign
+        - Layout editoriale
+        - Tipografia
+        - Prepress
+        - Stampa
+    - name: Design digitale
+      level: Advanced
+      keywords:
+        - Figma
+        - Adobe XD
+        - Web design
+        - Social media
+        - Prototipazione
+    - name: Motion e video
+      level: Intermediate
+      keywords:
+        - After Effects
+        - Premiere Pro
+        - Animazione
+        - Video editing
+    - name: Illustrazione
+      level: Intermediate
+      keywords:
+        - Adobe Illustrator
+        - Disegno vettoriale
+        - Illustrazione editoriale
+        - Icon design
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - Presentazioni clienti
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B2
+  awards:
+    - title: Premio Giovani Talenti Grafici
+      awarder: AIAP Associazione Italiana Design della Comunicazione Visiva
+      date: Oct 2019
+      summary: |
+        Riconoscimento per un progetto di identità visiva dedicato a una rete di biblioteche di quartiere, selezionato tra oltre duecento candidature.
+    - title: Miglior Packaging Design
+      awarder: Packaging Première Milano
+      date: May 2022
+      summary: |
+        Premio assegnato a una linea di packaging sostenibile per una piccola azienda agricola, con menzione speciale per la scelta dei materiali.
+  certificates:
+    - name: Certificazione Adobe Certified Professional in Graphic Design e
+        Illustrazione con Adobe Illustrator
+      issuer: Adobe
+      date: Mar 2020
+      url: https://www.adobe.com/certification.html
+    - name: Certificato professionale Google UX Design
+      issuer: Google
+      date: Nov 2021
+      url: https://www.coursera.org/professional-certificates/google-ux-design
+  publications:
+    - name: Segni urbani. Identità visiva per quartieri in trasformazione
+      publisher: Editrice Compositori
+      releaseDate: Sep 2022
+      url: https://www.editricecompositori.it
+      summary: |
+        - Saggio breve dedicato al ruolo della grafica nei processi di rigenerazione urbana
+        - Analisi di casi studio italiani e internazionali, con interviste a designer e curatori
+  projects:
+    - name: Rinascita
+      url: https://www.behance.net/gallery/rinascita-identita
+      description: Identità visiva per un'associazione culturale di quartiere
+      startDate: Feb 2021
+      endDate: Jun 2021
+      summary: |
+        - Ho sviluppato un sistema visivo flessibile basato su segni grafici ispirati alle mappe del quartiere
+        - Ho realizzato il manuale d'uso, i template per social e i materiali per eventi e mostre
+        - Il progetto ha aumentato la riconoscibilità dell'associazione e facilitato la collaborazione con nuovi partner
+      keywords:
+        - Identità visiva
+        - Cultura
+        - Community
+        - Manuale brand
+    - name: Carta Viva
+      url: https://www.behance.net/gallery/carta-viva-editoria
+      description: Rivista indipendente dedicata a carta, stampa e artigianato
+      startDate: Sep 2020
+      endDate: Dec 2020
+      summary: |
+        - Ho curato art direction, impaginazione e selezione fotografica del primo numero
+        - Ho coordinato la produzione con una tipografia locale e seguito la scelta di carte riciclate
+        - Il numero pilota è stato distribuito in librerie indipendenti e ha ricevuto recensioni su blog di settore
+      keywords:
+        - Editoria
+        - Art direction
+        - Stampa
+        - Sostenibilità
+  interests:
+    - name: Fotografia
+      keywords:
+        - Fotografia analogica
+        - Ritratto
+        - Paesaggio urbano
+    - name: Tipografia
+      keywords:
+        - Caratteri storici
+        - Lettering
+        - Libri d'artista
+    - name: Ceramica
+      keywords:
+        - Tornio
+        - Smalti
+        - Artigianato
+  volunteer:
+    - organization: Associazione Culturale Spazio Aperto
+      url: https://www.spazioaperto.org
+      position: Graphic Designer volontaria
+      startDate: Sep 2018
+      endDate: Dec 2023
+      summary: |
+        - Ho progettato poster, locandine e materiali informativi per rassegne culturali e laboratori per ragazzi
+        - Ho curato l'identità visiva dell'associazione e la coerenza dei materiali sui canali digitali
+        - Ho formato due volontari nell'uso di template e strumenti di grafica di base
+
+locale:
+  language: it

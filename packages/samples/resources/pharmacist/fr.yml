@@ -1,0 +1,223 @@
+content:
+  basics:
+    name: Camille Lefèvre
+    headline: Pharmacienne d'officine spécialisée en pharmacie clinique
+    phone: "+33 1 45 67 89 23"
+    email: camille.lefevre@pharmacie-vauban.fr
+    url: https://www.pharmacie-vauban.fr/equipe/camille-lefevre
+    summary: |
+      - Pharmacienne diplômée d'État avec 8 ans d'expérience en officine et en pharmacie clinique.
+      - Spécialisée dans le suivi des patients chroniques, l'éducation thérapeutique et la sécurisation de la dispensation.
+      - Maîtrise des logiciels de gestion d'officine, de la pharmacovigilance et des entretiens pharmaceutiques.
+      - Reconnue pour son écoute, sa rigueur et son accompagnement bienveillant des équipes comme des patients.
+  location:
+    address: 18 rue Vauban
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: "69006"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camille-lefevre-pharmacie
+      username: camille-lefevre-pharmacie
+    - network: Twitter
+      url: https://twitter.com/camille_pharma
+      username: camille_pharma
+  education:
+    - institution: Université de Lyon
+      url: https://www.universite-lyon.fr/
+      degree: Master
+      area: Pharmacie clinique et thérapeutique
+      score: Mention bien
+      startDate: Sep 1, 2015
+      endDate: Jun 30, 2016
+      courses:
+        - Pharmacie clinique avancée
+        - Thérapeutique et suivi des patients chroniques
+        - Éducation thérapeutique du patient
+        - Pharmacovigilance et pharmacoépidémiologie
+      summary: |
+        - Formation centrée sur l'optimisation des traitements et la prévention des interactions médicamenteuses.
+        - Travaux pratiques en officine simulée et analyse de cas cliniques complexes.
+    - institution: Université Claude Bernard Lyon 1
+      url: https://www.univ-lyon1.fr/
+      degree: Doctor
+      area: Pharmacie
+      score: Mention très bien
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2016
+      courses:
+        - Chimie pharmaceutique
+        - Pharmacologie
+        - Galénique
+        - Toxicologie
+        - Législation pharmaceutique
+      summary: |
+        - Doctorat d'État en pharmacie avec parcours hospitalier et officinal.
+        - Mémoire consacrée à la sécurisation de la dispensation chez les patients polymédiqués.
+  work:
+    - name: Pharmacie Vauban
+      url: https://www.pharmacie-vauban.fr
+      position: Pharmacienne titulaire adjointe
+      startDate: Jan 1, 2020
+      summary: |
+        - Assure la dispensation, le conseil et le suivi des patients chroniques dans une officine de centre-ville.
+        - Développe les entretiens pharmaceutiques et les bilans de médication partagés avec les médecins traitants.
+        - Supervise une équipe de quatre préparateurs et organise les actions de formation interne.
+        - Pilote la gestion des stocks, des stupéfiants et des dispositifs médicaux en conformité avec la réglementation.
+      keywords:
+        - Pharmacie clinique
+        - Suivi des patients
+        - Éducation thérapeutique
+        - Pharmacovigilance
+        - Dispensation
+        - Conseil au comptoir
+        - Gestion des stocks
+    - name: Pharmacie des Halles
+      url: https://www.pharmacie-halles-lyon.fr
+      position: Pharmacienne d'officine
+      startDate: Sep 1, 2017
+      endDate: Dec 31, 2019
+      summary: |
+        - Réalise les entretiens pharmaceutiques pour les patients sous anticoagulants et les patients asthmatiques.
+        - Contribue à la mise en place d'un protocole de suivi des ordonnances et de repérage des interactions.
+        - Participe à la formation des stagiaires et à l'organisation des campagnes de prévention saisonnières.
+        - Assure une permanence téléphonique pour le conseil pharmaceutique et la pharmacovigilance.
+      keywords:
+        - Entretiens pharmaceutiques
+        - Anticoagulants
+        - Prévention
+        - Formation
+        - Qualité
+        - Travail en équipe
+  skills:
+    - name: Pharmacie clinique
+      level: Expert
+      keywords:
+        - Bilans de médication
+        - Entretiens pharmaceutiques
+        - Suivi des patients chroniques
+        - Éducation thérapeutique
+    - name: Dispensation et réglementation
+      level: Advanced
+      keywords:
+        - Dispensation
+        - Pharmacovigilance
+        - Stupéfiants
+        - Matériel médical
+    - name: Gestion d'officine
+      level: Advanced
+      keywords:
+        - Logiciel Winpharma
+        - Gestion des stocks
+        - Facturation
+        - Téléconsultation
+    - name: Communication
+      level: Advanced
+      keywords:
+        - Conseil patient
+        - Travail en équipe
+        - Formation
+        - Qualité
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - Échanges professionnels
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversation courante
+  awards:
+    - title: Prix de la meilleure communication scientifique
+      date: Jun 2019
+      awarder: Société Française de Pharmacie Clinique
+      summary: |
+        Récompense attribuée pour une présentation sur la sécurisation des traitements anticoagulants en officine.
+    - title: Mention très bien au Doctorat d'État en pharmacie
+      date: Jun 2016
+      awarder: Université Claude Bernard Lyon 1
+      summary: |
+        Distinction obtenue pour l'excellence académique et la qualité du mémoire consacré aux patients polymédiqués.
+  certificates:
+    - name: Certificat de formation à l'entretien pharmaceutique
+      issuer: Ordre National des Pharmaciens
+      date: Mar 2021
+      url: https://www.ordre.pharmacien.fr
+    - name: Formation en pharmacovigilance
+      issuer: ANSM
+      date: Sep 2020
+      url: https://www.ansm.sante.fr
+  publications:
+    - name: Optimisation du suivi des patients sous anticoagulants en officine
+      publisher: Revue Française de Pharmacie Clinique
+      releaseDate: Nov 2021
+      url: https://www.rfpc.fr/article/optimisation-suivi-anticoagulants-officine
+      summary: |
+        - Présente un protocole d'entretien pharmaceutique destiné aux patients sous antivitamines K.
+        - Montre une amélioration de l'observance et de la compréhension des traitements après six mois.
+        - Propose des outils pratiques pour les officines de ville.
+  projects:
+    - name: Programme Médicaments et autonomie
+      startDate: Sep 2022
+      endDate: Jun 2023
+      description: Atelier d'éducation thérapeutique destiné aux patients âgés polymédiqués.
+      summary: |
+        - Conception et animation de séances collectives sur la gestion des traitements au quotidien.
+        - Évaluation des connaissances et du risque iatrogène avant et après le programme.
+        - Coordination avec les médecins traitants et les infirmiers libéraux du quartier.
+      keywords:
+        - Éducation thérapeutique
+        - Patients âgés
+        - Polymédication
+    - name: Campagne Bien utiliser les antibiotiques
+      startDate: Jan 2020
+      endDate: Mar 2020
+      description: Campagne locale de sensibilisation menée en officine.
+      summary: |
+        - Création de supports d'information et d'un espace conseil dédié au bon usage des antibiotiques.
+        - Formation des équipes à la communication auprès des patients et des familles.
+      keywords:
+        - Prévention
+        - Antibiotiques
+        - Santé publique
+  interests:
+    - name: Randonnée
+      keywords:
+        - Alpes
+        - Sentiers
+        - Nature
+    - name: Lecture
+      keywords:
+        - Romans policiers
+        - Essais scientifiques
+    - name: Cuisine
+      keywords:
+        - Pâtisserie
+        - Recettes de saison
+  volunteer:
+    - organization: Pharmaciens Sans Frontières
+      url: https://www.psfci.org
+      position: Pharmacienne bénévole
+      startDate: May 1, 2018
+      summary: |
+        - Participe à des missions de formation sur le bon usage des médicaments auprès de professionnels locaux.
+        - Aide à la rédaction de fiches thérapeutiques adaptées aux contextes humanitaires.
+        - Contribue à la collecte et au tri de dons de médicaments non périmés.
+    - organization: Croix-Rouge française
+      url: https://www.croix-rouge.fr
+      position: Formatrice en premiers secours
+      startDate: Sep 1, 2019
+      endDate: Dec 31, 2022
+      summary: |
+        - Animatrice de sessions de sensibilisation aux gestes de premiers secours.
+        - Adaptation des supports pédagogiques aux publics débutants et aux seniors.
+        - Participation à des actions de prévention santé lors d'événements locaux.
+
+locale:
+  language: fr

@@ -1,0 +1,252 @@
+content:
+  basics:
+    name: 林冠宇
+    headline: 資深土木工程師｜結構設計與工程管理
+    phone: "+886 2 2345 6789"
+    email: kuanyu.lin@example.com
+    url: https://www.kuanyulin-engineering.tw
+    summary: |
+      - 具備十二年以上土木與結構工程經驗，專長於橋梁耐震評估、公共建築結構設計及工程專案管理
+      - 熟悉從規劃、設計、預算編列到施工監造的完整流程，能有效協調跨領域團隊並控管風險
+      - 熟練使用 SAP2000、ETABS、MIDAS Civil、Revit 與 AutoCAD Civil 3D 等工程軟體
+      - 重視工程品質、職安衛與永續發展，擅長以數據分析支援設計決策與生命週期成本評估
+
+  location:
+    address: 台北市大安區信義路三段 88 號 7 樓
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: "106"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kuanyu-lin-civil
+      username: kuanyu-lin-civil
+    - network: Line
+      url: https://line.me/ti/p/~kuanyu.lin
+      username: kuanyu.lin
+
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Master
+      area: 土木工程學系結構工程組
+      score: "4.1/4.3"
+      startDate: Sep 2010
+      endDate: Jun 2012
+      courses:
+        - 結構動力學
+        - 地震工程
+        - 鋼筋混凝土設計
+        - 有限元素法
+        - 橋梁工程
+        - 工程專案管理
+      summary: |
+        - 碩士論文聚焦高震區橋梁耐震補強與生命週期成本分析
+        - 修習地震工程與有限元素法，建立結構非線性分析能力
+        - 參與校內外工程案例研討，培養跨領域整合與簡報溝通能力
+    - institution: 國立成功大學
+      url: https://www.ncku.edu.tw
+      degree: Bachelor
+      area: 土木工程學系
+      score: "3.8/4.0"
+      startDate: Sep 2006
+      endDate: Jun 2010
+      courses:
+        - 材料力學
+        - 結構學
+        - 流體力學
+        - 土壤力學
+        - 測量學
+        - 營建管理
+      summary: |
+        - 奠定結構、大地與營建管理基礎，並完成多項工程設計課程專題
+        - 擔任系學會活動幹部，累積團隊協作與活動規劃經驗
+
+  work:
+    - name: 宏遠工程顧問股份有限公司
+      url: https://www.hongyuan-engineering.com.tw
+      position: 資深土木工程師
+      startDate: Jan 2019
+      summary: |
+        - 負責橋梁、公有建築與公共設施之結構設計、耐震評估及補強方案研擬
+        - 帶領五人工程團隊完成多項公共工程專案，控管設計進度、預算與交付品質
+        - 建立 BIM 協作流程，整合結構、機電與建築介面，降低施工衝突與變更設計風險
+        - 參與投標文件、服務建議書與工程經費估算，協助公司取得多項政府採購案
+        - 指導初階工程師進行結構分析與圖說審查，提升團隊技術能量
+      keywords:
+        - 橋梁耐震
+        - 結構設計
+        - BIM 整合
+        - 工程預算
+        - 跨領域協調
+    - name: 大域營造股份有限公司
+      url: https://www.dayu-construction.com.tw
+      position: 土木工程師
+      startDate: Sep 2014
+      endDate: Dec 2018
+      summary: |
+        - 負責施工監造、品質管理與現場進度協調，確保工程依契約與規範執行
+        - 執行混凝土、鋼筋與基礎工程之查驗，處理施工疑義並追蹤缺失改善
+        - 編製施工計畫、職安衛文件與工程月報，協助完成多項公共工程驗收
+        - 與設計顧問、監造單位及分包商協調介面，維持工程品質與工期目標
+      keywords:
+        - 施工監造
+        - 品質管理
+        - 進度控制
+        - 職安衛
+        - 現場協調
+    - name: 山岳工程顧問有限公司
+      url: https://www.mountain-engineering.com.tw
+      position: 助理工程師
+      startDate: Jul 2012
+      endDate: Aug 2014
+      summary: |
+        - 協助道路、排水與邊坡工程之測量、繪圖、數量計算及預算編製
+        - 參與現地調查與工程報告撰寫，整理地質、水文與地形資料
+        - 支援結構分析模型建立與設計圖說校核，累積工程實務基礎
+      keywords:
+        - 測量
+        - 繪圖
+        - 數量計算
+        - 報告撰寫
+
+  skills:
+    - name: 結構設計
+      level: Advanced
+      keywords:
+        - 鋼筋混凝土設計
+        - 鋼結構設計
+        - 耐震評估
+        - 基礎設計
+        - 橋梁工程
+    - name: 工程管理
+      level: Expert
+      keywords:
+        - 進度控制
+        - 成本估算
+        - 契約管理
+        - 施工監造
+        - 風險管理
+    - name: 工程軟體
+      level: Expert
+      keywords:
+        - SAP2000
+        - ETABS
+        - MIDAS Civil
+        - Revit
+        - AutoCAD Civil 3D
+    - name: 永續與防災
+      level: Intermediate
+      keywords:
+        - 氣候變遷調適
+        - 排水防洪
+        - 坡地安全
+        - 生命週期評估
+
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 台語流利
+        - 技術溝通
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - 技術文件撰寫
+        - 跨國專案溝通
+
+  awards:
+    - title: 公共工程金質獎—優等
+      awarder: 行政院公共工程委員會
+      date: Nov 2021
+      summary: |
+        因參與橋梁耐震補強專案，於設計整合、施工品質與風險控管表現優異，協助團隊獲得公共工程金質獎優等肯定。
+    - title: 年度傑出青年工程師
+      awarder: 中國土木水利工程學會
+      date: Dec 2020
+      summary: |
+        表彰在公共工程設計、耐震技術推廣與團隊領導上的傑出表現，並肯定對工程專業社群的貢獻。
+
+  certificates:
+    - name: 高考土木工程技師
+      issuer: 考選部
+      date: Mar 2013
+      url: https://wwwc.moex.gov.tw
+    - name: 公共工程品質管理人員
+      issuer: 行政院公共工程委員會
+      date: Aug 2016
+      url: https://www.pcc.gov.tw
+    - name: 國際專案管理師 PMP
+      issuer: Project Management Institute
+      date: Jun 2019
+      url: https://www.pmi.org/certifications/project-management-pmp
+
+  publications:
+    - name: 高震區橋梁耐震補強之生命週期成本分析
+      publisher: 中華民國土木技師公會全國聯合會
+      releaseDate: Dec 2021
+      url: https://www.twce.org.tw
+      summary: |
+        - 比較不同橋梁耐震補強策略之初期成本、維護成本與風險效益
+        - 提出適用於台灣高震區之生命週期成本評估架構
+        - 研究成果可作為公共工程優先排序與預算編列之參考
+
+  projects:
+    - name: 淡水河橋梁耐震補強專案
+      url: https://www.hongyuan-engineering.com.tw/projects/tamsui-seismic
+      description: 針對既有橋梁進行耐震評估、補強設計與施工階段技術支援。
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - 完成多座橋梁耐震能力詳細評估，研擬墩柱、基礎與支承補強方案
+        - 整合交通維持、施工可行性與經費限制，協助業主選定最適補強策略
+        - 建立 BIM 模型與施工介面檢核流程，減少現場衝突與變更設計
+        - 專案如期如質完成，並獲公共工程金質獎優等肯定
+      keywords:
+        - 橋梁耐震
+        - 補強設計
+        - BIM
+        - 公共工程
+    - name: 智慧水資源回收中心新建工程
+      url: https://www.hongyuan-engineering.com.tw/projects/water-reclamation
+      description: 統包新建污水處理與水資源回收設施。
+      startDate: Mar 2020
+      endDate: Feb 2022
+      summary: |
+        - 負責結構體設計審查、基礎分析與施工階段技術協調
+        - 整合製程、機電與土建介面，確保設備安裝與結構安全需求相符
+        - 協助導入智慧監測與節能設計，提升設施營運效率與永續效益
+      keywords:
+        - 水資源回收
+        - 統包工程
+        - 結構審查
+        - 智慧監測
+
+  interests:
+    - name: 戶外活動
+      keywords:
+        - 登山
+        - 馬拉松
+        - 攝影
+        - 露營
+    - name: 社區服務
+      keywords:
+        - 防災教育
+        - 工程科普
+        - 公益修繕
+
+  volunteer:
+    - organization: 台灣防災工程學會
+      url: https://www.taiwan-disaster-engineering.org
+      position: 防災教育志工
+      startDate: Jan 2021
+      summary: |
+        - 參與社區防災宣導與校園工程科普活動，提升民眾對坡地安全與防洪設施的認識
+        - 協助整理災後勘查資料與案例教材，支援學會推廣耐震與防災工程知識
+        - 提供年輕學子職涯分享，鼓勵投入土木工程與公共建設領域
+
+locale:
+  language: zh-hant-tw

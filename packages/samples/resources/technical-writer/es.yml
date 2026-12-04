@@ -1,0 +1,260 @@
+content:
+  basics:
+    name: Lucía Ferrer Montalbán
+    headline: Redactora técnica senior especializada en software B2B
+    phone: "+34 910 555 274"
+    email: lucia.ferrer@tecnotexto.es
+    url: https://luciaferrer.es
+    summary: |
+      Redactora técnica con más de ocho años de experiencia creando documentación clara, precisa y orientada a usuarios de productos software.
+      - Especializada en documentación de API, manuales de usuario y guías de implementación para equipos de producto e ingeniería.
+      - Experiencia consolidada en flujos docs-as-code, revisión editorial y definición de guías de estilo.
+      - Capacidad demostrada para colaborar con desarrolladores, diseñadores y equipos de soporte en entornos ágiles.
+      - Enfoque práctico en la experiencia del lector, la accesibilidad y la mejora continua de la documentación.
+  location:
+    address: Calle de la Princesa 42, 3.º B
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28008"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/luciaferrer
+      username: luciaferrer
+    - network: GitHub
+      url: https://github.com/luciaferrer
+      username: luciaferrer
+    - network: Stack Overflow
+      url: https://stackoverflow.com/users/1845723/lucia-ferrer
+      username: lucia-ferrer
+  education:
+    - institution: Universidad de Alcalá
+      url: https://www.uah.es
+      degree: Master
+      area: Comunicación Técnica y Documentación Digital
+      score: "9.1/10"
+      startDate: Sep 1, 2013
+      endDate: Jul 1, 2015
+      courses:
+        - Documentación de API
+        - Diseño de información
+        - Edición técnica
+        - Gestión de proyectos editoriales
+        - Localización y traducción técnica
+        - UX Writing
+      summary: |
+        - Formación avanzada en arquitectura de información, redacción técnica y publicación multiplataforma.
+        - Trabajo final sobre documentación de API REST orientada a desarrolladores externos.
+        - Prácticas curriculares en un departamento de documentación de software empresarial.
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Filología Hispánica
+      score: "8.7/10"
+      startDate: Sep 1, 2009
+      endDate: Jun 30, 2013
+      courses:
+        - Lingüística aplicada
+        - Gramática descriptiva
+        - Literatura contemporánea
+        - Edición y corrección de textos
+      summary: |
+        - Base sólida en redacción, análisis del discurso y corrección editorial.
+        - Participación en talleres de escritura profesional y revisión de textos técnicos.
+  work:
+    - name: TecnoDocs Solutions
+      url: https://www.tecnodocs.es
+      position: Redactora técnica senior
+      startDate: Jan 15, 2020
+      summary: |
+        - Lideré la estrategia de documentación de una suite de herramientas de analítica para clientes empresariales.
+        - Redacté y mantuve documentación de API REST, guías de integración y notas de versión para equipos de desarrollo.
+        - Implanté un flujo de trabajo docs-as-code con Markdown, Git y revisiones automatizadas en integración continua.
+        - Colaboré con ingeniería y producto para convertir especificaciones OpenAPI en documentación de referencia publicada.
+        - Definí guías de estilo y plantillas reutilizables, reduciendo el tiempo de revisión editorial en un 30 %.
+        - Acompañé a dos redactoras junior en su incorporación y desarrollo profesional.
+      keywords:
+        - Documentación de API
+        - Guías de estilo
+        - OpenAPI
+        - Documentación como código
+        - Mentoría
+    - name: Nube Clara Software
+      url: https://www.nubeclara.es
+      position: Redactora técnica
+      startDate: Mar 1, 2017
+      endDate: Dec 31, 2019
+      summary: |
+        - Escribí manuales de usuario, guías de inicio rápido y artículos de base de conocimiento para una plataforma SaaS de gestión documental.
+        - Revisé y actualicé contenido heredado, eliminando duplicidades y mejorando la claridad de más de 200 artículos.
+        - Trabajé con soporte y éxito del cliente para identificar preguntas frecuentes y priorizar nuevas guías.
+        - Coordiné traducciones y adaptaciones de contenido para mercados de España y Latinoamérica.
+        - Participé en pruebas de usabilidad y traduje hallazgos en mejoras concretas para la documentación.
+      keywords:
+        - Manuales de usuario
+        - Base de conocimiento
+        - MadCap Flare
+        - Revisión editorial
+    - name: Editorial Ágora
+      url: https://www.editorialagora.es
+      position: Redactora y editora técnica
+      startDate: Sep 1, 2015
+      endDate: Feb 28, 2017
+      summary: |
+        - Redacté contenidos técnicos y divulgativos sobre herramientas digitales, ofimática y seguridad informática.
+        - Edité manuscritos de autores especializados, asegurando coherencia terminológica y calidad editorial.
+        - Adapté contenidos impresos a formatos web y colaboré en la optimización SEO de artículos.
+        - Gestioné calendarios de publicación y coordiné revisiones con ilustradores y maquetadores.
+      keywords:
+        - Edición técnica
+        - Contenido web
+        - SEO
+        - Corrección
+  skills:
+    - name: Documentación técnica
+      level: Expert
+      keywords:
+        - Documentación de API
+        - Manuales de usuario
+        - Guías de inicio rápido
+        - Documentación de referencia
+        - Base de conocimiento
+    - name: Herramientas de autoría
+      level: Advanced
+      keywords:
+        - MadCap Flare
+        - Confluence
+        - Markdown
+        - Git
+        - Sphinx
+    - name: Estándares y metodologías
+      level: Advanced
+      keywords:
+        - Documentación como código
+        - OpenAPI
+        - DITA
+        - Ágil
+        - Guías de estilo
+    - name: Tecnologías web
+      level: Intermediate
+      keywords:
+        - HTML
+        - CSS
+        - YAML
+        - JSON
+        - Python básico
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1 certificado
+        - Redacción técnica
+        - Documentación de software
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - B1
+  awards:
+    - title: Premio de Excelencia en Documentación Técnica
+      awarder: Asociación Española de Redactores Técnicos
+      date: Oct 15, 2022
+      summary: |
+        Reconocimiento a la estrategia de documentación de API desarrollada en TecnoDocs Solutions, valorada por su claridad, estructura y enfoque en la experiencia del desarrollador.
+    - title: Mención honorífica en Comunicación Científica
+      awarder: Universidad de Alcalá
+      date: Jun 20, 2015
+      summary: |
+        Distinción otorgada al trabajo final del máster por la calidad de la investigación y la aplicación de principios de diseño de información.
+  certificates:
+    - name: Certificado Profesional en Documentación de API
+      issuer: OpenAPI Initiative
+      date: Mar 10, 2021
+      url: https://www.openapis.org/certification
+    - name: Scrum Foundation Professional Certificate
+      issuer: CertiProf
+      date: Jun 12, 2020
+      url: https://certiprof.com
+  publications:
+    - name: Guía práctica para documentar APIs REST
+      publisher: Editorial Técnica Ibérica
+      releaseDate: May 5, 2023
+      url: https://www.editorialtecnica.es/guias/api-rest
+      summary: |
+        - Manual orientado a redactores técnicos y equipos de desarrollo que necesitan publicar documentación de API mantenible.
+        - Incluye plantillas, ejemplos de especificaciones OpenAPI y recomendaciones de revisión editorial.
+    - name: El papel de la documentación en la adopción de software
+      publisher: Revista Comunicación y Tecnología
+      releaseDate: Sep 18, 2021
+      url: https://www.comunicacionytecnologia.es/articulos/documentacion-adopcion-software
+      summary: |
+        - Artículo sobre cómo una documentación bien diseñada reduce la fricción en la adopción de productos digitales.
+        - Analiza casos prácticos de equipos de producto que mejoraron sus métricas de soporte tras reorganizar su documentación.
+  projects:
+    - name: Portal de documentación de PayFlow
+      url: https://docs.payflow.es
+      description: Portal unificado de documentación para una plataforma de pagos.
+      startDate: Jan 10, 2022
+      endDate: Nov 30, 2022
+      summary: |
+        - Diseñé la arquitectura de información del portal y definí la navegación principal para desarrolladores y comercios.
+        - Redacté guías de integración, referencias de API y ejemplos de código para distintos lenguajes.
+        - Coordiné la migración de contenido heredado y establecí un proceso de revisión con ingeniería.
+        - Implanté métricas de uso y encuestas de satisfacción para priorizar mejoras continuas.
+      keywords:
+        - Documentación de API
+        - Portal de documentación
+        - OpenAPI
+        - PayFlow
+    - name: Kit de plantillas de documentación
+      url: https://github.com/luciaferrer/plantillas-documentacion
+      description: Conjunto de plantillas reutilizables para equipos de producto.
+      startDate: Feb 1, 2021
+      endDate: Aug 31, 2021
+      summary: |
+        - Creé plantillas en Markdown para guías, tutoriales, notas de versión y documentación de referencia.
+        - Incluí listas de verificación editorial y criterios de accesibilidad para revisores.
+        - Documenté el uso del kit y lo presenté a equipos internos de producto y soporte.
+      keywords:
+        - Plantillas
+        - Reutilización
+        - Guías de estilo
+        - Equipos de producto
+  interests:
+    - name: Lectura
+      keywords:
+        - Ensayo
+        - Novela negra
+        - Divulgación científica
+    - name: Senderismo
+      keywords:
+        - Rutas de montaña
+        - Fotografía de paisaje
+    - name: Idiomas
+      keywords:
+        - Francés
+        - Italiano básico
+  volunteer:
+    - organization: Red de Redactoras Técnicas de España
+      url: https://www.redactorastecnicas.es
+      position: Mentora y coordinadora de talleres
+      startDate: Sep 1, 2021
+      summary: |
+        - Acompaño a profesionales que inician su carrera en redacción técnica mediante sesiones de mentoría individual.
+        - Coordino talleres prácticos sobre documentación de API, guías de estilo y revisión editorial.
+        - Colaboro en la organización de encuentros profesionales y materiales formativos abiertos.
+    - organization: Fundación Código Abierto Educativo
+      url: https://www.codigoabiertoeducativo.org
+      position: Editora de documentación voluntaria
+      startDate: Jan 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - Revisé y edité guías de uso para proyectos educativos de código abierto.
+        - Estandaricé el tono y la estructura de los manuales de instalación y contribución.
+        - Ayudé a mantener la documentación actualizada junto a personas voluntarias de distintos países.
+
+locale:
+  language: es

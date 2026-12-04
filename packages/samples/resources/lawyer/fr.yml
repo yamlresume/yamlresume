@@ -1,0 +1,224 @@
+content:
+  basics:
+    name: Camille Moreau
+    headline: Avocate en droit des affaires et contentieux commercial
+    phone: "+33 1 44 55 66 77"
+    email: camille.moreau@cabinet-laurent.fr
+    url: https://www.cabinet-laurent.fr/equipe/camille-moreau
+    summary: |
+      - Avocate inscrite au Barreau de Paris, spécialisée en droit des affaires, fusions-acquisitions et contentieux commercial
+      - Solide expérience en accompagnement de PME et groupes familiaux dans leurs opérations de croissance et de restructuration
+      - Maîtrise des procédures judiciaires et arbitrales, ainsi que de la rédaction d'actes et de la négociation contractuelle
+      - Approche pragmatique et orientée solutions, avec une forte capacité à coordonner des interlocuteurs pluridisciplinaires
+  location:
+    address: 18 rue de la Paix
+    city: Paris
+    region: Île-de-France
+    country: France
+    postalCode: "75002"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camille-moreau-avocate
+      username: camille-moreau-avocate
+    - network: Twitter
+      url: https://twitter.com/camillemoreau_av
+      username: camillemoreau_av
+  education:
+    - institution: Université Panthéon-Assas (Paris II)
+      url: https://www.u-paris2.fr
+      degree: Master
+      area: Droit des affaires
+      score: Mention Très Bien
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2016
+      courses:
+        - Droit des sociétés
+        - Contrats d'affaires
+        - Procédures collectives
+        - Arbitrage commercial international
+        - Fiscalité de l'entreprise
+        - Droit de la concurrence
+      summary: |
+        - Spécialisation en droit des affaires avec un mémoire consacré aux clauses ESG dans les opérations de cession
+        - Formation approfondie à la négociation et à la rédaction des actes juridiques complexes
+        - Participation à des cliniques juridiques et à des simulations de procès
+    - institution: Université de Bordeaux
+      url: https://www.u-bordeaux.fr
+      degree: Bachelor
+      area: Droit
+      score: Mention Bien
+      startDate: Sep 1, 2011
+      endDate: Jun 30, 2014
+      courses:
+        - Droit civil
+        - Droit commercial
+        - Droit du travail
+        - Droit constitutionnel
+        - Introduction au droit pénal
+      summary: |
+        - Formation généraliste solide en droit privé et droit public
+        - Acquisition des fondamentaux de la méthodologie juridique et de l'argumentation
+        - Premier stage d'observation au sein d'un tribunal de commerce
+  work:
+    - name: Cabinet Laurent & Associés
+      url: https://www.cabinet-laurent.fr
+      position: Avocate associée
+      startDate: Jan 2, 2020
+      summary: |
+        - Pilotage d'un portefeuille de dossiers en droit des sociétés, fusions-acquisitions et contentieux commercial
+        - Rédaction et négociation de contrats stratégiques, pactes d'associés et accords de confidentialité
+        - Représentation des clients devant les tribunaux de commerce et les cours d'appel
+        - Encadrement de deux collaboratrices et d'un stagiaire, avec suivi de leur montée en compétences
+        - Développement de l'activité compliance ESG auprès de clients du secteur industriel
+      keywords:
+        - Droit des sociétés
+        - Fusions-acquisitions
+        - Contentieux commercial
+        - Compliance
+        - Management
+    - name: Cabinet Delcourt Avocats
+      url: https://www.delcourt-avocats.fr
+      position: Avocate collaboratrice
+      startDate: Sep 1, 2016
+      endDate: Dec 31, 2019
+      summary: |
+        - Traitement de dossiers contentieux devant les juridictions commerciales et sociales
+        - Assistance juridique aux entreprises dans leurs opérations courantes et leurs restructurations
+        - Participation à des audits de due diligence et à la rédaction de rapports d'analyse
+        - Suivi de dossiers d'arbitrage national et coordination avec les conseils étrangers
+      keywords:
+        - Contentieux
+        - Due diligence
+        - Restructuration
+        - Arbitrage
+  skills:
+    - name: Droit des sociétés
+      level: Expert
+      keywords:
+        - Fusions-acquisitions
+        - Gouvernance
+        - Due diligence
+        - Pactes d'associés
+        - Restructuring
+    - name: Contentieux commercial
+      level: Expert
+      keywords:
+        - Procédures judiciaires
+        - Arbitrage
+        - Médiation
+        - Rédaction d'actes
+        - Négociation
+    - name: Compliance
+      level: Advanced
+      keywords:
+        - RGPD
+        - AML/CFT
+        - Conformité
+        - Audit interne
+        - Cartographie des risques
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+        - Rédaction juridique
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Legal English
+        - Négociation
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELE B2
+  awards:
+    - title: Prix du meilleur mémoire en droit des affaires
+      date: Jun 2016
+      awarder: Université Panthéon-Assas (Paris II)
+      summary: |
+        Distinction attribuée pour un mémoire portant sur l'intégration des critères ESG dans les contrats d'acquisition.
+    - title: Jeune talent du droit des affaires
+      date: Nov 2021
+      awarder: Droit & Commerce
+      summary: |
+        Reconnaissance professionnelle décernée à des avocats de moins de cinq ans d'exercice pour la qualité de leur pratique.
+  certificates:
+    - name: Certificat de spécialisation en droit des affaires
+      issuer: Barreau de Paris
+      date: Jan 2019
+      url: https://www.avocatparis.org
+    - name: Certification en conformité et éthique des affaires
+      issuer: Association Française des Compliance Officers
+      date: Mar 2022
+      url: https://www.afco.fr
+  publications:
+    - name: Les clauses ESG dans les contrats d'acquisition
+      publisher: Revue de droit des affaires internationales
+      releaseDate: Dec 2020
+      url: https://www.rdai.com
+      summary: |
+        - Analyse des pratiques contractuelles relatives aux engagements ESG
+        - Proposition d'une grille de rédaction pour sécuriser les opérations de cession
+    - name: Le contentieux commercial post-Covid
+      publisher: Dalloz Affaires
+      releaseDate: May 2022
+      url: https://www.dalloz.fr
+      summary: |
+        - Étude des nouveaux motifs de litige liés aux ruptures de chaînes d'approvisionnement
+        - Recommandations pour la rédaction des clauses de force majeure et de renégociation
+  projects:
+    - name: Observatoire des clauses ESG
+      url: https://www.observatoire-esg.fr
+      description: Cartographie et analyse des clauses ESG dans les contrats d'affaires.
+      startDate: Jan 2023
+      summary: |
+        - Constitution d'une base de clauses ESG issues de contrats publics et privés
+        - Publication de notes trimestrielles à destination des directions juridiques
+        - Organisation d'ateliers de formation pour les équipes compliance
+      keywords:
+        - ESG
+        - Contrats
+        - Formation
+    - name: Guide pratique du contentieux commercial
+      url: https://www.cabinet-laurent.fr/publications/guide-contentieux
+      description: Rédaction d'un guide opérationnel destiné aux directions juridiques.
+      startDate: Mar 1, 2021
+      endDate: Dec 31, 2021
+      summary: |
+        - Structuration d'un guide couvrant la phase précontentieuse, la procédure et l'exécution
+        - Intégration de checklists et de modèles d'actes
+        - Diffusion auprès de plus de cent entreprises clientes
+      keywords:
+        - Contentieux
+        - Guide pratique
+        - Directions juridiques
+  interests:
+    - name: Droit et société
+      keywords:
+        - Éthique des affaires
+        - Justice économique
+        - Débats parlementaires
+    - name: Sport
+      keywords:
+        - Course à pied
+        - Yoga
+        - Escalade
+    - name: Culture
+      keywords:
+        - Littérature
+        - Théâtre
+        - Voyages
+  volunteer:
+    - organization: Association Droit comme un droit
+      url: https://www.droitcommeundroit.org
+      position: Bénévole juridique
+      startDate: Sep 1, 2018
+      endDate: Jul 31, 2023
+      summary: |
+        - Permanences juridiques auprès de personnes en situation de précarité
+        - Rédaction de courriers et de conclusions pour des litiges de consommation
+        - Participation à des ateliers de sensibilisation aux droits des salariés
+
+locale:
+  language: fr

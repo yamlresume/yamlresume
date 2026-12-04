@@ -1,0 +1,172 @@
+content:
+  basics:
+    name: Astrid Lunde
+    headline: Senior regnskapsfører og statsautorisert regnskapsfører
+    phone: "+47 22 33 44 55"
+    email: astrid.lunde@example.no
+    url: https://www.astridlunde.no
+    summary: |
+      - Erfaren regnskapsfører med over 8 års praksis fra revisjon og regnskapsføring for små og mellomstore bedrifter
+      - Sterk kompetanse innen årsoppgjør, månedsoppgjør, NGAAP, IFRS og skatterapportering
+      - Dokumentert evne til å forbedre prosesser, automatisere avstemminger og lede prosjektteam
+      - Opptatt av nøyaktighet, fristoverholdelse og god kommunikasjon med kunder og revisorer
+  location:
+    address: Karl Johans gate 12
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0150"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/astridlunde
+      username: astridlunde
+  education:
+    - institution: Norges Handelshøyskole
+      url: https://www.nhh.no
+      degree: Master
+      area: Regnskap og revisjon
+      score: "3.8"
+      startDate: Aug 15, 2014
+      endDate: Jun 20, 2016
+      courses:
+        - Finansregnskap
+        - Revisjonsteori
+        - Skatterett
+        - Bedriftsøkonomi
+        - Konsernregnskap
+        - Intern kontroll
+      summary: |
+        - Fordypning i finansregnskap, revisjon og skatterett
+        - Skrev masteroppgave om intern kontroll i mellomstore foretak
+        - Gjennomførte casebaserte prosjekter i samarbeid med næringslivet
+  work:
+    - name: BDO Norge AS
+      url: https://www.bdo.no
+      position: Senior regnskapsfører
+      startDate: Mar 1, 2020
+      summary: |
+        - Ansvarlig for månedsoppgjør og årsoppgjør for en portefølje på 25 SMV-kunder
+        - Utarbeider årsregnskap, skattemelding og konsernrapportering etter NGAAP og IFRS
+        - Leder og kvalitetssikrer arbeidet til to juniorregnskapsførere
+        - Har initiert automatisering av avstemminger og rapportering i Power BI
+        - Fungerer som faglig kontaktperson mot revisorer og skattemyndigheter
+      keywords:
+        - Årsoppgjør
+        - Månedsoppgjør
+        - NGAAP
+        - IFRS
+        - Prosessforbedring
+    - name: Grant Thornton Norge
+      url: https://www.grantthornton.no
+      position: Regnskapsfører
+      startDate: Aug 15, 2016
+      endDate: Feb 28, 2020
+      summary: |
+        - Bokførte løpende transaksjoner, avstemte bank- og leverandørreskontro og utarbeidet MVA-oppgjør
+        - Forberedte månedlige ledelsesrapporter og budsjettavviksanalyser for kunder
+        - Assisterte ved årsoppgjør og hadde tett samarbeid med revisor
+        - Bidro til å redusere gjennomsnittlig lukketid for månedsoppgjør fra 8 til 5 dager
+      keywords:
+        - Bokføring
+        - MVA
+        - Lønn
+        - Rapportering
+  skills:
+    - name: Regnskap og rapportering
+      level: Expert
+      keywords:
+        - Årsoppgjør
+        - Månedsoppgjør
+        - NGAAP
+        - IFRS
+        - Konsernregnskap
+    - name: Regnskapssystemer
+      level: Advanced
+      keywords:
+        - Visma Business
+        - SAP Business One
+        - Xledger
+        - Excel
+        - Power BI
+    - name: Analyse og compliance
+      level: Advanced
+      keywords:
+        - Intern kontroll
+        - Skattemelding
+        - MVA-oppgjør
+        - Risikostyring
+        - Prosessforbedring
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Morsmål
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - IELTS 7.5
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Forretningstysk
+  awards:
+    - title: Årets regnskapsfører
+      awarder: BDO Norge AS
+      date: Dec 2022
+      summary: |
+        - Tildelt for fremragende faglig kvalitet, kundetilfredshet og bidrag til automatisering av regnskapsprosesser
+  certificates:
+    - name: Statsautorisert regnskapsfører
+      issuer: Finanstilsynet
+      date: Jun 2019
+      url: https://www.finanstilsynet.no
+    - name: IFRS-sertifisering
+      issuer: ICAEW
+      date: May 2021
+      url: https://www.icaew.com
+  publications:
+    - name: Digitalisering av månedsoppgjør i små og mellomstore bedrifter
+      publisher: Magma
+      releaseDate: Nov 2023
+      url: https://www.magma.no
+      summary: |
+        - Fagartikkel om hvordan automatisering og dataanalyse kan redusere lukketid og feil i månedsoppgjør
+        - Basert på erfaringer fra 20 norske SMV-kunder
+  projects:
+    - name: Automatisert månedsoppgjør
+      url: https://www.bdo.no
+      description: Internt prosjekt for å automatisere avstemminger og ledelsesrapportering.
+      startDate: Jan 2022
+      endDate: Jun 2022
+      summary: |
+        - Kartla manuelle trinn i månedsoppgjøret og identifiserte flaskehalser
+        - Bygde Excel- og Power BI-maler for avstemming og avviksanalyse
+        - Reduserte manuelt arbeid med omtrent 30 prosent for pilotkundene
+      keywords:
+        - Automatisering
+        - Power BI
+        - Avstemming
+        - Rapportering
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Ski
+        - Padling
+    - name: Musikk
+      keywords:
+        - Piano
+        - Konserter
+  volunteer:
+    - organization: Oslo Røde Kors
+      url: https://www.rodekors.no
+      position: Økonomiansvarlig
+      startDate: Jan 2018
+      summary: |
+        - Ansvarlig for budsjett, regnskap og rapportering for lokalforeningens aktiviteter
+        - Forbedret rutiner for bilagsbehandling og avstemming av bankkontoer
+        - Bidro til å sikre god økonomisk kontroll og åpenhet i frivillig arbeid
+
+locale:
+  language: 'no'

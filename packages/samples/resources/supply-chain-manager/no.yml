@@ -1,0 +1,224 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Supply Chain Manager med erfaring fra nordisk logistikk og innkjøp
+    phone: '+47 22 45 67 89'
+    email: ingrid.solberg@nordviklogistikk.no
+    url: https://www.ingridsolberg.no
+    summary: |
+      - Erfaren supply chain manager med ansvar for ende-til-ende-planlegging, innkjøp og logistikk i Norden
+      - Dokumenterte resultater innen S&OP, leverandørstyring, lageroptimalisering og bærekraftige forsyningskjeder
+      - Sterk på tverrfaglig samarbeid, endringsledelse og datadrevet beslutningsstøtte
+      - Erfaren med ERP-systemer, Lean-metodikk og utvikling av høyt presterende team
+  location:
+    address: Karl Johans gate 12
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: '0150'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingrid-solberg
+      username: ingrid-solberg
+  education:
+    - institution: Norges Handelshøyskole
+      url: https://www.nhh.no
+      degree: Master
+      area: Strategisk innkjøp og logistikk
+      score: '3.9'
+      startDate: Aug 2010
+      endDate: Jun 2012
+      courses:
+        - Strategisk innkjøp
+        - Logistikk og distribusjon
+        - Supply chain planning
+        - Driftsøkonomi
+        - Prosjektledelse
+        - Bærekraftig forretningsdrift
+      summary: |
+        - Fordypning i strategisk innkjøp, forsyningskjedestyring og operativ logistikk
+        - Masteroppgave om leverandørrisiko og resiliens i nordiske forsyningskjeder
+        - Gjennomførte flere caseprosjekter i samarbeid med norske industri- og handelsbedrifter
+    - institution: Universitetet i Agder
+      url: https://www.uia.no
+      degree: Bachelor
+      area: Økonomi og administrasjon
+      score: '3.7'
+      startDate: Aug 2007
+      endDate: Jun 2010
+      courses:
+        - Bedriftsøkonomi
+        - Statistikk
+        - Innkjøpsledelse
+        - Operasjonsanalyse
+      summary: |
+        - Grunnleggende kompetanse i økonomi, analyse og virksomhetsstyring
+        - Prosjektarbeid innen lagerstyring og kostnadsanalyse
+  work:
+    - name: Nordvik Logistikk AS
+      url: https://www.nordviklogistikk.no
+      position: Supply Chain Manager
+      startDate: Jan 2021
+      summary: |
+        - Leder et team på 12 personer med ansvar for demand planning, innkjøp, lager og distribusjon i Norden
+        - Etablerte en felles S&OP-prosess som forbedret prognosenøyaktigheten med 23 prosent og reduserte restordrer med 31 prosent
+        - Utviklet leverandørstrategi og kontraktsmodell som ga årlige besparelser på 18 millioner kroner
+        - Innførte KPI-styring og Power BI-dashbord for lager, leveringspresisjon og leverandørytelse
+        - Ledet bærekraftsinitiativ som reduserte transportutslipp med 15 prosent gjennom ruteoptimalisering og samlasting
+      keywords:
+        - S&OP
+        - Innkjøp
+        - Leverandørstyring
+        - Lagerstyring
+        - Bærekraft
+    - name: Fjordvik Handel AS
+      url: https://www.fjordvikhandel.no
+      position: Innkjøpsleder
+      startDate: Aug 2016
+      endDate: Dec 2020
+      summary: |
+        - Ansvarlig for innkjøp av varer og tjenester med en årlig innkjøpsvolum på 420 millioner kroner
+        - Forhandlet frem nye rammeavtaler som reduserte innkjøpskostnadene med 12 prosent over tre år
+        - Bygget opp en leverandørportefølje med tydelige risikovurderinger, evalueringer og utviklingsplaner
+        - Implementerte kategoristyring og innkjøpsanalyse som grunnlag for strategiske beslutninger
+        - Samarbeidet tett med salg, drift og finans om prognoser, lagerplanlegging og leveringssikkerhet
+      keywords:
+        - Kategoristyring
+        - Forhandlinger
+        - Rammeavtaler
+        - Innkjøpsanalyse
+    - name: Havblikk Distribusjon AS
+      url: https://www.havblikkdistribusjon.no
+      position: Logistikkkoordinator
+      startDate: Aug 2012
+      endDate: Jul 2016
+      summary: |
+        - Koordinerte daglig transport- og lagerdrift for 14 distribusjonspunkter i Sør-Norge
+        - Optimaliserte ruteplanlegging og bemanning, noe som reduserte transportkostnadene med 9 prosent
+        - Fulgt opp leveringspresisjon, avvik og forbedringstiltak i samarbeid med transportører
+        - Deltok i innføring av nytt WMS-system og opplæring av operative brukere
+      keywords:
+        - Transport
+        - Lagerdrift
+        - Ruteoptimalisering
+        - WMS
+  skills:
+    - name: Supply Chain Planning
+      level: Expert
+      keywords:
+        - S&OP
+        - Demand planning
+        - Capacity planning
+        - MRP
+    - name: Innkjøp og leverandørstyring
+      level: Advanced
+      keywords:
+        - Kontraktsforhandling
+        - Supplier relationship
+        - Innkjøpsanalyse
+        - Kategoristyring
+    - name: Logistikk og lager
+      level: Advanced
+      keywords:
+        - Lageroptimalisering
+        - Transportstyring
+        - WMS
+        - ERP
+    - name: Prosjektledelse
+      level: Advanced
+      keywords:
+        - Lean Six Sigma
+        - Endringsledelse
+        - Risikostyring
+        - Gevinstrealisering
+    - name: Forretningssystemer
+      level: Advanced
+      keywords:
+        - SAP
+        - Power BI
+        - Excel
+        - Ariba
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Morsmål
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Forretningsforhandlinger
+        - TOEFL 110
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grunnleggende kommunikasjon
+  awards:
+    - title: Årets innkjøpsleder
+      awarder: Norsk Innkjøpsforum
+      date: Nov 2019
+      summary: |
+        - Tildelt for strategisk leverandørarbeid og dokumenterte besparelser i Fjordvik Handel AS
+  certificates:
+    - name: Certified Supply Chain Professional
+      issuer: ASCM
+      date: Mar 2022
+      url: https://www.ascm.org
+    - name: Lean Six Sigma Green Belt
+      issuer: Norsk Lean Forum
+      date: Sep 2018
+      url: https://www.leanforum.no
+  publications:
+    - name: Bærekraftige forsyningskjeder i Norden
+      publisher: Magma
+      releaseDate: Apr 2023
+      url: https://www.magma.no
+      summary: |
+        - Fagartikkel om hvordan nordiske virksomheter kan kombinere kostnadseffektivitet med lavere utslipp
+        - Presenterer erfaringer med leverandørdialog, transportoptimalisering og sirkulære innkjøp
+  projects:
+    - name: Nordisk S&OP-innføring
+      description: Innføring av felles S&OP-prosess for alle nordiske enheter
+      startDate: Jan 2021
+      endDate: Dec 2022
+      summary: |
+        - Ledet tverrfaglig prosjekt med deltakere fra salg, drift, innkjøp og finans
+        - Etablerte felles prognoseprosess, møtestruktur og KPI-er for hele Norden
+        - Oppnådde bedre leveringspresisjon og lavere kapitalbinding i lager
+      keywords:
+        - S&OP
+        - Prosessforbedring
+        - Norden
+    - name: Leverandørrisiko og resiliens
+      description: Risikokartlegging av kritiske leverandører og innkjøpskategorier
+      startDate: Mar 2019
+      endDate: Nov 2020
+      summary: |
+        - Utviklet rammeverk for leverandørrisiko med vurdering av kapasitet, geografi og økonomisk stabilitet
+        - Laget beredskapsplaner for kritiske innsatsvarer og alternative leverandørkilder
+        - Reduserte avhengigheten av enkeltleverandører i tre prioriterte kategorier
+      keywords:
+        - Leverandørrisiko
+        - Resiliens
+        - Beredskap
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Langrenn
+        - Padling
+    - name: Litteratur
+      keywords:
+        - Fagbøker
+        - Samfunnsdebatt
+  volunteer:
+    - organization: Norsk Logistikkforening
+      url: https://www.logistikkforeningen.no
+      position: Mentor for unge logistikere
+      startDate: Jan 2020
+      summary: |
+        - Veileder unge fagpersoner innen logistikk, innkjøp og forsyningskjedestyring
+        - Bidrar med faglige innlegg og nettverksarrangementer for foreningens medlemmer
+        - Fremmer kunnskapsdeling om bærekraft, digitalisering og fremtidens forsyningskjeder
+
+locale:
+  language: no

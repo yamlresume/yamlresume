@@ -1,0 +1,230 @@
+content:
+  basics:
+    name: Marie-Claire Dubois
+    headline: Responsable Supply Chain et Logistique
+    phone: "+33 6 12 34 56 78"
+    email: marie-claire.dubois@example.com
+    url: https://marieclaire-dubois.fr
+    summary: |
+      - Responsable de la chaîne d'approvisionnement avec 8 ans d'expérience dans l'industrie et la distribution.
+      - Expertise en planification de la demande, gestion des stocks, achats et logistique internationale.
+      - Pilote de projets d'optimisation des flux et de réduction des coûts, avec une approche data-driven.
+      - Manager d'équipes pluridisciplinaires, reconnu pour la conduite du changement et la qualité des relations fournisseurs.
+  location:
+    address: 18 rue des Ateliers
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: "69003"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marieclaire-dubois
+      username: marieclaire-dubois
+  education:
+    - institution: Université de Lyon - IAE Lyon School of Management
+      url: https://iae.univ-lyon3.fr
+      degree: Master
+      area: Management de la chaîne d'approvisionnement et des achats
+      score: Mention Très Bien
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Gestion des opérations et de la production
+        - Achats et négociation fournisseurs
+        - Logistique internationale et transport
+        - Systèmes d'information ERP
+        - Management de projet
+        - Analyse de données appliquée à la supply chain
+      summary: |
+        - Formation orientée vers la performance des chaînes d'approvisionnement et l'optimisation des coûts.
+        - Projet de fin d'études consacré à la réduction des stocks dans un réseau de distribution multi-sites.
+        - Expérience acquise en gestion de projet, négociation et analyse quantitative.
+    - institution: IUT de Grenoble
+      url: https://www.iut-grenoble.fr
+      degree: Diploma
+      area: Gestion industrielle et logistique
+      score: Major de promotion
+      startDate: Sep 1, 2011
+      endDate: Jun 30, 2014
+      courses:
+        - Organisation industrielle
+        - Gestion des stocks
+        - Transport et distribution
+        - Comptabilité analytique
+        - Communication professionnelle
+      summary: |
+        - Bases solides en gestion industrielle, logistique et méthodes d'amélioration continue.
+        - Stage de fin d'études en entrepôt avec mission d'optimisation des emplacements de stockage.
+  work:
+    - name: Atelier Nordique
+      url: https://www.ateliernordique.fr
+      startDate: Jan 3, 2022
+      position: Responsable de la chaîne d'approvisionnement
+      summary: |
+        - Pilote la planification de la demande, le S&OP et les approvisionnements pour trois sites industriels.
+        - A réduit les ruptures de stock de 22 % et les coûts de transport de 11 % en deux ans.
+        - Négocie les contrats-cadres avec les fournisseurs stratégiques et sécurise les approvisionnements critiques.
+        - Encadre une équipe de 6 personnes et déploie un tableau de bord mensuel des KPI supply chain.
+      keywords:
+        - Planification
+        - 'S&OP'
+        - Négociation
+        - ERP SAP
+        - Management
+    - name: Maison Verte Distribution
+      url: https://www.maisonverte-distribution.fr
+      startDate: Mar 5, 2018
+      endDate: Dec 17, 2021
+      position: Chef de projet logistique
+      summary: |
+        - Coordonné la refonte du réseau de distribution pour 120 points de vente en France et en Belgique.
+        - Piloté les appels d'offres transport et réduit le coût au colis de 9 %.
+        - Mis en place un processus de dédouanement simplifié pour les importations hors Union européenne.
+        - Animé le suivi des indicateurs de service, de stock et de qualité avec les équipes commerciales.
+      keywords:
+        - Projet
+        - Transport
+        - Douane
+        - KPI
+    - name: Sélection Terroir
+      url: https://www.selection-terroir.fr
+      startDate: Sep 1, 2016
+      endDate: Feb 28, 2018
+      position: Analyste approvisionnements
+      summary: |
+        - Produit les prévisions de vente et les plans d'approvisionnement pour 450 références.
+        - Suivi les stocks, les délais fournisseurs et les écarts entre prévisions et réalisations.
+        - Automatisé les reportings hebdomadaires sous Excel et Power BI.
+        - Participé aux négociations annuelles et à l'évaluation de la performance fournisseurs.
+      keywords:
+        - Prévisions
+        - Stocks
+        - Achats
+        - Excel
+  skills:
+    - name: Planification et prévisions
+      level: Expert
+      keywords:
+        - 'S&OP'
+        - Prévisions de la demande
+        - Gestion des stocks
+        - Réapprovisionnement
+    - name: Achats et négociation
+      level: Advanced
+      keywords:
+        - Achats directs
+        - Achats indirects
+        - Appels d'offres
+        - Contrats fournisseurs
+    - name: Logistique internationale
+      level: Advanced
+      keywords:
+        - Incoterms 2020
+        - Transport maritime
+        - Douane
+        - Import-export
+    - name: Systèmes et données
+      level: Advanced
+      keywords:
+        - ERP SAP
+        - Power BI
+        - Excel avancé
+        - Tableaux de bord
+    - name: Amélioration continue
+      level: Advanced
+      keywords:
+        - Lean Six Sigma
+        - Kaizen
+        - Cartographie des flux
+        - KPI
+    - name: Management d'équipe
+      level: Expert
+      keywords:
+        - Encadrement
+        - Coaching
+        - Gestion du changement
+        - Communication
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+        - Rédaction professionnelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Négociations internationales
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Niveau B1
+        - Échanges fournisseurs
+  awards:
+    - title: Prix de l'innovation logistique
+      date: Nov 2023
+      awarder: Association Française de Logistique
+      summary: |
+        - Récompense décernée pour un projet ayant réduit les ruptures de 18 % sur la gamme fraîche.
+        - Distinction pour la qualité de la collaboration avec les fournisseurs et les équipes commerciales.
+  certificates:
+    - name: Certified Supply Chain Professional (CSCP)
+      issuer: APICS
+      date: Jun 2021
+      url: https://www.ascm.org/credentials/cscp/
+    - name: Lean Six Sigma Green Belt
+      issuer: Institut Lean France
+      date: Sep 2019
+      url: https://www.institut-lean-france.fr/
+  publications:
+    - name: Réduire l'empreinte carbone des chaînes logistiques régionales
+      publisher: Revue Logistique et Management
+      releaseDate: Mar 2022
+      url: https://www.logistique-management.fr/article/empreinte-carbone-chaines-regionales
+      summary: |
+        - Article consacré aux leviers de mutualisation logistique entre PME régionales.
+        - Analyse des gains environnementaux et économiques observés sur trois ans.
+  projects:
+    - name: Refonte des flux multi-sites
+      url: https://marieclaire-dubois.fr/projets/flux-multi-sites
+      description: Projet d'harmonisation des approvisionnements sur trois sites
+        industriels.
+      startDate: Feb 1, 2023
+      endDate: Oct 31, 2023
+      summary: |
+        - Cartographie des flux et diagnostic des goulets d'étranglement sur trois sites.
+        - Déploiement d'un processus S&OP commun et d'indicateurs partagés.
+        - Résultat : baisse de 15 % des stocks de sécurité et amélioration du taux de service à 97 %.
+      keywords:
+        - 'S&OP'
+        - Optimisation
+        - Multi-sites
+        - Conduite du changement
+  interests:
+    - name: Randonnée
+      keywords:
+        - Trail
+        - Alpes
+        - Bivouac
+    - name: Œnologie
+      keywords:
+        - Dégustation
+        - Vins de la Loire
+        - Accords mets-vins
+    - name: Lecture
+      keywords:
+        - Essais
+        - Biographies
+        - Romans policiers
+  volunteer:
+    - organization: Réseau Logistique Solidaire
+      url: https://www.reseau-logistique-solidaire.fr
+      position: Mentor bénévole
+      startDate: Sep 1, 2019
+      summary: |
+        - Accompagne des demandeurs d'emploi dans leur reconversion vers les métiers de la logistique.
+        - Anime des ateliers sur les bases de la gestion des stocks et de la préparation de commandes.
+        - Contribue à l'organisation d'événements de mise en relation avec des entreprises locales.
+
+locale:
+  language: fr

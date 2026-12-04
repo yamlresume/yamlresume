@@ -1,0 +1,248 @@
+content:
+  basics:
+    name: 陳嘉豪
+    headline: 資深電力系統工程師 | 註冊專業工程師
+    phone: +852 9123 4567
+    email: ka-ho.chan@example.com
+    url: https://www.chan-energy.com
+    summary: |
+      擁有超過十年電力系統設計、項目管理及現場調試經驗的註冊專業工程師，專注於高壓配電、繼電保護及可再生能源併網項目。
+
+      - 精通電力系統分析、短路計算、保護協調及接地設計，熟悉香港電力條例及供電機構併網要求
+      - 曾領導多個由規劃、設計、採購到調試的跨部門工程項目，確保按時、按預算及符合安全標準交付
+      - 擅長使用 ETAP、AutoCAD、MATLAB/Simulink 及 SCADA 系統，並具備 PLC 與變電站自動化經驗
+      - 重視團隊協作與知識傳承，能有效協調承建商、顧問、政府部門及供電機構
+  location:
+    address: 香港九龍紅磡海逸道8號
+    city: 香港
+    region: 九龍
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chan-ka-ho-energy
+      username: chan-ka-ho-energy
+    - network: GitHub
+      url: https://github.com/chan-energy
+      username: chan-energy
+  education:
+    - institution: 香港理工大學
+      url: https://www.polyu.edu.hk
+      degree: Master
+      area: 電力系統工程
+      score: "3.8/4.0"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2014
+      courses:
+        - 電力系統分析
+        - 高壓工程
+        - 繼電保護與自動化
+        - 可再生能源併網
+        - 電力電子
+        - 項目管理
+      summary: |
+        - 主修電力系統穩定性、保護協調及智能電網技術
+        - 畢業論文研究分散式發電對香港低壓配電網的影響
+        - 獲院長嘉許名單及工程學院獎學金
+    - institution: 香港城市大學
+      url: https://www.cityu.edu.hk
+      degree: Bachelor
+      area: 電機工程
+      score: "3.5/4.0"
+      startDate: Sep 1, 2008
+      endDate: Jul 1, 2012
+      courses:
+        - 電路理論
+        - 電機機械
+        - 控制系統
+        - 電力系統基礎
+        - 工程數學
+      summary: |
+        - 奠定理論與實務基礎，包括電路、電機機械及控制系統
+        - 參與校內太陽能發電監測系統專題項目
+        - 於暑期實習中協助低壓配電盤設計與測試
+  work:
+    - name: 香港電力工程顧問有限公司
+      url: https://www.hkpowereng.com.hk
+      position: 高級電力系統工程師
+      startDate: Mar 1, 2019
+      summary: |
+        - 領導高壓配電及變電站項目，負責概念設計、負載計算、短路分析及保護設定
+        - 與供電機構協調併網申請、技術審查及送電測試，確保符合《電力條例》及相關守則
+        - 管理由見習工程師、設計師及承建商組成的項目團隊，監控進度、成本及風險
+        - 開發 ETAP 自動化腳本及標準設計模板，將保護協調研究時間縮短約 30%
+        - 主持設計評審及安全事故調查，推動零事故文化及持續改善
+      keywords:
+        - 高壓配電
+        - 繼電保護
+        - 變電站自動化
+        - 項目管理
+        - 併網協調
+    - name: 亞洲能源系統有限公司
+      url: https://www.asiaenergysystems.com.hk
+      position: 電力工程師
+      startDate: Jun 1, 2014
+      endDate: Feb 28, 2019
+      summary: |
+        - 負責商業及數據中心項目的低壓至 11 kV 配電系統設計、計算及圖紙審核
+        - 執行保護協調、接地設計、電纜選型及諧波分析，編製技術規格與標書
+        - 參與可再生能源併網研究，包括太陽能光伏及備用發電機系統
+        - 支援現場調試、故障排查及客戶技術培訓，提升系統可靠性
+        - 與供應商合作引入智能電錶及能源管理方案，協助客戶節能減排
+      keywords:
+        - 配電設計
+        - 保護協調
+        - 數據中心
+        - 可再生能源
+        - 現場調試
+    - name: 華南電機工程有限公司
+      url: https://www.southchinaelec.com.hk
+      position: 助理電力工程師
+      startDate: Jul 1, 2012
+      endDate: May 31, 2014
+      summary: |
+        - 協助資深工程師完成低壓配電盤、發電機及 UPS 系統設計與計算
+        - 編製單線圖、設備清單及測試報告，確保符合客戶及法定要求
+        - 參與工地巡查及驗收測試，協調承建商解決安裝問題
+        - 學習並應用香港電力供應商之併網程序及安全規範
+      keywords:
+        - 低壓配電
+        - UPS
+        - 發電機
+        - 測試驗收
+        - 工程圖紙
+  skills:
+    - name: 電力系統分析
+      level: Expert
+      keywords:
+        - ETAP
+        - 短路計算
+        - 保護協調
+        - 負載潮流
+        - 接地設計
+    - name: 電力設計與繪圖
+      level: Advanced
+      keywords:
+        - AutoCAD
+        - Revit MEP
+        - 單線圖
+        - 配電盤設計
+        - 電纜選型
+    - name: 自動化與控制
+      level: Advanced
+      keywords:
+        - PLC
+        - SCADA
+        - Modbus
+        - 變電站自動化
+        - 繼電保護
+    - name: 可再生能源
+      level: Advanced
+      keywords:
+        - 太陽能光伏
+        - 併網研究
+        - 儲能系統
+        - 能源管理
+    - name: 項目管理
+      level: Advanced
+      keywords:
+        - 標書編製
+        - 成本控制
+        - 風險管理
+        - 承建商協調
+        - 安全審核
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - 技術報告撰寫
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 商務溝通
+        - 普通話水平測試二級甲等
+  awards:
+    - title: 傑出工程項目獎
+      date: Nov 2022
+      awarder: 香港工程師學會
+      summary: |
+        表揚在啟德區域供冷系統擴建項目中，於電力系統設計、併網協調及安全管理方面的卓越表現。
+    - title: 院長嘉許名單
+      date: Jun 2013
+      awarder: 香港理工大學工程學院
+      summary: |
+        因學術成績優異及研究表現突出而獲嘉許。
+  certificates:
+    - name: 註冊專業工程師（電機）
+      issuer: 香港工程師學會
+      date: Mar 2018
+      url: https://www.hkie.org.hk
+    - name: 特許工程師
+      issuer: Engineering Council UK
+      date: Sep 2019
+      url: https://www.engc.org.uk
+    - name: PMP 項目管理專業人士
+      issuer: Project Management Institute
+      date: May 2021
+      url: https://www.pmi.org
+  publications:
+    - name: 分散式太陽能發電對香港低壓配電網的影響
+      publisher: 香港工程師學會學報
+      releaseDate: Dec 2016
+      url: https://www.hkie.org.hk/publications
+      summary: |
+        - 分析高滲透率光伏併網對電壓調節及保護協調的影響
+        - 提出適用於香港稠密城市環境的改善建議
+  projects:
+    - name: 啟德區域供冷系統電力擴建
+      url: https://www.hkpowereng.com.hk/projects/kai-tak-dcs
+      description: 為區域供冷系統擴建提供高壓配電及保護設計
+      startDate: Jan 2021
+      endDate: Dec 2023
+      summary: |
+        - 設計 11 kV 環網供電方案及繼電保護設定，支援新增冷卻機組
+        - 協調供電機構完成併網審查及送電測試
+        - 引入數碼化保護繼電器及 SCADA 監控，提升運維效率
+      keywords:
+        - 區域供冷
+        - 高壓配電
+        - SCADA
+    - name: 數據中心可再生能源整合研究
+      url: https://www.asiaenergysystems.com.hk/projects/dc-renewables
+      description: 研究太陽能與儲能系統於數據中心供電的可行性
+      startDate: Mar 2020
+      endDate: Nov 2021
+      summary: |
+        - 建立 ETAP 模型評估光伏及儲能對供電可靠性的影響
+        - 提出分階段投資及併網策略，降低峰值需量及碳排放
+      keywords:
+        - 可再生能源
+        - 儲能
+        - 數據中心
+  interests:
+    - name: 專業發展
+      keywords:
+        - 智能電網
+        - 電力市場
+        - 工程教育
+    - name: 戶外活動
+      keywords:
+        - 遠足
+        - 單車
+        - 攝影
+  volunteer:
+    - organization: 香港工程師學會青年會員事務委員會
+      url: https://www.hkie.org.hk
+      position: 義務導師
+      startDate: Sep 2020
+      summary: |
+        - 為見習工程師提供職涯指導及技術分享
+        - 協助舉辦電力工程研討會及工地參觀
+        - 推動青年工程師參與社區能源教育
+
+locale:
+  language: zh-hant-hk

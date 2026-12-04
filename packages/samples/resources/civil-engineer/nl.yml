@@ -1,0 +1,191 @@
+content:
+  basics:
+    name: Lisa van den Berg
+    headline: 'Civiel Ingenieur | Waterbouw & Infrastructuur'
+    phone: '+31 6 1234 5678'
+    email: lisa.vandenberg@example.nl
+    url: https://lisavandenberg.nl
+    summary: |
+      - Civiel ingenieur met 7+ jaar ervaring in waterbouw, infrastructuur en stedelijke ontwikkeling
+      - Sterk in het vertalen van complexe technische vraagstukken naar haalbare en duurzame ontwerpen
+      - Ervaren in projectmanagement, stakeholdermanagement en het aansturen van multidisciplinaire teams
+      - Gedreven door klimaatadaptatie, circulariteit en een leefbare openbare ruimte
+  location:
+    address: Maliebaan 45
+    city: Utrecht
+    region: Utrecht
+    country: Netherlands
+    postalCode: '3581 CD'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lisavandenberg
+      username: lisavandenberg
+    - network: Twitter
+      url: https://twitter.com/lisavdberg
+      username: lisavdberg
+  education:
+    - institution: Technische Universiteit Delft
+      url: https://www.tudelft.nl
+      degree: Master
+      area: Civiele Techniek
+      score: '8.3/10'
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Waterbouwkunde
+        - Constructief Ontwerp
+        - Hydrologie
+        - Geotechniek
+        - Projectmanagement
+        - Duurzame Infrastructuur
+      summary: |
+        - Afgestudeerd met specialisatie in waterbouw en kustwaterstaatkunde
+        - Afstudeeronderzoek naar de invloed van klimaatverandering op dijken langs het Markermeer
+        - Certificaten behaald voor Constructief Ontwerp en Projectmanagement
+  work:
+    - name: Delta Infra Advies
+      url: https://www.deltainfra.nl
+      position: Senior Civiel Ingenieur
+      startDate: Jan 1, 2021
+      summary: |
+        - Verantwoordelijk voor het ontwerp en de uitvoering van dijkversterkingsprojecten langs de Nederlandse kust
+        - Leidt multidisciplinaire projectteams van 8 tot 12 professionals en bewaakt planning, budget en kwaliteit
+        - Ontwikkelt duurzame oplossingen voor klimaatadaptatie en natuur-inclusieve waterbouw
+        - Onderhoudt contacten met Rijkswaterstaat, waterschappen en gemeenten
+      keywords:
+        - Waterbouw
+        - Infrastructuur
+        - Duurzaamheid
+        - BIM
+    - name: Gemeente Utrecht
+      url: https://www.utrecht.nl
+      position: Civiel Ingenieur
+      startDate: Sep 1, 2016
+      endDate: Dec 31, 2020
+      summary: |
+        - Ontwierp en begeleidde de herinrichting van openbare ruimte en stedelijke infrastructuur
+        - Voerde technische haalbaarheidsstudies uit voor bruggen, kades en rioleringssystemen
+        - Werkte samen met architecten, aannemers en bewoners aan integrale gebiedsontwikkeling
+        - Bewaakte vergunningen en zorgde voor naleving van veiligheids- en milieueisen
+      keywords:
+        - Stedelijke Inrichting
+        - Wegenbouw
+        - Riolering
+        - Participatie
+  skills:
+    - name: Waterbouw
+      level: Expert
+      keywords:
+        - Dijkversterking
+        - Kustwaterbouw
+        - Hydraulica
+        - Rivierkunde
+    - name: Constructief Ontwerp
+      level: Advanced
+      keywords:
+        - Betonconstructies
+        - Staalconstructies
+        - SCIA Engineer
+        - AutoCAD Civil 3D
+    - name: Projectmanagement
+      level: Advanced
+      keywords:
+        - PRINCE2
+        - Scrum
+        - Stakeholdermanagement
+        - Planning
+    - name: Data en Software
+      level: Intermediate
+      keywords:
+        - Python
+        - GIS
+        - QGIS
+        - BIM
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Goethe B1
+  awards:
+    - title: Beste Afstudeerproject Waterbouw
+      date: Jul 2016
+      awarder: Technische Universiteit Delft
+      summary: |
+        Prijs voor het meest innovatieve afstudeeronderzoek naar duurzame dijkversterking en klimaatadaptatie.
+  certificates:
+    - name: VCA VOL
+      issuer: SSVV
+      date: Mar 2018
+      url: https://www.ssvv.nl/certificering/vca
+    - name: PRINCE2 Foundation
+      issuer: AXELOS
+      date: Nov 2019
+      url: https://www.axelos.com/certifications/prince2
+    - name: BIM Basis
+      issuer: BIM Loket
+      date: Feb 2020
+      url: https://www.bimloket.nl
+  publications:
+    - name: Duurzame dijkversterking in de praktijk
+      publisher: OTAR
+      releaseDate: Oct 2021
+      url: https://www.otar.nl/publicaties/duurzame-dijkversterking
+      summary: |
+        - Artikel over natuur-inclusieve dijkversterking en de toepassing van circulaire materialen
+        - Gepresenteerd op het Nationaal Waterbouwkunde Congres 2021
+  projects:
+    - name: Herinrichting Stationsplein Utrecht
+      url: https://www.utrecht.nl/stationsplein
+      description: Herinrichting van het stationsplein met meer ruimte voor
+        voetgangers en groen.
+      startDate: Feb 2022
+      endDate: Nov 2023
+      summary: |
+        - Ontwerp en uitvoering van een autoluw stationsplein met brede trottoirs en fietsvoorzieningen
+        - Integratie van regenwaterbuffering en groene zones voor klimaatadaptatie
+        - Samenwerking met ProRail, NS en bewonersplatforms
+      keywords:
+        - Stedelijke Inrichting
+        - Duurzaamheid
+        - Verkeerskunde
+    - name: Dijkversterking Markermeer
+      url: https://www.deltainfra.nl/projecten/markermeer
+      description: Versterking van een dijkvak langs het Markermeer.
+      startDate: Mar 2018
+      endDate: Dec 2020
+      summary: |
+        - Technisch ontwerp en uitvoeringsbegeleiding van een 4 kilometer lang dijkvak
+        - Toepassing van zandige oplossingen en natuur-inclusieve voorzieningen
+        - Risicoanalyse en veiligheidsbeoordeling volgens het Wettelijk Beoordelingsinstrumentarium
+      keywords:
+        - Waterbouw
+        - Dijkversterking
+        - Risicoanalyse
+  interests:
+    - name: Duurzaamheid
+      keywords:
+        - Circulair Bouwen
+        - Energietransitie
+        - Klimaatadaptatie
+    - name: Sport
+      keywords:
+        - Hardlopen
+        - Wielrennen
+        - Zeilen
+  volunteer:
+    - organization: Stichting Techniekpromotie
+      url: https://www.techniekpromotie.nl
+      position: Gastdocent
+      startDate: Sep 2019
+      summary: |
+        - Verzorgt gastlessen op middelbare scholen over civiele techniek en waterbouw
+        - Inspireert jongeren voor techniek en duurzame infrastructuur
+
+locale:
+  language: nl

@@ -1,0 +1,189 @@
+content:
+  basics:
+    name: Lucía Fernández Moreno
+    headline: 'Contadora Pública | Auditoría, Fiscalidad y Reporting Financiero'
+    phone: "+34 612 345 678"
+    email: lucia.fernandez.moreno@example.com
+    url: https://www.luciafernandez.es
+    summary: |
+      Contadora pública con más de ocho años de experiencia en auditoría financiera, contabilidad y cumplimiento fiscal para empresas nacionales e internacionales.
+
+      - Especializada en cierres contables, elaboración de estados financieros bajo NIIF y planificación fiscal.
+      - Experiencia en coordinación de equipos, implantación de ERP y optimización de procesos contables.
+      - Orientada al detalle, con sólida capacidad analítica y comunicación con dirección y auditores externos.
+  location:
+    address: Calle de Serrano 45, 4º B
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28004"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lucia-fernandez-moreno
+      username: lucia-fernandez-moreno
+  education:
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Administración y Dirección de Empresas
+      score: "8.7/10"
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2018
+      courses:
+        - Contabilidad Financiera
+        - Contabilidad de Costes
+        - Fiscalidad Empresarial
+        - Auditoría Financiera
+        - Análisis de Estados Financieros
+        - Derecho Mercantil
+      summary: |
+        - Formación sólida en contabilidad, finanzas y fiscalidad empresarial.
+        - Trabajo final orientado al análisis de la información financiera en pymes.
+    - institution: EAE Business School
+      url: https://www.eae.es
+      degree: Master
+      area: Auditoría y Contabilidad
+      score: "9.1/10"
+      startDate: Sep 1, 2018
+      endDate: Jul 15, 2019
+      courses:
+        - Normas Internacionales de Información Financiera
+        - Auditoría de Cuentas
+        - Consolidación de Estados Financieros
+        - Control Interno
+      summary: |
+        - Especialización en auditoría de cuentas y reporting bajo NIIF.
+        - Desarrollo de casos prácticos de control interno y gestión de riesgos.
+  work:
+    - name: Nexo Auditores y Consultores S.L.
+      url: https://www.nexoauditores.es
+      position: Contadora Senior
+      startDate: Jan 10, 2022
+      summary: |
+        - Responsable del cierre mensual y anual de sociedades nacionales e internacionales.
+        - Preparación de estados financieros bajo NIIF y reporting para grupo matriz.
+        - Coordinación de auditorías externas y atención de requerimientos fiscales.
+        - Supervisión de un equipo de tres contadores junior y revisión de conciliaciones.
+        - Optimización del proceso de cierre mediante automatizaciones en Excel y Power BI.
+      keywords:
+        - Cierre contable
+        - NIIF
+        - Auditoría
+        - Fiscalidad
+        - Reporting
+        - ERP
+    - name: Cartera Fiscal Asociados
+      url: https://www.carterafiscal.es
+      position: Contadora Junior
+      startDate: Sep 1, 2018
+      endDate: Dec 31, 2021
+      summary: |
+        - Contabilización de facturas, bancos, nóminas y asientos de regularización.
+        - Elaboración de liquidaciones de IVA, retenciones e Impuesto de Sociedades.
+        - Preparación de documentación para inspecciones y requerimientos tributarios.
+        - Conciliación de cuentas y análisis de desviaciones presupuestarias.
+      keywords:
+        - IVA
+        - Impuesto de sociedades
+        - Conciliación
+        - Nóminas
+        - Excel
+  skills:
+    - name: Contabilidad y Fiscalidad
+      level: Expert
+      keywords:
+        - Contabilidad general
+        - Cierre contable
+        - NIIF
+        - IVA
+        - Impuesto de sociedades
+    - name: Auditoría y Control
+      level: Advanced
+      keywords:
+        - Auditoría financiera
+        - Control interno
+        - Gestión de riesgos
+        - Conciliaciones
+    - name: Herramientas y Reporting
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - A3con
+        - Sage
+        - Excel avanzado
+        - Power BI
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1
+        - Business English Certificate
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - B2
+  awards:
+    - title: Premio al Mejor Expediente Académico
+      date: Jun 2018
+      awarder: Universidad Complutense de Madrid
+      summary: |
+        Reconocimiento otorgado al mejor expediente de la promoción en Administración y Dirección de Empresas.
+  certificates:
+    - name: Certificado de Auditor Interno (CIA)
+      issuer: Instituto de Auditores Internos de España
+      date: Mar 2021
+      url: https://www.iaiespana.es/certificaciones
+    - name: Curso Superior de Fiscalidad Empresarial
+      issuer: Centro de Estudios Financieros
+      date: Nov 2020
+      url: https://www.cef.es
+  publications:
+    - name: Guía práctica para el cierre contable en pymes
+      publisher: Revista de Contabilidad y Fiscalidad
+      releaseDate: Oct 2022
+      url: https://www.revistacontabilidad.es
+      summary: |
+        - Artículo técnico sobre buenas prácticas para el cierre contable y fiscal en pequeñas y medianas empresas.
+        - Incluye recomendaciones de control interno y calendario de obligaciones tributarias.
+  projects:
+    - name: Digitalización del ciclo contable
+      startDate: Feb 1, 2023
+      endDate: Nov 30, 2023
+      description: Proyecto de migración del sistema contable a SAP S/4HANA.
+      summary: |
+        - Lideré la definición de procesos contables y la validación de datos maestros.
+        - Coordiné pruebas de integración y formación a usuarios de los departamentos financieros.
+        - Reduje en un 30% el tiempo de preparación del cierre mensual.
+      keywords:
+        - ERP
+        - SAP
+        - Automatización
+        - Cierre contable
+  interests:
+    - name: Análisis económico
+      keywords:
+        - Informes financieros
+        - Actualidad fiscal
+        - Novela histórica
+    - name: Deporte
+      keywords:
+        - Senderismo
+        - Natación
+        - Ciclismo
+  volunteer:
+    - organization: Fundación Contabilidad Solidaria
+      position: Asesora fiscal voluntaria
+      startDate: Sep 1, 2019
+      endDate: Jun 30, 2023
+      url: https://www.contabilidadsolidaria.org
+      summary: |
+        - Asesoramiento contable y fiscal a entidades sin ánimo de lucro.
+        - Revisión de cuentas anuales y preparación de documentación para subvenciones.
+        - Formación básica en contabilidad a voluntarios de la fundación.
+
+locale:
+  language: es

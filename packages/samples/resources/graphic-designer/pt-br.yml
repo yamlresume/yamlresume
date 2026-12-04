@@ -1,0 +1,234 @@
+content:
+  basics:
+    name: Mariana Costa Ribeiro
+    headline: Designer Gráfico Sênior | Branding e Identidade Visual
+    phone: "+55 11 98765-4321"
+    email: mariana.ribeiro@exemplo.com.br
+    url: https://www.marianaribeiro.design
+    summary: |
+      - Designer gráfico com mais de 8 anos de experiência em branding, identidade visual e design editorial
+      - Especialista em traduzir estratégias de marca em sistemas visuais coesos e memoráveis
+      - Domínio avançado do Adobe Creative Suite, Figma e ferramentas de prototipagem
+      - Colaboração próxima com equipes de marketing, produto e desenvolvimento para entregas consistentes
+      - Olhar apurado para tipografia, composição, cor e acessibilidade visual
+  location:
+    address: Rua das Palmeiras, 245, Vila Madalena
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: "05445-000"
+  profiles:
+    - network: Behance
+      url: https://www.behance.net/marianaribeiro
+      username: marianaribeiro
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marianaribeiro
+      username: marianaribeiro
+    - network: Instagram
+      url: https://www.instagram.com/marianaribeiro.design
+      username: marianaribeiro.design
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Design Gráfico
+      score: "8.9"
+      startDate: Mar 1, 2014
+      endDate: Dec 15, 2018
+      courses:
+        - Fundamentos do Design
+        - Tipografia
+        - Teoria da Cor
+        - Design Editorial
+        - Identidade Visual
+        - Ilustração Digital
+        - Design de Embalagem
+        - História do Design
+      summary: |
+        - Formação sólida em processos criativos, pesquisa visual e produção gráfica
+        - Desenvolvimento de projetos acadêmicos com foco em identidade de marca e comunicação impressa
+        - Participação em workshops de tipografia e experimentação com técnicas analógicas e digitais
+  work:
+    - name: Estúdio Aurora
+      url: https://www.estudioaurora.com.br
+      position: Designer Gráfico Sênior
+      startDate: Jan 10, 2022
+      summary: |
+        - Liderança de projetos de identidade visual para clientes de moda, gastronomia e cultura
+        - Desenvolvimento de manuais de marca, sistemas tipográficos e diretrizes de aplicação
+        - Direção de arte para campanhas digitais e impressas, garantindo consistência entre canais
+        - Mentoria de designers juniores e revisão de entregas criativas
+        - Colaboração com equipes de produto e marketing em lançamentos e reposicionamentos de marca
+      keywords:
+        - Branding
+        - Identidade Visual
+        - Direção de Arte
+        - Design Editorial
+        - Mentoria
+    - name: Agência Pixel Criativo
+      url: https://www.pixelcriativo.com.br
+      position: Designer Gráfico Pleno
+      startDate: Feb 1, 2019
+      endDate: Dec 20, 2021
+      summary: |
+        - Criação de peças gráficas para campanhas de mídia digital e offline
+        - Desenvolvimento de layouts para sites, landing pages e materiais promocionais
+        - Adaptação de identidades visuais para diferentes formatos e públicos
+        - Atuação em equipe multidisciplinar com prazos curtos e múltiplos clientes
+      keywords:
+        - Design Digital
+        - Campanhas
+        - Layout
+        - Adobe Creative Suite
+    - name: Freelance
+      url: https://www.marianaribeiro.design
+      position: Designer Gráfico Freelancer
+      startDate: Jan 1, 2017
+      endDate: Jan 31, 2019
+      summary: |
+        - Atendimento a pequenos negócios e artistas independentes em projetos de identidade visual
+        - Criação de logotipos, cartões de visita, embalagens e materiais para redes sociais
+        - Gestão de cronogramas, orçamentos e relacionamento com fornecedores gráficos
+      keywords:
+        - Freelance
+        - Pequenos Negócios
+        - Embalagem
+        - Redes Sociais
+  skills:
+    - name: Branding e Identidade Visual
+      level: Expert
+      keywords:
+        - Estratégia de Marca
+        - Sistema Visual
+        - Manual de Marca
+        - Logotipo
+        - Tipografia
+    - name: Design Editorial
+      level: Advanced
+      keywords:
+        - InDesign
+        - Revistas
+        - Livros
+        - Diagramação
+    - name: Ferramentas de Design
+      level: Expert
+      keywords:
+        - Adobe Illustrator
+        - Adobe Photoshop
+        - Adobe InDesign
+        - Figma
+        - CorelDRAW
+    - name: Motion e Prototipagem
+      level: Intermediate
+      keywords:
+        - After Effects
+        - Prototipagem
+        - Animações
+        - Figma
+    - name: Ilustração Digital
+      level: Advanced
+      keywords:
+        - Procreate
+        - Vetor
+        - Pintura Digital
+        - Storyboard
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Nativo
+        - Fluente
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - Reuniões Internacionais
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversação
+        - Leitura Técnica
+  awards:
+    - title: Prêmio Design Brasil — Identidade Visual
+      date: Oct 2023
+      awarder: Associação Brasileira de Design
+      summary: |
+        - Reconhecimento pelo projeto de rebranding do Café Bela Vista
+        - Destaque em coerência visual, aplicação tipográfica e impacto na experiência do cliente
+  certificates:
+    - name: Adobe Certified Professional - Illustrator
+      issuer: Adobe
+      date: Mar 2021
+      url: https://www.adobe.com/br/certification.html
+    - name: Design de Identidade Visual
+      issuer: ESPM
+      date: Jul 2020
+      url: https://www.espm.br
+  publications:
+    - name: O papel da tipografia na construção de marcas memoráveis
+      publisher: Revista Design & Cultura
+      releaseDate: Jun 2022
+      url: https://www.revistadesignecultura.com.br/artigos/tipografia-marcas
+      summary: |
+        - Artigo sobre escolhas tipográficas e seus efeitos na percepção de marca
+        - Estudo de casos de identidades visuais brasileiras contemporâneas
+        - Reflexões sobre legibilidade, personalidade e consistência visual
+  projects:
+    - name: Rebranding Café Bela Vista
+      url: https://www.behance.net/gallery/123456789/Rebranding-Cafe-Bela-Vista
+      description: Projeto de rebranding para cafeteria artesanal em São Paulo
+      startDate: Mar 2023
+      endDate: Aug 2023
+      summary: |
+        - Nova identidade visual inspirada no processo artesanal de torra e preparo do café
+        - Desenvolvimento de logotipo, paleta de cores, tipografia e aplicações em embalagens
+        - Manual de marca com diretrizes para ambientes físicos, redes sociais e materiais impressos
+        - Aumento de reconhecimento da marca e melhoria na experiência do cliente
+      keywords:
+        - Rebranding
+        - Embalagem
+        - Cafeteria
+        - Identidade Visual
+    - name: Identidade Visual Editora Horizonte
+      url: https://www.behance.net/gallery/987654321/Identidade-Visual-Editora-Horizonte
+      description: Sistema visual para editora independente de livros de arte
+      startDate: Feb 2022
+      endDate: Jul 2022
+      summary: |
+        - Criação de sistema gráfico flexível para coleções e séries editoriais
+        - Definição de grades, tipografia e critérios de capa para diferentes linhas de produto
+        - Aplicação em catálogos, marcadores e materiais de divulgação
+      keywords:
+        - Design Editorial
+        - Livros
+        - Sistema Visual
+        - Tipografia
+  interests:
+    - name: Fotografia
+      keywords:
+        - Fotografia Analógica
+        - Retratos
+        - Paisagens Urbanas
+    - name: Música
+      keywords:
+        - Vinil
+        - MPB
+        - Jazz
+    - name: Artesanato
+      keywords:
+        - Cerâmica
+        - Encadernação
+        - Bordado
+  volunteer:
+    - organization: Projeto Design para Todos
+      url: https://www.designparatodos.org.br
+      position: Mentor de Design
+      startDate: Mar 2020
+      endDate: Dec 2023
+      summary: |
+        - Mentoria gratuita para jovens em início de carreira na área de design gráfico
+        - Apoio na construção de portfólios e preparação para processos seletivos
+        - Organização de oficinas de tipografia e identidade visual em escolas públicas
+
+locale:
+  language: pt-br

@@ -1,0 +1,180 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Advokat med spesialisering i entrepriserett og kontraktsrett
+    phone: '+47 22 12 34 56'
+    email: ingrid.solberg@solbergadvokat.no
+    url: https://www.solbergadvokat.no
+    summary: |
+      - Erfaren advokat med spesialisering i entrepriserett, kontraktsrett og tvisteløsning
+      - Dokumentert prosedyreerfaring fra tingrett og lagmannsrett, med fokus på kommersielle tvister
+      - Sterk forhandlingskompetanse og evne til å finne pragmatiske, forretningsorienterte løsninger
+      - Erfaren med compliance, due diligence og utarbeidelse av komplekse kontrakter
+  location:
+    address: Karl Johans gate 12
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: '0158'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingrid-solberg
+      username: ingrid-solberg
+  education:
+    - institution: Universitetet i Oslo
+      url: https://www.uio.no
+      degree: Master
+      area: Rettsvitenskap
+      score: A-
+      startDate: Aug 15, 2012
+      endDate: Jun 20, 2017
+      courses:
+        - Avtalerett
+        - Entrepriserett
+        - Tvisteløsning og sivilprosess
+        - Selskapsrett
+        - Arbeidsrett
+        - Forvaltningsrett
+        - Voldgift
+        - Rettsøkonomi
+      summary: |
+        - Fordypning i entrepriserett, kontraktsrett og tvisteløsning
+        - Skrev masteroppgave om kontraktsregulering i offentlige byggeprosjekter
+        - Deltok i studentdrevet rettshjelp og moot court-konkurranser
+  work:
+    - name: Advokatfirmaet Norden AS
+      url: https://www.nordenadvokat.no
+      position: Senioradvokat
+      startDate: Mar 1, 2021
+      summary: |
+        - Leder entreprise- og kontraktsteamet i komplekse bygge- og anleggsprosjekter
+        - Prosederer tvister for tingrett og lagmannsrett, med særlig vekt på entrepriserett
+        - Utarbeider og forhandler kontrakter etter NS 8405, NS 8406 og NS 8407
+        - Gjennomfører compliance- og due diligence-prosesser for nasjonale og internasjonale klienter
+        - Veileder yngre advokater og jurister i faglig utvikling og prosedyrearbeid
+      keywords:
+        - Entrepriserett
+        - Prosedyre
+        - Kontraktsrett
+        - Compliance
+    - name: 'Berg & Lund Advokatfirma DA'
+      url: https://www.berglund.no
+      position: Advokatfullmektig
+      startDate: Aug 1, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - Håndterte tvister innen entrepriserett, kjøpsrett og entrepriseforhold
+        - Bistod ved forhandlinger og utarbeidelse av kommersielle kontrakter
+        - Forberedte prosesskriv, stevninger og rettsmøter for tingretten
+        - Deltok i internasjonale voldgiftssaker med norsk og utenlandsk rett
+      keywords:
+        - Tvisteløsning
+        - Voldgift
+        - Kontraktsrett
+        - Kjøpsrett
+    - name: Finansklagenemnda
+      url: https://www.finkn.no
+      position: Jurist
+      startDate: Aug 1, 2017
+      endDate: Jul 31, 2018
+      summary: |
+        - Vurderte klagesaker innen forsikring og bank
+        - Skrev innstillinger og juridiske vurderinger
+        - Bidro til å utvikle retningslinjer for saksbehandling
+      keywords:
+        - Forsikringsrett
+        - Saksbehandling
+        - Juss
+  skills:
+    - name: Entrepriserett
+      level: Expert
+      keywords:
+        - NS 8405
+        - NS 8406
+        - NS 8407
+    - name: Kontraktsrett
+      level: Expert
+      keywords:
+        - Avtaletolkning
+        - Kontraktsutforming
+        - Forhandlinger
+    - name: Tvisteløsning
+      level: Advanced
+      keywords:
+        - Prosedyre
+        - Voldgift
+        - Tingrett
+        - Lagmannsrett
+    - name: Compliance
+      level: Advanced
+      keywords:
+        - GDPR
+        - Due diligence
+        - Antikorrupsjon
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 110
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - TestDaF B2
+  awards:
+    - title: Årets advokatfullmektig
+      awarder: Advokatforeningen
+      date: Jun 15, 2020
+      summary: |
+        Tildelt for fremragende faglig arbeid og engasjement i entrepriserett.
+  certificates:
+    - name: Advokatbevilling
+      issuer: Den Norske Advokatforening
+      date: Jan 10, 2019
+  publications:
+    - name: Kontraktsregulering i offentlige byggeprosjekter
+      publisher: Tidsskrift for Rettsvitenskap
+      releaseDate: Dec 1, 2022
+      url: https://www.idunn.no/tfr
+      summary: |
+        - Analyserer bruken av NS 8405 i offentlige anskaffelser
+        - Drøfter balansen mellom risiko og kontroll i entreprisekontrakter
+        - Foreslår konkrete kontraktsklausuler for bedre gjennomføring
+  projects:
+    - name: Klartale
+      url: https://www.klartale.no
+      description: Digital veiledningsportal for forbrukere innen avtalerett
+      startDate: Sep 1, 2019
+      endDate: Mar 1, 2020
+      summary: |
+        - Utviklet juridiske maler og sjekklister for forbrukeravtaler
+        - Bidro med faglig kvalitetssikring av innholdet
+        - Holdt workshops for brukere om kontraktsforståelse
+      keywords:
+        - Avtalerett
+        - Forbrukerrett
+        - Jusformidling
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Langrenn
+        - Fiske
+    - name: Litteratur
+      keywords:
+        - Krim
+        - Samfunnsdebatt
+  volunteer:
+    - organization: Jusshjelpa i Oslo
+      url: https://www.jusshjelpa.no
+      position: Studentveileder
+      startDate: Sep 1, 2014
+      endDate: Jun 1, 2017
+      summary: |
+        - Veiledet studenter i praktisk rettshjelp og saksbehandling
+        - Bidro med juridisk rådgivning til lavinntektsgrupper
+        - Organiserte fagkvelder om kontraktsrett og forbrukerrett
+
+locale:
+  language: no

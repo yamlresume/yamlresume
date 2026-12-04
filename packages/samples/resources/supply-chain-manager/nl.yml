@@ -1,0 +1,247 @@
+content:
+  basics:
+    name: Lotte van Dijk
+    headline: 'Supply Chain Manager | End-to-End Planning & Logistiek'
+    phone: '+31 6 12345678'
+    email: lotte.vandijk@example.nl
+    url: https://www.lottevandijk.nl
+    summary: |
+      Ervaren Supply Chain Manager met meer dan 9 jaar ervaring in end-to-end ketenregie, S&OP, voorraadbeheer en distributie binnen internationale food- en retailorganisaties. Ik combineer operationele daadkracht met data-gedreven analyse en weet cross-functionele teams duurzaam te verbeteren.
+
+      - Verantwoordelijk geweest voor supplychains met een omzetimpact van meer dan €250 miljoen en een voorraadwaarde van €40 miljoen.
+      - Sterk in het vertalen van vraagpatronen naar robuuste plannen, het verlagen van logistieke kosten en het verhogen van servicelevels.
+      - Ervaren leider die medewerkers coacht, stakeholders meeneemt en veranderingen van plan tot uitvoering brengt.
+      - Analytisch, resultaatgericht en gewend aan KPI-gestuurd werken in complexe, internationale omgevingen.
+  location:
+    address: Keizersgracht 241
+    city: Amsterdam
+    region: Noord-Holland
+    country: Netherlands
+    postalCode: '1016 EA'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lottevandijk
+      username: lottevandijk
+    - network: Twitter
+      url: https://twitter.com/lottevandijk
+      username: lottevandijk
+  education:
+    - institution: Technische Universiteit Delft
+      url: https://www.tudelft.nl
+      degree: Master
+      area: Transportkunde en Logistiek
+      score: '8.1'
+      startDate: Sep 1, 2011
+      endDate: Aug 31, 2013
+      courses:
+        - Operationeel Onderzoek
+        - Supply Chain Management
+        - Transporteconomie
+        - Distributielogistiek
+        - Besliskunde
+        - Duurzame Logistiek
+      summary: |
+        - Afgestudeerd op een simulatiemodel voor voorraadoptimalisatie in netwerken met korte houdbaarheid.
+        - Onderzoeksstage bij een internationale foodretailer, gericht op vraagvoorspelling en servicelevels.
+        - Extra vakken gevolgd in data-analyse en operations management.
+    - institution: Hogeschool Rotterdam
+      url: https://www.hogeschoolrotterdam.nl
+      degree: Bachelor
+      area: Logistiek en Economie
+      score: '7.8'
+      startDate: Sep 1, 2007
+      endDate: Jun 30, 2011
+      courses:
+        - Logistiek Management
+        - Inkoopmanagement
+        - Bedrijfseconomie
+        - Productieplanning
+        - Transportrecht
+      summary: |
+        - Basis gelegd in logistieke processen, kostenanalyse en operationeel management.
+        - Afstudeeronderzoek naar leverbetrouwbaarheid bij een regionale distributeur.
+  work:
+    - name: Vanderberg Foods
+      url: https://www.vanderbergfoods.nl
+      position: Senior Supply Chain Manager
+      startDate: Jan 1, 2021
+      summary: |
+        Eindverantwoordelijk voor de end-to-end supplychain van een portfolio met 1.200 SKU's, vier productielocaties en distributie naar retailers in de Benelux en Duitsland.
+
+        - Implementeerde een vernieuwd S&OP-proces, waardoor forecastnauwkeurigheid steeg van 71% naar 86% en out-of-stock met 24% daalde.
+        - Leidde een team van 12 planners en analisten; introduceerde weeksturing en duidelijke KPI's voor servicelevel, voorraad en kosten.
+        - Realiseerde €3,2 miljoen aan besparingen door netwerkoptimalisatie, betere leveranciersafspraken en herinrichting van veiligheidsvoorraad.
+        - Verantwoordelijk voor leverbetrouwbaarheid van 98,5% en het terugdringen van obsolete voorraad met 30%.
+      keywords:
+        - 'S&OP'
+        - Voorraadbeheer
+        - Netwerkoptimalisatie
+        - Teamcoaching
+        - KPI-sturing
+    - name: Noordzee Retail Group
+      url: https://www.noordzeeretail.nl
+      position: Supply Chain Manager
+      startDate: Mar 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        Verantwoordelijk voor planning, inkoop en distributie voor 180 winkels en de online kanalen in Nederland en België.
+
+        - Herontwierp de voorraadstrategie per assortimentsgroep, wat leidde tot 18% minder werkkapitaal en 12% minder derving.
+        - Stuurde een team van 8 specialisten aan op het gebied van vraagplanning, replenishment en transport.
+        - Startte een leveranciersscorecard op, waardoor leverbetrouwbaarheid van strategische leveranciers met 15 procentpunten verbeterde.
+        - Droeg als lid van het crisisteam bij aan het herstellen van leveringen tijdens piekperiodes en verstoringen in het netwerk.
+      keywords:
+        - Replenishment
+        - Vraagplanning
+        - Transport
+        - Leveranciersmanagement
+        - Retail
+    - name: De Kade Logistiek
+      url: https://www.dekadelogistiek.nl
+      position: Supply Chain Planner
+      startDate: Sep 1, 2013
+      endDate: Feb 28, 2017
+      summary: |
+        Verantwoordelijk voor operationele planning en analyse binnen een 3PL-omgeving met meerdere klanten en nationale distributie.
+
+        - Maakte dagelijkse en wekelijkse planningsschema's voor 45 voertuigen en drie distributiecentra.
+        - Analyseerde voorraadverschillen en leidde root-cause-onderzoeken, resulterend in 22% minder correcties.
+        - Bouwde Excel- en SQL-rapportages voor servicelevels, kosten per zending en benutting van capaciteit.
+        - Werkte nauw samen met klantteams om piekperiodes en seizoensinvloeden tijdig in te plannen.
+      keywords:
+        - Planning
+        - '3PL'
+        - Distributie
+        - Rapportage
+        - Procesverbetering
+  skills:
+    - name: Supply Chain Planning
+      level: Expert
+      keywords:
+        - 'S&OP'
+        - Vraagplanning
+        - Voorraadoptimalisatie
+        - MRP
+        - Forecasting
+    - name: Logistiek en Distributie
+      level: Advanced
+      keywords:
+        - Transportplanning
+        - Warehouse Management
+        - '3PL-aansturing'
+        - Incoterms
+        - Douane
+    - name: Data en Analyse
+      level: Advanced
+      keywords:
+        - Excel
+        - Power BI
+        - SQL
+        - Python
+        - Tableau
+    - name: Inkoop en Leveranciersmanagement
+      level: Advanced
+      keywords:
+        - Contractmanagement
+        - Leveranciersselectie
+        - Onderhandelen
+        - Risicobeheer
+    - name: Leiderschap en Verandering
+      level: Advanced
+      keywords:
+        - Teamontwikkeling
+        - Stakeholdermanagement
+        - Lean
+        - Agile
+        - Verandermanagement
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Moedertaal
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1 Cambridge
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - B1 Goethe
+  awards:
+    - title: Supply Chain Professional of the Year
+      date: Nov 1, 2023
+      awarder: Supply Chain Magazine
+      summary: |
+        Erkend voor het succesvol doorvoeren van een S&OP-transformatie en het realiseren van aantoonbare verbeteringen in servicelevel, voorraad en kosten.
+  certificates:
+    - name: Certified Supply Chain Professional (CSCP)
+      issuer: ASCM
+      date: Mar 1, 2020
+      url: https://www.ascm.org/certification
+    - name: Lean Six Sigma Green Belt
+      issuer: Vlerick Business School
+      date: Jun 1, 2019
+      url: https://www.vlerick.com
+    - name: S&OP Excellence
+      issuer: Institute of Business Forecasting
+      date: Sep 1, 2022
+      url: https://www.ibf.org
+  publications:
+    - name: 'De veerkrachtige supplychain: van risico naar regie'
+      publisher: Logistiek Magazine
+      releaseDate: Apr 1, 2022
+      url: https://www.logistiekmagazine.nl
+      summary: |
+        - Artikel over het inrichten van veerkrachtige supplychains na wereldwijde logistieke verstoringen.
+        - Praktische handvatten voor risicobeheer, scenarioplanning en leverancierssamenwerking.
+  projects:
+    - name: S&OP-transformatie Vanderberg Foods
+      startDate: Sep 1, 2022
+      endDate: Jun 30, 2023
+      description: Implementatie van een nieuw S&OP-proces voor vier productielocaties.
+      summary: |
+        - Ontwierp een maandelijkse S&OP-cyclus met duidelijk eigenaarschap per fase.
+        - Voerde een forecastreview in met sales, marketing en operations.
+        - Realiseerde een hogere forecastnauwkeurigheid en kortere besluitvorming over capaciteit en voorraad.
+      keywords:
+        - 'S&OP'
+        - Procesontwerp
+        - Forecasting
+        - Stakeholdermanagement
+    - name: Voorraadoptimalisatie Noordzee Retail
+      startDate: Jan 1, 2019
+      endDate: Dec 31, 2019
+      description: Herontwerp van veiligheidsvoorraad en bestelregels voor acht
+        distributiecentra.
+      summary: |
+        - Segmenteerde het assortiment op basis van volume, variabiliteit en marges.
+        - Stelde nieuwe bestelregels en veiligheidsvoorraden vast per cluster.
+        - Verlaagde het werkkapitaal met 18% zonder verlies van servicelevel.
+      keywords:
+        - Voorraadbeheer
+        - Segmentatie
+        - Optimalisatie
+        - Retail
+  interests:
+    - name: Duurzaamheid
+      keywords:
+        - Circulaire ketens
+        - CO2-reductie
+        - Voedselverspilling
+    - name: Sport
+      keywords:
+        - Wielrennen
+        - Hardlopen
+        - Padel
+  volunteer:
+    - organization: Stichting Voedselbank Amsterdam
+      url: https://www.voedselbankamsterdam.nl
+      position: Logistiek coördinator
+      startDate: Jan 1, 2018
+      summary: |
+        - Coördineert de wekelijkse aanvoer en verdeling van producten over meerdere uitgiftepunten.
+        - Ondersteunt bij het verbeteren van vrijwilligersplanning en voorraadadministratie.
+        - Denkt mee over routering en het terugdringen van verspilling.
+
+locale:
+  language: nl

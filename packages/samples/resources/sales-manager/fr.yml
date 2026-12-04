@@ -1,0 +1,218 @@
+content:
+  basics:
+    name: Camille Laurent
+    headline: Responsable des ventes B2B orienté croissance et performance
+    phone: "+33 6 12 34 56 78"
+    email: camille.laurent@example.com
+    url: https://www.camille-laurent.fr
+    summary: |
+      Responsable des ventes avec plus de 8 ans d'expérience dans la vente B2B et le management d'équipes commerciales.
+
+      - Pilotage d'un portefeuille de 4 M€ de chiffre d'affaires annuel
+      - Management d'une équipe de 6 commerciaux et ingénieurs d'affaires
+      - Déploiement de stratégies de prospection et de fidélisation orientées résultats
+      - Maîtrise des CRM Salesforce et HubSpot, de l'analyse de pipeline et des prévisions de vente
+  location:
+    address: 24 rue des Vignes
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: "69002"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camille-laurent-ventes
+      username: camille-laurent-ventes
+    - network: Twitter
+      url: https://twitter.com/camillelaurent
+      username: camillelaurent
+  education:
+    - institution: EM Lyon Business School
+      url: https://em-lyon.com
+      degree: Master
+      area: Management commercial et marketing
+      score: "3.8/4"
+      startDate: Sep 1, 2013
+      endDate: Jun 30, 2015
+      courses:
+        - Stratégie commerciale
+        - Négociation B2B
+        - Marketing relationnel
+        - Analyse financière
+        - Management d'équipe
+      summary: |
+        - Formation orientée développement commercial, négociation et pilotage de la performance
+        - Projets pratiques sur l'élaboration de plans d'action commerciale et l'analyse de marché
+    - institution: Université Lyon 2
+      url: https://www.univ-lyon2.fr
+      degree: Bachelor
+      area: Économie et gestion
+      score: Mention bien
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2013
+      courses:
+        - Économie générale
+        - Comptabilité
+        - Droit des affaires
+        - Techniques de vente
+      summary: |
+        - Acquisition des fondamentaux en économie, gestion et relation client
+        - Premiers projets de prospection et d'analyse commerciale
+  work:
+    - name: Novatech Solutions
+      url: https://www.novatech-solutions.fr
+      position: Responsable des ventes
+      startDate: Jan 1, 2021
+      summary: |
+        - Management d'une équipe de 6 commerciaux et définition du plan d'action commercial annuel
+        - Pilotage d'un portefeuille de 4 M€ de chiffre d'affaires sur le marché B2B
+        - Croissance de 28 % du chiffre d'affaires en deux ans grâce à une nouvelle stratégie de prospection
+        - Mise en place de rituels de suivi, de tableaux de bord et de prévisions de vente fiables
+        - Négociation de contrats-cadres avec des grands comptes et développement de partenariats stratégiques
+      keywords:
+        - Développement commercial
+        - Management d'équipe
+        - Négociation
+        - CRM
+        - KPI
+    - name: Groupe Alizé
+      url: https://www.groupe-alize.fr
+      position: Ingénieur d'affaires
+      startDate: Jan 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - Développement d'un portefeuille de 120 clients PME et ETI dans le secteur des services
+        - Réalisation de 2,3 M€ de chiffre d'affaires cumulé sur trois exercices
+        - Conduite d'avant-vente, de la qualification au closing, avec un taux de transformation de 22 %
+        - Animation d'ateliers de découverte client et construction d'offres sur mesure
+      keywords:
+        - Prospection téléphonique
+        - Gestion de pipeline
+        - Relation client
+        - Avant-vente
+    - name: Banque Rhône
+      url: https://www.banque-rhone.fr
+      position: Chargé de clientèle professionnelle
+      startDate: Sep 1, 2015
+      endDate: Dec 31, 2016
+      summary: |
+        - Gestion et développement d'un portefeuille de 80 professionnels et artisans
+        - Vente de solutions de financement, d'épargne et d'assurance
+        - Analyse des besoins clients et suivi rigoureux des dossiers de crédit
+      keywords:
+        - Banque
+        - Financement
+        - Conseil
+        - Fidélisation
+  skills:
+    - name: Vente B2B
+      level: Expert
+      keywords:
+        - Prospection
+        - Négociation
+        - Closing
+        - Grands comptes
+        - Avant-vente
+    - name: Management commercial
+      level: Advanced
+      keywords:
+        - Recrutement
+        - Coaching
+        - Animation d'équipe
+        - Objectifs
+        - Plan d'action
+    - name: Analyse et CRM
+      level: Advanced
+      keywords:
+        - Salesforce
+        - HubSpot
+        - Power BI
+        - Excel
+        - Prévisions de vente
+    - name: Marketing relationnel
+      level: Intermediate
+      keywords:
+        - Segmentation
+        - Fidélisation
+        - Campagnes
+        - Étude de marché
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Négociation internationale
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Échanges professionnels
+  awards:
+    - title: Meilleur responsable commercial
+      date: Nov 2023
+      awarder: Novatech Solutions
+      summary: |
+        Récompense attribuée pour la croissance du chiffre d'affaires et la structuration de l'équipe commerciale.
+  certificates:
+    - name: Certification Salesforce Sales Cloud
+      issuer: Salesforce
+      date: Mar 2022
+      url: https://www.salesforce.com/training/certification/
+    - name: Certification Négociation complexe
+      issuer: Cegos
+      date: Jun 2019
+      url: https://www.cegos.fr
+  projects:
+    - name: Programme de fidélisation grands comptes
+      startDate: Mar 2022
+      endDate: Nov 2023
+      description: Programme structuré de fidélisation et de développement des comptes
+        stratégiques
+      summary: |
+        - Segmentation des grands comptes selon le potentiel et le risque d'attrition
+        - Définition de plans de compte et de rituels de suivi trimestriels
+        - Augmentation de 18 % du taux de renouvellement sur le segment concerné
+      keywords:
+        - Fidélisation
+        - Grands comptes
+        - Plans de compte
+      url: https://www.novatech-solutions.fr/programme-fidelisation
+    - name: Refonte du processus de prospection
+      startDate: Jan 2021
+      endDate: Sep 2022
+      description: Modernisation du processus de prospection et de qualification des
+        opportunités
+      summary: |
+        - Cartographie du parcours client et identification des points de friction
+        - Déploiement de séquences multicanales et de critères de qualification partagés
+        - Amélioration du taux de conversion des rendez-vous qualifiés de 12 points
+      keywords:
+        - Prospection
+        - Processus
+        - Multicanal
+      url: https://www.novatech-solutions.fr/processus-prospection
+  interests:
+    - name: Sports
+      keywords:
+        - Randonnée
+        - Course à pied
+        - Vélo
+    - name: Culture
+      keywords:
+        - Photographie
+        - Œnologie
+        - Lecture
+  volunteer:
+    - organization: Réseau Entreprendre Rhône
+      url: https://www.reseau-entreprendre.org
+      position: Mentor commercial
+      startDate: Sep 2020
+      summary: |
+        - Accompagnement bénévole de jeunes dirigeants sur leurs enjeux de développement commercial
+        - Animation d'ateliers collectifs sur la prospection, la négociation et la fidélisation
+        - Aide à la structuration de plans d'action commerciaux et de tableaux de bord
+
+locale:
+  language: fr

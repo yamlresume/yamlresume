@@ -1,0 +1,200 @@
+content:
+  basics:
+    name: Sanne de Vries
+    headline: Senior Accountant met focus op financiële rapportage
+    phone: '+31 20 123 4567'
+    email: sanne.devries@example.nl
+    url: https://www.sannedevries.nl
+    summary: |
+      - Senior accountant met 10+ jaar ervaring in financiële rapportage, jaarafsluiting en externe verslaggeving
+      - Sterk in IFRS en Dutch GAAP, met bewezen ervaring in auditprocessen en interne controle
+      - Analytisch, gestructureerd en communicatief vaardig; gewend aan samenwerken met auditcommissies en stakeholders
+      - Ervaren in het verbeteren van financiële processen en het aansturen van junior collega's
+  location:
+    address: Keizersgracht 123
+    city: Amsterdam
+    region: Noord-Holland
+    country: Netherlands
+    postalCode: "1015 CJ"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/sanne-de-vries
+      username: sanne-de-vries
+  education:
+    - institution: Universiteit van Amsterdam
+      url: https://www.uva.nl
+      degree: Master
+      area: Accountancy en Control
+      score: "8.2"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2014
+      courses:
+        - Externe verslaggeving
+        - Audit en Assurance
+        - Financiële analyse
+        - Corporate Governance
+        - Belastingrecht voor accountants
+      summary: |
+        - Afgestudeerd met focus op externe verslaggeving en audit
+        - Scriptie over transparantie in MKB-jaarrekeningen
+    - institution: Hogeschool van Amsterdam
+      url: https://www.hva.nl
+      degree: Bachelor
+      area: Bedrijfseconomie
+      score: "7.8"
+      startDate: Sep 1, 2008
+      endDate: Jul 1, 2012
+      courses:
+        - Financiële administratie
+        - Management accounting
+        - Statistiek
+        - Bedrijfsrecht
+      summary: |
+        - Basis gelegd voor financiële rapportage en administratieve processen
+        - Stage bij een regionaal accountantskantoor
+  work:
+    - name: Lumen Financial Services
+      url: https://www.lumenfinancial.nl
+      position: Senior Accountant
+      startDate: Jan 1, 2021
+      summary: |
+        - Verantwoordelijk voor maand- en jaarafsluiting volgens IFRS en Dutch GAAP
+        - Coördineert externe audit en zorgt voor tijdige aanlevering van auditdossiers
+        - Verbeterde het consolidatieproces, waardoor de doorlooptijd met 20% afnam
+        - Begeleidt twee junior accountants bij hun professionele ontwikkeling
+        - Rapporteert financiële resultaten aan het managementteam en de auditcommissie
+      keywords:
+        - IFRS
+        - Dutch GAAP
+        - Consolidatie
+        - Financiële rapportage
+        - Audit
+    - name: Groenendaal & Partners
+      url: https://www.groenendaalpartners.nl
+      position: Accountant
+      startDate: Sep 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - Stelde jaarrekeningen op voor MKB-cliënten en verzorgde fiscale aangiftes
+        - Voerde interim-controles uit en signaleerde verbeterpunten in administratieve processen
+        - Onderhield contacten met cliënten over financiële rapportages en compliance
+        - Droeg bij aan kennisdeling over wet- en regelgeving binnen het team
+      keywords:
+        - Jaarrekening
+        - MKB
+        - Fiscale aangifte
+        - Interne controle
+    - name: De Boer Finance
+      url: https://www.deboerfinance.nl
+      position: Accounting Associate
+      startDate: Sep 1, 2014
+      endDate: Aug 31, 2017
+      summary: |
+        - Verwerkte financiële transacties en bereidde maandelijkse rapportages voor
+        - Ondersteunde de controllers bij budgettering en variance-analyse
+        - Hield grootboek en crediteuren-/debiteurenadministratie nauwkeurig bij
+      keywords:
+        - Grootboek
+        - Budgettering
+        - Variance-analyse
+        - Crediteuren
+  skills:
+    - name: Financiële rapportage
+      level: Expert
+      keywords:
+        - IFRS
+        - Dutch GAAP
+        - Consolidatie
+        - Maandafsluiting
+        - Jaarrekening
+    - name: Accountingsoftware
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - Exact Online
+        - AFAS
+        - Excel
+        - Power BI
+    - name: Audit en compliance
+      level: Advanced
+      keywords:
+        - Interne controle
+        - Risk management
+        - SOX
+        - Auditdossiers
+    - name: Data-analyse
+      level: Intermediate
+      keywords:
+        - SQL
+        - Power Query
+        - Tableau
+        - Forecasting
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Moedertaal
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Cambridge C1
+        - Zakelijke communicatie
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Goethe-Zertifikat B2
+  awards:
+    - title: Scriptieprijs Bedrijfseconomie
+      awarder: Hogeschool van Amsterdam
+      date: Jun 2012
+      summary: |
+        Prijs voor de best beoordeelde bachelorscriptie over financiële transparantie in het MKB.
+  certificates:
+    - name: Certified Internal Auditor (CIA)
+      issuer: Institute of Internal Auditors
+      date: Nov 2019
+      url: https://www.theiia.org
+  publications:
+    - name: Transparantie in MKB-jaarrekeningen
+      publisher: Accountancy Magazine
+      releaseDate: Mar 2022
+      url: https://www.accountancymagazine.nl
+      summary: |
+        - Artikel over de praktische toepassing van transparantievereisten in MKB-jaarrekeningen
+        - Gebaseerd op praktijkonderzoek binnen meerdere financiële organisaties
+  projects:
+    - name: IFRS 16-implementatie
+      startDate: Feb 2021
+      endDate: Oct 2021
+      description: Implementatie van de nieuwe lease-standaard binnen een financiële
+        organisatie.
+      summary: |
+        - Inventariseerde leasecontracten en vertaalde deze naar IFRS 16-berekeningen
+        - Richtte rapportages en controles in voor leaseverplichtingen
+        - Trainde finance-collega's in de nieuwe werkwijze en rapportagevereisten
+      keywords:
+        - IFRS 16
+        - Leaseadministratie
+        - Procesinrichting
+  interests:
+    - name: Duurzaamheid
+      keywords:
+        - Energiecoöperaties
+        - Circulaire economie
+    - name: Sport
+      keywords:
+        - Hardlopen
+        - Zeilen
+        - Wielrennen
+  volunteer:
+    - organization: Stichting Financiële Educatie
+      url: https://www.financiele-educatie.nl
+      position: Vrijwilliger financiële coaching
+      startDate: Sep 1, 2019
+      summary: |
+        - Geeft financiële coaching aan gezinnen met een kwetsbare financiële situatie
+        - Helpt bij het opstellen van budgetten en het begrijpen van financiële overzichten
+        - Werkt samen met maatschappelijk werkers aan duurzame financiële oplossingen
+
+locale:
+  language: nl

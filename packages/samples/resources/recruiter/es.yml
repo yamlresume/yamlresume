@@ -1,0 +1,200 @@
+content:
+  basics:
+    name: Lucía Fernández Morales
+    headline: Reclutadora Técnica Senior y Especialista en Talento Tecnológico
+    phone: "+34 612 345 678"
+    email: lucia.fernandez@example.com
+    url: https://www.luciafernandez.es
+    summary: |
+      - Reclutadora técnica con más de 8 años de experiencia cubriendo posiciones de ingeniería, producto y datos en empresas tecnológicas de España y Europa.
+      - Especializada en búsqueda directa, entrevistas por competencias y diseño de procesos de selección ágiles y centrados en la experiencia del candidato.
+      - Historial demostrado de reducción del time-to-hire y mejora de la calidad de contratación mediante sourcing estratégico y colaboración con hiring managers.
+      - Apasionada por el employer branding, la diversidad y la construcción de equipos tecnológicos sólidos y comprometidos.
+  location:
+    address: Calle de Serrano 45
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28001"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lucia-fernandez-morales
+      username: lucia-fernandez-morales
+    - network: Twitter
+      url: https://twitter.com/lucia_talent
+      username: lucia_talent
+  education:
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Relaciones Laborales y Recursos Humanos
+      score: "8.7"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - Psicología del Trabajo
+        - Gestión del Talento
+        - Derecho Laboral
+        - Selección y Evaluación de Personal
+        - Comportamiento Organizacional
+        - Estadística Aplicada a Recursos Humanos
+      summary: |
+        - Formación sólida en procesos de selección, evaluación psicométrica y legislación laboral española.
+        - Participación en proyectos de investigación sobre atracción de talento y diversidad en entornos tecnológicos.
+        - Prácticas curriculares en el departamento de Recursos Humanos de una consultora madrileña.
+  work:
+    - name: TalentBridge Consulting
+      url: https://www.talentbridge.es
+      position: Reclutadora Técnica Senior
+      startDate: Mar 1, 2021
+      summary: |
+        - Gestiono el ciclo completo de selección para perfiles de ingeniería de software, datos y producto en clientes de banca, retail y salud digital.
+        - Diseño estrategias de búsqueda directa y sourcing booleano en LinkedIn, GitHub y comunidades técnicas, logrando cubrir el 85 % de las vacantes sin agencias externas.
+        - Asesoro a hiring managers en la definición de perfiles, estructura de entrevistas y criterios de evaluación objetivos.
+        - He reducido el time-to-hire medio de 52 a 34 días mediante coordinación ágil de entrevistas y comunicación proactiva con candidatos.
+        - Implemento encuestas de experiencia de candidato y planes de mejora continua en colaboración con el equipo de employer branding.
+      keywords:
+        - Reclutamiento técnico
+        - Búsqueda directa
+        - Entrevistas por competencias
+        - Employer branding
+        - Time-to-hire
+    - name: Iberia Tech Solutions
+      url: https://www.iberiatechsolutions.es
+      position: Reclutadora de Tecnología
+      startDate: Jan 1, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - Cubrí más de 120 posiciones técnicas en modalidad híbrida y remota, desde desarrolladores junior hasta arquitectos de software.
+        - Colaboré con equipos de ingeniería para definir pruebas técnicas, rúbricas de evaluación y paneles de entrevista.
+        - Impulsé un programa de referidos internos que aumentó un 30 % las candidaturas cualificadas en el área de datos.
+        - Gestioné la comunicación con candidatos y la negociación de ofertas, manteniendo una tasa de aceptación superior al 90 %.
+      keywords:
+        - Selección tecnológica
+        - Pruebas técnicas
+        - Programa de referidos
+        - Negociación de ofertas
+    - name: Grupo Norte Recursos Humanos
+      url: https://www.gruponorterrhh.es
+      position: Asistente de Recursos Humanos
+      startDate: Sep 1, 2016
+      endDate: Dec 31, 2017
+      summary: |
+        - Realicé criba curricular, entrevistas telefónicas y coordinación de agendas para procesos de selección en sectores de servicios y tecnología.
+        - Mantuve actualizada la base de datos de candidatos y colaboré en la mejora de plantillas de descripción de puestos.
+        - Apoyé el onboarding de nuevas incorporaciones y la organización de sesiones de formación interna.
+      keywords:
+        - Criba curricular
+        - Entrevistas telefónicas
+        - Onboarding
+        - Descripción de puestos
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Español nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1 Cambridge
+        - Entrevistas en inglés
+    - language: Catalan
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversación básica
+  skills:
+    - name: Reclutamiento y selección
+      level: Expert
+      keywords:
+        - Búsqueda ejecutiva
+        - Criba curricular
+        - Entrevistas estructuradas
+        - Evaluación de competencias
+        - Gestión de ATS
+    - name: Sourcing
+      level: Advanced
+      keywords:
+        - LinkedIn Recruiter
+        - Búsqueda booleana
+        - GitHub
+        - Stack Overflow
+        - Talent mapping
+    - name: Recursos Humanos
+      level: Advanced
+      keywords:
+        - Onboarding
+        - Employer branding
+        - Gestión del talento
+        - People analytics
+        - Legislación laboral
+  awards:
+    - title: Premio a la Mejor Iniciativa de Employer Branding
+      awarder: Asociación Española de Recursos Humanos
+      date: Nov 2022
+      summary: |
+        Reconocimiento por el diseño e implementación de una campaña de atracción de talento tecnológico que aumentó un 40 % las candidaturas cualificadas en seis meses.
+  certificates:
+    - name: Certificación en Reclutamiento Tecnológico
+      url: https://www.linkedin.com/learning
+      issuer: LinkedIn Talent Solutions
+      date: Jun 2020
+    - name: Certified Professional in Talent Acquisition
+      url: https://www.hrci.org
+      issuer: HRCI
+      date: Mar 2023
+  publications:
+    - publisher: Revista de Recursos Humanos
+      url: https://www.rrhhrevista.es
+      name: Cómo atraer talento tech en el sur de Europa
+      releaseDate: Apr 2023
+      summary: |
+        - Artículo sobre estrategias de atracción y retención de perfiles tecnológicos en España, Portugal e Italia.
+        - Incluye casos prácticos de sourcing, employer branding y entrevistas por competencias.
+  references:
+    - name: Marta Ruiz Salgado
+      phone: "+34 678 901 234"
+      relationship: Directora de Talento en TalentBridge Consulting
+      email: marta.ruiz@example.com
+      summary: |
+        Lucía combina una gran capacidad analítica con una sensibilidad excepcional hacia el candidato. Es una profesional comprometida, rigurosa y capaz de gestionar múltiples procesos técnicos con total transparencia.
+  projects:
+    - name: Programa de mentoría para mujeres en tecnología
+      url: https://www.luciafernandez.es/mentoria-tech
+      description: Programa interno de mentoría y desarrollo profesional para mujeres
+        en puestos tecnológicos.
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - Diseñé y coordiné un programa de mentoría con 25 participantes y 12 mentoras voluntarias del sector tecnológico.
+        - Organicé talleres de marca personal, preparación de entrevistas y negociación salarial.
+        - El 70 % de las participantes reportó una mejora en su confianza para postular a puestos de mayor responsabilidad.
+      keywords:
+        - Mentoría
+        - Diversidad
+        - Talento tecnológico
+  interests:
+    - name: Sostenibilidad
+      keywords:
+        - Huerto urbano
+        - Consumo responsable
+    - name: Deporte
+      keywords:
+        - Running
+        - Yoga
+    - name: Lectura
+      keywords:
+        - Novela negra
+        - Ensayo
+  volunteer:
+    - organization: Fundación Mujer y Tecnología
+      url: https://www.mujerytecnologia.org
+      position: Mentora de carrera
+      startDate: Jan 1, 2020
+      endDate: Dec 31, 2023
+      summary: |
+        - Acompañé a mujeres en transición profesional hacia roles tecnológicos mediante sesiones individuales de orientación.
+        - Revisé currículums y preparé simulaciones de entrevistas técnicas y conductuales.
+        - Participé en jornadas de divulgación sobre sesgos inconscientes en procesos de selección.
+
+locale:
+  language: es

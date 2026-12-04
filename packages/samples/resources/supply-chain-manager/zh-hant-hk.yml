@@ -1,0 +1,271 @@
+content:
+  basics:
+    name: 陳嘉朗
+    headline: 供應鏈經理｜採購、物流與營運轉型
+    phone: "+852 9123 4567"
+    email: chan.kalong@hkexample.com
+    url: https://www.chan-kalong.com
+    summary: |
+      - 具備 10 年以上供應鏈管理經驗，專注零售、電子製造與國際物流領域
+      - 擅長 S&OP、需求預測、庫存優化、策略採購與 3PL 管理
+      - 曾帶領跨部門團隊推動 ERP 與數據儀表板落地，提升端到端透明度
+      - 以數據驅動決策，持續改善成本、交期、品質與供應韌性
+      - 具備香港、大灣區及東南亞區域協作與供應商談判經驗
+
+  location:
+    address: 香港九龍尖沙咀廣東道 30 號
+    city: 香港
+    region: 九龍
+    country: Hong Kong
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chan-ka-long
+      username: chan-ka-long
+
+  education:
+    - institution: 香港科技大學
+      url: https://www.ust.hk
+      degree: Master
+      area: 供應鏈管理
+      score: "3.8"
+      startDate: Sep 1, 2013
+      endDate: Jun 30, 2015
+      courses:
+        - 全球採購與供應商管理
+        - 物流網絡設計
+        - 營運分析與決策模型
+        - 供應鏈風險管理
+        - 企業資源規劃
+      summary: |
+        - 主修供應鏈管理，聚焦亞太區採購策略、物流網絡與營運優化
+        - 以優異成績完成論文，研究香港跨境電商最後一哩配送成本
+        - 擔任供應鏈學會幹事，籌辦企業參訪與個案競賽
+
+    - institution: 香港中文大學
+      url: https://www.cuhk.edu.hk
+      degree: Bachelor
+      area: 工商管理
+      score: "3.6"
+      startDate: Sep 1, 2009
+      endDate: Jun 30, 2013
+      courses:
+        - 營運管理
+        - 統計學
+        - 財務管理
+        - 市場學
+        - 商業法律
+      summary: |
+        - 主修工商管理，建立營運、財務與商業分析基礎
+        - 曾參與本地零售企業庫存流程改善專題
+        - 獲選為交換生，於新加坡修讀國際物流課程
+
+  work:
+    - name: 華港零售集團有限公司
+      url: https://www.wagongretail.com
+      position: 供應鏈經理
+      startDate: Jan 3, 2021
+      summary: |
+        - 統籌香港及大灣區逾 120 間門店與電商渠道的供應鏈營運，管理年度採購額逾港幣 8 億元
+        - 建立 S&OP 與需求預測機制，將缺貨率由 7.8% 降至 2.9%，同時減少 18% 安全庫存
+        - 主導 3PL 與倉儲網絡整合，重組兩個區域配送中心，準時交付率提升至 97.5%
+        - 推動 SAP S/4HANA 與 Power BI 儀表板落地，提升採購、庫存與物流數據透明度
+        - 帶領 14 人跨部門團隊，涵蓋採購、計劃、倉儲與運輸，建立供應商績效季度評核
+      keywords:
+        - S&OP
+        - 需求預測
+        - 庫存優化
+        - 3PL 管理
+        - 供應商績效
+
+    - name: 東亞電子製造有限公司
+      url: https://www.eastasia-electronics.com
+      position: 高級採購主任
+      startDate: Mar 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - 負責電子元件與結構件策略採購，年度支出約港幣 2.3 億元，服務華南及東南亞生產基地
+        - 透過招標、價值工程與供應商整合，三年累計節省採購成本港幣 2,700 萬元
+        - 建立雙源與備援供應策略，將關鍵物料斷料風險事件減少 40%
+        - 與研發及品質部門協作新產品導入，確保樣品、認證與量產物料按時到位
+        - 以 KPI 儀表板管理交期、品質與成本，季度供應商評分覆蓋率達 100%
+      keywords:
+        - 策略採購
+        - 成本節省
+        - 供應商開發
+        - 風險管理
+        - 新產品導入
+
+    - name: 迅達國際物流有限公司
+      url: https://www.xunda-logistics.com
+      position: 物流專員
+      startDate: Jul 1, 2015
+      endDate: Feb 28, 2017
+      summary: |
+        - 協調海運、空運及本地配送，處理每月逾 450 票進出口貨運
+        - 優化路線規劃與承運商組合，將本地配送成本降低 12%
+        - 負責報關文件、Incoterms 條款核對與異常貨件追蹤，維持 98% 客戶回覆時效
+        - 參與倉庫搬遷項目，協助盤點、庫位規劃與系統資料切換
+      keywords:
+        - 國際物流
+        - 報關
+        - 路線規劃
+        - Incoterms
+
+  skills:
+    - name: 供應鏈策略
+      level: Expert
+      keywords:
+        - S&OP
+        - 需求預測
+        - 庫存優化
+        - 網絡規劃
+        - 營運轉型
+
+    - name: 採購管理
+      level: Advanced
+      keywords:
+        - 策略採購
+        - 供應商管理
+        - 合約談判
+        - 成本控制
+        - 雙源策略
+
+    - name: 物流與倉儲
+      level: Advanced
+      keywords:
+        - 3PL 管理
+        - 倉儲優化
+        - 運輸管理
+        - Incoterms 2020
+        - 最後一哩配送
+
+    - name: 數據與系統
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - Power BI
+        - SQL
+        - Excel VBA
+        - 流程自動化
+
+    - name: 領導與協作
+      level: Advanced
+      keywords:
+        - 跨部門協作
+        - 團隊領導
+        - 變革管理
+        - 持份者溝通
+
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 商務溝通
+
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - 商務談判
+        - 報告撰寫
+        - IELTS 7.5
+
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 跨區協作
+        - 供應商會議
+
+  awards:
+    - title: 年度卓越供應鏈獎
+      awarder: 華港零售集團有限公司
+      date: Dec 2023
+      summary: |
+        - 表揚在庫存優化與配送網絡整合上的卓越表現
+        - 帶領團隊將缺貨率降至歷史新低，並提升門店補貨準確度
+
+    - title: 最佳成本優化項目獎
+      awarder: 東亞電子製造有限公司
+      date: Nov 2019
+      summary: |
+        - 肯定跨部門採購專案達成年度節省目標的 135%
+        - 專案建立關鍵物料雙源策略，降低供應中斷風險
+
+  certificates:
+    - name: Certified Supply Chain Professional (CSCP)
+      issuer: ASCM
+      date: Aug 2018
+      url: https://www.ascm.org/certification
+
+    - name: Lean Six Sigma Green Belt
+      issuer: 香港生產力促進局
+      date: May 2016
+      url: https://www.hkpc.org
+
+  publications:
+    - name: 粵港澳大灣區跨境冷鏈物流的機遇與挑戰
+      publisher: 香港物流協會季刊
+      releaseDate: Mar 2024
+      url: https://www.hkla.org.hk
+      summary: |
+        - 分析大灣區冷鏈需求增長與跨境通關痛點
+        - 提出共同配送與溫控追蹤的實務建議
+        - 以案例說明香港作為區域冷鏈樞紐的角色
+
+  projects:
+    - name: 亞太區倉儲網絡整合項目
+      url: https://www.wagongretail.com/projects/warehouse-network
+      description: 整合香港與華南配送中心以提升履約效率
+      startDate: Feb 2022
+      endDate: Nov 2023
+      summary: |
+        - 重新規劃區域配送中心角色與庫存佈局，縮短平均配送距離 16%
+        - 導入統一倉儲 KPI 與每日可視化看板，提升跨倉協同效率
+        - 與 3PL 重新談判服務水平協議，將訂單準時出貨率提升至 98%
+      keywords:
+        - 倉儲網絡
+        - 配送中心
+        - 3PL
+        - KPI
+
+    - name: 供應商風險儀表板
+      url: https://www.wagongretail.com/projects/supplier-risk
+      description: 建立供應商交期、品質與財務風險的視覺化監控
+      startDate: May 2022
+      endDate: Feb 2023
+      summary: |
+        - 整合 ERP 與問卷資料，定義 12 項供應商風險指標
+        - 以 Power BI 建立自動警示，讓採購團隊提前處理高風險供應商
+        - 試行半年內將關鍵物料延遲交貨事件減少 25%
+      keywords:
+        - 供應商風險
+        - Power BI
+        - 數據可視化
+        - 採購分析
+
+  interests:
+    - name: 供應鏈創新
+      keywords:
+        - 數位孿生
+        - 區塊鏈溯源
+        - 自動化倉儲
+
+    - name: 戶外運動
+      keywords:
+        - 行山
+        - 單車
+        - 龍舟
+
+  volunteer:
+    - organization: 香港供應鏈管理協會
+      url: https://www.hkscm.org
+      position: 青年導師
+      startDate: Sep 2019
+      summary: |
+        - 為大專學生提供供應鏈職涯指導與模擬面試
+        - 協助籌辦年度研討會及企業參訪活動
+        - 分享採購數字化與供應商風險管理實務
+
+locale:
+  language: zh-hant-hk

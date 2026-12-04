@@ -1,0 +1,245 @@
+content:
+  basics:
+    name: Lars van den Berg
+    headline: Elektrotechnisch ingenieur met focus op power electronics en embedded
+      systemen
+    phone: "+31 6 1234 5678"
+    email: lars.vandenberg@protonmail.com
+    url: https://larsvandenberg.nl
+    summary: |
+      Ervaren elektrotechnisch ingenieur met een achtergrond in vermogenselektronica, embedded systemen en industriële automatisering. Ik ontwerp betrouwbare elektronica van concept tot productie en werk graag in multidisciplinaire teams.
+
+      - Sterk in schakelende voedingen, motorregelingen en EMC-compliant ontwerp
+      - Ervaren met PCB-ontwerp, microcontroller-firmware en systeemintegratie
+      - Gericht op veiligheid, kwaliteit en onderhoudbaarheid volgens NEN 1010 en IEC-normen
+
+  location:
+    address: Lichtstraat 120
+    city: Eindhoven
+    region: Noord-Brabant
+    country: Netherlands
+    postalCode: "5611 XD"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/larsvandenberg-ee
+      username: larsvandenberg-ee
+    - network: GitHub
+      url: https://github.com/larsvdb-ee
+      username: larsvdb-ee
+
+  education:
+    - institution: Technische Universiteit Eindhoven
+      url: https://www.tue.nl/
+      degree: Master
+      area: Elektrotechniek
+      score: "8.2/10"
+      startDate: Sep 1, 2016
+      endDate: Jul 1, 2018
+      courses:
+        - Vermogenselektronica
+        - Embedded systemen
+        - Regeltechniek
+        - Elektromagnetische compatibiliteit
+        - Digitale signaalverwerking
+        - Energieopslagsystemen
+      summary: |
+        - Afstudeeronderzoek naar efficiënte bidirectional DC-DC-converters voor energieopslag
+        - Specialisatie in vermogenselektronica, embedded systemen en EMC
+        - Technische vakken gecombineerd met projectmatig ontwerpen en labvalidatie
+
+    - institution: Hogeschool Utrecht
+      url: https://www.hu.nl/
+      degree: Bachelor
+      area: Elektrotechniek
+      score: "8.0"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - Analoge elektronica
+        - Digitale elektronica
+        - Microcontrollers
+        - Energiesystemen
+        - PLC-programmering
+        - Elektrotechnische installatietechniek
+      summary: |
+        - Brede basis in analoge en digitale elektronica, energietechniek en industriële besturing
+        - Praktijkprojecten uitgevoerd met microcontrollers, sensoren en vermogenselektronica
+        - Stage-ervaring opgedaan in een productieomgeving voor industriële elektronica
+
+  work:
+    - name: VDL Power Systems
+      url: https://www.vdlpowersystems.com
+      position: Senior elektrotechnisch ingenieur
+      startDate: Mar 1, 2021
+      summary: |
+        - Verantwoordelijk voor het ontwerp en de validatie van schakelende voedingen en omvormers voor industriële toepassingen
+        - Leid technische projecten van haalbaarheidsstudie tot serieproductie, inclusief DFM/DFT en EMC-testen
+        - Samenwerken met firmware-, mechanica- en kwaliteitsteams om systeemvereisten te vertalen naar robuuste hardware
+        - Bewaken van ontwerpnormen, veiligheidseisen en documentatie volgens IEC 61800 en NEN 1010
+      keywords:
+        - Power Electronics
+        - Converters
+        - EMC
+        - IEC 61800
+        - DFM/DFT
+
+    - name: Signify
+      url: https://www.signify.com
+      position: Elektrotechnisch ingenieur
+      startDate: Sep 1, 2018
+      endDate: Feb 1, 2021
+      summary: |
+        - Ontwierp LED-drivers en bijbehorende elektronica voor professionele verlichtingssystemen
+        - Voerde tolerantie-, thermische en EMC-analyses uit en verbeterde de betrouwbaarheid van bestaande producten
+        - Bouwde testopstellingen en prototypes en ondersteunde het productieteam bij introductie
+        - Legde ontwerpbeslissingen en testresultaten vast in technische documentatie
+      keywords:
+        - LED Drivers
+        - PCB Design
+        - Thermal Analysis
+        - EMC
+        - Prototyping
+
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Moedertaal
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Technische rapportage
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Leesvaardigheid
+        - Basale gesprekken
+
+  skills:
+    - name: Vermogenselektronica
+      level: Expert
+      keywords:
+        - Converters
+        - Inverters
+        - Switch-mode power supplies
+        - Motor drives
+    - name: Embedded systemen
+      level: Advanced
+      keywords:
+        - C
+        - 'C++'
+        - STM32
+        - FreeRTOS
+        - I2C/SPI
+    - name: PCB-ontwerp
+      level: Advanced
+      keywords:
+        - Altium Designer
+        - KiCad
+        - Signal Integrity
+        - EMC Layout
+    - name: Regeltechniek
+      level: Intermediate
+      keywords:
+        - PID Control
+        - Motor Control
+        - MATLAB/Simulink
+        - PLC
+    - name: Kwaliteit en veiligheid
+      level: Advanced
+      keywords:
+        - NEN 1010
+        - IEC 61800
+        - DFMEA
+        - EMC Testing
+
+  awards:
+    - title: Beste technische paper
+      awarder: IEEE Benelux PELS Chapter
+      date: Oct 2020
+      summary: |
+        Toegekend voor onderzoek naar efficiënte bidirectional converters voor energieopslag.
+
+  certificates:
+    - name: Installatieverantwoordelijke NEN 1010
+      issuer: NEN
+      date: May 2022
+      url: https://www.nen.nl/nen-1010
+    - name: Certified EMC Engineer
+      issuer: iNARTE
+      date: Jun 2019
+      url: https://www.inarte.org/
+
+  publications:
+    - name: Efficiënte bidirectional DC-DC-converter voor thuisbatterijen
+      publisher: Electric Power Systems Research
+      releaseDate: Nov 2020
+      url: https://doi.org/10.1016/j.epsr.2020.106421
+      summary: |
+        - Onderzoek naar een bidirectional DC-DC-converter met hoog rendement voor thuisbatterijen
+        - Validatie van schakelverliezen, thermisch gedrag en EMC-prestaties
+        - Resultaten toegepast in een prototype voor dynamische energieopslag
+
+  projects:
+    - name: Slimme laadpaal met dynamische load balancing
+      url: https://github.com/larsvdb-ee/laadbalans
+      description: Open-source laadcontroller voor thuisladen met dynamische load balancing.
+      startDate: Jan 2022
+      endDate: Jun 2023
+      summary: |
+        - Ontwikkelde een embedded controller die het laadvermogen aanpast op basis van huisverbruik en netbelasting
+        - Implementeerde Modbus-communicatie met de laadpaal en een gebruikersinterface voor configuratie
+        - Voerde veldtesten uit en optimaliseerde de regeling voor betrouwbaarheid en veiligheid
+      keywords:
+        - EV Charging
+        - Load Balancing
+        - Modbus
+        - Embedded C
+
+    - name: Draadloze sensormodule voor industriële monitoring
+      url: https://github.com/larsvdb-ee/industrial-sensor
+      description: Batterijgevoede sensormodule met LoRaWAN voor trillingsmonitoring.
+      startDate: Mar 2019
+      endDate: Dec 2020
+      summary: |
+        - Ontwierp een low-power sensormodule voor continue trillingsmonitoring van industriële machines
+        - Integreerde een accelerometer, microcontroller en LoRaWAN-radio in een compact PCB-ontwerp
+        - Optimaliseerde het energieverbruik voor een levensduur van meerdere jaren op één batterij
+      keywords:
+        - LoRaWAN
+        - Low Power
+        - Sensor Interface
+        - Firmware
+
+  interests:
+    - name: Duurzaamheid
+      keywords:
+        - Energieopslag
+        - Zonne-energie
+        - Circulariteit
+    - name: Sport
+      keywords:
+        - Hardlopen
+        - Wielrennen
+        - Wandelen
+    - name: Techniek
+      keywords:
+        - 3D-printen
+        - Home Automation
+        - Radioamateur
+
+  volunteer:
+    - organization: IEEE Student Branch Eindhoven
+      url: https://www.ieee.org/
+      position: Technische mentor
+      startDate: Sep 2017
+      endDate: Jul 2019
+      summary: |
+        - Begeleidde studenten bij technische projecten en labouronderdelen
+        - Hielp bij de organisatie van workshops over embedded systemen en vermogenselektronica
+        - Droeg bij aan een actieve en inclusieve technische studentengemeenschap
+
+locale:
+  language: nl

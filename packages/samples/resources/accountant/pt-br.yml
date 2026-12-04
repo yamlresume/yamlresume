@@ -1,0 +1,209 @@
+content:
+  basics:
+    name: Mariana Alves Ferreira
+    headline: Contadora Sênior em Fiscal e Financeiro
+    phone: '+55 11 98765-4321'
+    email: mariana.ferreira@meridianovarejo.com.br
+    url: https://www.marianaferreira.com.br
+    summary: |
+      - Contadora com mais de 8 anos de experiência em rotinas contábeis, fiscais e financeiras
+      - Especializada em apuração de tributos indiretos, fechamento contábil e atendimento a auditorias
+      - Vivência em ERP SAP, SPED Fiscal, ECF, ECD e controles internos
+      - Perfil analítico, organizado e orientado à melhoria contínua de processos
+  location:
+    address: Rua das Palmeiras, 245
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: '04567-000'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marianaalvesferreira
+      username: marianaalvesferreira
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Ciências Contábeis
+      score: '8.7'
+      startDate: Mar 1, 2012
+      endDate: Dec 15, 2016
+      courses:
+        - Contabilidade Societária
+        - Contabilidade de Custos
+        - Auditoria Contábil
+        - Análise das Demonstrações Financeiras
+        - Direito Tributário
+        - Controladoria
+        - Orçamento Empresarial
+        - Sistemas de Informação Contábil
+      summary: |
+        - Formação sólida em normas contábeis brasileiras e internacionais
+        - Desenvolvimento de projetos de análise financeira e auditoria
+        - Participação em empresa júnior e competições de casos contábeis
+  work:
+    - name: Grupo Meridiano Varejo
+      url: https://www.grupomeridianovarejo.com.br
+      position: Contadora Sênior
+      startDate: Jan 10, 2021
+      summary: |
+        - Responsável pelo fechamento contábil mensal de 12 filiais, garantindo aderência ao CPC e às normas fiscais
+        - Coordenação de equipe de quatro analistas e revisão de conciliações patrimoniais e de resultado
+        - Apuração e conferência de ICMS, PIS/COFINS, ISS e contribuições retidas, com entrega de obrigações acessórias dentro do prazo
+        - Interface técnica com auditoria externa, fiscos e consultorias tributárias
+        - Implantação de controles internos que reduziram divergências em 35% no primeiro ano
+      keywords:
+        - Fechamento contábil
+        - Tributos indiretos
+        - Auditoria externa
+        - SPED Fiscal
+        - Liderança de equipe
+    - name: Auditores & Associados
+      url: https://www.auditoresassociados.com.br
+      position: Analista Contábil
+      startDate: Feb 1, 2017
+      endDate: Dec 20, 2020
+      summary: |
+        - Execução de rotinas contábeis para clientes dos setores de comércio, serviços e indústria
+        - Elaboração de balancetes, demonstrações financeiras e conciliações bancárias e fiscais
+        - Apuração de impostos e apoio na entrega de ECF, ECD e DIRF
+        - Atendimento a solicitações de auditoria e levantamento de documentação fiscal
+        - Treinamento de assistentes em processos de classificação e escrituração
+      keywords:
+        - Escrituração contábil
+        - Conciliação
+        - Obrigações acessórias
+        - Demonstrações financeiras
+        - Atendimento ao cliente
+    - name: Escritório Contábil Horizonte
+      url: https://www.contabilhorizonte.com.br
+      position: Assistente Contábil
+      startDate: Jan 6, 2014
+      endDate: Jan 30, 2017
+      summary: |
+        - Lançamentos contábeis, arquivo de documentos e organização de pastas fiscais
+        - Apoio na apuração de impostos e na preparação de guias de recolhimento
+        - Conferência de notas fiscais e controle de contas a pagar e a receber
+        - Atendimento telefônico e presencial a clientes de pequeno porte
+      keywords:
+        - Lançamentos contábeis
+        - Notas fiscais
+        - Contas a pagar
+        - Atendimento ao cliente
+  skills:
+    - name: Contabilidade Societária
+      level: Expert
+      keywords:
+        - CPC
+        - IFRS
+        - Fechamento contábil
+        - Demonstrações financeiras
+    - name: Fiscal e Tributário
+      level: Advanced
+      keywords:
+        - ICMS
+        - PIS/COFINS
+        - ISS
+        - SPED Fiscal
+        - ECF
+        - ECD
+    - name: Controladoria e Finanças
+      level: Advanced
+      keywords:
+        - Orçamento
+        - Fluxo de caixa
+        - Análise de custos
+        - Indicadores
+    - name: Sistemas e Ferramentas
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - Excel avançado
+        - Power BI
+        - Domínio Contábil
+    - name: Auditoria e Controles Internos
+      level: Intermediate
+      keywords:
+        - Auditoria externa
+        - Conciliações
+        - Controles internos
+        - Compliance fiscal
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Comunicação profissional
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL iBT 105
+        - Leitura técnica
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversação básica
+  awards:
+    - title: Prêmio Destaque Fiscal
+      awarder: Grupo Meridiano Varejo
+      date: Nov 2023
+      summary: |
+        Reconhecimento pela redução de riscos fiscais e pela implementação de controles que melhoraram a precisão das apurações tributárias.
+  certificates:
+    - name: Registro Profissional CRC
+      issuer: Conselho Regional de Contabilidade de São Paulo
+      date: Mar 2017
+      url: https://www.crcsp.org.br
+    - name: Certificação em IFRS
+      issuer: ACCA
+      date: Jun 2022
+      url: https://www.accaglobal.com
+    - name: Especialização em Controladoria e Finanças
+      issuer: Fundação Instituto de Pesquisas Contábeis, Atuariais e Financeiras
+      date: Dec 2021
+      url: https://www.fipecafi.org
+  publications:
+    - name: Reforma Tributária e os Impactos na Apuração de Créditos
+      publisher: Revista Brasileira de Contabilidade
+      releaseDate: Aug 2023
+      url: https://www.revistabrasileiradecontabilidade.com.br
+      summary: |
+        - Artigo técnico sobre os efeitos da reforma tributária nas rotinas fiscais
+        - Análise de cenários para apuração de créditos e planejamento tributário
+  projects:
+    - name: Implantação do Módulo Fiscal SAP
+      url: https://www.grupomeridianovarejo.com.br/projetos/fiscal-sap
+      description: Modernização do módulo fiscal e integração com o ERP corporativo.
+      startDate: Feb 2022
+      endDate: Nov 2022
+      summary: |
+        - Liderança funcional da implantação do módulo fiscal em 12 filiais
+        - Mapeamento de processos e definição de regras de apuração de tributos
+        - Homologação de relatórios e treinamento de usuários-chave
+        - Redução de 30% no tempo de fechamento fiscal
+      keywords:
+        - SAP
+        - Fiscal
+        - Implantação
+        - Processos
+  interests:
+    - name: Educação Financeira
+      keywords:
+        - Voluntariado
+        - Palestras
+    - name: Bem-estar
+      keywords:
+        - Corrida
+        - Yoga
+        - Leitura
+  volunteer:
+    - organization: Instituto Contadores do Bem
+      url: https://www.contadoresdobem.org.br
+      position: Voluntária em Educação Financeira
+      startDate: Mar 2019
+      summary: |
+        - Ministração de oficinas de orçamento pessoal para jovens e famílias
+        - Apoio na organização de campanhas de arrecadação e prestação de contas
+        - Orientação sobre documentação fiscal e direitos do consumidor
+
+locale:
+  language: pt-br

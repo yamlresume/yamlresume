@@ -1,0 +1,196 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Salgssjef med dokumenterte resultater og sterke lederegenskaper
+    phone: "+47 912 34 567"
+    email: ingrid.solberg@example.no
+    url: https://www.ingridsolberg.no
+    summary: |
+      Resultatorientert salgssjef med over ti års erfaring fra B2B-salg, teamledelse og strategisk kundeutvikling. Jeg kombinerer datadrevet oppfølging med tydelig coaching for å skape varig vekst og høyt engasjement i salgsteam.
+
+      - Leder salgsteam med fokus på målstyring, pipeline-helse og kundeopplevelse
+      - Erfaren med løsningssalg, rammeavtaler og forhandlinger med enterprise-kunder
+      - Sterk på å bygge salgskultur, onboarding og kompetanseheving
+  location:
+    address: Storgata 45
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0182"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingridsolberg
+      username: ingridsolberg
+    - network: Twitter
+      url: https://twitter.com/ingridsolberg
+      username: ingridsolberg
+  education:
+    - institution: Norges Handelshøyskole
+      url: https://www.nhh.no
+      degree: Master
+      area: Strategisk ledelse og økonomi
+      score: "3,8/4,0"
+      startDate: Aug 2008
+      endDate: Jun 2013
+      courses:
+        - Markedsføring og salgsledelse
+        - Strategisk analyse
+        - Organisasjon og ledelse
+        - Forhandlinger
+        - Bedriftsøkonomi
+        - Datadrevet beslutningstaking
+      summary: |
+        - Fordypning i strategisk salgsledelse, kundeadferd og forretningsutvikling
+        - Gjennomførte flere gruppeprosjekter med fokus på vekststrategier og kommersialisering
+        - Utviklet sterk analytisk og kommunikativ kompetanse gjennom presentasjoner og case-arbeid
+  work:
+    - name: Telenor Norge AS
+      url: https://www.telenor.no
+      position: Salgssjef
+      startDate: Jan 2020
+      summary: |
+        - Leder et team på 12 selgere med ansvar for B2B-kunder i SMB- og enterprise-segmentet
+        - Økte teamets årlige salgsinntekter med 28 % på tre år gjennom tydelig målstyring og systematisk pipeline-oppfølging
+        - Bygget et strukturert coaching- og onboardingsprogram som reduserte gjennomsnittlig opplæringstid for nye selgere med 30 %
+        - Forhandlet frem flere strategiske rammeavtaler med offentlige og private kunder
+        - Innførte ukentlige salgsprognoser og dashboards i Power BI for bedre beslutningsstøtte
+      keywords:
+        - B2B-salg
+        - Teamledelse
+        - Salgsstrategi
+        - Kundevekst
+        - Forhandlinger
+    - name: Microsoft Norge
+      url: https://www.microsoft.com/nb-no
+      position: Kundeansvarlig
+      startDate: Mar 2015
+      endDate: Dec 2019
+      summary: |
+        - Ansvarlig for strategiske enterprise-kunder innen finans og industri
+        - Realiserte en årlig vekst på 22 % i skytjenester gjennom løsningssalg og tett samarbeid med partnere
+        - Utviklet kundestrategier basert på behovsanalyse, verdivurdering og langsiktig gevinstrealisering
+        - Ledet tverrfunksjonelle tilbudsteam med produktsjefer, rådgivere og juridiske ressurser
+      keywords:
+        - Løsningssalg
+        - Enterprise
+        - Skytjenester
+        - Kundestrategi
+    - name: Cisco Norge
+      url: https://www.cisco.com/no
+      position: Salgskonsulent
+      startDate: Aug 2013
+      endDate: Feb 2015
+      summary: |
+        - Bygget opp og kvalifiserte leads til nye B2B-kunder innen nettverks- og samhandlingsløsninger
+        - Støttet senior selgere med kundemøter, tilbudsarbeid og oppfølging i CRM
+        - Oppnådde 115 % av salgsmål i begge år i rollen
+      keywords:
+        - Leadkvalifisering
+        - CRM
+        - B2B
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Morsmål
+        - Forretningsspråk
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Forretningsengelsk
+    - language: German
+      fluency: Elementary Proficiency
+      keywords:
+        - Grunnleggende
+  skills:
+    - name: Salgsledelse
+      level: Expert
+      keywords:
+        - Teamutvikling
+        - Resultatoppfølging
+        - Salgsstrategi
+        - Coaching
+    - name: B2B-salg
+      level: Expert
+      keywords:
+        - Enterprise
+        - Løsningssalg
+        - Kontraktsforhandlinger
+        - Pipeline
+    - name: CRM og analyse
+      level: Advanced
+      keywords:
+        - Salesforce
+        - Dynamics 365
+        - Power BI
+        - Salgsprognoser
+    - name: Forhandlinger
+      level: Advanced
+      keywords:
+        - Verdibasert
+        - Innkjøp
+        - Rammeavtaler
+  awards:
+    - title: Årets salgssjef
+      date: Nov 2022
+      awarder: Telenor Norge AS
+      summary: |
+        Tildelt for fremragende salgsledelse, sterk teamutvikling og dokumentert vekst i det norske B2B-markedet.
+    - title: President's Club
+      date: Jan 2019
+      awarder: Microsoft Norge
+      summary: |
+        Anerkjent for å ha levert blant de beste salgsresultatene i Norden og for å ha bygget langsiktige kunderelasjoner.
+  certificates:
+    - name: Sertifisert profesjonell salgsleder (CPSL)
+      issuer: Sales Management Association
+      date: Sep 2021
+      url: https://www.salesmanagementassociation.com/certifications
+    - name: Microsoft Certified - Dynamics 365 Sales Professional
+      issuer: Microsoft
+      date: Feb 2020
+      url: https://learn.microsoft.com/en-us/credentials/certifications/dynamics-365-sales-professional/
+  publications:
+    - name: "Datadrevet salgsledelse: Fra prognoser til handling"
+      publisher: Magma
+      releaseDate: May 2023
+      url: https://www.magma.no/datadrevet-salgsledelse
+      summary: |
+        - Artikkel om hvordan salgsledere kan bruke data til å prioritere riktige kunder og øke prognosenøyaktigheten
+        - Deler praktiske erfaringer fra innføring av salgsdashboards og ukentlig pipeline-oppfølging
+  projects:
+    - name: Salgsakademiet
+      url: https://www.telenor.no/om/salgsakademiet
+      description: Internt opplæringsprogram for salgsteamet
+      startDate: Mar 2021
+      endDate: Dec 2022
+      summary: |
+        - Utviklet et modulbasert opplæringsprogram for nye og erfarne selgere
+        - Kombinerte produktkunnskap, forhandlingsteknikk og kundeforståelse
+        - Reduserte tid til første selvstendige kundemøte og økte intern tilfredshet
+      keywords:
+        - Kompetanseheving
+        - Salgsopplæring
+        - Onboarding
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Langrenn
+        - Fiske
+    - name: Musikk
+      keywords:
+        - Gitar
+        - Konserter
+  volunteer:
+    - organization: Norsk Salgslederforening
+      url: https://www.salgslederforeningen.no
+      position: Mentor
+      startDate: Aug 2018
+      summary: |
+        - Mentorer yngre salgsledere innen teamutvikling, målstyring og karriereutvikling
+        - Bidrar i faglige nettverkssamlinger og deler erfaringer fra B2B-salg og ledelse
+
+locale:
+  language: no

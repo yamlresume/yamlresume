@@ -1,0 +1,214 @@
+content:
+  basics:
+    name: Marco Bianchi
+    headline: Recruiter Senior | Talent Acquisition Specialist
+    phone: "+39 02 1234 5678"
+    email: marco.bianchi@example.it
+    url: https://www.marcobianchi.it
+    summary: |
+      - Recruiter senior con oltre 10 anni di esperienza nella selezione di talenti per aziende multinazionali
+      - Specializzato in sourcing strategico, employer branding e gestione dell'intero ciclo di recruiting
+      - Forte orientamento al risultato e alla creazione di un'esperienza candidato positiva
+      - Abile nella collaborazione con stakeholder senior e nella gestione di progetti di diversità e inclusione
+  location:
+    address: Via Monte Napoleone, 12
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20121"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marcobianchi
+      username: marcobianchi
+    - network: Twitter
+      url: https://twitter.com/marcobianchi
+      username: marcobianchi
+  education:
+    - institution: Università Commerciale Luigi Bocconi
+      url: https://www.unibocconi.it
+      degree: Master
+      area: Gestione delle Risorse Umane
+      score: "110/110 e lode"
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2012
+      courses:
+        - Diritto del Lavoro
+        - Psicologia del Lavoro
+        - Economia Aziendale
+        - Statistica
+        - Marketing
+        - Comportamento Organizzativo
+        - Strategie di Recruiting
+      summary: |
+        - Approfondita conoscenza delle teorie e delle pratiche di gestione delle risorse umane
+        - Sviluppo di competenze analitiche e strategiche applicate al recruiting
+        - Partecipazione a project work con aziende partner per ottimizzare i processi di selezione
+  work:
+    - name: Talent Solutions S.p.A.
+      url: https://www.talentsolutions.it
+      position: Senior Recruiter
+      startDate: Jan 1, 2020
+      summary: |
+        - Gestione end-to-end del processo di recruiting per ruoli senior e manageriali
+        - Implementazione di strategie di sourcing innovative su LinkedIn, GitHub e altre piattaforme
+        - Collaborazione con hiring manager per definire profili e competenze chiave
+        - Miglioramento dell'esperienza candidato attraverso comunicazione trasparente e feedback tempestivi
+        - Mentoring di recruiter junior e coordinamento di progetti di employer branding
+      keywords:
+        - Talent Acquisition
+        - Sourcing
+        - Selezione
+        - Employer Branding
+        - HR
+        - Recruiting
+        - Interviste
+        - Assessment
+        - Coaching
+        - Onboarding
+    - name: Risorse Umane Italia
+      url: https://www.risorseumaneitalia.it
+      position: Recruiter
+      startDate: Sep 1, 2015
+      endDate: Dec 31, 2019
+      summary: |
+        - Selezione di profili tecnici e commerciali per clienti in diversi settori
+        - Gestione di un portfolio di 20+ posizioni aperte contemporaneamente
+        - Utilizzo di tecniche di ricerca booleana e X-Ray per identificare candidati passivi
+        - Conduzione di colloqui telefonici, video e in presenza
+        - Redazione di report settimanali sull'avanzamento delle selezioni
+      keywords:
+        - Recruiting
+        - Sourcing
+        - Interviste
+        - Selezione
+        - Assessment
+    - name: HR Partners
+      url: https://www.hrpartners.it
+      position: Junior Recruiter
+      startDate: Mar 1, 2013
+      endDate: Aug 31, 2015
+      summary: |
+        - Supporto al team di recruiting nella pubblicazione di annunci e screening dei CV
+        - Organizzazione di colloqui e gestione dell'agenda dei candidati
+        - Aggiornamento del database ATS e cura della reportistica
+        - Partecipazione a career day e eventi di orientamento universitario
+      keywords:
+        - Recruiting
+        - Sourcing
+        - Interviste
+        - Onboarding
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Madrelingua
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 110
+        - C1
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - B2
+  skills:
+    - name: Talent Acquisition
+      level: Expert
+      keywords:
+        - Sourcing
+        - Interviste comportamentali
+        - Employer Branding
+        - HR Analytics
+        - Negoziazione
+        - Onboarding
+        - Gestione ATS
+    - name: Sourcing
+      level: Advanced
+      keywords:
+        - LinkedIn Recruiter
+        - Boolean Search
+        - X-Ray Search
+        - GitHub
+        - Stack Overflow
+    - name: HR Management
+      level: Advanced
+      keywords:
+        - Coaching
+        - Valutazione competenze
+        - Diversity & Inclusion
+        - Pianificazione workforce
+    - name: Comunicazione
+      level: Advanced
+      keywords:
+        - Presentazioni
+        - Negoziazione
+        - Public Speaking
+  awards:
+    - title: Premio Eccellenza HR
+      date: Oct 2021
+      awarder: Associazione Italiana Gestione Risorse Umane
+      summary: |
+        Riconoscimento per aver implementato un programma di recruiting innovativo che ha ridotto il time-to-hire del 30%.
+  certificates:
+    - name: Certificazione LinkedIn Recruiter
+      issuer: LinkedIn
+      date: Mar 2021
+      url: https://www.linkedin.com/learning/
+    - name: SHRM-CP
+      issuer: SHRM
+      date: Jun 2019
+      url: https://www.shrm.org/certification
+  publications:
+    - name: "Il futuro del recruiting: trend e tecnologie"
+      publisher: HR Journal
+      releaseDate: Dec 2022
+      url: https://www.hrjournal.it/recruiting-futuro
+      summary: |
+        - Analisi delle tendenze emergenti nel settore del recruiting
+        - Impatto dell'intelligenza artificiale e dell'automazione
+        - Strategie per attrarre talenti nel mercato competitivo
+  references:
+    - name: Dr.ssa Elena Rossi
+      phone: "+39 02 9876 5432"
+      relationship: Direttore Risorse Umane
+      email: elena.rossi@talentsolutions.it
+      summary: |
+        Marco è un recruiter eccezionale, con una capacità innata di identificare i talenti giusti e di creare un'esperienza candidato positiva.
+  projects:
+    - name: Programma Diversità e Inclusione
+      url: https://www.talentsolutions.it/diversity
+      description: Programma di mentoring per neolaureati
+      startDate: Jan 2022
+      endDate: Dec 2022
+      summary: |
+        - Progettazione e implementazione di un programma di mentoring per giovani neolaureati
+        - Collaborazione con università e aziende partner
+        - Organizzazione di workshop su diversità e inclusione
+      keywords:
+        - Mentoring
+        - Diversity
+        - Inclusione
+        - Formazione
+  interests:
+    - name: Sport
+      keywords:
+        - Running
+        - Nuoto
+        - Ciclismo
+    - name: Cultura
+      keywords:
+        - Lettura
+        - Viaggi
+        - Cucina
+  volunteer:
+    - organization: Fondazione Lavoro
+      url: https://www.fondazionelavoro.it
+      position: Mentore
+      startDate: Sep 2018
+      summary: |
+        - Volontariato come mentore per giovani in cerca di prima occupazione
+        - Supporto nella stesura del CV e preparazione ai colloqui
+        - Orientamento professionale e sviluppo di competenze trasversali
+
+locale:
+  language: it

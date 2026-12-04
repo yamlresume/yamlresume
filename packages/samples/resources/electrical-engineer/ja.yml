@@ -1,0 +1,225 @@
+content:
+  basics:
+    name: 佐藤 健太
+    headline: '電気設計エンジニア | パワーエレクトロニクス'
+    phone: +81 90-1234-5678
+    email: kenta.sato@example.jp
+    url: https://kenta-sato.example.jp
+    summary: |
+      - 電気電子工学の修士号を持ち、産業用電源・インバータの回路設計に8年以上従事
+      - パワーエレクトロニクス、アナログ・デジタル回路、熱設計、EMC対策に強み
+      - 要件定義から試作評価、量産立ち上げまで一貫して担当した実績
+      - 若手エンジニアの指導と設計レビューを通じ、チームの技術力向上に貢献
+      - 高効率化と信頼性向上を両立する設計を得意とする
+  location:
+    address: 東京都千代田区丸の内1-1-1
+    city: 千代田区
+    region: 東京都
+    country: Japan
+    postalCode: '100-0005'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kenta-sato-ee
+      username: kenta-sato-ee
+    - network: GitHub
+      url: https://github.com/kentasato-ee
+      username: kentasato-ee
+  education:
+    - institution: 東京工業大学
+      url: https://www.titech.ac.jp/
+      degree: Master
+      area: 電気電子工学
+      score: '3.8/4.0'
+      startDate: Apr 1, 2014
+      endDate: Mar 31, 2016
+      courses:
+        - パワーエレクトロニクス
+        - 電磁気学
+        - 電気回路理論
+        - 制御工学
+        - 半導体デバイス
+        - 電力系統工学
+        - 信号処理
+        - 組込みシステム
+      summary: |
+        - パワーエレクトロニクス研究室に所属し、高効率インバータの制御方式を研究
+        - 電気回路・電磁気・制御工学の理論を実装に結びつける力を習得
+        - 学会発表と修士論文を通じて技術文書の作成能力を向上
+    - institution: 東京工業大学
+      url: https://www.titech.ac.jp/
+      degree: Bachelor
+      area: 電気電子工学
+      score: '3.6/4.0'
+      startDate: Apr 1, 2010
+      endDate: Mar 31, 2014
+      courses:
+        - 電気回路
+        - 電磁気学
+        - 電子回路
+        - 制御工学
+        - 電力工学
+        - プログラミング基礎
+      summary: |
+        - 電気電子工学の基礎科目を幅広く履修
+        - 卒業研究ではモータ駆動回路の効率評価を実施
+  work:
+    - name: 東都電機株式会社
+      url: https://www.totodenki.example.jp
+      position: シニア電気設計エンジニア
+      startDate: Apr 1, 2021
+      summary: |
+        - 産業用モータドライブ向けインバータの回路設計を主導し、変換効率を5%改善
+        - パワー半導体の選定、損失計算、熱設計を担当し、製品の信頼性向上に貢献
+        - EMC規格に適合するためのフィルタ設計とノイズ対策を実施
+        - 若手エンジニア3名の技術指導と設計レビューを担当
+      keywords:
+        - パワーエレクトロニクス
+        - 回路設計
+        - 熱設計
+        - EMC
+        - 機能安全
+    - name: 東都電機株式会社
+      url: https://www.totodenki.example.jp
+      position: 電気設計エンジニア
+      startDate: Apr 1, 2016
+      endDate: Mar 31, 2021
+      summary: |
+        - 産業用電源装置のアナログ・デジタル回路設計を担当
+        - プリント基板のレイアウト設計と試作評価を実施
+        - 顧客要求仕様の整理と設計仕様書の作成を担当
+        - 量産立ち上げ時の品質問題の原因究明と改善を推進
+      keywords:
+        - 電源設計
+        - プリント基板
+        - アナログ回路
+        - 品質改善
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 日本語母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 880
+        - 技術文書読解
+  skills:
+    - name: 電気回路設計
+      level: Expert
+      keywords:
+        - アナログ回路
+        - デジタル回路
+        - プリント基板設計
+        - 回路シミュレーション
+    - name: パワーエレクトロニクス
+      level: Advanced
+      keywords:
+        - インバータ
+        - コンバータ
+        - モータ制御
+        - 熱設計
+    - name: 組込みソフトウェア
+      level: Intermediate
+      keywords:
+        - C
+        - C++
+        - MATLAB/Simulink
+        - リアルタイムOS
+    - name: EMC設計
+      level: Advanced
+      keywords:
+        - ノイズ対策
+        - フィルタ設計
+        - 規格適合
+        - EMC試験
+    - name: プロジェクトマネジメント
+      level: Intermediate
+      keywords:
+        - 要件定義
+        - スケジュール管理
+        - 技術文書
+        - チームリード
+  awards:
+    - title: 社内技術表彰 最優秀賞
+      awarder: 東都電機株式会社
+      date: Dec 2023
+      summary: |
+        - 高効率インバータの開発と量産化への貢献が評価され受賞
+    - title: 電気学会 優秀論文発表賞
+      awarder: 電気学会
+      date: Mar 2022
+      summary: |
+        - 車載用双方向充放電器の熱設計に関する研究発表が評価され受賞
+  certificates:
+    - name: 電気主任技術者 第2種
+      issuer: 経済産業省
+      date: Aug 2019
+      url: https://www.meti.go.jp/
+    - name: TOEIC L&R 880
+      issuer: IIBC
+      date: Nov 2020
+      url: https://www.iibc-global.org/
+    - name: 危険物取扱者 乙種第4類
+      issuer: 消防庁
+      date: Jul 2015
+      url: https://www.fdma.go.jp/
+  publications:
+    - name: 高効率GaNインバータの熱設計手法
+      publisher: 電気学会論文誌D
+      releaseDate: Mar 2022
+      url: https://www.iee.jp/
+      summary: |
+        - GaNパワー半導体を用いたインバータの損失低減と放熱設計を検討
+        - 実験により従来比3%の効率改善を確認
+  projects:
+    - name: 産業用三相インバータの高効率化
+      startDate: Apr 2022
+      endDate: Mar 2024
+      description: 産業用モータ向け三相インバータの開発
+      summary: |
+        - 定格15kWの産業用インバータを対象に、パワー半導体の選定と回路方式を再設計
+        - 損失計算モデルを構築し、スイッチング損失と導通損失の最適化を実施
+        - 熱流体解析を用いて放熱器形状を見直し、実装面積を15%削減
+        - EMC試験を通過し、量産試作にて目標効率を達成
+      keywords:
+        - インバータ
+        - パワーエレクトロニクス
+        - 熱設計
+        - EMC
+      url: https://www.totodenki.example.jp/inverter
+    - name: 車載用双方向充放電器の試作
+      startDate: Oct 2020
+      endDate: Sep 2021
+      description: EVと家庭用蓄電池を連系する双方向充放電器の試作
+      summary: |
+        - 3.5kW級の双方向AC/DCコンバータの回路設計と制御実装を担当
+        - デッドタイム補償と電流制御の改善により変換効率94%を達成
+        - 安全規格に基づく絶縁設計と故障時保護シーケンスを実装
+      keywords:
+        - 双方向コンバータ
+        - 車載
+        - 制御設計
+      url: https://www.totodenki.example.jp/ev-charger
+  interests:
+    - name: 電子工作
+      keywords:
+        - マイコン
+        - センサ回路
+        - アマチュア無線
+    - name: アウトドア
+      keywords:
+        - 登山
+        - キャンプ
+        - 写真撮影
+  volunteer:
+    - organization: 地域青少年科学教室
+      position: 電気工作講師
+      startDate: Apr 2019
+      endDate: Mar 2020
+      url: https://www.jst.go.jp/
+      summary: |
+        - 中学生を対象に電気回路とモータ工作の講座を企画・実施
+        - 安全指導と教材作成を担当し、参加者30名の工作を支援
+
+locale:
+  language: ja

@@ -1,0 +1,180 @@
+content:
+  basics:
+    name: 陳嘉欣
+    headline: 註冊藥劑師 | 臨床藥學與社區藥事服務
+    phone: "+852 9123 4567"
+    email: ka.yan.chan@example.com
+    url: https://www.chanpharmhk.com
+    summary: |
+      香港註冊藥劑師，具備超過八年醫院及社區藥房經驗，專注提供安全、有效及以病人為本的藥事服務。
+      - 專長於臨床藥學服務、藥物治療管理、用藥諮詢及藥物安全監測
+      - 熟悉香港藥劑業及毒藥條例、GMP及藥物採購與庫存管理
+      - 具備良好中英文溝通能力，能與跨專業團隊協作並推動用藥安全文化
+  location:
+    address: 香港島中西區皇后大道中99號
+    city: 香港
+    region: 香港島
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chan-ka-yan-pharm
+      username: chan-ka-yan-pharm
+  education:
+    - institution: 香港大學
+      url: https://www.hku.hk
+      degree: Bachelor
+      area: 藥劑學
+      score: "一級榮譽"
+      startDate: Sep 1, 2012
+      endDate: Jun 30, 2016
+      courses:
+        - 藥理學
+        - 藥物化學
+        - 臨床藥劑學
+        - 藥物治療學
+        - 藥劑法規與倫理
+        - 生物藥劑學
+        - 藥物分析
+        - 醫院藥劑實務
+      summary: |
+        - 完成香港大學藥劑學學士課程，取得一級榮譽成績
+        - 於瑪麗醫院及社區藥房完成臨床實習，累積處方審核及用藥諮詢經驗
+        - 參與藥物安全研究，並於學術研討會發表海報
+  work:
+    - name: 瑪麗醫院
+      url: https://www.ha.org.hk
+      position: 高級藥劑師
+      startDate: Jul 1, 2020
+      summary: |
+        - 負責內科及感染科病房的臨床藥學服務，包括藥物治療評估、處方審核及用藥建議
+        - 監測藥物交互作用、不良反應及肝腎功能調整，降低用藥風險
+        - 推動抗生素管理計劃，與感染科及微生物化驗團隊協作優化治療方案
+        - 指導初級藥劑師及藥劑系實習生，策劃在職培訓及案例討論
+        - 參與醫院藥事委員會，協助制定藥物使用指引及品質改善措施
+      keywords:
+        - 臨床藥學
+        - 抗生素管理
+        - 用藥安全
+        - 跨專業協作
+    - name: 香港社區藥房
+      url: https://www.hkcommunitypharmacy.com
+      position: 註冊藥劑師
+      startDate: Jul 1, 2016
+      endDate: Jun 30, 2020
+      summary: |
+        - 提供處方配藥、藥物諮詢及非處方藥物建議，服務超過每日一百名顧客
+        - 管理藥品採購、庫存及有效期，確保供應穩定並減少浪費
+        - 執行藥物不良反應記錄及跟進，適時轉介個案至家庭醫生或醫院
+        - 舉辦社區健康講座及疫苗接種計劃，提升市民健康意識
+      keywords:
+        - 社區藥學
+        - 用藥諮詢
+        - 庫存管理
+        - 疫苗接種
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 粵語
+        - 繁體中文
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - 專業書寫
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 普通話會話
+  skills:
+    - name: 臨床藥學
+      level: Expert
+      keywords:
+        - 藥物治療管理
+        - 藥物交互作用
+        - 抗生素管理
+        - 藥物安全監測
+    - name: 藥房營運
+      level: Advanced
+      keywords:
+        - 藥品採購
+        - 庫存管理
+        - GMP
+        - 冷鏈管理
+    - name: 患者服務
+      level: Advanced
+      keywords:
+        - 用藥諮詢
+        - 健康講座
+        - 疫苗接種
+        - 醫護溝通
+    - name: 法規與合規
+      level: Intermediate
+      keywords:
+        - 藥劑業及毒藥條例
+        - 藥物註冊
+        - 品質保證
+  awards:
+    - title: 卓越臨床藥學獎
+      date: Nov 2022
+      awarder: 香港醫院藥劑師學會
+      summary: |
+        表彰在感染科臨床藥學服務及抗生素管理方面的傑出貢獻，並肯定其在跨專業協作中的領導表現。
+    - title: 社區藥事服務優異獎
+      date: Dec 2019
+      awarder: 香港社區藥房協會
+      summary: |
+        肯定在社區用藥教育、慢性病藥物管理及疫苗接種推廣方面的持續投入。
+  certificates:
+    - name: 香港註冊藥劑師執業證書
+      issuer: 香港藥劑業及毒藥管理局
+      date: Jan 2017
+      url: https://www.ppb.org.hk
+    - name: 基本生命支援術證書
+      issuer: 香港紅十字會
+      date: Mar 2023
+      url: https://www.redcross.org.hk
+  publications:
+    - name: 社區藥房抗生素管理與用藥諮詢成效分析
+      publisher: 香港藥劑學雜誌
+      releaseDate: Aug 2021
+      url: https://www.hkpharmj.org
+      summary: |
+        - 分析社區藥房抗生素管理計劃的實施成效
+        - 結果顯示結構化用藥諮詢可提升患者依從性並減少不當用藥
+  projects:
+    - name: 智能藥物管理平台
+      url: https://www.chanpharmhk.com/projects/medication-platform
+      description: 為長期病患者而設的藥物管理及提醒平台
+      startDate: Mar 2022
+      endDate: Dec 2022
+      summary: |
+        - 與資訊科技團隊合作設計藥物紀錄、用藥時間表及交互作用提示功能
+        - 整合覆診提醒及藥物剩餘數量追蹤，協助患者按時服藥
+        - 於社區藥房試行計劃，顯著提升參與者的用藥依從性
+      keywords:
+        - 藥物管理
+        - 數字健康
+        - 患者依從性
+  interests:
+    - name: 戶外活動
+      keywords:
+        - 行山
+        - 游泳
+        - 單車
+    - name: 閱讀
+      keywords:
+        - 醫學文獻
+        - 歷史小說
+  volunteer:
+    - organization: 香港藥劑師義工隊
+      url: https://www.hkpharmacistvolunteers.org
+      position: 社區用藥教育義工
+      startDate: Jan 2018
+      summary: |
+        - 為長者提供藥物整理及用藥安全講座，減少重複用藥及誤服風險
+        - 參與偏遠地區健康篩查，協助居民了解慢性病藥物管理
+        - 培訓新義工掌握基本用藥諮詢技巧及溝通方法
+
+locale:
+  language: zh-hant-hk

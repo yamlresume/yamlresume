@@ -1,0 +1,170 @@
+content:
+  basics:
+    name: Dewi Anggraini
+    headline: Spesialis Rekrutmen Senior
+    phone: "+62 812 3456 7890"
+    email: dewi.anggraini@example.com
+    url: https://www.linkedin.com/in/dewianggraini
+    summary: |
+      - Rekruter profesional dengan pengalaman lebih dari 8 tahun di bidang talent acquisition, khususnya untuk posisi teknologi dan eksekutif.
+      - Terampil dalam menyusun strategi sourcing, melakukan wawancara berbasis kompetensi, dan mengelola siklus rekrutmen end-to-end.
+      - Berpengalaman menggunakan ATS seperti Workday dan SAP SuccessFactors serta platform sourcing seperti LinkedIn Recruiter.
+      - Mampu menganalisis data rekrutmen untuk meningkatkan efisiensi proses dan kualitas hire.
+      - Bersertifikat CPHR dan memiliki jaringan kandidat yang luas di Indonesia.
+  location:
+    address: Jl. Jenderal Sudirman No. 45
+    city: Jakarta
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: "12190"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/dewianggraini
+      username: dewianggraini
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Psikologi
+      score: "3.7"
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2014
+      courses:
+        - Psikologi Industri dan Organisasi
+        - Manajemen Sumber Daya Manusia
+        - Metodologi Penelitian
+        - Psikometri
+      summary: |
+        - Lulus dengan predikat cum laude dan aktif di organisasi kemahasiswaan.
+        - Mengembangkan minat pada bidang rekrutmen dan pengembangan sumber daya manusia.
+  work:
+    - name: PT Sumber Makmur Sejahtera
+      url: https://www.sumbersejahtera.co.id
+      position: Spesialis Rekrutmen Senior
+      startDate: Jan 1, 2020
+      summary: |
+        - Memimpin tim rekrutmen untuk posisi senior dan eksekutif di seluruh unit bisnis.
+        - Mengembangkan strategi sourcing inovatif melalui media sosial, program referral, dan talent pool internal.
+        - Melakukan wawancara berbasis kompetensi dan menyusun rekomendasi kandidat kepada hiring manager.
+        - Mengelola siklus rekrutmen end-to-end menggunakan Workday ATS.
+        - Menganalisis metrik rekrutmen seperti time-to-fill, cost-per-hire, dan quality-of-hire untuk perbaikan berkelanjutan.
+      keywords:
+        - Rekrutmen Eksekutif
+        - Sourcing
+        - Wawancara Kompetensi
+        - ATS
+        - Employer Branding
+    - name: PT Inovasi Digital Nusantara
+      url: https://www.inovasidigital.co.id
+      position: Spesialis Talent Acquisition
+      startDate: Mar 1, 2016
+      endDate: Dec 31, 2019
+      summary: |
+        - Bertanggung jawab merekrut posisi teknologi seperti software engineer, data analyst, dan product manager.
+        - Membangun pipeline kandidat melalui LinkedIn Recruiter, JobStreet, dan Kalibrr.
+        - Menyelenggarakan campus hiring dan job fair di universitas ternama.
+        - Bekerja sama dengan hiring manager untuk menyusun job description dan kriteria seleksi.
+        - Meningkatkan efisiensi proses rekrutmen sebesar 25% melalui otomatisasi screening.
+      keywords:
+        - Tech Recruiting
+        - Campus Hiring
+        - LinkedIn Recruiter
+        - Screening
+        - Job Fair
+    - name: PT Karya Mandiri Abadi
+      url: https://www.karyamandiri.co.id
+      position: HR Generalist
+      startDate: Aug 1, 2014
+      endDate: Feb 28, 2016
+      summary: |
+        - Menangani fungsi rekrutmen, administrasi personalia, dan pelatihan karyawan.
+        - Melakukan seleksi awal, wawancara, dan penempatan untuk posisi staf.
+        - Mengelola database karyawan dan menyusun laporan HR bulanan.
+      keywords:
+        - Rekrutmen
+        - Administrasi HR
+        - Pelatihan
+  skills:
+    - name: Rekrutmen dan Talent Acquisition
+      level: Expert
+      keywords:
+        - Sourcing
+        - Seleksi Kandidat
+        - Wawancara Kompetensi
+        - Negosiasi Penawaran
+        - Onboarding
+    - name: HRIS dan ATS
+      level: Advanced
+      keywords:
+        - Workday
+        - SAP SuccessFactors
+        - LinkedIn Recruiter
+        - JobStreet
+        - Kalibrr
+    - name: Analisis Data SDM
+      level: Intermediate
+      keywords:
+        - Metrik Rekrutmen
+        - Excel
+        - Power BI
+        - Dashboard
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 600
+        - Business English
+  awards:
+    - title: Best Recruiter of the Year
+      date: Dec 2022
+      awarder: PT Sumber Makmur Sejahtera
+      summary: |
+        Diberikan atas pencapaian luar biasa dalam merekrut posisi strategis dan meningkatkan kepuasan hiring manager.
+  certificates:
+    - name: Certified Professional in Talent Acquisition
+      issuer: HR Certification Institute
+      date: Mar 2021
+      url: https://www.hrci.org/certification
+  publications:
+    - name: Meningkatkan Kualitas Hire dengan Pendekatan Berbasis Data
+      publisher: Majalah HR Indonesia
+      releaseDate: Aug 2021
+      url: https://www.hrindonesia.co.id/artikel/data-driven-recruitment
+      summary: |
+        Artikel ini membahas pentingnya metrik rekrutmen dan bagaimana data dapat membantu rekruter mengambil keputusan yang lebih baik.
+  projects:
+    - name: Implementasi Sistem ATS Terintegrasi
+      description: Proyek implementasi ATS untuk meningkatkan efisiensi rekrutmen
+      startDate: Feb 2021
+      endDate: Aug 2021
+      summary: |
+        - Memimpin implementasi Workday ATS di seluruh unit bisnis.
+        - Melatih lebih dari 50 hiring manager dalam penggunaan sistem.
+        - Mengurangi waktu rekrutmen rata-rata sebesar 30%.
+      keywords:
+        - Workday
+        - ATS
+        - Manajemen Perubahan
+  interests:
+    - name: Pengembangan Diri
+      keywords:
+        - Membaca Buku SDM
+        - Webinar HR
+        - Psikologi
+    - name: Olahraga
+      keywords:
+        - Yoga
+        - Berenang
+  volunteer:
+    - organization: Komunitas HR Indonesia
+      position: Mentor Rekrutmen
+      startDate: Jan 2022
+      url: https://www.hrindonesia.co.id/komunitas
+      summary: |
+        - Membimbing rekruter junior dalam teknik wawancara dan sourcing.
+        - Menjadi pembicara di webinar karir bulanan.
+
+locale:
+  language: id

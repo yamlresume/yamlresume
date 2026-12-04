@@ -1,0 +1,231 @@
+content:
+  basics:
+    name: Katharina Becker
+    headline: 'Senior Vertriebsmanagerin | B2B-Vertrieb & Key Account Management'
+    phone: "+49 30 2847 6195"
+    email: katharina.becker@nordlicht-software.de
+    url: https://www.katharina-becker-vertrieb.de
+    summary: |
+      - Vertriebsmanagerin mit über neun Jahren Erfahrung im B2B-Softwarevertrieb und Key-Account-Management
+      - Nachweisbare Erfolge bei Neukundenakquise, Umsatzsteigerung und der Entwicklung langfristiger Kundenbeziehungen
+      - Starke Führungskompetenz in der Steuerung von Vertriebsteams, Forecasts und CRM-gestützten Verkaufsprozessen
+      - Analytische und kommunikationsstarke Persönlichkeit mit Fokus auf nachhaltiges Wachstum und Kundenzufriedenheit
+
+  location:
+    address: Friedrichstraße 118
+    city: Berlin
+    region: Berlin
+    country: Germany
+    postalCode: "10117"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/katharina-becker-vertrieb
+      username: katharina-becker-vertrieb
+    - network: Twitter
+      url: https://twitter.com/kbecker_sales
+      username: kbecker_sales
+
+  education:
+    - institution: Hochschule für Wirtschaft und Recht Berlin
+      url: https://www.hwr-berlin.de
+      degree: Master
+      area: Betriebswirtschaftslehre
+      score: "1,7"
+      startDate: Oct 1, 2012
+      endDate: Sep 30, 2014
+      courses:
+        - Strategisches Vertriebsmanagement
+        - Internationales Marketing
+        - Verhandlungsführung
+        - Finanzcontrolling
+        - Projektmanagement
+      summary: |
+        - Schwerpunkt auf vertriebsorientierter Betriebswirtschaft und internationalem Management
+        - Praxisnahe Projektarbeit zu Markteintrittsstrategien und Kundenbindungssystemen
+        - Auslandssemester an der Copenhagen Business School im Bereich Sales Strategy
+
+  work:
+    - name: Nordlicht Software GmbH
+      url: https://www.nordlicht-software.de
+      position: Senior Vertriebsmanagerin
+      startDate: Jan 1, 2021
+      summary: |
+        - Verantwortung für den DACH-Vertrieb eines SaaS-Produkts mit einem jährlichen Umsatzvolumen von über 12 Mio. EUR
+        - Führung eines Teams von acht Vertriebsmitarbeitenden inklusive Coaching, Zielvereinbarung und Performance-Reviews
+        - Entwicklung und Umsetzung einer neuen Key-Account-Strategie zur Steigerung der Bestandskundenumsätze um 28 %
+        - Einführung datenbasierter Forecast-Prozesse in Salesforce und Verkürzung des Sales-Cycles um durchschnittlich 35 Tage
+        - Aufbau langfristiger Partnerschaften mit Systemintegratoren und strategischen Technologiepartnern
+      keywords:
+        - B2B-SaaS
+        - Key Account Management
+        - Vertriebsleitung
+        - Forecast
+        - Salesforce
+    - name: Vertriebsagentur RheinMain GmbH
+      url: https://www.vr-main.de
+      position: Vertriebsmanager
+      startDate: Apr 1, 2016
+      endDate: Dec 31, 2020
+      summary: |
+        - Betreuung von Mittelstandskunden aus Industrie und Logistik mit einem Portfolio aus Software- und Beratungsleistungen
+        - Eigenverantwortliche Neukundenakquise über Messen, Outbound-Kampagnen und Empfehlungsmarketing
+        - Erzielung einer durchschnittlichen Zielerreichung von 118 % über fünf Geschäftsjahre
+        - Erstellung von Angeboten, Vertragsverhandlungen und Übergabe an das Delivery-Team
+        - Pflege und Qualifizierung einer Leads-Pipeline mit über 300 aktiven Kontakten
+      keywords:
+        - Neukundenakquise
+        - Mittelstand
+        - Verhandlung
+        - Pipeline-Management
+    - name: Hanseatic Logistik Solutions AG
+      url: https://www.hanseatic-logistics.de
+      position: Junior Vertriebsmanager
+      startDate: Jul 1, 2014
+      endDate: Mar 31, 2016
+      summary: |
+        - Unterstützung des Vertriebsteams bei Angebotserstellung, Kundenterminen und Nachverfolgung
+        - Erstellung von Markt- und Wettbewerbsanalysen für den Bereich Kontraktlogistik
+        - Mitverantwortung für die Betreuung von 45 Bestandskunden im norddeutschen Raum
+        - Vorbereitung und Dokumentation von Vertriebsmeetings und Quartals-Reviews
+      keywords:
+        - Kontraktlogistik
+        - Angebotsmanagement
+        - Marktanalyse
+        - Kundenbetreuung
+
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Verhandlungssicher
+        - TOEIC 950
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grundkenntnisse
+
+  skills:
+    - name: Vertrieb & Akquise
+      level: Expert
+      keywords:
+        - Neukundengewinnung
+        - Key Account Management
+        - Angebotsmanagement
+        - Vertragsverhandlung
+    - name: Vertriebsleitung
+      level: Advanced
+      keywords:
+        - Teamführung
+        - Coaching
+        - Zielvereinbarung
+        - Performance-Management
+    - name: CRM & Analyse
+      level: Advanced
+      keywords:
+        - Salesforce
+        - HubSpot
+        - Power BI
+        - Forecast
+    - name: Kommunikation
+      level: Expert
+      keywords:
+        - Präsentation
+        - Verhandlung
+        - Stakeholder-Management
+
+  awards:
+    - title: Vertriebsmanagerin des Jahres
+      awarder: Nordlicht Software GmbH
+      date: Feb 2024
+      summary: |
+        Auszeichnung für herausragende Vertriebsergebnisse, die erfolgreiche Skalierung des DACH-Teams und die Einführung eines neuen Key-Account-Programms.
+    - title: Bestes Vertriebsteam des Jahres
+      awarder: Vertriebsagentur RheinMain GmbH
+      date: Nov 2019
+      summary: |
+        Anerkennung für die höchste Zielerreichung im Mittelstandssegment sowie für exzellentes Teamcoaching und Kundenbindung.
+
+  certificates:
+    - name: Zertifizierte Vertriebsleitung
+      issuer: Deutsche Vertriebsakademie
+      date: May 2022
+      url: https://www.vertriebsakademie.de/zertifikate
+    - name: HubSpot Sales Software Zertifizierung
+      issuer: HubSpot Academy
+      date: Sep 2021
+      url: https://academy.hubspot.de/zertifikate
+
+  publications:
+    - name: 'Vertrieb im Mittelstand: Vom Beziehungsgeschäft zur datenbasierten
+        Steuerung'
+      publisher: Zeitschrift für Vertriebsmanagement
+      releaseDate: Mar 2023
+      url: https://www.zfv-vertrieb.de/artikel/vertrieb-im-mittelstand
+      summary: |
+        - Fachbeitrag zu modernen Vertriebsprozessen in mittelständischen Unternehmen
+        - Praxisbeispiele zur Verbindung von Key-Account-Management und CRM-Analyse
+        - Handlungsempfehlungen für Vertriebsleitungen zur Steigerung der Prognosequalität
+
+  projects:
+    - name: DACH-Vertriebsoffensive 2023
+      url: https://www.nordlicht-software.de/vertriebsoffensive
+      description: Programm zur Erschließung neuer Mittelstandsmärkte in der DACH-Region
+      startDate: Jan 2023
+      endDate: Dec 2023
+      summary: |
+        - Entwicklung einer segmentierten Akquise-Strategie für Industrie, Handel und Logistik
+        - Aufbau eines Partnerkanals mit zwölf Systemintegratoren und Technologiepartnern
+        - Steigerung der qualifizierten Opportunities um 42 % innerhalb von neun Monaten
+        - Etablierung monatlicher Pipeline-Reviews und standardisierter Verkaufsplays
+      keywords:
+        - DACH
+        - Markterschließung
+        - Partnervertrieb
+    - name: CRM-Migration und Forecast-Transparenz
+      url: https://www.nordlicht-software.de/crm-forecast
+      description: Einführung eines einheitlichen CRM-Prozesses für das europäische
+        Vertriebsteam
+      startDate: Mar 2021
+      endDate: Oct 2021
+      summary: |
+        - Konsolidierung fragmentierter Kunden- und Opportunity-Daten in Salesforce
+        - Definition verbindlicher Sales-Stages, Pflichtfelder und Forecast-Kategorien
+        - Schulung von 25 Vertriebsmitarbeitenden in Europa
+        - Verbesserung der Forecast-Genauigkeit von 62 % auf 89 %
+      keywords:
+        - Salesforce
+        - Forecast
+        - Prozessoptimierung
+
+  interests:
+    - name: Sport
+      keywords:
+        - Laufen
+        - Rudern
+        - Skifahren
+    - name: Ehrenamt
+      keywords:
+        - Nachwuchsförderung
+        - Mentoring
+    - name: Reisen
+      keywords:
+        - Südamerika
+        - Skandinavien
+
+  volunteer:
+    - organization: Berliner Vertriebsnetzwerk e.V.
+      url: https://www.berliner-vertriebsnetzwerk.de
+      position: Mentorin für Nachwuchsvertrieb
+      startDate: Sep 2018
+      summary: |
+        - Mentoring von Berufseinsteigerinnen und Berufseinsteigern im B2B-Vertrieb
+        - Organisation von Workshops zu Verhandlungsführung und Kundengesprächen
+        - Mitwirkung an Networking-Events und Karriereforen für Hochschulen in Berlin
+
+locale:
+  language: de

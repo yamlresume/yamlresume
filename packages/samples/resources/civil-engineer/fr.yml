@@ -1,0 +1,204 @@
+content:
+  basics:
+    name: Camille Moreau
+    headline: Ingénieure civile spécialisée en structures et infrastructures durables
+    phone: '+33 1 23 45 67 89'
+    email: camille.moreau@example.com
+    url: https://www.camille-moreau.fr
+    summary: |
+      Ingénieure civile avec cinq ans d'expérience en conception, dimensionnement et suivi de projets d'infrastructure. Solide maîtrise des Eurocodes, des outils BIM et de la coordination technique.
+
+      - Conception et dimensionnement d'ouvrages en béton armé, acier et bois
+      - Gestion de projets urbains, hydrauliques et de voirie
+      - Animation de réunions techniques avec maîtres d'ouvrage et bureaux d'études
+      - Engagement pour des solutions constructives durables et bas carbone
+  location:
+    address: 12 rue des Bâtisseurs
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: '69003'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camille-moreau-genie-civil
+      username: camille-moreau-genie-civil
+    - network: Twitter
+      url: https://twitter.com/camille_moreau_gc
+      username: camille_moreau_gc
+  education:
+    - institution: INSA Lyon
+      url: https://www.insa-lyon.fr
+      degree: Master
+      area: Génie civil et urbanisme
+      score: Mention bien
+      startDate: Sep 1, 2016
+      endDate: Jul 1, 2021
+      courses:
+        - Résistance des matériaux
+        - Calcul des structures
+        - Hydraulique urbaine
+        - Géotechnique
+        - Gestion de projet
+        - Béton armé
+        - Topographie
+        - Développement durable
+      summary: |
+        - Formation d'ingénieur généraliste orientée conception, calcul et gestion de projets
+        - Projets académiques en dimensionnement de structures et aménagement urbain
+        - Stage de fin d'études consacré au suivi d'ouvrages hydrauliques
+  work:
+    - name: Atelier d'Ingénierie Structurale Rhône
+      url: https://www.atelier-structures-rhone.fr
+      position: Ingénieure structures
+      startDate: Jan 1, 2022
+      summary: |
+        - Conception et dimensionnement de structures en béton armé et charpente métallique
+        - Rédaction de notes de calcul, plans d'exécution et documents techniques
+        - Coordination avec architectes, maîtres d'œuvre et entreprises de travaux
+        - Suivi de chantiers et contrôle de conformité aux normes Eurocodes
+      keywords:
+        - Structures
+        - BIM
+        - Eurocodes
+        - Coordination
+    - name: Bureau d'études Bâtir Ensemble
+      url: https://www.batir-ensemble.fr
+      position: Ingénieure junior génie civil
+      startDate: Sep 1, 2021
+      endDate: Dec 31, 2021
+      summary: |
+        - Participation aux études techniques de bâtiments tertiaires et résidentiels
+        - Vérification de plans, métrés et documents d'appels d'offres
+        - Appui à la modélisation BIM et à la production de livrables
+      keywords:
+        - Études techniques
+        - Métrés
+        - Appels d'offres
+    - name: Nova Infrastructures
+      url: https://www.nova-infrastructures.fr
+      position: Stagiaire génie civil
+      startDate: Feb 1, 2021
+      endDate: Jul 1, 2021
+      summary: |
+        - Suivi de travaux de voirie et de réseaux urbains
+        - Relevés topographiques et mise à jour de plans d'exécution
+        - Préparation de comptes rendus de chantier et suivi qualité
+      keywords:
+        - Voirie
+        - Réseaux
+        - Topographie
+  skills:
+    - name: Conception structurale
+      level: Expert
+      keywords:
+        - Calcul Eurocodes
+        - Béton armé
+        - Charpente métallique
+        - Modélisation BIM
+    - name: Gestion de projet
+      level: Advanced
+      keywords:
+        - Planification
+        - Suivi budgétaire
+        - Coordination chantier
+        - Appels d'offres
+    - name: Logiciels techniques
+      level: Advanced
+      keywords:
+        - AutoCAD
+        - Revit
+        - Robot Structural Analysis
+        - QGIS
+    - name: Hydraulique et VRD
+      level: Intermediate
+      keywords:
+        - Réseaux urbains
+        - Assainissement
+        - Dimensionnement
+        - Géotechnique
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Niveau B1
+  awards:
+    - title: Prix de l'innovation urbaine
+      date: Oct 2020
+      awarder: Fondation Bâtir Durable
+      summary: |
+        Récompense attribuée pour un projet étudiant de réaménagement urbain intégrant gestion des eaux pluviales et mobilités actives.
+  certificates:
+    - name: Certification gestion BIM
+      issuer: buildingSMART France
+      date: Mar 2023
+      url: https://www.buildingsmart.fr
+    - name: Habilitation sécurité chantier
+      issuer: OPPBTP
+      date: Jun 2022
+  publications:
+    - name: Optimisation des structures en béton bas carbone
+      publisher: Revue Française de Génie Civil
+      releaseDate: Jun 2023
+      url: https://www.rfgc.fr/article/optimisation-beton-bas-carbone
+      summary: |
+        - Analyse comparative de solutions structurales à faible empreinte carbone
+        - Retour d'expérience sur un projet de passerelle piétonne
+        - Recommandations pour la prescription de bétons bas carbone
+  projects:
+    - name: Passerelle piétonne des Docks
+      url: https://www.atelier-structures-rhone.fr/projets/passerelle-docks
+      description: Conception et suivi d'une passerelle piétonne en acier et béton bas
+        carbone.
+      startDate: Jan 2023
+      endDate: Nov 2023
+      summary: |
+        - Dimensionnement des tabliers, appuis et fondations
+        - Coordination des études avec l'architecte et l'entreprise
+        - Suivi de l'exécution et contrôle qualité sur site
+      keywords:
+        - Ouvrage d'art
+        - Béton bas carbone
+        - Acier
+        - BIM
+    - name: Réaménagement des berges du Rhône
+      description: Étude hydraulique et aménagement paysager d'un tronçon urbain de 2 km.
+      startDate: Mar 2022
+      endDate: Dec 2022
+      summary: |
+        - Modélisation hydraulique et dimensionnement des ouvrages de gestion des eaux
+        - Intégration des réseaux VRD et des cheminements doux
+        - Participation aux réunions de concertation avec les riverains
+      keywords:
+        - Hydraulique urbaine
+        - VRD
+        - Paysage
+        - Concertation
+  interests:
+    - name: Mobilité durable
+      keywords:
+        - Vélo urbain
+        - Transports collectifs
+        - Marche
+    - name: Construction responsable
+      keywords:
+        - Matériaux biosourcés
+        - Réemploi
+        - Économie circulaire
+  volunteer:
+    - organization: Ingénieurs Sans Frontières France
+      url: https://www.isf-france.org
+      position: Bénévole expert eau et assainissement
+      startDate: Sep 2021
+      summary: |
+        - Appui technique à des projets d'accès à l'eau et d'assainissement
+        - Analyse de dossiers et conseils sur le dimensionnement des ouvrages
+        - Sensibilisation aux enjeux de l'ingénierie durable
+
+locale:
+  language: fr

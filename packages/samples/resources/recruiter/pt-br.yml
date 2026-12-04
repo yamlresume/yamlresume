@@ -1,0 +1,232 @@
+content:
+  basics:
+    name: Mariana Alves Ferreira
+    headline: 'Recrutadora Sênior | Aquisição de Talentos em Tecnologia'
+    phone: '+55 11 98765-4321'
+    email: mariana.ferreira@talenthub.com.br
+    url: https://www.linkedin.com/in/mariana-alves-ferreira
+    summary: |
+      - Recrutadora sênior com mais de 8 anos de experiência em aquisição de talentos end-to-end, com foco em tecnologia, produto e dados.
+      - Especialista em hunting, entrevistas por competências, gestão de stakeholders e melhoria contínua do funil de seleção.
+      - Forte parceria com lideranças para traduzir necessidades de negócio em perfis assertivos e processos seletivos ágeis.
+      - Orientada por dados, com experiência em People Analytics, employer branding e programas de diversidade e inclusão.
+  location:
+    address: Rua dos Pinheiros, 1450
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: '05422-002'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/mariana-alves-ferreira
+      username: mariana-alves-ferreira
+    - network: Medium
+      url: https://medium.com/@marianaferreira
+      username: marianaferreira
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Psicologia
+      score: '9.1/10'
+      startDate: Feb 2011
+      endDate: Dec 2015
+      courses:
+        - Psicologia Organizacional
+        - Comportamento Humano no Trabalho
+        - Avaliação Psicológica
+        - Dinâmica de Grupos
+        - Ética Profissional
+      summary: |
+        - Formação com ênfase em comportamento organizacional e desenvolvimento humano.
+        - Base sólida para condução de entrevistas, avaliação de perfil comportamental e apoio à gestão de pessoas.
+    - institution: Fundação Getulio Vargas
+      url: https://www.fgv.br
+      degree: Master
+      area: Administração de Empresas
+      score: '9.3/10'
+      startDate: Feb 2017
+      endDate: Dec 2019
+      courses:
+        - Gestão Estratégica de Pessoas
+        - People Analytics
+        - Liderança e Cultura Organizacional
+        - Negociação e Influência
+      summary: |
+        - Pós-graduação voltada à gestão estratégica de talentos e tomada de decisão baseada em dados.
+        - Projeto final sobre indicadores de recrutamento e impacto no tempo de contratação.
+  work:
+    - name: TalentHub Brasil
+      url: https://www.talenthub.com.br
+      position: Recrutadora Sênior
+      startDate: Mar 2021
+      summary: |
+        - Responsável pelo recrutamento end-to-end de vagas de tecnologia, produto e dados para diferentes níveis de senioridade.
+        - Conduziu mais de 120 processos seletivos com foco em qualidade de contratação, experiência do candidato e aderência cultural.
+        - Estruturou scorecards, roteiros de entrevista por competências e critérios de avaliação em parceria com lideranças técnicas.
+        - Implementou rituais de acompanhamento de KPIs, reduzindo o tempo médio de fechamento de vagas em 22%.
+        - Atuou em programas de employer branding e diversidade, com comunicação ativa em comunidades e eventos de tecnologia.
+      keywords:
+        - Recrutamento tech
+        - Hunting
+        - Employer Branding
+        - People Analytics
+    - name: Nuvem Digital
+      url: https://www.nuvemdigital.com.br
+      position: Analista de Recrutamento e Seleção
+      startDate: Jan 2018
+      endDate: Feb 2021
+      summary: |
+        - Gerenciou processos seletivos para áreas de engenharia, produto, marketing e operações.
+        - Desenvolveu estratégias de sourcing ativo em LinkedIn Recruiter, comunidades técnicas e indicações internas.
+        - Apoiou a implantação de ATS e a padronização do funil de seleção, aumentando a visibilidade das etapas e a comunicação com candidatos.
+        - Participou de programas de inclusão, com estruturação de vagas afirmativas e capacitação de líderes em viés inconsciente.
+      keywords:
+        - Sourcing
+        - ATS
+        - Diversidade
+        - Experiência do candidato
+    - name: Grupo Horizonte
+      url: https://www.grupohorizonte.com.br
+      position: Assistente de Recursos Humanos
+      startDate: Jan 2016
+      endDate: Dec 2017
+      summary: |
+        - Apoiou rotinas de recrutamento, triagem de currículos, agendamento de entrevistas e comunicação com candidatos.
+        - Organizou onboarding de novas contratações e apoiou ações de integração com gestores.
+        - Manteve indicadores operacionais de vagas abertas, admissões e absenteísmo.
+      keywords:
+        - Triagem
+        - Onboarding
+        - Indicadores de RH
+  skills:
+    - name: Recrutamento e Seleção
+      level: Expert
+      keywords:
+        - Hunting executivo
+        - Entrevistas por competências
+        - Sourcing
+        - Triagem de currículos
+        - Fechamento de vagas
+    - name: Tecnologia e Produto
+      level: Advanced
+      keywords:
+        - Desenvolvedores
+        - Produto
+        - Dados
+        - DevOps
+        - UX/UI
+    - name: Ferramentas de RH
+      level: Advanced
+      keywords:
+        - LinkedIn Recruiter
+        - Gupy
+        - Greenhouse
+        - ATS
+        - Workday
+    - name: People Analytics
+      level: Intermediate
+      keywords:
+        - KPIs de recrutamento
+        - Time to hire
+        - Funil de seleção
+        - Relatórios gerenciais
+    - name: Diversidade e Inclusão
+      level: Advanced
+      keywords:
+        - Vagas afirmativas
+        - Viés inconsciente
+        - Inclusão
+        - Onboarding
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Entrevistas internacionais
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversação
+        - Leitura técnica
+  awards:
+    - title: Recrutadora do Ano
+      date: Dec 2023
+      awarder: TalentHub Brasil
+      summary: |
+        Reconhecimento por resultados consistentes em vagas de tecnologia, melhoria do tempo de contratação e alta satisfação de candidatos e gestores.
+    - title: Programa de Diversidade e Inclusão
+      date: Nov 2020
+      awarder: Nuvem Digital
+      summary: |
+        Destaque na estruturação de vagas afirmativas e no apoio a iniciativas de inclusão de mulheres e pessoas negras em tecnologia.
+  certificates:
+    - name: Recrutador Profissional Certificado
+      issuer: LinkedIn Talent Solutions
+      date: Jun 2022
+      url: https://www.linkedin.com/learning/
+    - name: People Analytics aplicado ao RH
+      issuer: Fundação Getulio Vargas
+      date: Nov 2021
+      url: https://www.fgv.br
+  publications:
+    - name: 'Recrutamento tech orientado por dados: como reduzir o time to hire'
+      publisher: ABRH Brasil
+      releaseDate: Aug 2022
+      url: https://www.abrhbrasil.org.br
+      summary: |
+        - Artigo sobre indicadores de recrutamento e sua aplicação prática em times de tecnologia.
+        - Aborda funil de seleção, qualidade de contratação e comunicação com stakeholders.
+  projects:
+    - name: Funil de Talentos Tech
+      startDate: Jan 2022
+      endDate: Dec 2023
+      description: Projeto de estruturação de um funil de recrutamento para vagas técnicas.
+      summary: |
+        - Mapeamento de etapas, critérios de avaliação e responsabilidades entre recrutamento e liderança técnica.
+        - Criação de scorecards e relatórios para acompanhamento de conversão por etapa.
+        - Redução de retrabalho e maior previsibilidade no fechamento de vagas.
+      keywords:
+        - Recrutamento tech
+        - Funil de seleção
+        - Métricas
+      url: https://www.talenthub.com.br/projetos/funil-talentos-tech
+    - name: Programa Mulheres na Tecnologia
+      startDate: Mar 2021
+      description: Iniciativa de recrutamento e desenvolvimento para mulheres em tecnologia.
+      summary: |
+        - Parceria com comunidades técnicas para ampliar a diversidade de candidaturas.
+        - Estruturação de vagas afirmativas e capacitação de líderes em viés inconsciente.
+        - Acompanhamento de indicadores de contratação e retenção do público-alvo.
+      keywords:
+        - Diversidade
+        - Inclusão
+        - Tecnologia
+      url: https://www.talenthub.com.br/projetos/mulheres-na-tecnologia
+  interests:
+    - name: Comunidades de RH
+      keywords:
+        - ABRH Brasil
+        - HR Tech
+        - Mentorias
+    - name: Bem-estar
+      keywords:
+        - Corrida
+        - Ioga
+        - Meditação
+  volunteer:
+    - organization: Programa de Mentoria para Mulheres em Tecnologia
+      url: https://www.programamentoria.org.br
+      position: Mentora de Carreira
+      startDate: Feb 2020
+      summary: |
+        - Apoio a mulheres em transição de carreira para tecnologia com orientação sobre currículo, entrevistas e posicionamento profissional.
+        - Participação em rodas de conversa sobre diversidade, liderança e desenvolvimento de carreira.
+        - Colaboração na revisão de materiais de apoio e na organização de encontros virtuais.
+
+locale:
+  language: pt-br

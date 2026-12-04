@@ -1,0 +1,208 @@
+content:
+  basics:
+    name: Lena Hartmann
+    headline: Bauingenieurin für Tragwerksplanung und Infrastruktur
+    phone: '+49 89 45782190'
+    email: lena.hartmann@hartmann-ingenieure.de
+    url: https://www.hartmann-ingenieure.de
+    summary: |
+      Bauingenieurin mit über acht Jahren Erfahrung in der Tragwerksplanung, Infrastruktur und Bauüberwachung. Schwerpunkt auf Brücken, Verkehrsanlagen und nachhaltigen Bauweisen.
+
+      - Tragwerksanalyse und Bemessung von Stahlbeton-, Stahl- und Verbundkonstruktionen
+      - Sicher in BIM-gestützter Planung, CAD und Projektabwicklung nach HOAI
+      - Erfahrung in der Zusammenarbeit mit Behörden, Bauherren und ausführenden Firmen
+      - Strukturierte, lösungsorientierte Arbeitsweise mit hohem Qualitätsanspruch
+  location:
+    address: Leopoldstraße 42
+    city: München
+    region: Bayern
+    country: Germany
+    postalCode: '80802'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lena-hartmann-bau
+      username: lena-hartmann-bau
+  education:
+    - institution: Technische Universität München
+      url: https://www.tum.de
+      degree: Master
+      area: Bauingenieurwesen
+      score: '1,7'
+      startDate: Oct 1, 2012
+      endDate: Sep 30, 2015
+      courses:
+        - Tragwerksplanung und Baustatik
+        - Stahlbeton- und Spannbetonbau
+        - Stahlbau und Verbundkonstruktionen
+        - Geotechnik und Grundbau
+        - Verkehrswegebau
+        - Bauinformatik und BIM
+      summary: |
+        - Vertiefung in Tragwerksplanung, Baustatik und Stahlbetonbau
+        - Masterarbeit zur Lebensdauer von Brückenbauwerken unter zyklischer Belastung
+        - Praktische Projektarbeit zur BIM-basierten Infrastrukturplanung
+    - institution: Hochschule München
+      url: https://www.hm.edu
+      degree: Bachelor
+      area: Bauingenieurwesen
+      score: '2,1'
+      startDate: Oct 1, 2008
+      endDate: Sep 30, 2012
+      courses:
+        - Mechanik und Festigkeitslehre
+        - Baukonstruktion
+        - Vermessungskunde
+        - Wasserbau und Hydrologie
+        - Baubetrieb und Bauwirtschaft
+      summary: |
+        - Grundlagenausbildung in Konstruktion, Statik und Bauwirtschaft
+        - Bachelorarbeit zur Entwässerung kommunaler Verkehrsflächen
+        - Teilnahme an interdisziplinären Planungsprojekten
+  work:
+    - name: Ingenieurbüro Hartmann & Partner
+      url: https://www.hartmann-ingenieure.de
+      position: Senior Bauingenieurin Tragwerksplanung
+      startDate: Jan 1, 2021
+      summary: |
+        - Leitung der Tragwerksplanung für Brücken- und Ingenieurbauwerke
+        - Bemessung und Nachweisführung nach Eurocode für Stahlbeton- und Stahlkonstruktionen
+        - Koordination von BIM-Fachmodellen und Abstimmung mit Architekten und Fachplanern
+        - Überwachung von Kosten, Terminen und Qualitätsstandards in laufenden Projekten
+      keywords:
+        - Tragwerksplanung
+        - Brückenbau
+        - Eurocode
+        - BIM
+    - name: Münchner Infrastrukturplanung GmbH
+      url: https://www.mip-planung.de
+      position: Bauingenieurin Infrastruktur
+      startDate: Mar 1, 2016
+      endDate: Dec 31, 2020
+      summary: |
+        - Entwurfs- und Ausführungsplanung für Straßen, Radwege und Entwässerungsanlagen
+        - Mitwirkung an Genehmigungsverfahren und Abstimmung mit Behörden und Leitungsträgern
+        - Erstellung von Leistungsverzeichnissen und Unterstützung der Bauüberwachung
+        - Präsentation von Planungsständen in Projekt- und Bürgerbeteiligungsterminen
+      keywords:
+        - Infrastruktur
+        - Verkehrsanlagen
+        - Entwässerung
+        - HOAI
+  skills:
+    - name: Tragwerksplanung
+      level: Expert
+      keywords:
+        - Stahlbetonbau
+        - Stahlbau
+        - Verbundbau
+        - Baustatik
+        - Eurocode
+    - name: Infrastrukturplanung
+      level: Advanced
+      keywords:
+        - Brückenbau
+        - Verkehrsanlagen
+        - Straßenplanung
+        - Entwässerung
+    - name: BIM und CAD
+      level: Advanced
+      keywords:
+        - Revit
+        - AutoCAD Civil 3D
+        - Navisworks
+        - BIM-Koordination
+    - name: Projektmanagement
+      level: Advanced
+      keywords:
+        - HOAI
+        - Bauüberwachung
+        - Kostenkontrolle
+        - Terminplanung
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 112
+        - Technisches Englisch
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B1
+  awards:
+    - title: Preis für herausragende Masterarbeit
+      date: Nov 2015
+      awarder: Technische Universität München
+      summary: |
+        Auszeichnung für die Untersuchung zur Lebensdauer von Brückenbauwerken unter zyklischer Belastung.
+  certificates:
+    - name: Zertifizierte BIM-Koordinatorin
+      issuer: buildingSMART Deutschland
+      date: Jun 2022
+      url: https://www.buildingsmart.de
+    - name: Fachplanerin für Brückeninstandsetzung
+      issuer: Bayerische Ingenieurekammer-Bau
+      date: Sep 2020
+      url: https://www.bayika.de
+  publications:
+    - name: Lebensdauerbewertung von Brückenbauwerken unter zyklischer Belastung
+      publisher: Bautechnik – Zeitschrift für Bauwesen
+      releaseDate: Apr 2018
+      url: https://www.ernst-und-sohn.de/bautechnik
+      summary: |
+        - Untersuchung von Ermüdungserscheinungen an Stahlbetonbrücken
+        - Entwicklung eines Bewertungsrahmens für Instandhaltungsstrategien
+  projects:
+    - name: Sanierung der Isarbrücke Süd
+      url: https://www.hartmann-ingenieure.de/projekte/isarbruecke-sued
+      description: Instandsetzung und Verstärkung einer Straßenbrücke
+      startDate: Mar 2022
+      endDate: Oct 2023
+      summary: |
+        - Tragwerksanalyse und Bemessung der verstärkten Überbaukonstruktion
+        - Koordination der BIM-Fachmodelle und Abstimmung mit den Fachplanern
+        - Begleitung der Bauausführung inklusive Qualitätssicherung
+      keywords:
+        - Brückenbau
+        - Stahlbeton
+        - BIM
+    - name: Radwegachse München Nord
+      url: https://www.hartmann-ingenieure.de/projekte/radwegachse-muenchen-nord
+      description: Planung einer durchgängigen Radwegverbindung
+      startDate: Apr 2019
+      endDate: Dec 2020
+      summary: |
+        - Entwurfs- und Ausführungsplanung für 4,2 km Radweg
+        - Entwässerungsplanung und Abstimmung mit Leitungsträgern
+        - Bürgerbeteiligung und Präsentation im Stadtrat
+      keywords:
+        - Verkehrsplanung
+        - Entwässerung
+        - Bürgerbeteiligung
+  interests:
+    - name: Architektur
+      keywords:
+        - Nachhaltiges Bauen
+        - Stadtplanung
+        - Baukultur
+    - name: Sport
+      keywords:
+        - Bergwandern
+        - Radfahren
+        - Rudern
+  volunteer:
+    - organization: Ingenieure ohne Grenzen e.V.
+      url: https://www.ingenieure-ohne-grenzen.org
+      position: Projektmitarbeiterin Wasserbau
+      startDate: Sep 2017
+      endDate: Dec 2019
+      summary: |
+        - Planung und Begleitung eines Brunnenbauprojekts in Tansania
+        - Schulung lokaler Partner zu Wartung und nachhaltiger Nutzung
+        - Erstellung von Entwurfsunterlagen und Kostenkalkulationen
+
+locale:
+  language: de

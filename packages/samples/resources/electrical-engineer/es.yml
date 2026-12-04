@@ -1,0 +1,236 @@
+content:
+  basics:
+    name: Lucía Ferrer Navarro
+    headline: Ingeniera Eléctrica Senior | Sistemas de Potencia y Renovables
+    phone: "+34 612 345 678"
+    email: lucia.ferrer.navarro@example.com
+    url: https://www.luciaferrer.es
+    summary: |
+      - Ingeniera eléctrica con más de ocho años de experiencia en diseño, análisis y supervisión de sistemas de potencia.
+      - Especializada en subestaciones de alta tensión, integración de energías renovables y coordinación de protecciones.
+      - Sólida experiencia en normativa IEC, estudios de flujo de carga, cortocircuito y calidad de energía.
+      - Liderazgo de equipos multidisciplinares y gestión de proyectos desde la fase de viabilidad hasta la puesta en servicio.
+  location:
+    address: Calle de Alcalá 45
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28014"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/luciaferrer-navarro
+      username: luciaferrer-navarro
+    - network: GitHub
+      url: https://github.com/luciaferrer
+      username: luciaferrer
+  education:
+    - institution: Universidad Politécnica de Madrid
+      url: https://www.upm.es
+      degree: Master
+      area: Ingeniería Eléctrica
+      score: "9.1/10"
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Análisis de Sistemas de Potencia
+        - Protecciones Eléctricas
+        - Generación Distribuida
+        - Mercados de Energía
+        - Alta Tensión
+        - Electrónica de Potencia
+      summary: |
+        - Formación avanzada en análisis de sistemas eléctricos, estabilidad y mercados energéticos.
+        - Trabajo fin de máster sobre integración de generación distribuida en redes de distribución.
+        - Participación en laboratorios de alta tensión y simulación con PSCAD y DIgSILENT.
+    - institution: Universidad de Sevilla
+      url: https://www.us.es
+      degree: Bachelor
+      area: Ingeniería Eléctrica
+      score: "8.7/10"
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2014
+      courses:
+        - Circuitos Eléctricos
+        - Máquinas Eléctricas
+        - Instalaciones Eléctricas
+        - Sistemas de Energía
+        - Control Automático
+      summary: |
+        - Base sólida en teoría de circuitos, máquinas eléctricas y sistemas de energía.
+        - Prácticas de laboratorio en montaje y ensayo de instalaciones eléctricas.
+        - Proyecto final sobre eficiencia energética en edificios industriales.
+  work:
+    - name: Iberdrola Renovables
+      url: https://www.iberdrola.com
+      position: Ingeniera Eléctrica Senior
+      startDate: Jan 15, 2021
+      summary: |
+        - Dirección técnica de subestaciones 220/30 kV para parques eólicos y plantas fotovoltaicas.
+        - Coordinación de estudios eléctricos de flujo de carga, cortocircuito y estabilidad.
+        - Supervisión de pruebas de puesta en servicio y coordinación con fabricantes y contratistas.
+        - Implementación de mejoras de fiabilidad y mantenimiento predictivo en activos críticos.
+      keywords:
+        - Subestaciones
+        - Alta tensión
+        - Energía eólica
+        - Protecciones
+        - Puesta en servicio
+    - name: Siemens Gamesa
+      url: https://www.siemensgamesa.com
+      position: Ingeniera de Sistemas de Potencia
+      startDate: Mar 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - Modelado y simulación de aerogeneradores y parques eólicos en PSCAD y DIgSILENT.
+        - Análisis de cumplimiento de códigos de red y respuesta ante huecos de tensión.
+        - Colaboración con equipos internacionales en diseño de protecciones y control.
+        - Elaboración de informes técnicos para clientes y autoridades regulatorias.
+      keywords:
+        - PSCAD
+        - DIgSILENT
+        - Códigos de red
+        - Aerogeneradores
+        - Calidad de energía
+    - name: Endesa
+      url: https://www.endesa.com
+      position: Ingeniera Eléctrica Junior
+      startDate: Sep 1, 2016
+      endDate: Feb 28, 2018
+      summary: |
+        - Cálculo de instalaciones de media y alta tensión para redes de distribución.
+        - Elaboración de pliegos técnicos y revisión de documentación de proveedores.
+        - Apoyo en inspecciones, ensayos y pruebas de equipos eléctricos.
+        - Actualización de planos unifilares y bases de datos técnicas.
+      keywords:
+        - Media tensión
+        - Distribución
+        - Pliegos técnicos
+        - Ensayos
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Nativo
+        - Redacción técnica
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Inglés técnico
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B1
+  skills:
+    - name: Sistemas de Potencia
+      level: Expert
+      keywords:
+        - Flujo de carga
+        - Cortocircuito
+        - Estabilidad
+        - Protecciones
+        - Alta tensión
+    - name: Energías Renovables
+      level: Advanced
+      keywords:
+        - Eólica
+        - Fotovoltaica
+        - Integración a red
+        - Códigos de red
+    - name: Herramientas de Simulación
+      level: Advanced
+      keywords:
+        - PSCAD
+        - DIgSILENT
+        - ETAP
+        - MATLAB/Simulink
+        - AutoCAD
+    - name: Gestión de Proyectos
+      level: Intermediate
+      keywords:
+        - PMBOK
+        - Gestión de riesgos
+        - Planificación
+        - Liderazgo
+  awards:
+    - title: Premio a la Mejor Tesis de Máster
+      awarder: Universidad Politécnica de Madrid
+      date: Jul 2016
+      summary: |
+        - Reconocimiento a la investigación sobre integración de generación distribuida en redes de distribución.
+    - title: Reconocimiento a la Excelencia Operativa
+      awarder: Iberdrola Renovables
+      date: Dec 2023
+      summary: |
+        - Distinción por la mejora de la fiabilidad de subestaciones renovables y la reducción de paradas no planificadas.
+  certificates:
+    - name: Certificación PMP
+      issuer: Project Management Institute
+      date: Mar 2022
+      url: https://www.pmi.org/certifications/project-management-pmp
+    - name: Instalador de Alta Tensión
+      issuer: Comunidad de Madrid
+      date: Jun 2019
+      url: https://www.comunidad.madrid
+  publications:
+    - name: Optimización de la integración de energía eólica en redes de distribución
+      publisher: Revista Iberoamericana de Ingeniería Eléctrica
+      releaseDate: Nov 2020
+      url: https://www.riie.es/articulos/optimizacion-eolica
+      summary: |
+        - Análisis de estrategias de control para mejorar la estabilidad de red con alta penetración eólica.
+        - Evaluación de criterios de conexión y coordinación de protecciones en redes de distribución.
+  projects:
+    - name: Monitorización inteligente de subestaciones
+      url: https://www.luciaferrer.es/proyectos/subestaciones-inteligentes
+      description: Sistema de sensores y analítica para supervisar activos críticos en
+        subestaciones.
+      startDate: Feb 2022
+      endDate: Nov 2023
+      summary: |
+        - Diseño de arquitectura de sensores y comunicaciones conforme a IEC 61850.
+        - Desarrollo de cuadro de mando para mantenimiento predictivo y alertas tempranas.
+        - Reducción del 18 % en paradas no planificadas durante el primer año de operación.
+      keywords:
+        - IEC 61850
+        - SCADA
+        - Mantenimiento
+        - Analítica
+    - name: Microred solar para comunidad rural
+      url: https://www.luciaferrer.es/proyectos/microred-solar
+      description: Diseño de una microred fotovoltaica con almacenamiento para
+        suministro eléctrico rural.
+      startDate: Mar 2019
+      endDate: Sep 2020
+      summary: |
+        - Dimensionamiento de generación fotovoltaica, almacenamiento y protecciones eléctricas.
+        - Simulación de estabilidad, calidad de energía y estrategias de despacho.
+        - Coordinación con una ONG local y capacitación de operadores de la microred.
+      keywords:
+        - Fotovoltaica
+        - Almacenamiento
+        - Microred
+        - Calidad de energía
+  interests:
+    - name: Energías Renovables
+      keywords:
+        - Eólica
+        - Solar
+        - Almacenamiento
+    - name: Actividades al aire libre
+      keywords:
+        - Senderismo
+        - Ciclismo
+        - Fotografía
+  volunteer:
+    - organization: Asociación Española de Ingenieros Eléctricos
+      url: https://www.aeelectricos.es
+      position: Mentora de estudiantes
+      startDate: Sep 2017
+      summary: |
+        - Acompañamiento a estudiantes de ingeniería en su desarrollo profesional.
+        - Organización de talleres sobre sistemas de potencia y energías renovables.
+        - Participación en jornadas de divulgación técnica y ferias de empleo.
+
+locale:
+  language: es

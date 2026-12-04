@@ -1,0 +1,201 @@
+content:
+  basics:
+    name: Sanne de Vries
+    headline: Openbaar apotheker met focus op patiëntveiligheid en kwaliteitszorg
+    phone: '+31 20 555 0148'
+    email: sanne.devries@apotheekzuid.nl
+    url: https://www.apotheekzuid.nl/team/sanne-de-vries
+    summary: |
+      - Ervaren openbaar apotheker met een master in de farmacie en ruime kennis van farmacotherapie, medicatiebeoordeling en patiëntenvoorlichting.
+      - Sterk in het signaleren en voorkomen van medicatiefouten, het opzetten van kwaliteitsverbeteringen en het samenwerken met huisartsen en specialisten.
+      - Combineert analytisch denken met heldere communicatie; weet complexe farmacologische informatie begrijpelijk over te brengen aan patiënten en zorgverleners.
+      - Gemotiveerd om de toegankelijkheid en veiligheid van farmaceutische zorg in de eerste lijn te verbeteren.
+
+  location:
+    address: Prinsengracht 412
+    city: Amsterdam
+    region: Noord-Holland
+    country: Netherlands
+    postalCode: '1016 JC'
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/sanne-de-vries-farmacie
+      username: sanne-de-vries-farmacie
+
+  education:
+    - institution: Universiteit Utrecht
+      url: https://www.uu.nl
+      degree: Master
+      area: Farmacie
+      score: '8,2'
+      startDate: Sep 1, 2015
+      endDate: Jul 1, 2021
+      courses:
+        - Farmacotherapie
+        - Klinische farmacie
+        - Medicatiebewaking
+        - Patiëntenvoorlichting
+        - Farmaco-epidemiologie
+        - Kwaliteitszorg in de farmacie
+      summary: |
+        - Afgestudeerd met specialisatie in farmacotherapie en eerstelijnszorg.
+        - Onderzoek gedaan naar medicatiebeoordeling bij ouderen met polyfarmacie.
+        - Stages gelopen in een openbare apotheek en een ziekenhuisapotheek.
+    - institution: Rijksuniversiteit Groningen
+      url: https://www.rug.nl
+      degree: Bachelor
+      area: Farmaceutische Wetenschappen
+      score: '7,9'
+      startDate: Sep 1, 2012
+      endDate: Jun 30, 2015
+      courses:
+        - Organische chemie
+        - Fysiologie
+        - Farmacologie
+        - Analytische chemie
+      summary: |
+        - Brede basis gelegd in de farmaceutische wetenschappen en geneesmiddelenontwikkeling.
+        - Praktijkervaring opgedaan in laboratoriumonderzoek en farmacologische analyse.
+
+  work:
+    - name: Apotheek Zuid
+      url: https://www.apotheekzuid.nl
+      position: Openbaar apotheker
+      startDate: Sep 1, 2021
+      summary: |
+        - Verantwoordelijk voor farmaceutische zorg, medicatiebewaking en patiëntenvoorlichting in een drukke stedelijke apotheek.
+        - Voert gestructureerde medicatiebeoordelingen uit bij chronisch zieken en ouderen met polyfarmacie.
+        - Werkt samen met huisartsen, praktijkondersteuners en specialisten aan veilige en effectieve farmacotherapie.
+        - Begeleidt apothekersassistenten en stagiairs bij complexe medicatievragen en kwaliteitsprocedures.
+        - Draagt bij aan het opstellen en monitoren van kwaliteitsindicatoren en veiligheidsmeldingen.
+      keywords:
+        - Medicatiebeoordeling
+        - Patiëntveiligheid
+        - Farmacotherapie
+        - Kwaliteitszorg
+    - name: Apotheek De Boei
+      url: https://www.apotheekdeboei.nl
+      position: Farmaceutisch consulent
+      startDate: Mar 1, 2018
+      endDate: Aug 31, 2019
+      summary: |
+        - Adviseerde patiënten over correct gebruik van geneesmiddelen en hulpmiddelen.
+        - Ondersteunde bij medicatiebewaking, voorraadbeheer en het afhandelen van recepten.
+        - Ontwikkelde voorlichtingsmateriaal over antibioticagebruik en therapietrouw.
+      keywords:
+        - Voorlichting
+        - Therapietrouw
+        - Medicatiebewaking
+
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 112
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Basiskennis
+
+  skills:
+    - name: Farmacotherapie
+      level: Expert
+      keywords:
+        - Medicatiebeoordeling
+        - Polyfarmacie
+        - Nierfunctie
+        - Interacties
+        - Chronische zorg
+    - name: Patiëntenzorg
+      level: Advanced
+      keywords:
+        - Voorlichting
+        - Therapietrouw
+        - Samen beslissen
+        - Ouderenzorg
+    - name: Kwaliteitszorg
+      level: Advanced
+      keywords:
+        - FMEA
+        - Veiligheidsmeldingen
+        - Indicatoren
+        - Audits
+    - name: Apotheekautomatisering
+      level: Advanced
+      keywords:
+        - AIS
+        - Zorgdomein
+        - EPD
+        - Robotsysteem
+
+  awards:
+    - title: Publieksprijs Patiëntveiligheid
+      awarder: Amsterdamse Apothekers Vereniging
+      date: Nov 2023
+      summary: |
+        - Ontvangen voor het project Medicatiecheck Thuis, waarmee medicatiefouten bij thuiswonende ouderen werden teruggedrongen.
+        - Erkend voor heldere patiëntcommunicatie en structurele samenwerking met huisartsenpraktijken.
+
+  certificates:
+    - name: Kwaliteitsfunctionaris Openbare Farmacie
+      issuer: KNMP
+      date: May 2022
+      url: https://www.knmp.nl
+    - name: Farmacotherapie bij Ouderen
+      issuer: Stichting Centraal Farma
+      date: Feb 2023
+      url: https://www.centraalfarma.nl
+
+  publications:
+    - name: Patiëntgerichte medicatiebeoordeling bij polyfarmacie in de eerste lijn
+      publisher: Nederlands Farmaceutisch Tijdschrift
+      releaseDate: Mar 2023
+      url: https://www.nft.nl
+      summary: |
+        - Beschrijft een praktijkonderzoek naar gestructureerde medicatiebeoordelingen bij ouderen.
+        - Laat zien dat samenwerking tussen apotheker en huisarts leidt tot minder potentieel ongeschikte medicatie.
+
+  projects:
+    - name: Medicatiecheck Thuis
+      url: https://www.apotheekzuid.nl/projecten/medicatiecheck-thuis
+      description: Digitaal hulpmiddel voor gestructureerde medicatiebeoordeling aan huis.
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - Ontwikkelde een checklist en gespreksprotocol voor apothekers en assistenten.
+        - Implementeerde de aanpak in drie Amsterdamse apotheken.
+        - Leidde tot 28% minder potentieel ongeschikte medicatie bij deelnemende patiënten.
+      keywords:
+        - Medicatiebeoordeling
+        - Ouderenzorg
+        - Patiëntveiligheid
+
+  interests:
+    - name: Hardlopen
+      keywords:
+        - Halve marathon
+        - Trailrunning
+    - name: Koken
+      keywords:
+        - Mediterraan
+        - Vegetarisch
+    - name: Vrijwilligerswerk
+      keywords:
+        - Gezondheidsvoorlichting
+        - Ouderen
+
+  volunteer:
+    - organization: Stichting Gezondheid Amsterdam
+      url: https://www.stichtinggezondheidamsterdam.nl
+      position: Vrijwilliger medicatievoorlichting
+      startDate: Jan 2022
+      summary: |
+        - Geeft voorlichtingsbijeenkomsten over veilig medicatiegebruik aan ouderen en mantelzorgers.
+        - Ontwikkelt begrijpelijke folders en beantwoordt vragen tijdens gezondheidsmarkten.
+        - Werkt samen met wijkcentra en huisartsenpraktijken om laagdrempelige voorlichting te bieden.
+
+locale:
+  language: nl

@@ -1,0 +1,208 @@
+content:
+  basics:
+    name: 佐藤 美咲
+    headline: 財務会計・管理会計を専門とする公認会計士
+    phone: '+81 3-4567-8901'
+    email: misaki.sato@example.com
+    url: https://www.misaki-sato-accounting.jp
+    summary: |
+      - 公認会計士として10年以上の実務経験を持ち、財務会計・管理会計・税務対応に幅広く従事
+      - 上場企業の監査、月次・年次決算、連結決算、予算管理、内部統制整備を一貫して担当
+      - IFRS導入支援や会計システム刷新のプロジェクトマネジメント経験が豊富
+      - 関係部門と円滑に連携しながら、正確性と効率性を両立した会計業務を推進
+  location:
+    address: 東京都千代田区丸の内1-2-3
+    city: 千代田区
+    region: 東京都
+    country: Japan
+    postalCode: '100-0005'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/misaki-sato-cpa
+      username: misaki-sato-cpa
+  education:
+    - institution: 早稲田大学
+      url: https://www.waseda.jp
+      degree: Bachelor
+      area: 商学部 会計学科
+      score: '3.8/4.0'
+      startDate: Apr 1, 2008
+      endDate: Mar 31, 2012
+      courses:
+        - 財務会計論
+        - 管理会計論
+        - 監査論
+        - 企業法
+        - 租税法
+        - 経済学
+      summary: |
+        - 会計基準や監査制度の基礎を体系的に学習
+        - ゼミナールで企業財務分析とケーススタディに取り組む
+        - 簿記・会計資格の取得に向けた学習を継続
+    - institution: 明治大学大学院
+      url: https://www.meiji.ac.jp
+      degree: Master
+      area: 会計専門職研究科
+      score: '3.9/4.0'
+      startDate: Apr 1, 2012
+      endDate: Mar 31, 2014
+      courses:
+        - 上級財務会計
+        - 監査実務
+        - 国際会計
+        - 税務会計
+        - 企業評価
+      summary: |
+        - 公認会計士試験合格に向けた専門知識を深化
+        - 国際会計基準と監査実務に関する研究に従事
+        - 実務家教員の指導のもと、事例研究を中心に学習
+  work:
+    - name: 青葉監査法人
+      url: https://www.aoba-audit.co.jp
+      position: シニアマネージャー
+      startDate: Apr 1, 2018
+      summary: |
+        - 上場企業および国内外子会社を対象とした財務諸表監査を統括
+        - IFRS導入支援、内部統制整備、連結決算早期化に関する助言を提供
+        - 監査チームの工程管理、品質管理、若手会計士の育成を担当
+        - 経営層および監査役会とのコミュニケーションを通じて課題解決を推進
+      keywords:
+        - 監査
+        - IFRS
+        - 内部統制
+        - 連結決算
+    - name: みなと商事株式会社
+      url: https://www.minato-trading.co.jp
+      position: 経理部 主任
+      startDate: Apr 1, 2014
+      endDate: Mar 31, 2018
+      summary: |
+        - 月次・年次決算業務を担当し、財務諸表の作成から開示資料の確認まで実施
+        - 予算策定と予実管理を推進し、部門別の差異分析レポートを作成
+        - 法人税・消費税の申告業務および税務調査対応を経験
+        - 会計システム導入プロジェクトに参画し、業務フローの標準化を支援
+      keywords:
+        - 月次決算
+        - 予算管理
+        - 税務申告
+        - ERP導入
+  skills:
+    - name: 財務会計
+      level: Expert
+      keywords:
+        - 財務諸表作成
+        - 月次決算
+        - 年次決算
+        - 連結決算
+        - IFRS
+    - name: 管理会計
+      level: Advanced
+      keywords:
+        - 予算策定
+        - 予実管理
+        - 原価計算
+        - KPI分析
+    - name: 税務
+      level: Intermediate
+      keywords:
+        - 法人税申告
+        - 消費税申告
+        - 税務調査対応
+    - name: 会計システム
+      level: Advanced
+      keywords:
+        - SAP
+        - Oracle
+        - Excel
+        - Power BI
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 日本語母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - 英文会計
+    - language: Mandarin
+      fluency: Limited Working Proficiency
+      keywords:
+        - HSK 4
+  awards:
+    - title: 公認会計士試験合格
+      date: Dec 2013
+      awarder: 公認会計士・監査審査会
+      summary: |
+        - 短答式試験および論文式試験に合格
+        - 在学中に会計専門職大学院と並行して学習
+    - title: 税理士試験 簿記論・財務諸表論合格
+      date: Aug 2012
+      awarder: 国税庁
+      summary: |
+        - 会計実務に必要な基礎科目に合格
+        - 財務諸表分析と簿記実務の理解を深める
+  certificates:
+    - name: 公認会計士登録
+      issuer: 日本公認会計士協会
+      date: Apr 2015
+      url: https://jicpa.or.jp
+    - name: 税理士登録
+      issuer: 日本税理士会連合会
+      date: Oct 2017
+      url: https://www.nichizeiren.or.jp
+  publications:
+    - name: IFRS導入における実務課題と対応策
+      publisher: 中央経済社
+      releaseDate: Jun 2020
+      url: https://www.chuokeizai.co.jp
+      summary: |
+        - 上場企業におけるIFRS導入の実務課題を整理
+        - 連結決算早期化と内部統制整備の対応策を解説
+        - 経理部門と監査部門の連携事例を紹介
+  projects:
+    - name: 月次決算早期化プロジェクト
+      description: 月次決算の締め日を5営業日短縮する改善プロジェクト
+      startDate: Jan 2021
+      endDate: Dec 2021
+      summary: |
+        - 経理部内の業務棚卸しを実施し、ボトルネックを特定
+        - RPA導入と勘定明細の自動消込により作業時間を削減
+        - 部門間の締めスケジュールを再設計し、決算早期化を実現
+      keywords:
+        - 業務改善
+        - 決算早期化
+        - RPA
+    - name: グループ連結決算システム刷新
+      description: 国内外子会社の連結決算を効率化するシステム刷新
+      startDate: Apr 2019
+      endDate: Mar 2020
+      summary: |
+        - 連結パッケージの要件定義から本番稼働までを推進
+        - 子会社間の勘定科目統一とデータ品質向上を支援
+        - 内部統制に配慮した承認フローを設計
+      keywords:
+        - 連結決算
+        - SAP
+        - 内部統制
+  interests:
+    - name: 読書
+      keywords:
+        - 会計書
+        - 経済小説
+    - name: ランニング
+      keywords:
+        - フルマラソン
+        - ハーフマラソン
+  volunteer:
+    - organization: 日本会計教育支援協会
+      url: https://www.accounting-education.example.jp
+      position: 会計教育ボランティア
+      startDate: Sep 2019
+      summary: |
+        - 高校生向けの会計・簿記入門講座を企画・運営
+        - 教材作成と講師補助を通じて会計リテラシー向上に貢献
+        - 若手社会人向けのキャリア相談にも対応
+
+locale:
+  language: ja

@@ -1,0 +1,218 @@
+content:
+  basics:
+    name: Katharina Neumann
+    headline: Senior Recruiterin für Technologie und Digital
+    phone: "+49 30 8847 2196"
+    email: katharina.neumann@talentbruecke.de
+    url: https://www.talentbruecke.de/katharina-neumann
+    summary: |
+      - Erfahrene Recruiterin mit über acht Jahren Schwerpunkt auf Tech-, Produkt- und Digitalrollen
+      - Verantwortete den kompletten Recruiting-Lifecycle von der Bedarfsanalyse bis zum Onboarding
+      - Starke Beraterpersönlichkeit mit sicherem Auftreten gegenüber Fachbereichen und Geschäftsführung
+      - Datengetriebene Herangehensweise zur Optimierung von Time-to-Hire, Candidate Experience und Einstellungsqualität
+      - Leidenschaft für faire, transparente Auswahlprozesse und den Aufbau nachhaltiger Talentpools
+
+  location:
+    address: Torstraße 118
+    city: Berlin
+    region: Berlin
+    country: Germany
+    postalCode: "10119"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/katharina-neumann-recruiting
+      username: katharina-neumann-recruiting
+    - network: Twitter
+      url: https://twitter.com/kneumann_talent
+      username: kneumann_talent
+
+  education:
+    - institution: Humboldt-Universität zu Berlin
+      url: https://www.hu-berlin.de
+      degree: Master
+      area: Betriebswirtschaftslehre
+      score: '1,7'
+      startDate: 2011-10-01
+      endDate: 2014-09-30
+      courses:
+        - Personalmanagement und Organisation
+        - Arbeitsrecht
+        - Verhandlungsführung
+        - Organisationspsychologie
+        - Strategisches Management
+      summary: |
+        - Schwerpunkt auf Personalmanagement, Arbeitsrecht und organisationaler Entwicklung
+        - Masterarbeit zur Wirkung datenbasierter Auswahlverfahren auf die Einstellungsqualität
+        - Praktische Projektarbeit mit mittelständischen Unternehmen zur Arbeitgeberattraktivität
+
+  work:
+    - name: Talentbrücke GmbH
+      url: https://www.talentbruecke.de
+      position: Senior Recruiterin
+      startDate: 2020-02-01
+      summary: |
+        - Verantwortung für die End-to-End-Besetzung von Tech- und Produktrollen in einem dynamischen Digitalumfeld
+        - Beratung von Hiring Managerinnen und Hiring Managern zu Anforderungsprofilen, Interviewprozessen und Marktgegebenheiten
+        - Aufbau eines kompetenzbasierten Interviewleitfadens zur objektiveren Kandidatenbewertung
+        - Steuerung von Active-Sourcing-Kampagnen und Pflege eines qualifizierten Talentpools mit über 1.200 Kontakten
+        - Einführung monatlicher Recruiting-Reportings mit KPIs zu Time-to-Hire, Quellenmix und Annahmequote
+      keywords:
+        - Tech Recruiting
+        - Candidate Experience
+        - Active Sourcing
+        - Talentpools
+        - Stakeholder-Management
+
+    - name: Nordstern Digital AG
+      url: https://www.nordstern-digital.de
+      position: Recruiterin
+      startDate: 2016-05-01
+      endDate: 2020-01-31
+      summary: |
+        - Betreuung von Fach- und Führungskräftebesetzungen in den Bereichen Softwareentwicklung, Data und Design
+        - Durchführung strukturierter Telefon- und Vorstellungsgespräche sowie Vorbereitung von Angebotsunterlagen
+        - Zusammenarbeit mit dem Personalmarketing zur Weiterentwicklung der Arbeitgebermarke
+        - Reduktion der durchschnittlichen Vakanzzeit um 18 Prozent durch optimierte Prozessschritte
+      keywords:
+        - Interviewführung
+        - Personalmarketing
+        - Arbeitgebermarke
+        - Recruiting-Prozesse
+
+    - name: Kanzlei Weber & Partner
+      url: https://www.weber-partner-berlin.de
+      position: Personalreferentin
+      startDate: 2014-11-01
+      endDate: 2016-04-30
+      summary: |
+        - Unterstützung bei der Rekrutierung von Fachkräften für kaufmännische und juristische Funktionen
+        - Pflege der Bewerberdatenbank und Vorbereitung von Auswahlgesprächen
+        - Erstellung von Stellenanzeigen und Koordination von Karrieremessen
+      keywords:
+        - Personaladministration
+        - Stellenanzeigen
+        - Bewerbermanagement
+
+  skills:
+    - name: Recruiting
+      level: Expert
+      keywords:
+        - Active Sourcing
+        - Interviewführung
+        - Talentpools
+        - Candidate Experience
+        - Personalmarketing
+    - name: HR-Systeme
+      level: Advanced
+      keywords:
+        - SAP SuccessFactors
+        - HiBob
+        - Greenhouse
+        - LinkedIn Recruiter
+        - Personio
+    - name: Analyse und Reporting
+      level: Advanced
+      keywords:
+        - Recruiting-KPIs
+        - Time-to-Hire
+        - Funnel-Analyse
+        - Excel
+        - Power BI
+    - name: Kommunikation
+      level: Expert
+      keywords:
+        - Verhandlung
+        - Stakeholder-Management
+        - Moderation
+        - Arbeitgebermarke
+
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Verhandlungssicher
+        - C1
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grundkenntnisse
+
+  awards:
+    - title: Recruiting-Innovationspreis 2023
+      date: 2023-06-15
+      awarder: Talentbrücke GmbH
+      summary: |
+        - Auszeichnung für die Einführung eines strukturierten, kompetenzbasierten Interviewprozesses
+        - Reduktion der Time-to-Hire um 22 Prozent bei gleichzeitig höherer Einstellungsqualität
+
+  certificates:
+    - name: Certified Professional Recruiter
+      issuer: Bundesverband Personalmanagement
+      date: 2019-09-10
+      url: https://www.bvpm.de/zertifizierung
+    - name: LinkedIn Recruiter Certification
+      issuer: LinkedIn
+      date: 2022-03-01
+      url: https://www.linkedin.com/learning/certificates
+
+  publications:
+    - name: Datenbasierte Kandidatenauswahl im Mittelstand
+      publisher: Personalwirtschaft Magazin
+      releaseDate: 2022-11-01
+      url: https://www.personalwirtschaft.de
+      summary: |
+        - Fachbeitrag zu strukturierten Interviews und objektiven Auswahlkriterien
+        - Praxisbeispiele zur Verbesserung der Candidate Experience
+
+  projects:
+    - name: Recruiting-Analytics-Dashboard
+      url: https://github.com/kneumann-talent/recruiting-dashboard
+      description: Dashboard zur Analyse von Recruiting-Funnel und Einstellungsqualität
+      startDate: 2021-04-01
+      endDate: 2021-12-15
+      summary: |
+        - Konzeption und Einführung eines Dashboards für Fachbereiche und HR
+        - Visualisierung von Time-to-Hire, Quellenmix, Absagegründen und Annahmequote
+        - Automatisierung monatlicher Reports und Ableitung konkreter Maßnahmen
+      keywords:
+        - Recruiting-KPIs
+        - Power BI
+        - Datenvisualisierung
+
+  interests:
+    - name: Mentoring
+      keywords:
+        - Berufseinstieg
+        - Frauen in Tech
+        - Karriereentwicklung
+    - name: Bewegung und Natur
+      keywords:
+        - Laufen
+        - Wandern
+        - Radfahren
+
+  volunteer:
+    - organization: Berliner Netzwerk für Chancengleichheit
+      url: https://www.bnfc.de
+      position: Mentorin
+      startDate: 2018-03-01
+      summary: |
+        - Begleitung von Berufseinsteigerinnen aus technischen Studiengängen über zwölf Monate
+        - Durchführung von Workshops zu Bewerbung, Selbstpräsentation und Karriereplanung
+        - Mitwirkung bei der Organisation jährlicher Netzwerkveranstaltungen
+
+  references:
+    - name: Dr. Miriam Vogel
+      phone: "+49 40 5566 7788"
+      relationship: Leiterin Personalentwicklung
+      email: miriam.vogel@nordstern-digital.de
+      summary: |
+        Katharina Neumann verbindet ein tiefes Verständnis für technische Rollen mit einer außergewöhnlich starken Beratungskompetenz. Sie arbeitet strukturiert, datenorientiert und stets mit hohem Anspruch an eine faire Kandidatenexperience.
+
+locale:
+  language: de

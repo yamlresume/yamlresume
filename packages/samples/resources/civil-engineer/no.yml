@@ -1,0 +1,207 @@
+content:
+  basics:
+    name: Henrik Solberg
+    headline: Sivilingeniør bygg og anlegg
+    phone: "+47 912 34 567"
+    email: henrik.solberg@example.no
+    url: https://henriksolberg.no
+    summary: |
+      - Sivilingeniør innen bygg og anlegg med 8 års erfaring fra prosjektering, byggeledelse og prosjektledelse.
+      - Erfaren med konstruksjonsberegninger, BIM-koordinering og oppfølging av entreprenører i alle faser.
+      - Sterk på regelverk, NS-standarder og tverrfaglig samarbeid mellom arkitekter, rådgivere og byggherre.
+      - Opptatt av bærekraftige løsninger, kostnadskontroll og trygge byggeplasser.
+
+  location:
+    address: Storgata 42
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0182"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/henrik-solberg-sivilingenior
+      username: henrik-solberg-sivilingenior
+
+  education:
+    - institution: Norges teknisk-naturvitenskapelige universitet
+      url: https://www.ntnu.no
+      degree: Master
+      area: Bygg- og miljøteknikk
+      score: "3,8/4,0"
+      startDate: Aug 15, 2011
+      endDate: Jun 30, 2016
+      courses:
+        - Konstruksjonsmekanikk
+        - Beregning av betongkonstruksjoner
+        - Geoteknikk
+        - Vann- og avløpsteknikk
+        - Prosjektledelse i byggebransjen
+        - Bærekraftig byggeri
+        - BIM og digital prosjektering
+      summary: |
+        - Fordypning i konstruksjonsteknikk og byggeledelse
+        - Masteroppgave om klimatilpassede betongkonstruksjoner
+
+  work:
+    - name: Fjord Bygg og Infrastruktur AS
+      url: https://www.fjordbygg.no
+      position: Prosjekterende sivilingeniør
+      startDate: Aug 1, 2021
+      summary: |
+        - Prosjekterer bærende konstruksjoner i betong og stål for næringsbygg og infrastruktur
+        - Koordinerer BIM-modeller og sikrer tverrfaglig kollisjonskontroll
+        - Følger opp entreprenører, besiktigelser og kvalitetssikring på byggeplass
+        - Utarbeider tekniske beskrivelser og søknader etter plan- og bygningsloven
+      keywords:
+        - Konstruksjonsprosjektering
+        - BIM
+        - Betong
+        - Stål
+        - NS-EN
+
+    - name: Nordlys Rådgivende Ingeniører AS
+      url: https://www.nordlysraadgivning.no
+      position: Byggeleder
+      startDate: Mar 1, 2017
+      endDate: Jul 31, 2021
+      summary: |
+        - Ledet daglig oppfølging av byggeprosjekt med ansvar for fremdrift, HMS og økonomi
+        - Koordinerte entreprenører og leverandører gjennom hele byggefasen
+        - Gjennomførte byggemøter, fremdriftsrapportering og avviksbehandling
+        - Sikret etterlevelse av tekniske forskrifter og byggherrens krav
+      keywords:
+        - Byggeledelse
+        - HMS
+        - Fremdrift
+        - Økonomistyring
+        - Kvalitetssikring
+
+  skills:
+    - name: Konstruksjonsprosjektering
+      level: Advanced
+      keywords:
+        - Betong
+        - Stål
+        - Trekonstruksjoner
+        - Eurokoder
+        - NS-standarder
+
+    - name: Prosjektledelse
+      level: Advanced
+      keywords:
+        - Fremdriftsplanlegging
+        - Kostnadskontroll
+        - Byggemøter
+        - Rapportering
+
+    - name: Verktøy
+      level: Expert
+      keywords:
+        - Revit
+        - Tekla Structures
+        - Navisworks
+        - SAP2000
+        - AutoCAD
+
+    - name: Bærekraft og miljø
+      level: Intermediate
+      keywords:
+        - BREEAM-NOR
+        - Klimagassregnskap
+        - Materialvalg
+        - Energibruk
+
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Faglig kommunikasjon
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grunnleggende teknisk tysk
+
+  awards:
+    - title: Beste masteroppgave i konstruksjonsteknikk
+      awarder: Norges teknisk-naturvitenskapelige universitet
+      date: Jun 2016
+      summary: |
+        - Tildelt for masteroppgaven om klimatilpassede betongkonstruksjoner i norsk kystklima
+        - Vurdert for faglig dybde, relevans og praktisk anvendbarhet
+
+  certificates:
+    - name: Prosjektledelse – PRINCE2 Foundation
+      issuer: PeopleCert
+      date: May 2020
+      url: https://www.peoplecert.org
+    - name: BREEAM-NOR Assessor
+      issuer: Grønn Byggallianse
+      date: Sep 2022
+      url: https://www.byggalliansen.no
+
+  publications:
+    - name: Klimatilpassede betongkonstruksjoner i norsk kystklima
+      publisher: Byggeindustrien
+      releaseDate: Nov 2018
+      url: https://www.bygg.no
+      summary: |
+        - Fagartikkel om bestandighet og levetid for betong i utsatte kystområder
+        - Diskuterer materialvalg, beskyttelse og vedlikeholdsstrategier
+
+  projects:
+    - name: Fjordparken Næringsbygg
+      url: https://www.fjordbygg.no/prosjekter/fjordparken
+      description: Prosjektering av bærende konstruksjoner for næringsbygg på 12 000 m²
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - Ansvarlig for konstruksjonsberegninger i betong og stål
+        - Koordinerte BIM-modell med arkitekt, VVS og elektro
+        - Prosjektet ble levert innen budsjett og med godkjent kvalitetssikring
+      keywords:
+        - Betong
+        - Stål
+        - BIM
+        - Næringsbygg
+
+    - name: E18 Gang- og sykkelveg
+      url: https://www.nordlysraadgivning.no/prosjekter/e18-gangvei
+      description: Byggeledelse for ny gang- og sykkelveg langs E18
+      startDate: Apr 2019
+      endDate: Oct 2020
+      summary: |
+        - Ledet byggemøter og oppfølging av entreprenør
+        - Sikret fremdrift og trafikksikkerhet i anleggsperioden
+        - Håndterte avvik og sluttkontroll mot byggherre
+      keywords:
+        - Byggeledelse
+        - Infrastruktur
+        - Trafikksikkerhet
+
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Padling
+        - Ski
+    - name: Samfunn og byutvikling
+      keywords:
+        - Byplanlegging
+        - Bærekraft
+        - Arkitektur
+
+  volunteer:
+    - organization: Byggingeniørenes faggruppe Oslo
+      url: https://www.byggingenior.no
+      position: Fagansvarlig
+      startDate: Jan 2018
+      endDate: Dec 2020
+      summary: |
+        - Arrangerte fagkvelder om konstruksjonsteknikk og bærekraft
+        - Bidro til mentorordning for nyutdannede ingeniører
+
+locale:
+  language: 'no'

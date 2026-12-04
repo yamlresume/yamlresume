@@ -1,0 +1,257 @@
+content:
+  basics:
+    name: Alessandro Riva
+    headline: Ingegnere Elettrico Senior | Sistemi di Potenza e Reti Intelligenti
+    phone: "+39 02 555 0182"
+    email: a.riva@energiaverde.it
+    url: https://www.alessandroriva-ingegneria.it
+    summary: |
+      - Ingegnere elettrico con oltre 8 anni di esperienza nella progettazione, direzione lavori e collaudo di impianti elettrici industriali e civili. Specializzato in sistemi di potenza, cabine MT/BT, reti intelligenti e integrazione di fonti rinnovabili.
+      - Competenze solide nella redazione di schemi unifilari, calcoli di corto circuito, coordinamento delle protezioni e verifica della conformità normativa CEI.
+      - Gestione di progetti complessi dalla fase di fattibilità al collaudo, coordinando fornitori, team tecnici e clienti.
+      - Orientato all'efficienza energetica, alla sicurezza e all'innovazione, con esperienza in ambienti multi-disciplinari e scadenze serrate.
+  location:
+    address: Via Torino 45
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20123"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/alessandroriva
+      username: alessandroriva
+    - network: GitHub
+      url: https://github.com/alessandroriva
+      username: alessandroriva
+  education:
+    - institution: Politecnico di Milano
+      url: https://www.polimi.it
+      degree: Master
+      area: Ingegneria Elettrica - Sistemi di Potenza
+      score: "110/110 e lode"
+      startDate: Sep 2013
+      endDate: Jul 2016
+      courses:
+        - Sistemi elettrici per l'energia
+        - Macchine elettriche
+        - Elettronica di potenza
+        - Controlli automatici
+        - Impianti elettrici
+        - Misure elettriche
+        - Conversioni statiche dell'energia
+        - Protezioni e automazione di rete
+      summary: |
+        - Percorso focalizzato su analisi dei sistemi elettrici di potenza, macchine elettriche e conversioni statiche dell'energia.
+        - Esperienza pratica maturata tramite laboratori, progetti applicativi e tesi sperimentale sui sistemi di protezione.
+    - institution: Politecnico di Milano
+      url: https://www.polimi.it
+      degree: Bachelor
+      area: Ingegneria Elettrica
+      score: "104/110"
+      startDate: Sep 2010
+      endDate: Jul 2013
+      courses:
+        - Elettrotecnica
+        - Fisica tecnica
+        - Elettronica
+        - Automatica
+        - Macchine elettriche
+        - Impianti elettrici
+        - Disegno tecnico
+        - Sistemi di misura
+      summary: |
+        - Solida preparazione di base nelle discipline elettriche, elettroniche e nei metodi di misura.
+        - Partecipazione a laboratori didattici e gruppi di lavoro per progetti impiantistici.
+  work:
+    - name: Energia Verde S.p.A.
+      url: https://www.energiaverde.it
+      position: Ingegnere Elettrico Senior
+      startDate: Jan 2021
+      summary: |
+        - Responsabile della progettazione elettrica di impianti industriali fino a 15 MW, incluse cabine MT/BT e sistemi di distribuzione.
+        - Redazione di schemi unifilari, calcoli di corto circuito, coordinamento delle protezioni e studi di selettività.
+        - Direzione tecnica di progetti chiavi in mano, con coordinamento di un team di 6 persone e fornitori esterni.
+        - Gestione delle attività di collaudo e messa in servizio, garantendo conformità alle norme CEI e alle specifiche cliente.
+        - Implementazione di soluzioni per l'efficienza energetica e l'integrazione di impianti fotovoltaici e sistemi di accumulo.
+      keywords:
+        - Cabine MT/BT
+        - Protezioni elettriche
+        - Collaudo
+        - Reti intelligenti
+        - Efficienza energetica
+        - Direzione lavori
+    - name: ElettroImpianti Nord S.r.l.
+      url: https://www.elettroimpiantinord.it
+      position: Ingegnere Elettrico
+      startDate: Mar 2017
+      endDate: Dec 2020
+      summary: |
+        - Progettazione di impianti elettrici civili e industriali, inclusi quadri di distribuzione, illuminazione e forza motrice.
+        - Esecuzione di calcoli illuminotecnici e dimensionamento di linee elettriche in bassa e media tensione.
+        - Redazione di relazioni tecniche e documentazione per la messa in servizio degli impianti.
+        - Supporto alla direzione lavori e alla verifica della sicurezza nei cantieri.
+      keywords:
+        - Impianti elettrici
+        - Illuminotecnica
+        - BT/MT
+        - Sicurezza cantieri
+        - Documentazione tecnica
+    - name: Studio Tecnico Rinaldi
+      url: https://www.studiorinaldi.it
+      position: Ingegnere Elettrico Junior
+      startDate: Sep 2015
+      endDate: Feb 2017
+      summary: |
+        - Assistenza alla progettazione di impianti elettrici per edifici residenziali e commerciali.
+        - Esecuzione di sopralluoghi, rilievi e verifiche di conformità degli impianti esistenti.
+        - Preparazione di elaborati tecnici e pratiche per l'ottenimento delle autorizzazioni.
+      keywords:
+        - Calcoli elettrici
+        - Sopralluoghi
+        - Pratiche edilizie
+  skills:
+    - name: Progettazione Elettrica
+      level: Expert
+      keywords:
+        - AutoCAD Electrical
+        - EPLAN
+        - Schemi unifilari
+        - Quadri elettrici
+        - Illuminotecnica
+    - name: Sistemi di Potenza
+      level: Advanced
+      keywords:
+        - Analisi di rete
+        - PowerFactory
+        - Protezioni elettriche
+        - Cabine MT/BT
+        - Reti intelligenti
+    - name: Automazione e Controllo
+      level: Advanced
+      keywords:
+        - PLC Siemens
+        - SCADA
+        - MATLAB/Simulink
+        - IEC 61131-3
+        - HMI
+    - name: Normativa e Sicurezza
+      level: Expert
+      keywords:
+        - CEI 0-21
+        - CEI 64-8
+        - D.Lgs. 81/08
+        - Valutazione rischi
+        - Collaudo
+    - name: Software Tecnico
+      level: Advanced
+      keywords:
+        - AutoCAD
+        - EPLAN
+        - MATLAB/Simulink
+        - PowerFactory
+        - SCADA
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Madrelingua
+        - C2
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1
+        - IELTS 7.5
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - B1
+  awards:
+    - title: Premio di Laurea in Ingegneria Elettrica
+      awarder: Politecnico di Milano
+      date: Oct 2016
+      summary: |
+        Riconoscimento assegnato per una tesi sperimentale sull'ottimizzazione dei sistemi di protezione nelle reti di distribuzione.
+    - title: Riconoscimento per l'innovazione tecnica
+      awarder: Energia Verde S.p.A.
+      date: Nov 2022
+      summary: |
+        Premio interno per il contributo allo sviluppo di una soluzione integrata di monitoraggio energetico per impianti industriali.
+  certificates:
+    - name: Certificazione CEI 11-27 PES/PAV
+      issuer: Comitato Elettrotecnico Italiano
+      date: Mar 2020
+      url: https://www.ceiweb.it
+    - name: Certificazione Energy Manager
+      issuer: FIRE
+      date: Jun 2019
+      url: https://www.fire-italia.org
+    - name: 'Autodesk Certified Professional: AutoCAD Electrical'
+      issuer: Autodesk
+      date: Nov 2018
+      url: https://www.autodesk.it
+  publications:
+    - name: Ottimizzazione dei consumi energetici negli impianti industriali
+      publisher: AEIT
+      releaseDate: Sep 2021
+      url: https://www.aeit.it
+      summary: |
+        - Analisi di metodologie per la riduzione dei consumi elettrici in contesti produttivi.
+        - Presentazione di casi studio su rifasamento, monitoraggio e integrazione fotovoltaica.
+  projects:
+    - name: Riqualificazione energetica stabilimento produttivo
+      url: https://www.energiaverde.it/progetti/riqualificazione
+      description: Progetto integrato per la riduzione dei consumi e l'ammodernamento
+        degli impianti elettrici.
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - Coordinamento della progettazione elettrica e del piano di efficientamento energetico.
+        - Installazione di cabina MT, impianto fotovoltaico e sistema di automazione degli edifici.
+        - Riduzione stimata dei consumi energetici del 22% rispetto alla baseline.
+      keywords:
+        - Efficienza energetica
+        - Fotovoltaico
+        - Cabina MT
+        - Automazione edifici
+    - name: Sistema di monitoraggio per parco fotovoltaico
+      url: https://www.energiaverde.it/progetti/monitoraggio-fotovoltaico
+      description: Sistema di acquisizione dati e monitoraggio remoto per un parco
+        fotovoltaico da 2 MW.
+      startDate: Mar 2021
+      endDate: Oct 2021
+      summary: |
+        - Definizione dei requisiti tecnici e integrazione dei sensori di campo.
+        - Sviluppo della logica di acquisizione e configurazione della piattaforma SCADA.
+        - Test funzionali e messa in servizio del sistema di monitoraggio.
+      keywords:
+        - Fotovoltaico
+        - SCADA
+        - Monitoraggio remoto
+        - Sensori
+  interests:
+    - name: Sostenibilità ed energia
+      keywords:
+        - Fotovoltaico
+        - Mobilità elettrica
+        - Economia circolare
+    - name: Musica
+      keywords:
+        - Chitarra
+        - Concerto
+    - name: Sport
+      keywords:
+        - Ciclismo
+        - Nuoto
+        - Escursionismo
+  volunteer:
+    - organization: Ingegneria Senza Frontiere - Milano
+      url: https://www.isfmilano.org
+      position: Volontario tecnico
+      startDate: Jan 2018
+      summary: |
+        - Supporto alla progettazione di sistemi di elettrificazione rurale in contesti a bassa disponibilità energetica.
+        - Formazione sui temi della sicurezza elettrica e dell'uso efficiente dell'energia.
+        - Partecipazione a sopralluoghi e attività di coordinamento con partner locali.
+
+locale:
+  language: it

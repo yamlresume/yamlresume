@@ -1,0 +1,222 @@
+content:
+  basics:
+    name: Budi Santoso
+    headline: Insinyur Sipil Senior | Spesialis Infrastruktur Transportasi
+    phone: +62 812-3456-7890
+    email: budi.santoso@example.co.id
+    url: https://www.budisantoso.id
+    summary: |
+      - Insinyur Sipil dengan pengalaman 10+ tahun di proyek infrastruktur transportasi dan bangunan air
+      - Mahir dalam analisis struktur, manajemen proyek, dan pengawasan konstruksi
+      - Terampil menggunakan AutoCAD, SAP2000, ETABS, dan Microsoft Project
+      - Berkomitmen pada standar K3, kualitas, dan pembangunan berkelanjutan
+  location:
+    address: Jl. Jenderal Sudirman No. 45, Menteng
+    city: Jakarta Pusat
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: "10310"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/budisantoso
+      username: budisantoso
+    - network: GitHub
+      url: https://github.com/budisantoso
+      username: budisantoso
+  education:
+    - institution: Institut Teknologi Bandung
+      url: https://www.itb.ac.id
+      degree: Bachelor
+      area: Teknik Sipil
+      score: "3.65"
+      startDate: Sep 1, 2008
+      endDate: Aug 1, 2012
+      courses:
+        - Mekanika Bahan
+        - Analisis Struktur
+        - Hidraulika
+        - Geoteknik
+        - Manajemen Konstruksi
+        - Teknologi Beton
+      summary: |
+        - Lulus dengan predikat cum laude
+        - Aktif dalam Himpunan Mahasiswa Sipil
+        - Menyelesaikan tugas akhir tentang perencanaan jembatan beton prategang
+  work:
+    - name: PT Wijaya Karya (Persero) Tbk
+      url: https://www.wika.co.id
+      position: Insinyur Sipil Senior
+      startDate: Jan 2, 2018
+      summary: |
+        - Memimpin tim rekayasa untuk proyek jalan tol sepanjang 45 km, memastikan penyelesaian sesuai jadwal dan anggaran
+        - Melakukan analisis struktur dan perancangan pondasi untuk jembatan dan flyover
+        - Mengoordinasikan dengan kontraktor, konsultan, dan pemangku kepentingan untuk menyelesaikan masalah teknis
+        - Menerapkan prosedur K3 dan pengendalian mutu di lapangan
+      keywords:
+        - Manajemen Proyek
+        - Analisis Struktur
+        - K3
+        - Jalan Tol
+    - name: PT Hutama Karya (Persero)
+      url: https://www.hutamakarya.com
+      position: Insinyur Sipil
+      startDate: Mar 1, 2013
+      endDate: Dec 29, 2017
+      summary: |
+        - Terlibat dalam perencanaan dan pengawasan pembangunan bendungan dan saluran irigasi
+        - Menyusun gambar kerja, spesifikasi teknis, dan estimasi biaya
+        - Melakukan survei lapangan dan pengujian material
+        - Menyiapkan laporan kemajuan proyek bulanan
+      keywords:
+        - Bendungan
+        - Irigasi
+        - Estimasi Biaya
+        - Survei
+    - name: PT Adhi Karya (Persero) Tbk
+      url: https://www.adhi.co.id
+      position: Asisten Insinyur Sipil
+      startDate: Sep 1, 2012
+      endDate: Feb 28, 2013
+      summary: |
+        - Membantu pengawasan pekerjaan struktur gedung bertingkat
+        - Memeriksa kesesuaian pelaksanaan dengan gambar rencana
+        - Mendukung administrasi proyek dan dokumentasi
+      keywords:
+        - Gedung
+        - Pengawasan
+        - Dokumentasi
+  skills:
+    - name: Analisis Struktur
+      level: Expert
+      keywords:
+        - SAP2000
+        - ETABS
+        - STAAD Pro
+        - AutoCAD
+    - name: Manajemen Proyek
+      level: Advanced
+      keywords:
+        - Microsoft Project
+        - Primavera P6
+        - Estimasi Biaya
+        - Penjadwalan
+    - name: Rekayasa Geoteknik
+      level: Intermediate
+      keywords:
+        - PLAXIS
+        - Sondir
+        - Triaxial
+    - name: Perangkat Lunak Desain
+      level: Advanced
+      keywords:
+        - Civil 3D
+        - Revit
+        - SketchUp
+        - QGIS
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa Ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL ITP 600
+        - IELTS 7.0
+    - language: Mandarin
+      fluency: Limited Working Proficiency
+      keywords:
+        - HSK 3
+  awards:
+    - title: Penghargaan Proyek Terbaik
+      date: Nov 2021
+      awarder: PT Wijaya Karya (Persero) Tbk
+      summary: Diberikan atas keberhasilan menyelesaikan proyek jalan tol tepat waktu
+        dengan mutu tinggi.
+    - title: Insinyur Terbaik Muda
+      date: Aug 2016
+      awarder: Persatuan Insinyur Indonesia
+      summary: Pengakuan atas kontribusi dalam inovasi metode konstruksi ramah
+        lingkungan.
+  certificates:
+    - name: Sertifikat Insinyur Profesional
+      issuer: Persatuan Insinyur Indonesia
+      date: May 2019
+      url: https://www.pii.or.id
+    - name: Ahli K3 Umum
+      issuer: Kementerian Ketenagakerjaan RI
+      date: Feb 2017
+      url: https://kemnaker.go.id
+    - name: Project Management Professional (PMP)
+      issuer: Project Management Institute
+      date: Oct 2020
+      url: https://www.pmi.org
+  publications:
+    - name: Perencanaan Jembatan Beton Prategang dengan Metode Balanced Cantilever
+      publisher: Jurnal Teknik Sipil ITB
+      releaseDate: Dec 2012
+      url: https://journals.itb.ac.id/index.php/jts
+      summary: |
+        - Membahas perencanaan struktural jembatan bentang panjang
+        - Menganalisis metode konstruksi balanced cantilever
+        - Memberikan rekomendasi untuk efisiensi material dan biaya
+  references:
+    - name: Ir. Dewi Lestari, M.T.
+      phone: (021) 555-1234
+      relationship: Dosen Teknik Sipil ITB
+      email: dewi.lestari@itb.ac.id
+      summary: Budi Santoso menunjukkan kemampuan analitis yang kuat dan etos kerja
+        tinggi selama menempuh studi dan berkolaborasi dalam proyek penelitian.
+  projects:
+    - name: Proyek Tol Trans-Sumatra Seksi 5
+      description: Pembangunan jalan tol sepanjang 30 km di Sumatra Selatan
+      startDate: Mar 2019
+      endDate: Dec 2022
+      summary: |
+        - Bertanggung jawab atas perencanaan struktur jembatan dan flyover
+        - Mengoordinasikan tim teknis dan kontraktor
+        - Memastikan pekerjaan sesuai spesifikasi dan standar K3
+      keywords:
+        - Jalan Tol
+        - Jembatan
+        - K3
+      url: https://www.wika.co.id/proyek
+    - name: Rehabilitasi Bendungan Cipanas
+      description: Peningkatan kapasitas bendungan untuk irigasi dan air baku
+      startDate: Jun 2015
+      endDate: Nov 2017
+      summary: |
+        - Melakukan survei dan analisis geoteknik
+        - Merancang perkuatan struktur bendungan
+        - Mengawasi pelaksanaan pekerjaan
+      keywords:
+        - Bendungan
+        - Geoteknik
+        - Irigasi
+  interests:
+    - name: Olahraga
+      keywords:
+        - Lari
+        - Bersepeda
+        - Renang
+    - name: Musik
+      keywords:
+        - Gitar
+        - Piano
+    - name: Membaca
+      keywords:
+        - Teknologi Konstruksi
+        - Sejarah
+  volunteer:
+    - organization: Yayasan Pembangunan Desa
+      position: Relawan Insinyur
+      startDate: Jan 2019
+      endDate: Dec 2021
+      summary: |
+        - Merancang sistem air bersih untuk desa tertinggal
+        - Memberikan pelatihan konstruksi sederhana kepada warga
+        - Membantu pengawasan pembangunan fasilitas umum
+      url: https://yayasanpembangunandesa.org
+
+locale:
+  language: id

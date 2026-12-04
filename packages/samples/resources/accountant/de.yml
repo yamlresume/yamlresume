@@ -1,0 +1,187 @@
+content:
+  basics:
+    name: Johanna Weber
+    headline: Bilanzbuchhalterin mit Schwerpunkt Konzernabschluss und Reporting
+    phone: '+49 30 4587 2210'
+    email: johanna.weber@example.com
+    url: https://www.johanna-weber-finance.de
+    summary: |
+      - Bilanzbuchhalterin mit über acht Jahren Erfahrung in der Finanz- und Lohnbuchhaltung sowie in der Erstellung von Monats- und Jahresabschlüssen nach HGB
+      - Sicher im Umgang mit DATEV, SAP FI/CO und modernen Reporting-Tools; hohe Affinität zur Digitalisierung von Buchhaltungsprozessen
+      - Analytische und strukturierte Arbeitsweise mit Blick für Compliance, interne Kontrollen und Fristen
+      - Teamorientierte Kommunikation mit Steuerberatern, Wirtschaftsprüfern und Fachabteilungen
+  location:
+    address: Friedrichstraße 112
+    city: Berlin
+    region: Berlin
+    country: Germany
+    postalCode: '10117'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/johanna-weber-finance
+      username: johanna-weber-finance
+  education:
+    - institution: Humboldt-Universität zu Berlin
+      url: https://www.hu-berlin.de
+      degree: Master
+      area: Betriebswirtschaftslehre
+      score: '1,7'
+      startDate: Oct 1, 2008
+      endDate: Sep 1, 2010
+      courses:
+        - Rechnungslegung nach HGB und IFRS
+        - Konzernabschluss und Konsolidierung
+        - Steuerlehre und Steuerbilanz
+        - Kosten- und Leistungsrechnung
+        - Finanzcontrolling
+      summary: |
+        - Schwerpunkt in externer Rechnungslegung, Konzernabschluss und betrieblicher Steuerlehre
+        - Masterarbeit zur Digitalisierung von Abschlussprozessen im Mittelstand
+  work:
+    - name: Mittelrhein Handels GmbH
+      url: https://www.mittelrhein-handel.de
+      position: Bilanzbuchhalterin
+      startDate: Jan 1, 2018
+      summary: |
+        - Verantwortung für Monats-, Quartals- und Jahresabschlüsse nach HGB für zwei Tochtergesellschaften
+        - Erstellung von Konzernabschluss-Paketen, Abstimmung von Intercompany-Konten und Pflege des Konsolidierungstools
+        - Vorbereitung von Umsatzsteuer-Voranmeldungen, ZM-Meldungen und Zusammenarbeit mit Steuerberatern
+        - Weiterentwicklung von DATEV- und SAP-FI-Prozessen, insbesondere Rechnungsprüfung und Anlagenbuchhaltung
+        - Ansprechpartnerin für Wirtschaftsprüfer und interne Kontrollen
+      keywords:
+        - Jahresabschluss
+        - HGB
+        - Konzernabschluss
+        - DATEV
+        - SAP FI
+        - Umsatzsteuer
+        - Interne Kontrollen
+    - name: Nordlicht Consulting AG
+      url: https://www.nordlicht-consulting.de
+      position: Finanzbuchhalterin
+      startDate: Mar 1, 2013
+      endDate: Dec 1, 2017
+      summary: |
+        - Bearbeitung der laufenden Finanzbuchhaltung einschließlich Kreditoren, Debitoren und Bankkonten
+        - Durchführung von Kontenabstimmungen und Unterstützung bei Monatsabschlüssen
+        - Erstellung von Auswertungen für das Controlling und Pflege von Kostenstellen
+        - Optimierung des digitalen Belegworkflows und Einführung eines Archivierungssystems
+      keywords:
+        - Finanzbuchhaltung
+        - Kreditoren
+        - Debitoren
+        - Abstimmungen
+        - Kostenstellen
+        - Belegworkflow
+    - name: Steuerbüro Lindner & Partner
+      url: https://www.lindner-partner-steuer.de
+      position: Buchhalterin
+      startDate: Aug 1, 2010
+      endDate: Feb 1, 2013
+      summary: |
+        - Führung der Finanzbuchhaltung für kleine und mittelständische Mandanten
+        - Vorbereitung von Jahresabschlüssen und Steuererklärungen
+        - Kommunikation mit Mandanten und Finanzämtern
+      keywords:
+        - Mandantenbuchhaltung
+        - Jahresabschluss
+        - Steuererklärungen
+        - Kommunikation
+  skills:
+    - name: Buchhaltung und Abschluss
+      level: Expert
+      keywords:
+        - HGB
+        - Jahresabschluss
+        - Konzernabschluss
+        - Bilanzierung
+        - Umsatzsteuer
+    - name: Software und Tools
+      level: Advanced
+      keywords:
+        - DATEV
+        - SAP FI/CO
+        - MS Excel
+        - LucaNet
+        - Power BI
+    - name: Controlling und Reporting
+      level: Advanced
+      keywords:
+        - Monatsreporting
+        - Kostenstellenrechnung
+        - Budgetierung
+        - Interne Kontrollen
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Business English
+        - IFRS
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grundkenntnisse
+  awards:
+    - title: Preis für herausragende Abschlussarbeit
+      date: Nov 1, 2010
+      awarder: Humboldt-Universität zu Berlin
+      summary: |
+        - Auszeichnung für eine Masterarbeit zu Automatisierungspotenzialen in der Finanzbuchhaltung
+        - Bewertung durch die wirtschaftswissenschaftliche Fakultät
+  certificates:
+    - name: Bilanzbuchhalterin (IHK)
+      issuer: Industrie- und Handelskammer Berlin
+      date: Jun 1, 2016
+      url: https://www.ihk.de/berlin
+    - name: DATEV-Anwenderzertifikat Finanzbuchhaltung
+      issuer: DATEV eG
+      date: Mar 1, 2014
+      url: https://www.datev.de
+  publications:
+    - name: 'Digitalisierung im Rechnungswesen: Chancen und Grenzen für den
+        Mittelstand'
+      publisher: Humboldt-Universität zu Berlin
+      releaseDate: Sep 1, 2010
+      url: https://www.hu-berlin.de
+      summary: |
+        - Abschlussarbeit zu Automatisierungspotenzialen in der Finanzbuchhaltung
+        - Praxisnahe Empfehlungen für mittelständische Unternehmen
+  projects:
+    - name: Digitaler Rechnungseingang
+      url: https://www.mittelrhein-handel.de/projekte/digitaler-rechnungseingang
+      description: Einführung eines digitalen Rechnungseingangs für zwei Gesellschaften
+      startDate: Feb 1, 2020
+      endDate: Nov 1, 2021
+      summary: |
+        - Analyse bestehender Belegprozesse und Erstellung eines Soll-Konzepts
+        - Auswahl und Einführung einer OCR-gestützten Rechnungsprüfungslösung
+        - Schulung der Fachabteilungen und Definition von Freigaberegeln
+      keywords:
+        - Digitalisierung
+        - Rechnungsprüfung
+        - Prozessoptimierung
+  interests:
+    - name: Sport
+      keywords:
+        - Laufen
+        - Yoga
+        - Wandern
+    - name: Lesen
+      keywords:
+        - Fachliteratur
+        - Wirtschaftsnachrichten
+  volunteer:
+    - organization: Berliner Finanzforum e.V.
+      url: https://www.berliner-finanzforum.de
+      position: Mentorin für Finanzbildung
+      startDate: Sep 1, 2019
+      summary: |
+        - Ehrenamtliche Unterstützung von Jugendlichen bei Fragen zu Budgetplanung und Finanzkompetenz
+        - Organisation von Workshops zu Haushaltsplanung und Schuldenprävention
+
+locale:
+  language: de

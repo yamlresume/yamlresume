@@ -1,0 +1,229 @@
+content:
+  basics:
+    name: 陳樂怡
+    headline: 資深平面設計師｜品牌視覺與數位體驗
+    phone: "+852 9123 4567"
+    email: leeyee.chan@example.com
+    url: https://www.leeyee.design
+    summary: |
+      具備 7 年品牌與平面設計經驗，專注於品牌識別、包裝設計及數位體驗。
+
+      - 擅長將市場洞察轉化為清晰的視覺系統，提升品牌辨識度與商業成效
+      - 熟悉印刷製作、色彩管理及跨媒體設計流程，能獨立管理專案由概念至交付
+      - 與市場、產品及工程團隊緊密協作，確保設計方案兼具美感、可用性與落地性
+      - 重視細節與設計治理，擅長建立可擴展的設計規範與資產庫
+  location:
+    address: 香港中環皇后大道中99號
+    city: 香港
+    region: 香港島
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/leeyeechan
+      username: leeyeechan
+    - network: Behance
+      url: https://www.behance.net/leeyeechan
+      username: leeyeechan
+    - network: Dribbble
+      url: https://dribbble.com/leeyeechan
+      username: leeyeechan
+  education:
+    - institution: 香港理工大學
+      url: https://www.polyu.edu.hk/
+      degree: Bachelor
+      area: 視覺傳意設計
+      score: "3.6/4.0"
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2018
+      courses:
+        - 品牌識別與視覺系統
+        - 字體學與編排設計
+        - 包裝設計與印刷工藝
+        - 使用者介面與互動設計
+        - 設計研究方法
+        - 攝影與影像敘事
+      summary: |
+        - 主修視覺傳意設計，畢業作品以社區品牌再造為題，獲學院年度優秀作品提名
+        - 曾赴倫敦藝術大學完成暑期交流，研習當代字體與編輯設計
+        - 擔任設計系學生會視覺統籌，負責活動海報、刊物及社交媒體視覺
+  work:
+    - name: 墨象品牌顧問有限公司
+      url: https://www.moxiang-brand.com
+      position: 資深平面設計師
+      startDate: Mar 1, 2021
+      summary: |
+        - 帶領 3 人視覺小組，為餐飲、零售及科技客戶建立品牌識別與跨媒體視覺系統
+        - 主導超過 20 個品牌重塑及包裝專案，協助客戶提升貨架辨識度與線上轉換率
+        - 建立品牌設計規範、資產庫及審核流程，將跨部門交付效率提升約 30%
+        - 與策略、文案及開發團隊協作，將品牌語言延伸至網站、應用程式與門店體驗
+      keywords:
+        - 品牌識別
+        - 視覺系統
+        - 包裝設計
+        - 設計規範
+        - 跨媒體設計
+    - name: 香港數碼創意有限公司
+      url: https://www.hkdigitalcreative.com
+      position: 平面設計師
+      startDate: Jul 1, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - 負責客戶品牌宣傳品、社交媒體視覺及展覽物料設計，服務金融、教育及生活風格品牌
+        - 與客戶經理共同梳理需求，製作設計提案、視覺樣板及印刷完稿
+        - 管理印刷供應商及色彩校對，確保輸出品質與專案時程
+        - 參與比稿專案，協助團隊贏得 3 個年度品牌合作合約
+      keywords:
+        - 宣傳設計
+        - 社交媒體視覺
+        - 印刷製作
+        - 展覽物料
+    - name: 壹頁設計工作室
+      url: https://www.onepage-studio.com
+      position: 初級設計師
+      startDate: Jul 1, 2017
+      endDate: Jun 30, 2018
+      summary: |
+        - 協助資深設計師完成品牌手冊、菜單、海報及包裝標籤設計
+        - 負責圖片修飾、版面延伸及設計檔案整理，確保品牌視覺一致
+        - 支援現場活動佈置與印刷品驗收，累積完整製作流程經驗
+      keywords:
+        - 版面設計
+        - 圖片修飾
+        - 品牌手冊
+        - 製作流程
+  skills:
+    - name: 品牌與視覺識別
+      level: Expert
+      keywords:
+        - 品牌策略視覺化
+        - 標誌設計
+        - 視覺識別系統
+        - 品牌規範
+    - name: 平面與排版設計
+      level: Advanced
+      keywords:
+        - 海報設計
+        - 編輯設計
+        - 字體排印
+        - 包裝結構
+        - 印刷工藝
+    - name: 數位產品與介面
+      level: Advanced
+      keywords:
+        - Figma
+        - 使用者介面設計
+        - 設計系統
+        - 原型製作
+        - 響應式版面
+    - name: 創意工具與動態
+      level: Intermediate
+      keywords:
+        - Adobe Illustrator
+        - Adobe Photoshop
+        - Adobe InDesign
+        - After Effects
+        - Blender
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 粵語書面語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - 商業提案與簡報
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 商務溝通
+        - 跨地區協作
+  awards:
+    - title: 香港設計師協會環球設計大獎 — 品牌識別金獎
+      date: Nov 2022
+      awarder: 香港設計師協會
+      summary: |
+        - 以「茶語」本地茶飲品牌重塑專案獲品牌識別組金獎
+        - 評審肯定其將傳統茶文化轉化為現代視覺語言，並兼具零售落地性
+    - title: 'D&AD 木鉛筆獎 — 包裝設計'
+      date: May 2020
+      awarder: 'D&AD'
+      summary: |
+        - 與團隊共同為可持續生活品牌設計減量包裝，獲包裝設計類木鉛筆獎
+        - 專案採用單一材質結構，減少約 35% 包裝材料用量
+  certificates:
+    - name: Adobe 認證專家 — 平面設計與插畫
+      issuer: Adobe
+      date: Mar 2021
+      url: https://www.adobe.com/certification.html
+    - name: Google UX 設計專業證書
+      issuer: Google
+      date: Aug 2022
+      url: https://grow.google/certificates/ux-design/
+  publications:
+    - name: 可持續包裝的視覺減法：從材質到品牌敘事
+      publisher: Design360° 設計雜誌
+      releaseDate: Aug 2023
+      url: https://design360.cn/article/sustainable-packaging-visual-language
+      summary: |
+        - 探討本地品牌如何以減量設計、單一材質及清楚資訊層級回應環保需求
+        - 以三個香港零售案例說明包裝視覺如何兼顧辨識度、成本與回收便利性
+  projects:
+    - name: 茶語品牌重塑與包裝系統
+      url: https://www.behance.net/gallery/teayu-rebrand
+      description: 為本地茶飲品牌建立現代化的品牌識別、包裝與門店視覺系統
+      startDate: Feb 2022
+      endDate: Jun 2022
+      summary: |
+        - 重新定義品牌定位，將傳統茶文化轉譯為簡潔、溫潤且具當代感的視覺語言
+        - 設計標誌、字體組合、色彩系統及 12 款零售包裝，統一線上與門店應用
+        - 專案上線後首季社交媒體互動率提升 45%，包裝相關客訴下降 20%
+      keywords:
+        - 品牌重塑
+        - 包裝系統
+        - 視覺識別
+        - 零售設計
+    - name: 香港非遺節視覺形象
+      url: https://www.behance.net/gallery/hk-ich-festival
+      description: 為香港非物質文化遺產節設計主視覺、導視及社交媒體模板
+      startDate: Aug 2021
+      endDate: Nov 2021
+      summary: |
+        - 以紙藝與節慶色彩為靈感，建立兼具文化厚度與年輕感的主視覺
+        - 延伸至海報、場刊、戶外橫幅、展場導視及 30 多個社交媒體版式
+        - 與策展及製作團隊協作，確保大型輸出與現場導視的品質一致
+      keywords:
+        - 主視覺
+        - 導視系統
+        - 文化活動
+        - 社交媒體模板
+  interests:
+    - name: 攝影
+      keywords:
+        - 街頭攝影
+        - 底片相機
+        - 城市觀察
+    - name: 字體與印刷
+      keywords:
+        - 活字印刷
+        - 字體設計
+        - 獨立刊物
+    - name: 戶外活動
+      keywords:
+        - 行山
+        - 露營
+        - 單車
+  volunteer:
+    - organization: 香港設計青年協會
+      url: https://www.hkyda.org
+      position: 視覺統籌（義工）
+      startDate: Jan 2020
+      endDate: Dec 2023
+      summary: |
+        - 為協會年度展覽及講座設計海報、場刊與社交媒體視覺
+        - 協助籌辦設計師分享會，連結本地年輕設計師與業界導師
+        - 建立可重用的活動視覺模板，降低義工團隊的製作時間
+
+locale:
+  language: zh-hant-hk

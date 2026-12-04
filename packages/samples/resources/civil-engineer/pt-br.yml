@@ -1,0 +1,238 @@
+content:
+  basics:
+    name: Mariana Costa Almeida
+    headline: Engenheira Civil | Estruturas e Infraestrutura Urbana
+    phone: '+55 11 98765-4321'
+    email: mariana.almeida@engenhariaexemplo.com.br
+    url: https://www.marianacalmeida.eng.br
+    summary: |
+      - Engenheira civil com mais de 10 anos de experiência em projetos estruturais e obras de infraestrutura urbana.
+      - Especialista em concreto armado, fundações e coordenação de equipes multidisciplinares.
+      - Domínio de normas ABNT, metodologia BIM e ferramentas de análise estrutural.
+      - Histórico de entrega de obras dentro do prazo e do orçamento, com foco em segurança e sustentabilidade.
+  location:
+    address: Rua Engenheiro Fox, 120
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: '05425-070'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marianacalmeida
+      username: marianacalmeida
+    - network: GitHub
+      url: https://github.com/marianacalmeida
+      username: marianacalmeida
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Engenharia Civil
+      score: '8,7/10'
+      startDate: Feb 2008
+      endDate: Dec 2012
+      courses:
+        - Mecânica dos Sólidos
+        - Análise Estrutural
+        - Concreto Armado
+        - Fundações
+        - Hidráulica
+        - Materiais de Construção
+        - Gestão de Obras
+        - Topografia
+      summary: |
+        - Formação com ênfase em estruturas e infraestrutura urbana.
+        - Participação em projeto de extensão voltado à melhoria de calçadas e acessibilidade.
+        - Desenvolvimento de trabalho de conclusão sobre patologias em estruturas de concreto.
+    - institution: Universidade Federal do Rio de Janeiro
+      url: https://www.ufrj.br
+      degree: Master
+      area: Engenharia Estrutural
+      score: '9,1/10'
+      startDate: Mar 2013
+      endDate: Feb 2015
+      courses:
+        - Dinâmica das Estruturas
+        - Métodos Numéricos
+        - Concreto Protendido
+        - Patologia das Construções
+      summary: |
+        - Dissertação sobre reforço estrutural em pontes urbanas submetidas a cargas dinâmicas.
+        - Aprofundamento em modelagem numérica e análise de vibrações.
+        - Publicação de artigo técnico em revista especializada.
+  work:
+    - name: Construtora Horizonte Urbano
+      url: https://www.horizonteurbano.com.br
+      position: Engenheira Civil Sênior
+      startDate: Mar 2021
+      summary: |
+        - Coordenação de equipe de 12 profissionais em obras de mobilidade urbana e saneamento.
+        - Gestão de cronogramas, orçamentos e contratos de R$ 80 milhões.
+        - Interface com órgãos públicos e concessionárias para aprovações e licenciamentos.
+        - Implantação de metodologia BIM e controle de qualidade em todas as etapas.
+      keywords:
+        - Gestão de Obras
+        - BIM
+        - Saneamento
+        - Mobilidade Urbana
+        - Contratos
+    - name: InfraVias Engenharia
+      url: https://www.infravias.com.br
+      position: Engenheira de Projetos
+      startDate: Jan 2017
+      endDate: Feb 2021
+      summary: |
+        - Desenvolvimento de projetos estruturais para pontes, viadutos e passarelas.
+        - Análise e dimensionamento de estruturas em concreto armado e protendido.
+        - Elaboração de memoriais de cálculo, desenhos executivos e especificações técnicas.
+        - Compatibilização de projetos com arquitetura, instalações e geotecnia.
+      keywords:
+        - Pontes
+        - Concreto Protendido
+        - SAP2000
+        - AutoCAD
+        - ABNT NBR 6118
+    - name: 'Projetos & Estruturas Consultoria'
+      url: https://www.projetosestruturas.com.br
+      position: Engenheira Civil Júnior
+      startDate: Jan 2013
+      endDate: Dec 2016
+      summary: |
+        - Apoio técnico em projetos residenciais, comerciais e industriais.
+        - Levantamento de quantitativos e orçamentos de obras.
+        - Fiscalização de execução e ensaios de materiais.
+        - Atendimento a clientes e elaboração de relatórios técnicos.
+      keywords:
+        - Orçamentos
+        - Fiscalização
+        - Estruturas Metálicas
+        - Concreto Armado
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Redação técnica
+        - Comunicação em obra
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL iBT 105
+        - Leitura de normas técnicas
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Reuniões com fornecedores
+  skills:
+    - name: Estruturas de Concreto
+      level: Expert
+      keywords:
+        - Concreto armado
+        - Concreto protendido
+        - Fundações
+        - Patologia
+        - Reforço estrutural
+    - name: Gestão de Obras
+      level: Advanced
+      keywords:
+        - Planejamento
+        - Orçamento
+        - Cronograma
+        - Segurança do trabalho
+        - Qualidade
+    - name: Infraestrutura Urbana
+      level: Advanced
+      keywords:
+        - Saneamento
+        - Drenagem
+        - Pavimentação
+        - Mobilidade urbana
+    - name: Ferramentas Técnicas
+      level: Advanced
+      keywords:
+        - AutoCAD
+        - Revit
+        - SAP2000
+        - MS Project
+        - ABNT NBR 6118
+  awards:
+    - title: Prêmio de Excelência em Projeto Estrutural
+      awarder: Instituto de Engenharia de São Paulo
+      date: Nov 2022
+      summary: |
+        Reconhecimento pelo projeto de reforço estrutural de uma passarela urbana com soluções de baixo impacto ambiental e alta durabilidade.
+  certificates:
+    - name: PMP - Project Management Professional
+      issuer: Project Management Institute
+      date: Jun 2023
+      url: https://www.pmi.org/certifications/project-management-pmp
+    - name: Certificação BIM Manager
+      issuer: BuildingSMART Brasil
+      date: Sep 2021
+      url: https://www.buildingsmart.org.br/
+    - name: Segurança em Obras de Grande Porte
+      issuer: Fundação Carlos Alberto Vanzolini
+      date: Mar 2019
+      url: https://www.vanzolini.org.br/
+  publications:
+    - name: Análise de Reforço Estrutural em Pontes Urbanas
+      publisher: Revista Engenharia Civil
+      releaseDate: Dec 2020
+      url: https://www.revistaengenhariacivil.com.br/artigo/reforco-pontes
+      summary: |
+        - Estudo de caso sobre reforço de pontes com aumento de carga útil.
+        - Comparação de soluções em concreto protendido e estruturas mistas.
+        - Recomendações para inspeção e manutenção preventiva.
+  projects:
+    - name: Revitalização da Avenida Central
+      url: https://www.horizonteurbano.com.br/projetos/avenida-central
+      description: Projeto de requalificação urbana com foco em drenagem e mobilidade.
+      startDate: Jan 2022
+      endDate: Nov 2023
+      summary: |
+        - Coordenação de projeto executivo de drenagem e pavimentação.
+        - Implementação de faixas exclusivas para transporte público e ciclovias.
+        - Redução de 30% no tempo de deslocamento no trecho.
+        - Atendimento a metas de acessibilidade e sustentabilidade.
+      keywords:
+        - Drenagem
+        - Mobilidade
+        - Acessibilidade
+        - Pavimentação
+    - name: Passarela Metálica do Parque Norte
+      url: https://www.infravias.com.br/projetos/passarela-parque-norte
+      description: Passarela de 180 m para travessia segura de pedestres.
+      startDate: Mar 2019
+      endDate: Dec 2019
+      summary: |
+        - Cálculo estrutural e detalhamento de passarela metálica.
+        - Verificação de vibrações e conforto do usuário.
+        - Compatibilização com iluminação pública e paisagismo.
+        - Aprovação junto ao órgão municipal de trânsito.
+      keywords:
+        - Estrutura Metálica
+        - Vibrações
+        - Acessibilidade
+        - Pedestres
+  interests:
+    - name: Corrida de rua
+      keywords:
+        - Meias maratonas
+        - Treinos ao ar livre
+    - name: Fotografia urbana
+      keywords:
+        - Arquitetura
+        - Espaços públicos
+  volunteer:
+    - organization: Engenheiros Sem Fronteiras - Núcleo São Paulo
+      url: https://www.esf.org.br/
+      position: Voluntária em Projetos Comunitários
+      startDate: Aug 2018
+      endDate: Dec 2023
+      summary: |
+        - Participação em projeto de saneamento básico em comunidade vulnerável.
+        - Capacitação de moradores sobre uso seguro da água.
+        - Levantamento topográfico e elaboração de memorial descritivo.
+        - Articulação com parceiros locais para execução da obra.
+
+locale:
+  language: pt-br

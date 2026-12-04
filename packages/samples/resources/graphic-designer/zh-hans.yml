@@ -1,0 +1,216 @@
+content:
+  basics:
+    name: 陈思远
+    headline: 资深平面设计师 / 品牌视觉顾问
+    phone: +86 138 1764 2098
+    email: siyuan.chen@designmail.cn
+    url: https://www.siyuanchen.design
+    summary: |
+      - 拥有 8 年品牌视觉与平面设计经验，擅长将商业策略转化为清晰、有辨识度的视觉语言
+      - 精通品牌识别系统、包装设计、活动主视觉与数字媒体设计，具备从概念到落地的完整项目经验
+      - 熟练使用 Adobe Creative Suite、Figma、Cinema 4D 等工具，熟悉印刷工艺与数字输出规范
+      - 注重细节与跨团队协作，能够高效管理多项目并行，并持续关注设计趋势与用户体验
+
+  location:
+    address: 上海市静安区南京西路 1266 号
+    city: 上海
+    region: 上海市
+    country: China
+    postalCode: "200040"
+
+  profiles:
+    - network: Behance
+      url: https://www.behance.net/siyuanchen
+      username: siyuanchen
+    - network: Dribbble
+      url: https://dribbble.com/siyuanchen
+      username: siyuanchen
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/siyuanchen-design
+      username: siyuanchen-design
+
+  education:
+    - institution: 中国美术学院
+      url: https://www.caa.edu.cn
+      degree: Bachelor
+      area: 视觉传达设计
+      score: "3.8/4.0"
+      startDate: Sep 1, 2011
+      endDate: Jul 1, 2015
+      courses:
+        - 品牌识别设计
+        - 字体排印学
+        - 包装结构与材料
+        - 信息可视化设计
+        - 广告创意与策划
+        - 数字媒体设计
+        - 摄影基础
+        - 设计史与设计理论
+      summary: |
+        - 系统学习品牌视觉、字体排印、包装与数字媒体设计，奠定扎实的平面设计基础
+        - 毕业设计以城市文化品牌为主题，获得院级优秀毕业设计荣誉
+        - 通过课程项目与工作坊锻炼跨专业协作和提案表达能力
+
+  work:
+    - name: 上海未界品牌设计有限公司
+      url: https://www.weijiebrand.com
+      position: 资深平面设计师
+      startDate: Mar 1, 2019
+      summary: |
+        - 负责品牌识别系统、包装与整合传播物料的创意设计，服务快消、美妆与文化机构客户
+        - 主导 20 余个品牌升级项目，从策略梳理、视觉概念到完稿输出全程把控设计质量
+        - 与策略、文案及客户团队紧密协作，参与提案与评审，提升项目交付效率与客户满意度
+        - 建立团队设计规范与素材库，指导初级设计师并优化内部审稿流程
+      keywords:
+        - 品牌识别
+        - 包装设计
+        - 整合传播
+        - 设计管理
+    - name: 杭州纸间文化创意有限公司
+      url: https://www.zhijian-creative.cn
+      position: 平面设计师
+      startDate: Jul 1, 2015
+      endDate: Feb 1, 2019
+      summary: |
+        - 负责文化展览、出版物与文创产品的视觉设计，完成从版式、插画到印刷跟色的全流程工作
+        - 参与多个城市文化项目的视觉系统搭建，输出海报、导视、画册与线上宣传物料
+        - 与编辑、策展人和印刷供应商沟通，确保设计概念在预算与工艺条件下高质量落地
+        - 作品曾入选本地设计展览，并获客户与观众积极反馈
+      keywords:
+        - 版式设计
+        - 出版物
+        - 文创产品
+        - 印刷工艺
+
+  skills:
+    - name: 品牌与视觉识别
+      level: Expert
+      keywords:
+        - 品牌策略
+        - 标志设计
+        - 视觉规范
+        - 包装系统
+    - name: 平面与排版设计
+      level: Advanced
+      keywords:
+        - 版式设计
+        - 字体排印
+        - 画册设计
+        - 海报设计
+    - name: 数字与动态设计
+      level: Intermediate
+      keywords:
+        - Figma
+        - After Effects
+        - Cinema 4D
+        - 动效设计
+    - name: 印刷与制作
+      level: Advanced
+      keywords:
+        - 印前检查
+        - 专色印刷
+        - 纸张工艺
+        - 供应商沟通
+
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话
+        - 粤语基础
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - CET-6
+        - 商务沟通
+
+  awards:
+    - title: 亚太品牌视觉设计奖 银奖
+      date: Nov 2021
+      awarder: 亚太设计协会
+      summary: |
+        以茶饮品牌“山野间”视觉识别系统获奖，评审认可其在传统意象与现代排版之间的平衡。
+    - title: 中国包装创意设计大赛 优秀奖
+      date: Aug 2018
+      awarder: 中国包装联合会
+      summary: |
+        凭借文创礼盒包装项目获奖，作品注重可持续材料与开盒体验的结合。
+
+  certificates:
+    - name: Adobe Certified Professional - Graphic Design & Illustration
+      issuer: Adobe
+      date: Jun 2020
+      url: https://www.adobe.com/certification.html
+    - name: Figma 高级界面设计认证
+      issuer: Figma
+      date: Sep 2022
+      url: https://www.figma.com/certification/
+
+  publications:
+    - name: 品牌视觉中的东方叙事：从符号到系统
+      publisher: 设计管理评论
+      releaseDate: Apr 2022
+      url: https://www.designmanagementreview.cn/articles/eastern-narrative
+      summary: |
+        - 探讨传统文化符号在现代品牌识别系统中的转化方法
+        - 结合茶饮与文创项目案例，分析视觉系统一致性与延展性的平衡
+
+  projects:
+    - name: 山野间茶饮品牌视觉升级
+      url: https://www.behance.net/gallery/siyuanchen/shan-yejian
+      description: 为新式茶饮品牌打造从标志到包装的完整视觉系统
+      startDate: May 1, 2021
+      endDate: Oct 1, 2021
+      summary: |
+        - 以山野、茶田与手作温度为核心概念，构建兼具东方气质与现代感的品牌识别
+        - 完成标志、字体、色彩、插画与包装系统设计，并输出门店物料与线上传播模板
+        - 项目上线后帮助品牌统一多渠道形象，首月社交媒体曝光提升约 35%
+      keywords:
+        - 品牌升级
+        - 茶饮
+        - 包装系统
+        - 插画
+    - name: 城市漫步文化展主视觉
+      url: https://www.zhijian-creative.cn/projects/citywalk
+      description: 为城市文化展览设计主视觉与导视系统
+      startDate: Mar 1, 2018
+      endDate: Jun 1, 2018
+      summary: |
+        - 以街道纹理与步行路线为灵感，设计展览主海报、邀请函、导视与数字宣传物料
+        - 协调印刷与搭建供应商，确保大幅面输出与现场导视的视觉一致性
+        - 展览期间吸引超过 1.2 万名观众参观，主视觉获得主办方年度优秀项目奖
+      keywords:
+        - 展览设计
+        - 主视觉
+        - 导视系统
+        - 文化项目
+
+  interests:
+    - name: 摄影
+      keywords:
+        - 街头摄影
+        - 胶片
+        - 建筑光影
+    - name: 手作与材料
+      keywords:
+        - 装帧
+        - 纸张样本
+        - 丝网印刷
+    - name: 城市文化
+      keywords:
+        - 展览
+        - 独立出版
+        - 咖啡文化
+
+  volunteer:
+    - organization: 上海设计公益联盟
+      url: https://www.designforgood.org.cn
+      position: 视觉设计志愿者
+      startDate: Jan 1, 2020
+      summary: |
+        - 为社区文化活动和公益展览提供海报、手册与线上宣传设计支持
+        - 参与设计工作坊，帮助非营利组织提升基础视觉表达能力
+        - 与不同背景的志愿者协作，持续推动设计在社会议题中的实际应用
+
+locale:
+  language: zh-hans

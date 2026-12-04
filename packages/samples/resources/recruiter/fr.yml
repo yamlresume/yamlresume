@@ -1,0 +1,204 @@
+content:
+  basics:
+    name: Camille Moreau
+    headline: Consultante en recrutement spécialisée en profils tech
+    phone: "+33 6 45 78 12 34"
+    email: camille.moreau@example.com
+    url: https://www.camillemoreau-rh.fr
+    summary: |
+      Consultante en recrutement avec 7 ans d'expérience dans l'acquisition de talents, spécialisée dans les profils tech et digitaux.
+
+      - Gestion de cycles de recrutement complets, du brief au onboarding
+      - Sourcing multicanal et constitution de viviers de candidats
+      - Collaboration étroite avec les managers et les équipes RH
+      - Utilisation d'ATS et suivi d'indicateurs de performance
+  location:
+    address: 12 rue des Capucins
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: "69001"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camille-moreau-rh
+      username: camille-moreau-rh
+    - network: Twitter
+      url: https://twitter.com/camille_recrute
+      username: camille_recrute
+  education:
+    - institution: Université Lyon 2
+      url: https://www.univ-lyon2.fr
+      degree: Master
+      area: Gestion des ressources humaines
+      score: Mention Bien
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2016
+      courses:
+        - Gestion des talents
+        - Droit du travail
+        - Psychologie du travail
+        - Systèmes d'information RH
+        - Négociation sociale
+      summary: |
+        - Formation solide en politiques RH, recrutement et développement des compétences
+        - Projets universitaires consacrés à l'expérience candidat et à la marque employeur
+        - Stage de fin d'études au sein d'un cabinet de conseil en ressources humaines
+  work:
+    - name: TalentSphere
+      url: https://www.talentsphere.fr
+      position: Consultante en recrutement senior
+      startDate: Mar 1, 2020
+      summary: |
+        - Pilotage de recrutements tech pour des scale-ups et des grands comptes
+        - Définition des stratégies de sourcing et animation de viviers de candidats
+        - Accompagnement des managers dans la structuration des entretiens et la prise de décision
+        - Suivi des indicateurs clés : délais de recrutement, taux d'acceptation des offres, qualité d'embauche
+        - Mentorat de deux consultantes juniors sur les bonnes pratiques du recrutement
+      keywords:
+        - Recrutement IT
+        - Sourcing
+        - ATS
+        - Expérience candidat
+        - Management
+    - name: Novacom
+      url: https://www.novacom.fr
+      position: Chargée de recrutement
+      startDate: Jan 15, 2018
+      endDate: Feb 28, 2020
+      summary: |
+        - Gestion de 20 à 25 recrutements simultanés pour les équipes produit, data et engineering
+        - Rédaction d'annonces attractives et diffusion sur les canaux adaptés
+        - Conduite d'entretiens de préqualification et présentation de shortlists argumentées
+        - Amélioration du processus de retour candidat et réduction du délai moyen de recrutement de 18 %
+      keywords:
+        - Recrutement
+        - Entretiens
+        - Shortlist
+        - Marque employeur
+    - name: Groupe Altiva
+      url: https://www.groupe-altiva.fr
+      position: Assistante recrutement
+      startDate: Sep 1, 2016
+      endDate: Dec 31, 2017
+      summary: |
+        - Support administratif et logistique au cycle de recrutement
+        - Planification des entretiens et suivi des candidatures dans l'ATS
+        - Participation à des forums écoles et à des job datings
+        - Contribution à la mise à jour des fiches de poste et des supports de communication RH
+      keywords:
+        - Administration RH
+        - Planification
+        - Forums écoles
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Recrutement international
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversation professionnelle
+  skills:
+    - name: Recrutement et sourcing
+      level: Expert
+      keywords:
+        - Chasse de têtes
+        - Recrutement tech
+        - Sourcing multicanal
+        - Évaluation comportementale
+        - Onboarding
+    - name: Outils RH
+      level: Advanced
+      keywords:
+        - ATS
+        - LinkedIn Recruiter
+        - Welcome to the Jungle
+        - Excel
+        - Notion
+    - name: Communication
+      level: Advanced
+      keywords:
+        - Entretiens
+        - Négociation
+        - Prise de parole
+        - Rédaction d'offres
+  awards:
+    - title: Prix du meilleur consultant en recrutement
+      awarder: TalentSphere
+      date: Nov 2023
+      summary: |
+        Distinction remise pour la qualité de l'accompagnement des managers et les résultats obtenus sur des recrutements stratégiques.
+  certificates:
+    - name: Certification LinkedIn Recruiter
+      issuer: LinkedIn
+      date: Mar 2022
+      url: https://www.linkedin.com/learning/certificates/recruiter
+    - name: Certification Assessio - Évaluation des compétences
+      issuer: Assessio
+      date: Jun 2021
+      url: https://www.assessio.com
+  publications:
+    - name: 'Recruter les profils tech en 2024 : bonnes pratiques'
+      publisher: Blog TalentSphere
+      releaseDate: Jan 15, 2024
+      url: https://www.talentsphere.fr/blog/recruter-profils-tech-2024
+      summary: |
+        - Article consacré aux attentes des développeurs et des profils data
+        - Analyse des leviers d'attractivité : flexibilité, transparence et qualité du processus
+        - Recommandations concrètes pour améliorer l'expérience candidat
+  projects:
+    - name: Programme de recrutement inclusif
+      startDate: Jan 2023
+      endDate: Dec 2023
+      description: Initiative visant à diversifier les viviers de candidats
+      summary: |
+        - Refonte des annonces pour réduire les biais de genre et de vocabulaire
+        - Formation des managers à l'entretien structuré et à l'évaluation objective
+        - Partenariats avec des associations favorisant l'insertion des femmes dans la tech
+        - Augmentation de 27 % de candidatures issues de viviers sous-représentés
+      keywords:
+        - Diversité
+        - Inclusion
+        - Sourcing
+        - Marque employeur
+    - name: Job dating virtuel tech
+      url: https://www.talentsphere.fr/job-dating-tech
+      startDate: Sep 2020
+      endDate: Nov 2020
+      description: Événement de recrutement en ligne pour profils développeurs
+      summary: |
+        - Organisation d'un événement de recrutement à distance réunissant 12 entreprises et 150 candidats
+        - Coordination des entretiens express et animation des sessions de présentation
+        - Recueil et analyse des retours candidats pour améliorer le format
+      keywords:
+        - Job dating
+        - Tech
+        - Événementiel
+  interests:
+    - name: Bénévolat
+      keywords:
+        - Mentorat
+        - Insertion professionnelle
+        - Association
+    - name: Sport
+      keywords:
+        - Course à pied
+        - Yoga
+        - Randonnée
+  volunteer:
+    - organization: Association Elles en Tech
+      url: https://www.ellesentech.fr
+      position: Mentore carrière
+      startDate: Sep 2021
+      summary: |
+        - Accompagnement de jeunes femmes en reconversion vers les métiers du numérique
+        - Aide à la préparation d'entretiens et à la valorisation des compétences
+        - Participation à des ateliers collectifs sur la confiance en soi et le réseautage
+
+locale:
+  language: fr

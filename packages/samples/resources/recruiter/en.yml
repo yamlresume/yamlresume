@@ -1,0 +1,228 @@
+content:
+  basics:
+    name: Morgan Avery Chen
+    headline: Senior Technical Recruiter and Talent Acquisition Strategist
+    phone: "(415) 555-0142"
+    email: morgan.chen@example.com
+    url: https://www.morganchenrecruiting.com
+    summary: |
+      - Senior technical recruiter with 10+ years of experience building high-performing engineering, product, and data teams
+      - Trusted partner to hiring managers, translating business goals into clear hiring plans and inclusive interview processes
+      - Skilled in full-cycle recruiting, talent market research, offer negotiation, and candidate experience improvement
+      - Data-informed operator who uses recruiting metrics to reduce time-to-fill and improve quality-of-hire
+  location:
+    address: 450 Market Street, Suite 1200
+    city: San Francisco
+    region: California
+    country: United States
+    postalCode: "94105"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/morgan-chen-recruits
+      username: morgan-chen-recruits
+    - network: Medium
+      url: https://medium.com/@morganchenrecruits
+      username: morganchenrecruits
+  education:
+    - institution: University of California, Berkeley
+      url: https://www.berkeley.edu
+      degree: Bachelor
+      area: Psychology and Organizational Behavior
+      score: "3.8/4.0"
+      startDate: Sep 1, 2008
+      endDate: May 20, 2012
+      courses:
+        - Industrial-Organizational Psychology
+        - Research Methods in Social Science
+        - Talent Management and Workforce Planning
+        - Negotiation and Conflict Resolution
+        - Human Resource Analytics
+        - Organizational Communication
+      summary: |
+        - Built a strong foundation in behavioral science, assessment, and organizational effectiveness
+        - Completed group research projects on hiring bias, team motivation, and employee retention
+        - Developed communication and presentation skills through case competitions and peer workshops
+  work:
+    - name: BrightPath Talent Partners
+      url: https://www.brightpathtalent.com
+      position: Senior Technical Recruiter
+      startDate: Jan 4, 2021
+      summary: |
+        - Lead full-cycle recruiting for engineering, product, and data roles across seed-stage to Series C clients
+        - Partner with founders and hiring managers to define role scorecards, interview loops, and hiring timelines
+        - Manage an average requisition load of 18 roles while maintaining a 92% offer-acceptance rate
+        - Coach hiring teams on structured interviewing and inclusive decision-making practices
+        - Build talent pipelines through sourcing campaigns, referrals, and community partnerships
+      keywords:
+        - Full-cycle Recruiting
+        - Technical Hiring
+        - Stakeholder Management
+        - ATS Optimization
+        - Sourcing Strategy
+    - name: Northstar Digital
+      url: https://www.northstardigital.com
+      position: Recruiter
+      startDate: Mar 6, 2017
+      endDate: Dec 18, 2020
+      summary: |
+        - Owned recruiting for software engineering, UX, and analytics roles across two product lines
+        - Reduced average time-to-fill from 58 days to 39 days by redesigning screening and scheduling workflows
+        - Launched a candidate experience survey program and raised satisfaction scores from 3.9 to 4.6 out of 5
+        - Coordinated offer approvals, compensation benchmarking, and pre-boarding with People Operations
+        - Supported annual campus recruiting events and intern conversion efforts
+      keywords:
+        - Candidate Experience
+        - Interview Design
+        - Offer Negotiation
+        - Talent Pipelines
+        - Recruiting Operations
+    - name: TalentBridge Staffing
+      url: https://www.talentbridgestaffing.com
+      position: Recruiting Coordinator
+      startDate: Jun 3, 2013
+      endDate: Feb 24, 2017
+      summary: |
+        - Coordinated interviews, travel, and onboarding logistics for 40+ contract and permanent placements per quarter
+        - Maintained accurate candidate records in the ATS and produced weekly pipeline reports for account managers
+        - Supported sourcing for administrative, customer success, and operations roles
+        - Improved interview scheduling turnaround by 25% through template and calendar automation
+      keywords:
+        - Process Improvement
+        - Vendor Management
+        - Event Coordination
+        - Data Reporting
+  skills:
+    - name: Talent Acquisition
+      level: Expert
+      keywords:
+        - Sourcing Strategy
+        - Interviewing
+        - Offer Negotiation
+        - Pipeline Management
+        - Employer Branding
+    - name: HR Technology
+      level: Advanced
+      keywords:
+        - Greenhouse
+        - Lever
+        - Workday
+        - LinkedIn Recruiter
+        - Boolean Search
+    - name: People Analytics
+      level: Advanced
+      keywords:
+        - Excel
+        - Tableau
+        - SQL
+        - Reporting
+        - Workforce Planning
+    - name: Program Management
+      level: Intermediate
+      keywords:
+        - Campus Recruiting
+        - DEI Programs
+        - Event Planning
+        - Vendor Management
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Native fluency
+        - Professional writing
+    - language: Spanish
+      fluency: Full Professional Proficiency
+      keywords:
+        - Bilingual interview support
+        - Candidate screening
+  awards:
+    - title: Talent Acquisition Excellence Award
+      awarder: BrightPath Talent Partners
+      date: Nov 2023
+      summary: |
+        Recognized for reducing time-to-fill for engineering roles by 30% and improving candidate experience scores across key accounts.
+    - title: Rising Star Award
+      awarder: Northstar Digital
+      date: Feb 2019
+      summary: |
+        Honored for exceptional recruiting performance, cross-functional collaboration, and contributions to the employer branding program.
+  certificates:
+    - name: SHRM Certified Professional (SHRM-CP)
+      issuer: SHRM
+      date: Jun 2019
+      url: https://www.shrm.org/certification
+    - name: AIRS Certified Internet Recruiter (CIR)
+      issuer: AIRS
+      date: Sep 2017
+    - name: LinkedIn Recruiter Certification
+      issuer: LinkedIn
+      date: Mar 2022
+      url: https://learning.linkedin.com
+  publications:
+    - name: The Candidate Experience Advantage
+      publisher: Talent Management Review
+      releaseDate: Mar 2023
+      url: https://www.talentmanagementreview.com/articles/candidate-experience-advantage
+      summary: |
+        - Practical framework for measuring candidate satisfaction at each stage of the hiring process
+        - Includes examples of interview logistics, communication templates, and feedback loops that improve offer acceptance
+  projects:
+    - name: Diversity Hiring Playbook
+      url: https://www.morganchenrecruiting.com/diversity-hiring-playbook
+      description: A practical guide for inclusive sourcing, interviewing, and hiring
+        decisions.
+      startDate: Jan 2023
+      endDate: Aug 2023
+      summary: |
+        - Created a playbook used by 25+ hiring teams to standardize inclusive interview practices
+        - Defined sourcing channels, interview panel guidance, and decision-review checkpoints
+        - Included metrics for tracking pipeline diversity and stage conversion without compromising candidate privacy
+      keywords:
+        - Inclusive Hiring
+        - Interview Design
+        - Hiring Metrics
+    - name: Candidate Experience Dashboard
+      url: https://www.morganchenrecruiting.com/candidate-experience-dashboard
+      description: Recruiting analytics dashboard tracking candidate satisfaction and
+        stage conversion.
+      startDate: Apr 2022
+      endDate: Dec 2022
+      summary: |
+        - Built a dashboard that combined survey results, ATS data, and recruiter feedback
+        - Identified scheduling delays as the largest driver of candidate dissatisfaction
+        - Supported a workflow change that improved candidate satisfaction scores by 18%
+      keywords:
+        - People Analytics
+        - Candidate Experience
+        - Reporting
+  interests:
+    - name: Community Building
+      keywords:
+        - Mentoring
+        - Meetups
+        - Volunteering
+        - Networking
+    - name: Outdoor Activities
+      keywords:
+        - Hiking
+        - Cycling
+        - Photography
+  volunteer:
+    - organization: Bay Area Women in Technology
+      url: https://www.bawit.org
+      position: Career Mentor
+      startDate: Jan 2019
+      summary: |
+        - Mentor early-career professionals on resume writing, interview preparation, and career planning
+        - Facilitate quarterly mock-interview sessions and recruiting industry panels
+        - Support the organization's annual mentorship program matching and program evaluation
+    - organization: SF Food Bank
+      url: https://www.sffoodbank.org
+      position: Volunteer Coordinator
+      startDate: Jun 2015
+      endDate: Dec 2018
+      summary: |
+        - Coordinated volunteer shifts and onboarding for corporate group service days
+        - Tracked attendance and helped improve volunteer retention through follow-up communication
+
+locale:
+  language: en

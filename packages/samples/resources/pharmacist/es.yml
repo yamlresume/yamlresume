@@ -1,0 +1,242 @@
+content:
+  basics:
+    name: Lucía Fernández Morales
+    headline: Farmacéutica Hospitalaria con enfoque en seguridad del paciente y
+      optimización farmacoterapéutica
+    phone: "+34 612 345 678"
+    email: lucia.fernandez@farmacia.es
+    url: https://www.luciafernandezfarmacia.com
+    summary: |
+      Farmacéutica colegiada con más de 5 años de experiencia en farmacia hospitalaria y comunitaria. Especializada en atención farmacéutica, conciliación de la medicación y farmacovigilancia, con un fuerte compromiso con la seguridad del paciente y la calidad asistencial.
+
+      - Experiencia en unidades de hospitalización y consultas externas, realizando seguimiento farmacoterapéutico y educación sanitaria.
+      - Manejo de sistemas de información farmacéutica y herramientas de gestión de stock y cadena de frío.
+      - Participación en comités de infecciones, uso racional de antimicrobianos y programas de farmacovigilancia.
+      - Capacidad demostrada para trabajar en equipos multidisciplinares y formar a personal de enfermería y residentes.
+  location:
+    address: Calle de la Farmacia 12
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28004"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lucia-fernandez-farmacia
+      username: lucia-fernandez-farmacia
+    - network: Twitter
+      url: https://twitter.com/luciafarmacia
+      username: luciafarmacia
+  education:
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Farmacia
+      score: "8.7/10"
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2018
+      courses:
+        - Farmacología
+        - Farmacia Clínica
+        - Química Farmacéutica
+        - Farmacognosia
+        - Biofarmacia y Farmacocinética
+        - Tecnología Farmacéutica
+        - Microbiología
+        - Salud Pública
+      summary: |
+        - Formación sólida en ciencias farmacéuticas y práctica clínica
+        - Prácticas tuteladas en farmacia comunitaria y hospitalaria
+        - Trabajo de fin de grado sobre adherencia terapéutica en pacientes crónicos
+    - institution: Universidad de Barcelona
+      url: https://www.ub.edu
+      degree: Master
+      area: Farmacia Hospitalaria
+      score: "9.1/10"
+      startDate: Sep 1, 2018
+      endDate: Jul 15, 2020
+      courses:
+        - Atención Farmacéutica
+        - Farmacoeconomía
+        - Farmacovigilancia
+        - Gestión Farmacéutica
+        - Investigación Clínica
+      summary: |
+        - Especialización en farmacia hospitalaria y uso racional del medicamento
+        - Rotaciones en unidades de hospitalización, farmacia oncológica y urgencias
+        - Proyecto fin de máster sobre conciliación de la medicación al alta
+  work:
+    - name: Hospital Universitario La Paz
+      url: https://www.comunidad.madrid/hospital/lapaz
+      position: Farmacéutica Hospitalaria
+      startDate: Jan 1, 2021
+      summary: |
+        - Realizo seguimiento farmacoterapéutico de pacientes ingresados en unidades de medicina interna y cirugía.
+        - Participo en el programa de conciliación de la medicación al ingreso y al alta, reduciendo errores de medicación.
+        - Colaboro en el comité de infecciones y en la optimización del uso de antimicrobianos (PROA).
+        - Gestiono la farmacovigilancia y notificación de reacciones adversas a medicamentos.
+        - Imparto formación a personal de enfermería y residentes sobre administración segura de medicamentos.
+      keywords:
+        - Atención Farmacéutica
+        - Conciliación
+        - Farmacovigilancia
+        - Antimicrobianos
+    - name: Farmacia Central
+      url: https://www.farmaciacentral.es
+      position: Farmacéutica Adjunta
+      startDate: Jul 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - Dispensación y consejo farmacéutico a pacientes ambulatorios.
+        - Seguimiento farmacoterapéutico en pacientes con patologías crónicas (hipertensión, diabetes, dislipidemias).
+        - Gestión de inventario, pedidos y control de caducidades.
+        - Elaboración de fórmulas magistrales y preparados dermatológicos.
+        - Participación en campañas de educación sanitaria y promoción de la salud.
+      keywords:
+        - Dispensación
+        - Consejo Farmacéutico
+        - Gestión de Stock
+        - Fórmulas Magistrales
+  skills:
+    - name: Atención Farmacéutica
+      level: Expert
+      keywords:
+        - Seguimiento farmacoterapéutico
+        - Conciliación de medicamentos
+        - Educación sanitaria
+        - Farmacovigilancia
+    - name: Gestión de Medicamentos
+      level: Advanced
+      keywords:
+        - Inventario
+        - Cadena de frío
+        - Compras y logística
+        - Farmacoeconomía
+    - name: Sistemas de Información
+      level: Intermediate
+      keywords:
+        - Farmatools
+        - Silicon
+        - Historia clínica electrónica
+    - name: Investigación Clínica
+      level: Intermediate
+      keywords:
+        - Ensayos clínicos
+        - Bioestadística
+        - Farmacocinética
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Lengua materna
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL iBT 105
+        - Certificado B2
+  awards:
+    - title: Premio a la Mejor Comunicación Científica
+      date: Oct 2022
+      awarder: Sociedad Española de Farmacia Hospitalaria
+      summary: |
+        Reconocimiento por el trabajo sobre el impacto de un programa de conciliación de la medicación en pacientes pluripatológicos.
+    - title: Beca de Excelencia Académica
+      date: Sep 2017
+      awarder: Universidad Complutense de Madrid
+      summary: |
+        Beca otorgada por el expediente académico destacado durante el grado.
+  certificates:
+    - name: Especialista en Farmacia Hospitalaria
+      issuer: Ministerio de Sanidad
+      date: Jun 2020
+      url: https://www.sanidad.gob.es
+    - name: Certificado de Buenas Prácticas Clínicas
+      issuer: AEMPS
+      date: Mar 2021
+      url: https://www.aemps.gob.es
+    - name: Curso de Farmacovigilancia Avanzada
+      issuer: Sociedad Española de Farmacia Hospitalaria
+      date: Nov 2022
+      url: https://www.sefh.es
+  publications:
+    - name: Optimización del uso de antibióticos en pacientes hospitalizados
+      publisher: Revista Española de Farmacia Hospitalaria
+      releaseDate: Mar 2023
+      url: https://www.revistafarmaciahospitalaria.es
+      summary: |
+        - Estudio retrospectivo sobre la implementación de un programa de optimización de antimicrobianos
+        - Reducción del 25% en la duración media de tratamientos antibióticos
+        - Mejora en la adherencia a guías clínicas
+    - name: 'Conciliación de la medicación al alta: revisión sistemática'
+      publisher: Farmacia Hospitalaria
+      releaseDate: Sep 2022
+      url: https://www.farmaciahospitalaria.es
+      summary: |
+        - Revisión de la evidencia sobre programas de conciliación al alta
+        - Identificación de barreras y facilitadores para su implementación
+        - Recomendaciones para la práctica clínica
+  projects:
+    - name: Programa de Conciliación de la Medicación al Alta
+      description: Iniciativa multidisciplinar para reducir errores de medicación en
+        transiciones asistenciales
+      startDate: Feb 2021
+      endDate: Dec 2023
+      url: https://www.comunidad.madrid/hospital/lapaz/conciliacion
+      summary: |
+        - Diseño e implementación de un protocolo de conciliación al alta en un hospital terciario
+        - Formación de residentes y personal de enfermería
+        - Reducción del 30% de discrepancias no justificadas en la medicación al alta
+      keywords:
+        - Conciliación
+        - Seguridad del Paciente
+        - Transiciones Asistenciales
+    - name: Campaña de Uso Racional de Antibióticos
+      description: Campaña de educación sanitaria dirigida a pacientes y profesionales
+      startDate: Mar 2022
+      endDate: Jun 2022
+      summary: |
+        - Elaboración de material divulgativo sobre el uso adecuado de antibióticos
+        - Charlas informativas en centros de salud y farmacias comunitarias
+        - Evaluación de impacto mediante encuestas de conocimiento
+      keywords:
+        - Educación Sanitaria
+        - Antibióticos
+        - Salud Pública
+  interests:
+    - name: Salud Pública
+      keywords:
+        - Promoción de la salud
+        - Prevención de enfermedades
+        - Epidemiología
+    - name: Lectura Científica
+      keywords:
+        - Farmacología
+        - Innovación terapéutica
+    - name: Senderismo
+      keywords:
+        - Montaña
+        - Naturaleza
+    - name: Voluntariado
+      keywords:
+        - Acción social
+        - Cooperación
+  volunteer:
+    - organization: Farmacéuticos Sin Fronteras
+      url: https://www.farmaceuticossinfronteras.org
+      position: Voluntaria en Programa de Salud Comunitaria
+      startDate: Sep 2019
+      endDate: Dec 2022
+      summary: |
+        - Participación en campañas de educación sanitaria en comunidades vulnerables
+        - Apoyo en la dispensación de medicamentos esenciales
+        - Colaboración en la formación de agentes comunitarios de salud
+    - organization: Cruz Roja Española
+      url: https://www.cruzroja.es
+      position: Voluntaria en Programa de Atención a Personas Mayores
+      startDate: Jan 2017
+      endDate: Jun 2018
+      summary: |
+        - Acompañamiento y apoyo a personas mayores en situación de soledad
+        - Colaboración en talleres de hábitos saludables y adherencia terapéutica
+
+locale:
+  language: es

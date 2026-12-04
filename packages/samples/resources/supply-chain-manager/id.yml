@@ -1,0 +1,204 @@
+content:
+  basics:
+    name: Rizky Pratama Nugroho
+    headline: Manajer Rantai Pasok Strategis
+    phone: '+62 812 3456 7890'
+    email: rizky.nugroho@example.com
+    url: https://www.rizkynugroho.id
+    summary: |
+      Manajer Rantai Pasok dengan pengalaman lebih dari 9 tahun di sektor ritel, manufaktur, dan distribusi. Terbukti memimpin transformasi S&OP, pengadaan strategis, dan logistik untuk menurunkan biaya sekaligus meningkatkan tingkat layanan pelanggan.
+
+      **Kompetensi utama:**
+      - Perencanaan permintaan dan pasokan terintegrasi
+      - Optimasi inventori dan jaringan distribusi
+      - Negosiasi pemasok dan manajemen kontrak
+      - Analitik data, KPI, dan perbaikan berkelanjutan
+
+      Terbiasa bekerja lintas fungsi dengan tim penjualan, produksi, keuangan, dan mitra 3PL untuk menghasilkan keputusan berbasis data.
+  location:
+    address: Jl. Casablanca Raya No. 88
+    city: Jakarta Selatan
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: "12870"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/rizky-pratama-nugroho
+      username: rizky-pratama-nugroho
+    - network: Twitter
+      url: https://twitter.com/rizkyscm
+      username: rizkyscm
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Teknik Industri
+      score: "3.67"
+      startDate: Aug 1, 2010
+      endDate: Jul 1, 2014
+      courses:
+        - Perencanaan dan Pengendalian Produksi
+        - Riset Operasi
+        - Manajemen Rantai Pasok
+        - Analitik Data untuk Industri
+        - Manajemen Proyek
+        - Sistem Informasi Perusahaan
+      summary: |
+        - Lulus dengan predikat cum laude dan fokus pada optimasi rantai pasok
+        - Aktif dalam organisasi mahasiswa dan kompetisi studi kasus logistik
+        - Menyelesaikan tugas akhir tentang efisiensi distribusi barang konsumsi
+  work:
+    - name: PT Nusantara Retail Sejahtera
+      url: https://www.nusantararetail.co.id
+      position: Manajer Rantai Pasok
+      startDate: Mar 1, 2021
+      summary: |
+        - Memimpin tim lintas fungsi beranggotakan 12 orang untuk perencanaan permintaan, pengadaan, pergudangan, dan distribusi nasional
+        - Mengelola anggaran logistik Rp180 miliar dan menurunkan biaya distribusi sebesar 14% dalam dua tahun
+        - Meningkatkan akurasi peramalan dari 72% menjadi 88% melalui proses S&OP bulanan dan kolaborasi dengan tim penjualan
+        - Membangun dasbor KPI rantai pasok untuk memantau tingkat layanan, perputaran inventori, dan ketepatan pengiriman
+        - Menegosiasikan kontrak dengan mitra 3PL dan pemasok utama untuk meningkatkan keandalan pasokan
+      keywords:
+        - Perencanaan Permintaan
+        - Manajemen Inventori
+        - Optimasi Logistik
+        - S&OP
+        - KPI Rantai Pasok
+    - name: PT Sentosa Agro Manufaktur
+      url: https://www.sentosaagro.co.id
+      position: Asisten Manajer Pengadaan dan Logistik
+      startDate: Jan 1, 2017
+      endDate: Feb 28, 2021
+      summary: |
+        - Mengelola pengadaan bahan baku dan kemasan untuk tiga lini produksi dengan nilai tahunan Rp95 miliar
+        - Menegosiasikan kontrak jangka panjang dengan 25 pemasok dan menghemat biaya pengadaan sebesar 9%
+        - Merancang ulang tata letak gudang dan proses penerimaan barang untuk mempercepat waktu bongkar muat
+        - Menurunkan persediaan menganggur sebesar 22% melalui klasifikasi ABC dan siklus peninjauan inventori
+      keywords:
+        - Pengadaan Strategis
+        - Negosiasi Pemasok
+        - Pergudangan
+        - Distribusi
+        - MRP
+    - name: PT Cipta Distribusi Mandiri
+      url: https://www.ciptadistribusi.co.id
+      position: Analis Rantai Pasok
+      startDate: Aug 1, 2014
+      endDate: Dec 31, 2016
+      summary: |
+        - Menyusun peramalan permintaan mingguan dan bulanan untuk 120 SKU di wilayah Jabodetabek
+        - Menganalisis data penjualan dan persediaan untuk mengidentifikasi pola permintaan dan risiko kekurangan stok
+        - Mendukung implementasi MRP dan menyusun laporan manajemen terkait kinerja pengiriman
+      keywords:
+        - Analitik Data
+        - Peramalan
+        - Persediaan
+        - Laporan Manajemen
+  skills:
+    - name: Perencanaan dan S&OP
+      level: Expert
+      keywords:
+        - Perencanaan Permintaan
+        - Perencanaan Pasokan
+        - S&OP
+        - IBP
+        - Peramalan
+    - name: Logistik dan Distribusi
+      level: Advanced
+      keywords:
+        - Transportasi
+        - Pergudangan
+        - Pengiriman
+        - 3PL
+        - Optimasi Rute
+    - name: Pengadaan Strategis
+      level: Advanced
+      keywords:
+        - Sourcing
+        - Negosiasi
+        - Manajemen Pemasok
+        - Kontrak
+        - E-procurement
+    - name: Analitik Rantai Pasok
+      level: Advanced
+      keywords:
+        - Excel Lanjutan
+        - Power BI
+        - SQL
+        - Tableau
+        - SAP ERP
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa Indonesia
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 620
+        - Presentasi Bisnis
+    - language: Mandarin
+      fluency: Limited Working Proficiency
+      keywords:
+        - HSK 3
+  awards:
+    - title: Proyek Rantai Pasok Terbaik
+      date: Nov 2022
+      awarder: PT Nusantara Retail Sejahtera
+      summary: |
+        Penghargaan internal atas keberhasilan menurunkan biaya distribusi dan meningkatkan akurasi peramalan melalui program S&OP terintegrasi.
+  certificates:
+    - name: Certified Supply Chain Professional (CSCP)
+      issuer: Association for Supply Chain Management
+      date: Jun 2022
+      url: https://www.ascm.org/credentials/cscp/
+    - name: Lean Six Sigma Green Belt
+      issuer: International Association for Six Sigma Certification
+      date: Sep 2019
+      url: https://www.iassc.org/
+  publications:
+    - name: Optimasi Rute Distribusi untuk Ritel Modern di Indonesia
+      publisher: Jurnal Manajemen Logistik Indonesia
+      releaseDate: Apr 2023
+      url: https://www.jmli.or.id/artikel/optimasi-rute-distribusi
+      summary: |
+        - Menganalisis pola pengiriman dan biaya transportasi pada jaringan ritel modern
+        - Mengusulkan model optimasi rute untuk meningkatkan efisiensi bahan bakar dan ketepatan waktu
+  projects:
+    - name: Transformasi Visibilitas Rantai Pasok
+      url: https://www.nusantararetail.co.id/proyek/visibilitas-rantai-pasok
+      description: Implementasi dasbor terintegrasi untuk memantau inventori,
+        pengadaan, dan pengiriman secara real time.
+      startDate: Feb 2022
+      endDate: Nov 2022
+      summary: |
+        - Mengintegrasikan data dari ERP, gudang, dan mitra 3PL ke dalam satu dasbor manajemen
+        - Memangkas waktu pelaporan kinerja rantai pasok dari lima hari menjadi satu hari
+        - Meningkatkan deteksi dini risiko kekurangan stok melalui peringatan otomatis
+      keywords:
+        - Visibilitas
+        - Dasbor
+        - Integrasi Data
+        - Real-time
+  interests:
+    - name: Logistik Berkelanjutan
+      keywords:
+        - Rantai Pasok Hijau
+        - Pengemasan Ramah Lingkungan
+    - name: Olahraga
+      keywords:
+        - Lari
+        - Bersepeda
+        - Bulu Tangkis
+  volunteer:
+    - organization: Asosiasi Manajemen Rantai Pasok Indonesia
+      url: https://www.amrpi.or.id
+      position: Fasilitator Pelatihan UMKM
+      startDate: Jan 2020
+      endDate: Dec 2023
+      summary: |
+        - Melatih pelaku UMKM dalam perencanaan persediaan, pengadaan, dan pengelolaan gudang sederhana
+        - Menyusun modul pelatihan praktis dan mendampingi peserta dalam menyusun rencana perbaikan operasional
+
+locale:
+  language: id

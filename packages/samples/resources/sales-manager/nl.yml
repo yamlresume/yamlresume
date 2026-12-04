@@ -1,0 +1,209 @@
+content:
+  basics:
+    name: Lars van der Meer
+    headline: Salesmanager | Duurzame groei | Teamontwikkeling | Strategische
+      partnerschappen
+    phone: "+31 6 12345678"
+    email: lars.vandermeer@example.nl
+    url: https://www.larsvandermeer.nl
+    summary: |
+      Ervaren salesmanager met meer dan 10 jaar ervaring in B2B-verkoop en teamleiding. Ik help organisaties groeien door middel van datagedreven verkoopstrategieën, het opbouwen van sterke klantrelaties en het ontwikkelen van sterk presterende salesteams.
+
+      - Verantwoordelijk voor een omzetgroei van 35% in twee jaar bij TechNova Solutions
+      - Leidinggegeven aan een team van 12 accountmanagers en binnendienstmedewerkers
+      - Sterk in het vertalen van marktinzichten naar commerciële kansen en het sluiten van strategische partnerschappen
+  location:
+    address: Keizersgracht 123
+    city: Amsterdam
+    region: Noord-Holland
+    country: Netherlands
+    postalCode: "1015 CJ"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/larsvandermeer
+      username: larsvandermeer
+    - network: Twitter
+      url: https://twitter.com/larsvdmeer
+      username: larsvdmeer
+  education:
+    - institution: Erasmus Universiteit Rotterdam
+      url: https://www.eur.nl
+      degree: Master
+      area: Bedrijfskunde
+      score: "8.4"
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2012
+      courses:
+        - Strategisch Management
+        - Marketingmanagement
+        - Accounting
+        - Organisatiekunde
+        - Bedrijfsethiek
+      summary: |
+        - Afgestudeerd met specialisatie in commerciële strategie en leiderschap
+        - Scriptie over datagedreven verkoopprocessen in het MKB
+        - Actief lid van de studievereniging en organisator van carrière-evenementen
+  work:
+    - name: TechNova Solutions
+      url: https://www.technova.nl
+      position: Salesmanager
+      startDate: Jan 1, 2019
+      summary: |
+        - Verantwoordelijk voor de commerciële strategie en omzetgroei van TechNova Solutions in de Benelux
+        - Leidinggeven aan een team van 12 professionals, waaronder accountmanagers en salesondersteuning
+        - Realiseren van een omzetgroei van 35% in twee jaar door middel van een nieuwe accountmanagement-aanpak
+        - Opzetten van strategische partnerschappen met toonaangevende technologiepartners
+        - Implementeren van CRM-optimalisaties (Salesforce) en datagedreven prognoses
+      keywords:
+        - Commerciële strategie
+        - Teamleiding
+        - Omzetgroei
+        - CRM
+        - Partnerschappen
+    - name: Groenveld Logistics
+      url: https://www.groenveldlogistics.nl
+      position: Accountmanager
+      startDate: Mar 1, 2015
+      endDate: Dec 31, 2018
+      summary: |
+        - Beheer van een portefeuille van 50+ B2B-klanten in de logistieke sector
+        - Realiseren van een jaarlijkse omzetgroei van gemiddeld 15%
+        - Onderhandelen over langetermijncontracten en raamovereenkomsten
+        - Samenwerken met marketing aan leadgeneratiecampagnes en klantreferenties
+      keywords:
+        - Accountmanagement
+        - Onderhandelen
+        - Logistiek
+        - B2B
+    - name: Van Dijk Retail
+      url: https://www.vandijkretail.nl
+      position: Junior Salesmedewerker
+      startDate: Sep 1, 2012
+      endDate: Feb 28, 2015
+      summary: |
+        - Binnendienstverkoop en orderverwerking voor een portfolio van retailklanten
+        - Ondersteunen van senior accountmanagers bij offertetrajecten en klantpresentaties
+        - Behoren tot de top 3 presteerders van het salesteam in 2014
+      keywords:
+        - Binnendienst
+        - Orderverwerking
+        - Klantenservice
+  skills:
+    - name: Salesmanagement
+      level: Expert
+      keywords:
+        - Commerciële strategie
+        - Teamcoaching
+        - Prestatiemanagement
+        - Budgettering
+        - Prognoses
+    - name: Accountmanagement
+      level: Expert
+      keywords:
+        - Key-accountmanagement
+        - Onderhandelen
+        - Relatiebeheer
+        - Contractbeheer
+    - name: CRM en Data
+      level: Advanced
+      keywords:
+        - Salesforce
+        - HubSpot
+        - Power BI
+        - Datagedreven verkoop
+    - name: Communicatie
+      level: Advanced
+      keywords:
+        - Presenteren
+        - Onderhandelen
+        - Stakeholdermanagement
+        - Klantpresentaties
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Moedertaal
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Vloeiend
+        - Zakelijk
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Basisgesprekken
+  awards:
+    - title: Salesmanager van het Jaar 2022
+      awarder: Nederlandse Vereniging voor Sales (NVS)
+      date: Nov 2022
+      summary: |
+        Erkend voor buitengewone commerciële prestaties en leiderschap bij TechNova Solutions, met name op het gebied van duurzame omzetgroei en teamontwikkeling.
+  certificates:
+    - name: NIMA Sales B
+      issuer: NIMA
+      date: Jun 2016
+      url: https://www.nima.nl
+    - name: SPIN Selling Certification
+      issuer: Huthwaite International
+      date: Mar 2019
+      url: https://www.huthwaiteinternational.com
+  publications:
+    - name: 'Datagedreven sales: van intuïtie naar inzicht'
+      publisher: Sales Management Magazine
+      releaseDate: Apr 2021
+      url: https://www.salesmanagement.nl/artikel/datagedreven-sales
+      summary: |
+        - Artikel over het belang van data-analyse in verkoopprocessen
+        - Gepresenteerd op het Nationale Sales Congres 2021
+        - Gedeeld als goede praktijk binnen de Nederlandse salescommunity
+  projects:
+    - name: Implementatie Salesforce CRM
+      url: https://www.technova.nl/projecten/salesforce
+      description: Uitrol van een nieuw CRM-systeem voor het salesteam
+      startDate: Jan 1, 2020
+      endDate: Jun 30, 2020
+      summary: |
+        - Leidinggegeven aan de implementatie van Salesforce voor 25 gebruikers
+        - Ontworpen van aangepaste verkoopreports en dashboards voor management
+        - Gerealiseerd van 20% tijdsbesparing in de verkoopadministratie
+      keywords:
+        - CRM
+        - Salesforce
+        - Procesoptimalisatie
+    - name: Klanttevredenheidsprogramma
+      url: https://www.groenveldlogistics.nl/klanttevredenheid
+      description: Programma om klantretentie en NPS te verbeteren
+      startDate: Feb 1, 2017
+      endDate: Dec 31, 2017
+      summary: |
+        - Ontwikkeld van een klanttevredenheidsonderzoek en verbeterplan
+        - Verhoogd van de NPS van 6,5 naar 8,2 binnen één jaar
+        - Gereduceerd van klantverloop met 15%
+      keywords:
+        - Klanttevredenheid
+        - NPS
+        - Retentie
+  interests:
+    - name: Ondernemerschap
+      keywords:
+        - Startups
+        - Innovatie
+        - Netwerken
+    - name: Sport
+      keywords:
+        - Hardlopen
+        - Wielrennen
+        - Padel
+  volunteer:
+    - organization: Jong Ondernemen
+      url: https://www.jongondernemen.nl
+      position: Mentor
+      startDate: Sep 1, 2018
+      endDate: Jun 30, 2022
+      summary: |
+        - Begeleiden van studententeams bij het opzetten van een eigen onderneming
+        - Coachen van verkoopstrategieën en pitchpresentaties
+        - Jurylid bij regionale en nationale finales
+
+locale:
+  language: nl

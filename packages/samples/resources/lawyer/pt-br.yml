@@ -1,0 +1,207 @@
+content:
+  basics:
+    name: Mariana Carvalho Almeida
+    headline: 'Advogada Corporativa Sênior | Contratos, Compliance e Governança'
+    phone: '+55 11 98765-4321'
+    email: mariana.almeida@carvalhoadvogados.com.br
+    url: https://www.carvalhoadvogados.com.br/equipe/mariana-almeida
+    summary: |
+      Advogada corporativa com mais de 8 anos de experiência em direito empresarial, contratos complexos e projetos de compliance para empresas nacionais e estrangeiras.
+
+      - Atuação em operações societárias, due diligence jurídica e negociação de acordos comerciais de alta complexidade.
+      - Experiência na coordenação de equipes multidisciplinares e na interface com áreas de negócios, finanças e regulatório.
+      - Sólida formação em Direito Empresarial, com foco em governança corporativa, gestão de riscos e mitigação de contingências.
+      - Inscrita na OAB/SP, com inglês fluente e espanhol intermediário para negociações internacionais.
+  location:
+    address: Avenida Paulista, 1800, Conjunto 1204
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: '01310-200'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marianacarvalhoalmeida
+      username: marianacarvalhoalmeida
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Direito
+      score: '8,7/10'
+      startDate: Feb 1, 2012
+      endDate: Dec 15, 2016
+      courses:
+        - Direito Societário
+        - Contratos Empresariais
+        - Direito Tributário
+        - Direito Concorrencial
+        - Arbitragem Comercial
+        - Direito do Trabalho
+        - Responsabilidade Civil
+      summary: |
+        - Formação generalista com ênfase em direito empresarial e relações comerciais.
+        - Participação em grupo de estudos sobre governança corporativa e mercado de capitais.
+        - Desenvolvimento de habilidades de argumentação, negociação e redação jurídica.
+    - institution: Fundação Getulio Vargas
+      url: https://www.fgv.br
+      degree: Master
+      area: Direito Empresarial
+      score: '9,1/10'
+      startDate: Mar 1, 2017
+      endDate: Dec 20, 2019
+      courses:
+        - Governança Corporativa
+        - Operações de M&A
+        - Compliance e Integridade
+        - Contratos Internacionais
+        - Regulação Econômica
+      summary: |
+        - Dissertação sobre responsabilidade de administradores em operações societárias.
+        - Aprofundamento em estruturação de contratos e gestão de riscos regulatórios.
+  work:
+    - name: 'Carvalho & Almeida Advogados'
+      url: https://www.carvalhoadvogados.com.br
+      position: Advogada Sênior
+      startDate: Mar 1, 2021
+      summary: |
+        - Coordenação da área de contratos empresariais, com atuação em negociações nacionais e internacionais.
+        - Estruturação jurídica de operações societárias, incluindo due diligence e elaboração de documentos transacionais.
+        - Implantação de programas de compliance e integridade para clientes de médio e grande porte.
+        - Gestão de equipe de advogados júniores e estagiários, com revisão técnica e desenvolvimento profissional.
+        - Interface com órgãos reguladores e apoio na definição de estratégias de mitigação de riscos.
+      keywords:
+        - Contratos
+        - Compliance
+        - Governança
+        - Due Diligence
+        - M&A
+    - name: 'Machado Vasconcelos Sociedade de Advogados'
+      url: https://www.machadovasconcelos.adv.br
+      position: Advogada Plena
+      startDate: Sep 1, 2017
+      endDate: Feb 28, 2021
+      summary: |
+        - Atuação em contencioso empresarial e negociações extrajudiciais de acordos comerciais.
+        - Elaboração e revisão de contratos de prestação de serviços, distribuição e fornecimento.
+        - Apoio em processos de fusão e aquisição, com análise de riscos e elaboração de pareceres jurídicos.
+        - Participação em audiências, mediações e reuniões com clientes e contrapartes.
+      keywords:
+        - Contencioso
+        - Negociação
+        - Contratos
+        - Pareceres
+    - name: 'Ribeiro Nogueira Advogados'
+      url: https://www.ribeironogueira.adv.br
+      position: Advogada Júnior
+      startDate: Jan 2, 2017
+      endDate: Aug 31, 2017
+      summary: |
+        - Realização de pesquisas jurídicas e elaboração de minutas contratuais.
+        - Acompanhamento de processos administrativos e judiciais perante órgãos reguladores.
+        - Organização de dossiês jurídicos e apoio direto aos sócios da área empresarial.
+      keywords:
+        - Pesquisa Jurídica
+        - Contratos
+        - Regulatório
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Língua materna
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Cambridge C1
+        - Negociação internacional
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Reuniões comerciais
+  skills:
+    - name: Direito Societário e M&A
+      level: Expert
+      keywords:
+        - Due diligence
+        - Operações societárias
+        - Acordos de acionistas
+        - Governança corporativa
+    - name: Contratos e Negociação
+      level: Advanced
+      keywords:
+        - Contratos comerciais
+        - Negociação internacional
+        - Redação jurídica
+        - Gestão de riscos
+    - name: Compliance e Integridade
+      level: Advanced
+      keywords:
+        - Programas de integridade
+        - Anticorrupção
+        - Políticas internas
+        - Treinamentos
+    - name: Resolução de Disputas
+      level: Intermediate
+      keywords:
+        - Mediação
+        - Arbitragem comercial
+        - Contencioso empresarial
+  awards:
+    - title: Prêmio de Melhor Monografia em Direito Empresarial
+      date: Nov 2016
+      awarder: Universidade de São Paulo
+      summary: |
+        Reconhecimento acadêmico pela pesquisa sobre governança corporativa em empresas familiares.
+  certificates:
+    - name: Certificação em Compliance Anticorrupção
+      issuer: IBEF
+      date: Jun 2022
+      url: https://www.ibef.com.br/certificacoes
+    - name: Curso de Contratos Internacionais
+      issuer: Fundação Getulio Vargas
+      date: Oct 2020
+      url: https://www.fgv.br/cursos/contratos-internacionais
+  publications:
+    - name: A Responsabilidade dos Administradores na Lei das S.A.
+      publisher: Revista de Direito Empresarial
+      releaseDate: Aug 2020
+      url: https://www.revistadedireitoempresarial.com.br/artigos/responsabilidade-administradores
+      summary: |
+        - Análise dos deveres fiduciários de administradores em operações societárias.
+        - Discussão sobre padrões de governança e mitigação de riscos em companhias fechadas.
+  projects:
+    - name: Programa de Integridade para Pequenas e Médias Empresas
+      url: https://www.carvalhoadvogados.com.br/projetos/integridade-pme
+      description: Consultoria pro bono em compliance para pequenas e médias empresas
+      startDate: Jan 2023
+      summary: |
+        - Desenvolvimento de cartilhas e políticas internas adaptadas à realidade de PMEs.
+        - Realização de workshops sobre anticorrupção, canais de denúncia e gestão de riscos.
+        - Acompanhamento de empresas participantes na implementação de controles internos.
+      keywords:
+        - Compliance
+        - PMEs
+        - Integridade
+        - Pro Bono
+  interests:
+    - name: Direito e Economia
+      keywords:
+        - Leitura
+        - Análise de mercado
+        - Política regulatória
+    - name: Bem-estar
+      keywords:
+        - Corrida
+        - Meditação
+        - Vinhos
+  volunteer:
+    - organization: Instituto Pro Bono
+      url: https://www.institutoprobono.org.br
+      position: Advogada Voluntária
+      startDate: May 2018
+      summary: |
+        - Prestação de assessoria jurídica voluntária a organizações da sociedade civil.
+        - Elaboração e revisão de contratos, estatutos e documentos institucionais.
+        - Participação em mutirões de orientação jurídica e capacitação de gestores sociais.
+
+locale:
+  language: pt-br

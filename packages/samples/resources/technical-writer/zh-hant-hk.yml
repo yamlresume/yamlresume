@@ -1,0 +1,186 @@
+content:
+  basics:
+    name: 陳嘉文
+    headline: 資深技術文件撰寫員
+    phone: "+852 9123 4567"
+    email: kaman.chan@example.com
+    url: https://www.kamanchan.com
+    summary: |
+      - 具備八年以上技術文件撰寫經驗，專注於 API 文件、開發者指南與產品說明書
+      - 擅長將複雜的工程概念轉化為清晰、易讀且可維護的技術內容
+      - 熟悉 Docs-as-Code 流程，能與工程、產品及設計團隊緊密協作
+      - 精通繁體中文與英文雙語寫作，並具備基本的程式開發知識
+  location:
+    address: 香港中環皇后大道中99號
+    city: 香港
+    region: 香港島
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kamanchan
+      username: kamanchan
+    - network: GitHub
+      url: https://github.com/kamanchan
+      username: kamanchan
+    - network: Medium
+      url: https://medium.com/@kamanchan
+      username: kamanchan
+  education:
+    - institution: 香港中文大學
+      url: https://www.cuhk.edu.hk
+      degree: Master
+      area: 翻譯與傳播
+      score: "3.9"
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2016
+      courses:
+        - 技術翻譯
+        - 專業傳播寫作
+        - 術語學
+        - 本地化專案管理
+        - 使用者經驗寫作
+      summary: |
+        - 主修翻譯與傳播，聚焦科技與技術文件領域
+        - 畢業論文探討 API 文件的使用者理解度與資訊架構
+    - institution: 香港城市大學
+      url: https://www.cityu.edu.hk
+      degree: Bachelor
+      area: 英文
+      score: "3.7"
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2014
+      courses:
+        - 英文寫作
+        - 語言學概論
+        - 多媒體溝通
+      summary: |
+        - 奠定中英文雙語寫作與編輯基礎
+        - 曾擔任校刊編輯，負責採訪與專題撰寫
+  work:
+    - name: 雲圖科技
+      url: https://www.cloudatlas.example.com
+      position: 資深技術文件撰寫員
+      startDate: Mar 1, 2020
+      summary: |
+        - 負責雲端平台 API 文件、開發者指南與 SDK 參考手冊的規劃與撰寫
+        - 建立 Docs-as-Code 工作流程，將文件整合至 CI/CD 管道，提升發布效率
+        - 與產品經理及工程師協作，確保文件內容準確且符合版本迭代
+        - 帶領兩位初階技術寫手，制定寫作規範與審稿流程
+        - 推動文件本地化，協調繁體中文與英文版本的同步發布
+      keywords:
+        - API 文件
+        - Docs-as-Code
+        - 資訊架構
+        - 團隊領導
+    - name: 遠見軟件
+      url: https://www.farsight.example.com
+      position: 技術文件撰寫員
+      startDate: Jul 1, 2016
+      endDate: Feb 28, 2020
+      summary: |
+        - 撰寫與維護企業級軟體的安裝手冊、使用者指南與線上說明
+        - 設計文件模板與風格指南，統一產品線的寫作風格
+        - 與品質保證團隊合作，根據測試回饋更新文件內容
+        - 協助翻譯團隊建立術語表，提升本地化一致性
+      keywords:
+        - 使用者指南
+        - 風格指南
+        - 本地化
+        - 說明書
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 8.0
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 流利溝通
+  skills:
+    - name: 技術寫作
+      level: Expert
+      keywords:
+        - API 文件
+        - 開發者指南
+        - 使用者手冊
+        - 風格指南
+        - 資訊架構
+    - name: 文件工具
+      level: Advanced
+      keywords:
+        - Markdown
+        - Git
+        - Sphinx
+        - Docusaurus
+        - OpenAPI
+    - name: 程式與標記語言
+      level: Intermediate
+      keywords:
+        - HTML
+        - CSS
+        - Python
+        - YAML
+        - JSON
+  awards:
+    - title: 年度最佳技術文件獎
+      awarder: 香港技術傳播協會
+      date: Nov 2022
+      summary: |
+        表彰在 API 文件使用者體驗與資訊架構上的創新貢獻。
+  certificates:
+    - name: Google Technical Writing 專業證書
+      issuer: Google
+      date: Aug 2021
+      url: https://www.coursera.org/professional-certificates/google-technical-writing
+    - name: OpenAPI 文件實作認證
+      issuer: OpenAPI Initiative
+      date: May 2023
+      url: https://www.openapis.org/certification
+  publications:
+    - name: 以使用者為中心的 API 文件設計
+      publisher: 香港科技出版
+      releaseDate: Oct 2021
+      url: https://www.hktechpub.example.com/api-docs
+      summary: |
+        - 探討 API 文件的資訊架構與範例設計
+        - 提供可操作的檢查清單與實務案例
+  projects:
+    - name: 開發者入口網站重構
+      url: https://developer.cloudatlas.example.com
+      description: 重整開發者入口網站的資訊架構與導覽設計
+      startDate: Jan 2022
+      endDate: Sep 2022
+      summary: |
+        - 重新設計文件分類與搜尋功能，提升文件查找效率
+        - 導入回饋機制，持續優化內容品質
+        - 與設計師合作建立響應式文件版型
+      keywords:
+        - 開發者體驗
+        - 資訊架構
+        - 文件入口
+  interests:
+    - name: 閱讀
+      keywords:
+        - 科技趨勢
+        - 語言學
+        - 設計
+    - name: 寫作
+      keywords:
+        - 散文
+        - 技術部落格
+  volunteer:
+    - organization: 香港技術傳播社群
+      url: https://www.hktc.example.com
+      position: 社群講者與導師
+      startDate: Jan 2019
+      summary: |
+        - 定期舉辦技術寫作工作坊，分享 Docs-as-Code 實務
+        - 指導新進技術寫手，協助其建立作品集與職涯規劃
+        - 協助籌辦年度技術傳播研討會
+
+locale:
+  language: zh-hant-hk

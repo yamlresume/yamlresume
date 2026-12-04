@@ -1,0 +1,199 @@
+content:
+  basics:
+    name: Giulia Bianchi
+    headline: Farmacista clinica e specialista in farmacovigilanza
+    phone: "+39 02 555 7821"
+    email: giulia.bianchi@example.it
+    url: https://www.giuliabianchi.it
+    summary: |
+      Farmacista con oltre otto anni di esperienza tra farmacia territoriale e reparto ospedaliero, specializzata nella gestione della terapia farmacologica e nella sicurezza del paziente.
+
+      - Consulenza al paziente ed educazione sanitaria su terapie croniche e aderenza terapeutica
+      - Gestione di farmaci ad alto rischio, riconciliazione farmacologica e farmacovigilanza attiva
+      - Esperienza nella preparazione galenica, nel controllo qualità e nella gestione delle scorte
+      - Collaborazione con équipe mediche e infermieristiche per ottimizzare i percorsi terapeutici
+  location:
+    address: Via Alessandro Volta 42
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20154"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/giuliabianchi-farmacista
+      username: giuliabianchi-farmacista
+    - network: Twitter
+      url: https://twitter.com/giuliabianchi_f
+      username: giuliabianchi_f
+  education:
+    - institution: Università degli Studi di Milano
+      url: https://www.unimi.it
+      degree: Master
+      area: Farmacia e Farmacia Industriale
+      score: "110/110 con lode"
+      startDate: Sep 1, 2012
+      endDate: Jul 15, 2017
+      courses:
+        - Farmacologia e Tossicologia
+        - Chimica Farmaceutica
+        - Tecnologia Farmaceutica
+        - Farmacoterapia
+        - Legislazione Farmaceutica
+        - Biochimica Clinica
+      summary: |
+        - Percorso incentrato sulla farmacologia clinica, la galenica e la sicurezza dei medicinali
+        - Tesi sperimentale sulla farmacovigilanza in ambito ospedaliero
+        - Tirocinio professionalizzante presso una farmacia territoriale e un reparto di medicina interna
+  work:
+    - name: Farmacia Santa Cecilia
+      url: https://www.farmaciasantacecilia.it
+      position: Farmacista collaboratrice
+      startDate: Mar 1, 2021
+      summary: |
+        - Erogazione di consulenza farmaceutica personalizzata per pazienti affetti da patologie croniche
+        - Gestione della riconciliazione farmacologica e del monitoraggio dell'aderenza terapeutica
+        - Preparazione di formulazioni galeniche e controllo delle scorte secondo le normative vigenti
+        - Formazione del personale di banco su interazioni farmacologiche e corretta conservazione dei medicinali
+      keywords:
+        - Consulenza al paziente
+        - Aderenza terapeutica
+        - Galenica
+        - Farmacovigilanza
+    - name: Ospedale Civile di Monza
+      url: https://www.ospedalemonza.it
+      position: Farmacista ospedaliera
+      startDate: Jan 15, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - Gestione della distribuzione dei farmaci in reparto e del magazzino ospedaliero
+        - Partecipazione a visite multidisciplinari per la revisione della terapia antibiotica
+        - Segnalazione e monitoraggio delle reazioni avverse tramite rete di farmacovigilanza
+        - Redazione di procedure interne per l'uso sicuro dei farmaci ad alto rischio
+      keywords:
+        - Farmacia ospedaliera
+        - Antibioticoterapia
+        - Sicurezza del paziente
+        - Reazioni avverse
+  skills:
+    - name: Farmacia clinica
+      level: Expert
+      keywords:
+        - Farmacologia clinica
+        - Terapia personalizzata
+        - Riconciliazione
+        - Aderenza terapeutica
+    - name: Farmacovigilanza
+      level: Advanced
+      keywords:
+        - Reazioni avverse
+        - Segnalazioni ADR
+        - Monitoraggio sicurezza
+        - Gestione del rischio
+    - name: Galenica e laboratorio
+      level: Advanced
+      keywords:
+        - Preparazioni galeniche
+        - Controllo qualità
+        - Allestimento sterile
+        - Conservazione farmaci
+    - name: Gestione e comunicazione
+      level: Advanced
+      keywords:
+        - Consulenza al paziente
+        - Formazione personale
+        - Gestione scorte
+        - Procedure interne
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Madrelingua
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - Inglese scientifico
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversazione base
+  awards:
+    - title: Premio per la miglior tesi in farmacovigilanza
+      date: Oct 2017
+      awarder: Università degli Studi di Milano
+      summary: |
+        Riconoscimento assegnato per uno studio osservazionale sulle reazioni avverse in pazienti ospedalizzati.
+  certificates:
+    - name: Abilitazione all'esercizio della professione di farmacista
+      issuer: Ministero della Salute
+      date: Nov 2017
+      url: https://www.salute.gov.it
+    - name: Certificazione in farmacovigilanza avanzata
+      issuer: Società Italiana di Farmacia Ospedaliera
+      date: Jun 2020
+      url: https://www.sifo.it
+  publications:
+    - name: Monitoraggio delle reazioni avverse in reparti di medicina interna
+      publisher: Giornale Italiano di Farmacia Clinica
+      releaseDate: Mar 2019
+      url: https://www.giornalefarmaciaclinica.it/articoli/monitoraggio-adr
+      summary: |
+        - Studio osservazionale retrospettivo su 320 pazienti ricoverati
+        - Analisi delle segnalazioni di reazioni avverse e proposta di un protocollo di monitoraggio
+        - Risultati presentati al congresso nazionale di farmacia ospedaliera
+  projects:
+    - name: Progetto Aderenza Consapevole
+      url: https://www.farmaciasantacecilia.it/progetti/aderenza
+      description: Programma di educazione sanitaria per pazienti con terapie croniche.
+      startDate: Apr 2022
+      endDate: Dec 2023
+      summary: |
+        - Realizzazione di incontri mensili dedicati all'uso corretto dei farmaci
+        - Distribuzione di materiale informativo e somministrazione di questionari di aderenza
+        - Riduzione del 18% delle dimenticanze terapeutiche nel campione partecipante
+      keywords:
+        - Educazione sanitaria
+        - Aderenza
+        - Malattie croniche
+    - name: Riconciliazione Farmacologica in Reparto
+      url: https://www.ospedalemonza.it/progetti/riconciliazione
+      description: Progetto pilota per la riconciliazione farmacologica all'ammissione.
+      startDate: Feb 2020
+      endDate: Nov 2020
+      summary: |
+        - Confronto tra terapia domiciliare e prescrizioni ospedaliere per pazienti over 65
+        - Individuazione e correzione di discrepanze terapeutiche a rischio
+        - Stesura di una checklist condivisa con medici e infermieri
+      keywords:
+        - Riconciliazione
+        - Anziani
+        - Sicurezza terapeutica
+  interests:
+    - name: Salute pubblica
+      keywords:
+        - Educazione sanitaria
+        - Prevenzione
+        - Vaccinazioni
+    - name: Divulgazione scientifica
+      keywords:
+        - Scrittura
+        - Podcast
+        - Formazione
+    - name: Tempo libero
+      keywords:
+        - Trekking
+        - Fotografia
+        - Cucina
+  volunteer:
+    - organization: Croce Rossa Italiana - Comitato di Milano
+      url: https://www.cri.it
+      position: Volontaria sanitaria
+      startDate: Sep 2015
+      endDate: Jun 2017
+      summary: |
+        - Supporto a campagne di sensibilizzazione sulla prevenzione e sull'uso consapevole dei farmaci
+        - Assistenza durante giornate di screening e raccolta fondi
+        - Formazione di base su primo soccorso e comunicazione con il pubblico
+
+locale:
+  language: it

@@ -1,0 +1,181 @@
+content:
+  basics:
+    name: Lena Hartmann
+    headline: Senior Technischer Redakteur
+    phone: '+49 30 12345678'
+    email: lena.hartmann@techdoc-berlin.de
+    url: https://www.lena-hartmann.de
+    summary: |
+      - Technischer Redakteur mit über 9 Jahren Erfahrung in der Erstellung und Pflege komplexer technischer Dokumentationen
+      - Spezialisiert auf API-Dokumentation, Docs-as-Code und modulare Informationsarchitekturen
+      - Sicher im Umgang mit DITA, Markdown, AsciiDoc, Git und gängigen Redaktionssystemen
+      - Ausgeprägte Team- und Kommunikationsfähigkeiten, erfahren in der Führung von Dokumentationsteams und der Zusammenarbeit mit Entwicklern und Produktmanagern
+  location:
+    address: Friedrichstraße 123
+    city: Berlin
+    region: Berlin
+    country: Germany
+    postalCode: "10117"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lena-hartmann
+      username: lena-hartmann
+    - network: GitHub
+      url: https://github.com/lhartmann
+      username: lhartmann
+  education:
+    - institution: Technische Universität Berlin
+      url: https://www.tu.berlin
+      degree: Master
+      area: Technische Kommunikation
+      score: "1.7"
+      startDate: Oct 1, 2012
+      endDate: Sep 30, 2014
+      courses:
+        - Technische Kommunikation
+        - Informationsdesign
+        - Sprachtechnologie
+        - Dokumentationsmanagement
+        - Usability Engineering
+        - XML und DITA
+      summary: |
+        - Schwerpunkt auf Technischer Kommunikation, Informationsdesign und Sprachtechnologie
+        - Praktische Projekte zu modularen Dokumentationsarchitekturen und Usability von Online-Hilfen
+        - Abschlussarbeit zur Evaluierung von Docs-as-Code-Werkzeugen in der Industrie
+  work:
+    - name: SAP SE
+      url: https://www.sap.com
+      position: Senior Technischer Redakteur
+      startDate: Mar 1, 2020
+      summary: |
+        - Leitung des Dokumentationsteams für SAP Business Technology Platform mit fünf technischen Redakteuren
+        - Einführung und kontinuierliche Weiterentwicklung eines Docs-as-Code-Workflows auf Basis von Git, Markdown und Sphinx
+        - Erstellung und Pflege von API-Referenzen, Tutorials und Release Notes für über 30 REST-APIs
+        - Enge Zusammenarbeit mit Entwicklungs-, Produkt- und Support-Teams zur Sicherstellung einer konsistenten Terminologie
+        - Definition von Styleguides und Informationsarchitekturen zur Verbesserung der Auffindbarkeit und Nutzerfreundlichkeit
+      keywords:
+        - API-Dokumentation
+        - Docs-as-Code
+        - Informationsarchitektur
+        - Teamführung
+    - name: Bosch.IO GmbH
+      url: https://www.bosch.io
+      position: Technischer Redakteur
+      startDate: Jan 1, 2016
+      endDate: Feb 29, 2020
+      summary: |
+        - Erstellung von Benutzerhandbüchern und Online-Hilfen für industrielle IoT-Plattformen
+        - Migration bestehender Dokumentation von Word nach DITA XML und Aufbau eines modularen Redaktionsprozesses
+        - Durchführung von Usability-Tests und Interviews zur kontinuierlichen Verbesserung der Dokumentationsqualität
+        - Schulung von Fachredakteuren in der Anwendung des neuen Redaktionssystems
+      keywords:
+        - DITA
+        - IoT
+        - Online-Hilfe
+        - Usability
+  skills:
+    - name: Technische Dokumentation
+      level: Expert
+      keywords:
+        - API-Referenzen
+        - Benutzerhandbücher
+        - Release Notes
+        - Online-Hilfe
+    - name: Docs-as-Code
+      level: Advanced
+      keywords:
+        - Git
+        - Markdown
+        - AsciiDoc
+        - DITA
+        - Sphinx
+    - name: Content-Strategie
+      level: Advanced
+      keywords:
+        - Informationsarchitektur
+        - Taxonomien
+        - SEO
+        - Content-Audit
+    - name: Redaktionswerkzeuge
+      level: Advanced
+      keywords:
+        - Confluence
+        - Jira
+        - Oxygen XML
+        - Figma
+        - Snagit
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL iBT 115
+        - Business English
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B2
+  certificates:
+    - name: Certified Professional Technical Communicator (CPTC)
+      issuer: tekom Deutschland e.V.
+      date: May 2019
+      url: https://www.tekom.de/zertifizierung/cptc
+    - name: OpenAPI-Dokumentation mit Swagger
+      issuer: Udemy
+      date: Aug 2021
+      url: https://www.udemy.com/course/openapi
+  awards:
+    - title: Preis für herausragende Technische Dokumentation
+      awarder: tekom Deutschland e.V.
+      date: Nov 2021
+      summary: |
+        Auszeichnung für das API-Portal der SAP Business Technology Platform, das durch seine nutzerzentrierte Informationsarchitektur und innovative Docs-as-Code-Umsetzung überzeugte.
+  publications:
+    - name: Modulare Dokumentation mit DITA
+      publisher: Technische Kommunikation Verlag
+      releaseDate: Jun 2022
+      url: https://www.technische-kommunikation.de/publikationen/dita
+      summary: |
+        - Praxisleitfaden zur Einführung modularer Dokumentationsarchitekturen mit DITA
+        - Fallstudien aus der Software- und Maschinenbauindustrie
+        - Checklisten und Vorlagen für die Migration bestehender Inhalte
+  projects:
+    - name: API-Portal für Entwickler
+      url: https://api.sap.com
+      description: Zentrale Dokumentationsplattform für REST-APIs
+      startDate: Jan 2021
+      endDate: Dec 2022
+      summary: |
+        - Aufbau einer zentralen Dokumentationsplattform für über 30 REST-APIs
+        - Implementierung eines automatisierten Build-Prozesses mit OpenAPI-Generatoren und Git-basierter Versionskontrolle
+        - Durchführung von Nutzerbefragungen zur kontinuierlichen Verbesserung der Developer Experience
+        - Redaktionelle Betreuung von Tutorials, Referenzen und interaktiven Beispielen
+      keywords:
+        - API
+        - OpenAPI
+        - Developer Experience
+  interests:
+    - name: Technik und Gesellschaft
+      keywords:
+        - Open Source
+        - Ethik der KI
+        - Datenschutz
+    - name: Outdoor
+      keywords:
+        - Wandern
+        - Radfahren
+  volunteer:
+    - organization: Gesellschaft für Technische Kommunikation Berlin
+      url: https://www.gtcb.de
+      position: Mentorin für Nachwuchsredakteure
+      startDate: Sep 2018
+      summary: |
+        - Betreuung von Nachwuchskräften bei der Erstellung erster technischer Dokumentationen
+        - Organisation von Workshops zu Themen wie Informationsarchitektur, Terminologie und Docs-as-Code
+        - Mitwirkung an der jährlichen Fachtagung der Gesellschaft
+
+locale:
+  language: de

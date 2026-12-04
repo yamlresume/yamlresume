@@ -1,0 +1,252 @@
+content:
+  basics:
+    name: Julien Moreau
+    headline: 'Rédacteur technique senior | Documentation logicielle & API'
+    phone: '+33 1 23 45 67 89'
+    email: julien.moreau@example.fr
+    url: https://julienmoreau.fr
+    summary: |
+      - Rédacteur technique senior avec plus de 8 ans d'expérience dans la documentation logicielle, les API et les produits SaaS.
+      - Spécialisé dans les approches docs-as-code, la structuration de l'information et la collaboration avec les équipes produit et ingénierie.
+      - Capacité à transformer des spécifications complexes en contenus clairs, accessibles et actionnables pour des publics techniques et non techniques.
+      - Expérience confirmée en création de portails de documentation, rédaction de références API et mise en place de processus éditoriaux durables.
+      - Sens de la pédagogie, rigueur rédactionnelle et goût pour l'amélioration continue de l'expérience utilisateur.
+  location:
+    address: 24 rue de la Roquette
+    city: Paris
+    region: Île-de-France
+    country: France
+    postalCode: '75011'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/julienmoreau
+      username: julienmoreau
+    - network: GitHub
+      url: https://github.com/julienmoreau
+      username: julienmoreau
+    - network: Stack Overflow
+      url: https://stackoverflow.com/users/1234567/julien-moreau
+      username: julien-moreau
+  education:
+    - institution: Université Sorbonne Paris Nord
+      url: https://www.univ-spn.fr
+      degree: Master
+      area: Documentation et communication technique
+      score: Mention Très Bien
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Ingénierie documentaire
+        - Rédaction technique et vulgarisation
+        - Gestion de projets éditoriaux
+        - Architecture de l'information
+        - Documentation logicielle et API
+        - Normes et accessibilité numérique
+      summary: |
+        - Formation approfondie en conception, production et gouvernance de documentation technique.
+        - Projets pratiques autour de la structuration de contenus, de la qualité éditoriale et de l'accessibilité.
+        - Initiation aux méthodes de gestion de projet et à la collaboration avec des équipes pluridisciplinaires.
+    - institution: Université Lumière Lyon 2
+      url: https://www.univ-lyon2.fr
+      degree: Bachelor
+      area: Information et communication
+      score: Mention Bien
+      startDate: Sep 1, 2011
+      endDate: Jul 1, 2014
+      courses:
+        - Théories de l'information
+        - Écriture professionnelle
+        - Communication numérique
+        - Analyse des publics
+        - Gestion de l'information
+      summary: |
+        - Acquisition des fondamentaux de la communication écrite et de l'analyse des besoins d'information.
+        - Travaux collectifs sur des supports numériques et des dispositifs de médiation.
+        - Premiers projets de rédaction et de structuration de contenus pour le web.
+  work:
+    - name: DocuTech Solutions
+      url: https://www.docutech-solutions.fr
+      position: Rédacteur technique senior
+      startDate: Jan 1, 2021
+      summary: |
+        - Piloter la stratégie documentaire des produits cloud et des API publiques de DocuTech Solutions.
+        - Rédiger et maintenir les guides d'utilisation, tutoriels, notes de version et références OpenAPI.
+        - Collaborer quotidiennement avec les équipes produit, ingénierie et support pour garantir l'exactitude et la clarté des contenus.
+        - Mettre en place une chaîne de publication docs-as-code avec Git, Markdown et intégration continue.
+        - Animer des ateliers de rédaction et accompagner les développeurs dans la contribution à la documentation.
+        - Suivre les indicateurs de qualité et d'usage afin de prioriser les améliorations documentaires.
+      keywords:
+        - Documentation API
+        - Docs-as-code
+        - OpenAPI
+        - Git
+        - Markdown
+        - Mentorat
+    - name: CloudNova
+      url: https://www.cloudnova.fr
+      position: Rédacteur technique
+      startDate: Mar 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - Rédigé la documentation utilisateur et administrateur de la plateforme SaaS.
+        - Créé des tutoriels pas à pas et des FAQ pour réduire le volume de tickets support.
+        - Participé à la migration vers un portail documentaire statique et à la définition des modèles de contenu.
+        - Collaboré avec les équipes produit lors des phases de conception pour intégrer la documentation dès le début.
+        - Assuré la relecture éditoriale et la cohérence terminologique des contenus.
+      keywords:
+        - SaaS
+        - FAQ
+        - Portail documentaire
+        - Modèles de contenu
+        - Relecture
+    - name: Atelier Numérique
+      url: https://www.atelier-numerique.fr
+      position: Chargé de documentation
+      startDate: Sep 1, 2016
+      endDate: Feb 28, 2018
+      summary: |
+        - Produit la documentation interne et les procédures d'exploitation.
+        - Structuré une base de connaissances pour les équipes techniques et support.
+        - Rédigé des guides d'installation, de configuration et de dépannage.
+        - Participé à la refonte de la charte éditoriale et des modèles de documents.
+      keywords:
+        - Base de connaissances
+        - Procédures
+        - Guides techniques
+        - Charte éditoriale
+  skills:
+    - name: Rédaction et structuration
+      level: Expert
+      keywords:
+        - Documentation API
+        - Guides utilisateur
+        - Tutoriels
+        - Notes de version
+        - UX writing
+    - name: Outils et formats
+      level: Advanced
+      keywords:
+        - Markdown
+        - AsciiDoc
+        - DITA
+        - OpenAPI
+        - Confluence
+        - Jira
+    - name: Docs-as-code
+      level: Advanced
+      keywords:
+        - Git
+        - GitHub Actions
+        - CI/CD
+        - Static site generators
+        - Revue de code
+    - name: Gestion de projet
+      level: Intermediate
+      keywords:
+        - Scrum
+        - Planification éditoriale
+        - Coordination
+        - Qualité documentaire
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Rédaction technique
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Niveau B1
+  awards:
+    - title: Prix de la meilleure documentation API
+      awarder: Write the Docs France
+      date: Oct 1, 2022
+      summary: |
+        - Distinction remise pour la clarté, l'accessibilité et la qualité pédagogique du portail de documentation développeur.
+  certificates:
+    - name: Certification en documentation d'API
+      issuer: Write the Docs
+      date: May 1, 2021
+      url: https://www.writethedocs.org/training/
+    - name: Certified Professional Technical Communicator
+      issuer: Society for Technical Communication
+      date: Mar 1, 2019
+      url: https://www.stc.org/certification/
+  publications:
+    - name: Concevoir une documentation API centrée sur l'utilisateur
+      publisher: Revue Communication Technique
+      releaseDate: Jun 1, 2022
+      url: https://www.revue-communication-technique.fr/articles/api-centree-utilisateur
+      summary: |
+        - Article consacré aux bonnes pratiques de rédaction pour les équipes produit et ingénierie.
+        - Retour d'expérience sur la mise en place d'une documentation API centrée sur les besoins des développeurs.
+        - Présentation des outils et méthodes pour maintenir une documentation fiable et à jour.
+  projects:
+    - name: Portail de documentation développeur
+      url: https://developers.docutech-solutions.fr
+      description: Portail unifié pour les guides, tutoriels et références d'API.
+      startDate: Feb 1, 2021
+      endDate: Nov 30, 2022
+      summary: |
+        - Conception de l'architecture de l'information et des parcours utilisateurs.
+        - Migration de contenus hétérogènes vers une source unique et versionnée.
+        - Intégration d'OpenAPI pour générer automatiquement la référence API.
+        - Mise en place de tests de liens, de validation syntaxique et de déploiement continu.
+        - Réduction de 40 % du temps de recherche d'information pour les développeurs.
+      keywords:
+        - Documentation API
+        - OpenAPI
+        - Docs-as-code
+        - Expérience développeur
+    - name: Guide de contribution docs-as-code
+      url: https://github.com/julienmoreau/docs-as-code-guide
+      description: Guide interne pour rédiger, réviser et publier la documentation.
+      startDate: Apr 1, 2019
+      endDate: Sep 30, 2020
+      summary: |
+        - Rédaction d'un guide complet pour les contributeurs occasionnels.
+        - Définition des conventions de style, des modèles et du processus de revue.
+        - Création de scripts de vérification pour garantir la qualité des contributions.
+        - Animation de sessions de formation et suivi des premières contributions.
+      keywords:
+        - Contribution
+        - Style éditorial
+        - Revue
+        - Formation
+  interests:
+    - name: Veille technologique
+      keywords:
+        - Documentation
+        - Open source
+        - Intelligence artificielle
+    - name: Photographie
+      keywords:
+        - Portrait
+        - Voyage
+    - name: Randonnée
+      keywords:
+        - Alpes
+        - Bretagne
+  volunteer:
+    - organization: Write the Docs Paris
+      url: https://www.writethedocs.org/conf/paris/
+      position: Mentor et organisateur
+      startDate: Jan 1, 2019
+      summary: |
+        - Accueil et accompagnement des nouveaux rédacteurs techniques lors des meetups.
+        - Organisation d'ateliers pratiques sur les outils docs-as-code et la rédaction d'API.
+        - Contribution à la communauté francophone de la documentation technique.
+  references:
+    - name: Claire Lambert
+      email: claire.lambert@docutech-solutions.fr
+      phone: '+33 1 98 76 54 32'
+      relationship: Responsable documentation
+      summary: |
+        Julien fait preuve d'une grande rigueur et d'une réelle capacité à vulgariser des sujets techniques complexes. Il a structuré notre documentation et amélioré durablement la qualité de nos contenus.
+
+locale:
+  language: fr

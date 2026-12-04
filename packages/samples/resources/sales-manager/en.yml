@@ -1,0 +1,192 @@
+content:
+  basics:
+    name: Jordan Ellis
+    headline: Regional Sales Manager | B2B SaaS & Enterprise Accounts
+    phone: "(415) 555-0187"
+    email: jordan.ellis@outlook.com
+    url: https://www.jordanellis.com
+    summary: |
+      - Results-driven sales manager with 9+ years of experience building high-performing B2B sales teams and growing enterprise accounts.
+      - Consistently exceeded revenue targets through consultative selling, disciplined pipeline management, and accurate forecasting.
+      - Skilled at coaching account executives, designing territory plans, and partnering with marketing and customer success teams.
+      - Known for translating customer needs into scalable sales playbooks and for developing early-career sellers into top performers.
+  location:
+    address: 245 Market Street, Suite 900
+    city: San Francisco
+    region: California
+    country: United States
+    postalCode: "94105"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/jordanellis-sales
+      username: jordanellis-sales
+    - network: Twitter
+      url: https://twitter.com/jordanellis_sales
+      username: jordanellis_sales
+  education:
+    - institution: Cascade State University
+      url: https://www.cascadestate.edu
+      degree: Bachelor
+      area: Business Administration
+      score: "3.7"
+      startDate: Sep 1, 2011
+      endDate: Jun 15, 2015
+      courses:
+        - Sales Management
+        - Marketing Analytics
+        - Organizational Behavior
+        - Negotiation and Conflict Resolution
+        - Financial Accounting
+      summary: |
+        - Graduated with a concentration in marketing and a minor in communication.
+        - Completed a capstone project on consultative sales strategies for mid-market technology companies.
+        - Served as vice president of the student sales club and organized employer networking events.
+  work:
+    - name: Northstar Cloud Solutions
+      url: https://www.northstarcloud.com
+      startDate: Jan 4, 2021
+      position: Regional Sales Manager
+      summary: |
+        - Lead a team of nine enterprise account executives covering the Western United States and Canada.
+        - Grew regional annual recurring revenue from $8.2M to $15.4M in three years while improving gross retention to 94%.
+        - Built a weekly pipeline review cadence and forecast model that increased quarterly forecast accuracy to within 5%.
+        - Coached reps on discovery, executive presentations, and multi-threaded deal strategies for six-figure contracts.
+        - Partnered with marketing on targeted demand-generation campaigns that generated 120+ qualified enterprise opportunities per quarter.
+      keywords:
+        - Enterprise Sales
+        - Team Leadership
+        - Pipeline Management
+        - Forecasting
+        - SaaS
+    - name: BrightLine Analytics
+      url: https://www.brightlineanalytics.com
+      startDate: Mar 1, 2017
+      endDate: Dec 31, 2020
+      position: Senior Account Executive
+      summary: |
+        - Closed $6.8M in new business across analytics and data platform solutions for retail and logistics customers.
+        - Achieved 118% of annual quota on average and earned top account executive recognition in 2019.
+        - Managed complex sales cycles with procurement, legal, security, and executive stakeholders.
+        - Mentored three junior account executives and created a shared library of discovery questions and objection-handling guides.
+      keywords:
+        - B2B Sales
+        - Consultative Selling
+        - Quota Attainment
+        - CRM
+    - name: Summit Office Systems
+      url: https://www.summitofficesystems.com
+      startDate: Jul 1, 2015
+      endDate: Feb 28, 2017
+      position: Account Executive
+      summary: |
+        - Sold managed print and workflow software solutions to small and mid-sized businesses across the Bay Area.
+        - Built a territory plan that increased qualified meetings by 35% within two quarters.
+        - Negotiated service agreements and maintained a 92% customer renewal rate.
+      keywords:
+        - Lead Generation
+        - Client Relations
+        - Negotiation
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Public Speaking
+        - Business Writing
+    - language: Spanish
+      fluency: Full Professional Proficiency
+      keywords:
+        - Business Spanish
+        - Client Meetings
+  skills:
+    - name: Sales Leadership
+      level: Expert
+      keywords:
+        - Team Coaching
+        - Territory Planning
+        - Performance Management
+        - Forecasting
+    - name: Enterprise Sales
+      level: Expert
+      keywords:
+        - Consultative Selling
+        - Negotiation
+        - Executive Presentations
+        - Account Planning
+    - name: Revenue Operations
+      level: Advanced
+      keywords:
+        - Salesforce
+        - HubSpot
+        - Pipeline Analytics
+        - CRM Hygiene
+    - name: Marketing Collaboration
+      level: Intermediate
+      keywords:
+        - Demand Generation
+        - Partner Marketing
+        - Campaign Strategy
+  awards:
+    - title: President's Club
+      awarder: Northstar Cloud Solutions
+      date: Mar 2023
+      summary: |
+        Recognized for leading the highest-performing region in North America and exceeding annual revenue targets by 22%.
+    - title: Top Regional Sales Leader
+      awarder: Northstar Cloud Solutions
+      date: Jan 2022
+      summary: |
+        Awarded for strong team development, forecast accuracy, and cross-functional collaboration during a major product launch.
+  certificates:
+    - name: Certified Sales Leadership Professional
+      issuer: Sales Leadership Institute
+      date: Jun 2022
+      url: https://www.salesleadershipinstitute.org/certifications
+    - name: HubSpot Sales Management Certification
+      issuer: HubSpot Academy
+      date: Jan 2021
+      url: https://academy.hubspot.com/courses/sales-management
+  publications:
+    - name: Building a Repeatable Enterprise Sales Playbook
+      publisher: Revenue Leader Review
+      releaseDate: Aug 2023
+      url: https://www.revenueleaderreview.com/enterprise-sales-playbook
+      summary: |
+        - Outlines a practical framework for standardizing discovery, qualification, and account planning.
+        - Shares metrics and coaching routines that help sales managers improve pipeline health and forecast reliability.
+  projects:
+    - name: Enterprise Account Planning Framework
+      url: https://www.northstarcloud.com/resources/account-planning
+      description: A repeatable account planning framework for enterprise sales teams.
+      startDate: Feb 2022
+      endDate: Aug 2022
+      summary: |
+        - Designed a shared account planning template covering stakeholder mapping, business pain, success metrics, and mutual action plans.
+        - Rolled out the framework to 24 sellers and improved multi-threaded engagement on strategic accounts.
+        - Created manager coaching guides and quarterly review rituals to reinforce adoption.
+      keywords:
+        - Account Planning
+        - Sales Process
+        - Enablement
+  interests:
+    - name: Professional Development
+      keywords:
+        - Sales Podcasts
+        - Mentoring
+        - Public Speaking
+    - name: Outdoor Activities
+      keywords:
+        - Cycling
+        - Hiking
+        - Skiing
+  volunteer:
+    - organization: Bay Area Sales Leadership Network
+      url: https://www.bayareasalesleaders.org
+      position: Mentor
+      startDate: Sep 2019
+      summary: |
+        - Mentor early-career sales professionals on prospecting, interview preparation, and career planning.
+        - Facilitate quarterly workshops on consultative selling and account management fundamentals.
+        - Help organize networking events that connect emerging sellers with local sales leaders.
+
+locale:
+  language: en

@@ -1,0 +1,235 @@
+content:
+  basics:
+    name: 陳嘉文
+    headline: '資深銷售經理 | 企業客戶拓展與團隊領導'
+    phone: '+852 9123 4567'
+    email: chankaman.sales@example.com
+    url: https://www.chankaman-sales.com
+    summary: |
+      - 具備 10 年 B2B 銷售經驗，專注企業客戶開發、渠道管理及銷售團隊領導
+      - 曾帶領 8 人銷售團隊，連續三年超額完成年度收入目標
+      - 擅長建立高層客戶關係，推動複雜方案銷售與長期續約
+      - 熟悉香港及大灣區市場，能以粵語、英語及普通話進行商務談判
+
+  location:
+    address: 香港中環皇后大道中99號
+    city: 香港
+    region: 香港島
+    country: Hong Kong
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chan-ka-man-sales
+      username: chan-ka-man-sales
+
+  education:
+    - institution: 香港中文大學
+      url: https://www.cuhk.edu.hk
+      degree: Bachelor
+      area: 工商管理學士（市場學）
+      score: "3.6/4.0"
+      startDate: 2011-09-01
+      endDate: 2015-06-30
+      courses:
+        - 市場營銷管理
+        - 消費者行為
+        - 商業談判
+        - 銷售渠道管理
+        - 財務會計
+        - 商業數據分析
+      summary: |
+        - 主修市場學，成績優異，連續兩年獲院長嘉許名單
+        - 擔任市場學學會幹事，籌辦企業參訪與招聘活動
+        - 畢業專題研究香港中小企數碼營銷採用策略
+
+  work:
+    - name: 香港卓越企業方案有限公司
+      url: https://www.excellence-solutions.hk
+      position: 銷售經理
+      startDate: 2021-04-01
+      summary: |
+        - 領導 8 人企業銷售團隊，負責香港及大灣區客戶拓展
+        - 制定年度銷售策略與配額，連續三年超額完成收入目標 110% 至 125%
+        - 建立高層客戶關係，成功簽下 12 個百萬級企業方案
+        - 與產品、交付及市場團隊協作，縮短銷售週期 18%
+        - 推行 CRM 銷售流程與每週預測機制，提升管道透明度
+      keywords:
+        - 企業銷售
+        - 團隊領導
+        - 收入增長
+        - 客戶關係
+
+    - name: 華信科技顧問有限公司
+      position: 高級銷售主任
+      startDate: 2018-01-01
+      endDate: 2021-03-31
+      summary: |
+        - 負責金融及零售行業客戶，年均新簽合約額達 1,200 萬港元
+        - 開發 30 多個新企業客戶，並維持 92% 客戶續約率
+        - 與方案顧問合作進行需求分析、提案簡報及合約談判
+        - 獲亞太區銷售卓越獎，表揚年度新客戶增長表現
+      keywords:
+        - 新客戶開發
+        - 方案銷售
+        - 合約談判
+        - 續約管理
+
+    - name: 駿達商業服務有限公司
+      position: 銷售主任
+      startDate: 2015-07-01
+      endDate: 2017-12-31
+      summary: |
+        - 管理中小企客戶組合，推廣商業服務與年度訂閱方案
+        - 透過電話開發、展會及轉介建立銷售管道，季度達標率 105%
+        - 整理客戶需求與市場反饋，協助優化產品定價與服務包裝
+        - 連續兩年獲部門最佳新晉銷售表現獎
+      keywords:
+        - 中小企銷售
+        - 管道開發
+        - 客戶維護
+        - 市場反饋
+
+  skills:
+    - name: 銷售策略與業務拓展
+      level: Expert
+      keywords:
+        - 企業客戶開發
+        - 銷售管道管理
+        - 市場拓展
+        - 收入預測
+        - 商機管理
+
+    - name: 客戶關係管理
+      level: Advanced
+      keywords:
+        - 關鍵客戶管理
+        - 客戶成功
+        - 續約談判
+        - 客戶生命週期
+        - CRM 系統
+
+    - name: 團隊領導與培訓
+      level: Advanced
+      keywords:
+        - 銷售團隊管理
+        - 績效輔導
+        - 招聘與培訓
+        - 目標設定
+        - 跨部門協作
+
+    - name: 數據分析與報告
+      level: Intermediate
+      keywords:
+        - Power BI
+        - Excel 樞紐分析
+        - 銷售儀表板
+        - 預測分析
+        - 市場洞察
+
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 粵語商業溝通
+
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - 商業簡報
+        - 合約談判
+
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 普通話商業會話
+        - 跨境客戶溝通
+
+  awards:
+    - title: 年度傑出銷售經理
+      date: 2023-11-15
+      awarder: 香港卓越企業方案有限公司
+      summary: |
+        表揚全年收入增長、團隊達標率及客戶滿意度均為部門第一。
+
+    - title: 亞太區銷售卓越獎
+      date: 2020-02-20
+      awarder: 華信科技顧問有限公司
+      summary: |
+        表彰在新客戶開發及年度銷售增長方面的卓越表現。
+
+  certificates:
+    - name: Salesforce 銷售雲認證
+      issuer: Salesforce
+      date: 2021-09-01
+      url: https://trailhead.salesforce.com/credentials
+
+    - name: Google 數據分析專業證書
+      issuer: Google
+      date: 2022-05-01
+      url: https://grow.google/certificates/data-analytics/
+
+  publications:
+    - name: 大灣區 B2B 銷售數碼化實務指南
+      publisher: 香港管理專業協會
+      releaseDate: 2023-06-01
+      url: https://www.hkma.org.hk
+      summary: |
+        - 分析大灣區企業客戶的採購行為與數碼渠道趨勢
+        - 提出銷售管道、CRM 數據與客戶成功團隊的整合框架
+        - 獲選為管理專業協會年度參考讀物
+
+  projects:
+    - name: 大灣區企業客戶拓展計劃
+      description: 針對大灣區製造與物流企業的年度銷售拓展計劃
+      startDate: 2022-01-01
+      endDate: 2022-12-31
+      summary: |
+        - 建立 60 個目標客戶名單，完成 24 個高層拜訪
+        - 與市場團隊策劃三場行業研討會，帶來 18 個合格商機
+        - 年內簽下 6 個新企業客戶，合同總值超過 800 萬港元
+      keywords:
+        - 大灣區
+        - 企業拓展
+        - 行業研討會
+
+    - name: CRM 銷售流程數碼化
+      description: 重整銷售管道、預測與客戶跟進流程的內部項目
+      startDate: 2021-07-01
+      endDate: 2022-03-31
+      summary: |
+        - 設計銷售階段與必填欄位，統一團隊管道管理標準
+        - 建立每週銷售預測與轉化率儀表板，提升管理透明度
+        - 項目完成後，銷售週期平均縮短 18%，預測準確率提升至 85%
+      keywords:
+        - CRM
+        - 銷售流程
+        - 數據儀表板
+
+  interests:
+    - name: 運動
+      keywords:
+        - 網球
+        - 高爾夫球
+        - 遠足
+
+    - name: 專業社群
+      keywords:
+        - 香港銷售及市場學會
+        - 商業閱讀
+        - 行業研討會
+
+  volunteer:
+    - organization: 香港青年商會
+      position: 商業導師
+      startDate: 2019-09-01
+      endDate: 2024-06-30
+      url: https://www.jcihk.org
+      summary: |
+        - 為本地初創及中小企提供銷售策略與客戶開發指導
+        - 籌辦四屆商業提案工作坊，累計服務超過 120 位青年創業者
+        - 協助機構建立導師配對與成效評估流程
+
+locale:
+  language: zh-hant-hk

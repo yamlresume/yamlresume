@@ -1,0 +1,234 @@
+content:
+  basics:
+    name: 林雅婷
+    headline: 資深技術文件工程師｜API 與開發者文件專家
+    phone: "+886 912 345 678"
+    email: yating.lin@docslab.tw
+    url: https://yatinglin.dev
+    summary: |
+      - 8 年技術寫作經驗，專注於 API 參考文件、開發者指南與產品教學內容。
+      - 擅長將複雜工程概念轉化為清晰、可維護的繁體中文文件，並建立文件品質標準。
+      - 熟悉 docs-as-code 流程，能與工程、產品與本地化團隊協作交付多語文件。
+      - 具備資訊架構、術語管理與內容策略規劃能力，持續改善開發者體驗。
+  location:
+    address: 台北市大安區復興南路一段 123 號 5 樓
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: "106"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/yatinglin-tw
+      username: yatinglin-tw
+    - network: GitHub
+      url: https://github.com/yatinglin-docs
+      username: yatinglin-docs
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw/
+      degree: Bachelor
+      area: 圖書資訊學系
+      score: "3.9/4.0"
+      startDate: Sep 2010
+      endDate: Jun 2014
+      courses:
+        - 資訊組織
+        - 使用者研究
+        - 技術寫作與編輯
+        - 資料庫系統
+        - 網頁資訊架構
+        - 多媒體內容設計
+      summary: |
+        - 主修資訊組織與使用者研究，奠定文件分類、檢索與資訊架構基礎。
+        - 選修技術寫作與編輯課程，完成 API 教學文件與使用者手冊專題。
+        - 擔任系上刊物編輯，負責採訪、撰稿與版面校對。
+  work:
+    - name: 雲端智慧科技股份有限公司
+      url: https://www.cloudwise.com.tw
+      position: 資深技術文件工程師
+      startDate: Mar 2021
+      summary: |
+        - 主導開發者文件平台改版，重整 API 參考文件、快速入門與錯誤碼說明，提升文件搜尋命中率 35%。
+        - 建立 OpenAPI 規格驅動的文件流程，讓工程師提交規格後自動產生參考文件雛形。
+        - 與產品、工程與支援團隊合作，規劃版本更新說明與遷移指南，降低客服重複問題。
+        - 制定繁體中文文件風格指南與術語表，培訓 3 位兼職文件編輯。
+      keywords:
+        - API 文件
+        - 開發者體驗
+        - OpenAPI
+        - Docs-as-code
+        - 資訊架構
+    - name: 行動支付科技股份有限公司
+      url: https://www.mobilepay-tech.tw
+      position: 技術文件工程師
+      startDate: Jul 2017
+      endDate: Feb 2021
+      summary: |
+        - 撰寫商戶端與開發者端文件，涵蓋支付 API、Webhook、對帳流程與 SDK 整合指南。
+        - 將既有 Word 文件遷移至 Git 與 Markdown 架構，建立版本控制與審閱流程。
+        - 與本地化團隊協作維護繁體中文、英文與日文文件，確保術語一致。
+        - 分析客服工單與文件搜尋紀錄，優先補強高頻問題與常見錯誤排除步驟。
+      keywords:
+        - 支付 API
+        - Webhook
+        - SDK 文件
+        - 版本控制
+        - 本地化
+    - name: 飛騰軟體顧問股份有限公司
+      url: https://www.feiteng-consulting.tw
+      position: 文件專員
+      startDate: Sep 2014
+      endDate: Jun 2017
+      summary: |
+        - 負責企業軟體使用者手冊、教育訓練教材與線上說明中心內容。
+        - 與導入顧問合作訪談客戶流程，將操作步驟轉化為圖文教學。
+        - 維護文件範本與截圖資產，改善跨專案文件交付效率。
+      keywords:
+        - 使用者手冊
+        - 教育訓練
+        - 線上說明
+        - 文件範本
+  skills:
+    - name: 技術寫作
+      level: Expert
+      keywords:
+        - API 參考文件
+        - 使用者手冊
+        - 教學指南
+        - 編輯審閱
+    - name: 文件工具鏈
+      level: Advanced
+      keywords:
+        - Markdown
+        - Git
+        - Sphinx
+        - MkDocs
+        - Docusaurus
+        - OpenAPI
+    - name: 資訊架構
+      level: Advanced
+      keywords:
+        - 內容策略
+        - 術語管理
+        - 搜尋優化
+        - 文件導覽
+    - name: 本地化
+      level: Intermediate
+      keywords:
+        - Crowdin
+        - 繁體中文在地化
+        - 多語術語一致
+        - 翻譯審閱
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 繁體中文母語
+        - 技術文件撰寫
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - 英語技術編輯
+    - language: Japanese
+      fluency: Elementary Proficiency
+      keywords:
+        - JLPT N3
+  awards:
+    - title: 年度傑出技術文件獎
+      awarder: 台灣技術傳播學會
+      date: Dec 2023
+      summary: |
+        表彰在 API 文件品質、文件流程自動化與開發者體驗改善上的卓越貢獻。
+  certificates:
+    - name: Google 技術寫作專業證書
+      issuer: Google
+      date: Mar 2022
+      url: https://developers.google.com/tech-writing
+    - name: OpenAPI 文件實作證書
+      issuer: OpenAPI Initiative
+      date: Aug 2021
+      url: https://www.openapis.org/
+  publications:
+    - name: API 文件設計模式：從規格到可維護的開發者文件
+      publisher: TechDoc Taiwan
+      releaseDate: May 2024
+      url: https://techdoc.tw/articles/api-doc-patterns
+      summary: |
+        - 探討 OpenAPI 規格驅動的文件產生流程與版本策略。
+        - 分享術語表、範例程式碼與錯誤碼說明的撰寫原則。
+  projects:
+    - name: 開發者文件入口網站改版
+      url: https://docs.cloudwise.com.tw
+      description: 重整開發者文件入口網站與 API 參考文件架構
+      startDate: Jan 2022
+      endDate: Nov 2023
+      summary: |
+        - 重新設計資訊架構與導覽，讓開發者能在 3 次點擊內找到主要 API 資源。
+        - 導入 OpenAPI 自動產生參考文件，減少手動維護落差。
+        - 建立文件貢獻指南與審閱檢查表，提升跨團隊協作效率。
+      keywords:
+        - 資訊架構
+        - OpenAPI
+        - 文件平台
+    - name: 繁體中文技術術語表
+      url: https://github.com/yatinglin-docs/zh-tw-glossary
+      description: 建立跨產品一致的繁體中文技術術語與風格指南
+      startDate: Mar 2020
+      endDate: Aug 2021
+      summary: |
+        - 彙整 500 組以上 API、支付與雲端服務術語的繁體中文譯法。
+        - 制定用語選擇、範例格式與錯誤訊息撰寫規則。
+        - 與本地化團隊合作導入術語檢查流程。
+      keywords:
+        - 術語管理
+        - 風格指南
+        - 本地化
+    - name: 開發者快速入門指南
+      url: https://docs.cloudwise.com.tw/quickstart
+      description: 為新加入的開發者設計端到端整合教學
+      startDate: Jun 2023
+      endDate: Dec 2023
+      summary: |
+        - 以任務導向結構規劃註冊、驗證、API 呼叫與錯誤排除步驟。
+        - 加入可複製的程式碼範例與 Postman 集合。
+        - 上線後將首次整合完成時間縮短 25%。
+      keywords:
+        - 快速入門
+        - 程式碼範例
+        - 開發者體驗
+  interests:
+    - name: 閱讀與寫作
+      keywords:
+        - 科普閱讀
+        - 散文寫作
+        - 編輯校對
+    - name: 戶外活動
+      keywords:
+        - 登山
+        - 健行
+        - 攝影
+    - name: 開源社群
+      keywords:
+        - 文件貢獻
+        - 社群共筆
+  volunteer:
+    - organization: 台灣技術傳播學會
+      url: https://www.tw-stc.org/
+      position: 文件義工與講者
+      startDate: Jan 2019
+      endDate: Dec 2023
+      summary: |
+        - 參與技術寫作工作坊，分享 API 文件與 docs-as-code 實務。
+        - 協助審閱社群成員的作品集與履歷，提供文件結構與寫作建議。
+        - 擔任年度研討會文件組義工，負責議程資料校對。
+  references:
+    - name: 陳志豪
+      phone: "+886 2 2345 6789"
+      relationship: 前任產品經理
+      email: chihao.chen@cloudwise.com.tw
+      summary: |
+        林雅婷能將複雜的 API 與系統流程轉化為清晰文件，並主動協調工程與產品團隊，是推動文件品質提升的關鍵角色。
+
+locale:
+  language: zh-hant-tw

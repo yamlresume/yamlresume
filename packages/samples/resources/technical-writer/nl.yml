@@ -1,0 +1,207 @@
+content:
+  basics:
+    name: Sanne de Vries
+    headline: Senior technisch schrijver met focus op API- en softwaredocumentatie
+    phone: "+31 6 1234 5678"
+    email: sanne.devries@example.nl
+    url: https://www.sannedevries.nl
+    summary: |
+      - Senior technisch schrijver met meer dan tien jaar ervaring in complexe software- en medische documentatie.
+      - Specialist in docs-as-code, informatiearchitectuur en API-documentatie voor ontwikkelaars en eindgebruikers.
+      - Ervaren in het leiden van documentatieteams en het invoeren van schaalbare redactieprocessen.
+      - Sterke samenwerking met ontwikkelaars, productmanagers en supportteams om informatie helder en vindbaar te maken.
+  location:
+    address: Kerkstraat 42
+    city: Utrecht
+    region: Utrecht
+    country: Netherlands
+    postalCode: "3512 AB"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/sannedevries
+      username: sannedevries
+    - network: Medium
+      url: https://medium.com/@sannedevries
+      username: sannedevries
+  education:
+    - institution: Universiteit Twente
+      url: https://www.utwente.nl/
+      degree: Master
+      area: Technische Communicatie
+      score: "8.3"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2014
+      courses:
+        - Informatiearchitectuur
+        - Redactie en Stijl
+        - Gebruikersonderzoek
+        - Contentmanagement
+        - Teksttechnologie
+        - Onderzoeksmethoden
+      summary: |
+        - Opgeleid in het ontwerpen van heldere, taakgerichte documentatie voor complexe technische producten.
+        - Onderzoek gedaan naar leesbaarheid en vindbaarheid van online helpcentra.
+        - Ervaring opgedaan met structured authoring, XML en redactietools.
+  work:
+    - name: Delta Software Groep
+      url: https://www.deltasoftware.nl/
+      position: Senior Technisch Schrijver
+      startDate: Jan 1, 2021
+      summary: |
+        - Verantwoordelijk voor de informatiearchitectuur en documentatie van drie SaaS-producten.
+        - Leidt een team van vier technisch schrijvers en bewaakt deadlines, kwaliteit en consistentie.
+        - Ontwikkelt en onderhoudt API-documentatie in OpenAPI en DITA voor interne en externe ontwikkelaars.
+        - Introduceerde een docs-as-code workflow met Git, Markdown en CI, waardoor reviewcycli met 40% verkortten.
+        - Werkt samen met productmanagement en support aan release notes, kennisbankartikelen en gebruikershandleidingen.
+      keywords:
+        - Docs-as-code
+        - DITA
+        - OpenAPI
+        - Informatiearchitectuur
+        - Teamleiding
+    - name: NovaCare Medische Systemen
+      url: https://www.novacare.nl/
+      position: Technisch Schrijver
+      startDate: Mar 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - Schreef gebruikershandleidingen en serviceprocedures voor medische monitoringapparatuur.
+        - Zorgde dat documentatie voldeed aan MDR en interne kwaliteitsnormen.
+        - Werkte samen met QA en regulatory affairs bij het vrijgeven van nieuwe productversies.
+        - Onderhield een terminologiedatabase en begeleidde externe vertaalbureaus.
+      keywords:
+        - MDR
+        - Medische apparatuur
+        - Gebruikershandleidingen
+        - Terminologie
+        - Kwaliteitszorg
+    - name: Helder Water Technologies
+      url: https://www.helderwater.nl/
+      position: Documentatiespecialist
+      startDate: Sep 1, 2014
+      endDate: Feb 28, 2017
+      summary: |
+        - Stelde installatie- en onderhoudshandleidingen op voor industriële waterbehandelingssystemen.
+        - Beheerde de Nederlandstalige documentatiebibliotheek en coördineerde vertalingen naar Engels en Duits.
+        - Voerde gestructureerde authoring in met XML en zorgde voor consistente terminologie.
+      keywords:
+        - XML
+        - Terminologie
+        - Vertalingen
+        - Installatiehandleidingen
+  skills:
+    - name: Technisch schrijven
+      level: Expert
+      keywords:
+        - DITA
+        - Markdown
+        - XML
+        - API-documentatie
+        - Informatiemodellering
+    - name: Contentstrategie
+      level: Advanced
+      keywords:
+        - Contentaudit
+        - Taxonomie
+        - Redactierichtlijnen
+        - Gebruikersonderzoek
+    - name: Hulpmiddelen
+      level: Advanced
+      keywords:
+        - Git
+        - Oxygen XML
+        - Confluence
+        - Jira
+        - Figma
+    - name: Kwaliteitszorg
+      level: Advanced
+      keywords:
+        - Reviews
+        - Stijlgids
+        - Toegankelijkheid
+        - WCAG
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - Schriftelijk en mondeling
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Goethe-Zertifikat B1
+  awards:
+    - title: Beste Documentatie 2022
+      awarder: Nederlandse Vereniging voor Technische Communicatie
+      date: Nov 2022
+      summary: |
+        Prijs voor het meest heldere en gebruiksvriendelijke API-documentatieportaal in de Nederlandse softwarebranche.
+  certificates:
+    - name: Certified Professional Technical Communicator
+      issuer: Society for Technical Communication
+      date: Jun 2019
+      url: https://www.stc.org/certification/
+  publications:
+    - publisher: Tekstblad
+      url: https://www.tekstblad.nl/
+      name: "Van handleiding naar zelfservice: documentatie die gebruikers echt
+        gebruiken"
+      releaseDate: Mar 2023
+      summary: |
+        - Beschrijft hoe zelfservicedocumentatie supportkosten verlaagt en gebruikers sneller antwoorden geeft.
+        - Geeft praktische handvatten voor contentaudits, taxonomie en het meten van documentatiekwaliteit.
+  projects:
+    - name: Kennisbank Zorgportaal
+      url: https://www.novacare.nl/kennisbank
+      description: Zelfservicekennisbank voor zorgprofessionals
+      startDate: Sep 2019
+      endDate: Jun 2020
+      summary: |
+        - Ontworpen en gevuld vanuit interviews met zorgprofessionals en supportmedewerkers.
+        - Bestaande handleidingen geherstructureerd naar taakgerichte artikelen met zoekoptimalisatie.
+        - Contentmigratie begeleid van Word naar een gestructureerde XML-omgeving.
+      keywords:
+        - Kennisbank
+        - Zelfservice
+        - Zorg
+        - Contentmigratie
+    - name: API-documentatieportaal Delta
+      url: https://developer.deltasoftware.nl/
+      description: Centraal portaal voor ontwikkelaarsdocumentatie
+      startDate: Feb 2021
+      endDate: Dec 2022
+      summary: |
+        - Informatiemodel opgezet voor REST-API's, SDK's en authenticatiehandleidingen.
+        - Docs-as-code pipeline ingericht met automatische validatie van OpenAPI-specificaties.
+        - Gebruikerstests uitgevoerd met ontwikkelaars om navigatie en voorbeelden te verbeteren.
+      keywords:
+        - OpenAPI
+        - Docs-as-code
+        - Developer Experience
+  interests:
+    - name: Hardlopen
+      keywords:
+        - Halve marathon
+        - Trailrunning
+    - name: Lezen
+      keywords:
+        - Non-fictie
+        - Technologiegeschiedenis
+    - name: Koken
+      keywords:
+        - Vegetarisch
+        - Bakken
+  volunteer:
+    - organization: Stichting Toegankelijke Informatie
+      url: https://www.toegankelijkeinformatie.nl/
+      position: Vrijwillig redacteur
+      startDate: Jan 2019
+      summary: |
+        - Beoordeelt en redigeert voorlichtingsteksten voor mensen met beperkte digitale vaardigheden.
+        - Adviseert over heldere taal, structuur en toegankelijkheid volgens WCAG-richtlijnen.
+        - Organiseert kwartaalbijeenkomsten voor vrijwillige redacteuren.
+
+locale:
+  language: nl

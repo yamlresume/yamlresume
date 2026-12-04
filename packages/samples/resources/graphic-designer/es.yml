@@ -1,0 +1,189 @@
+content:
+  basics:
+    name: Lucía Ferrer
+    headline: Diseñadora Gráfica Senior
+    phone: '+34 612 345 678'
+    email: lucia.ferrer@estudioaurea.es
+    url: https://luciaferrer.design
+    summary: |
+      - Diseñadora gráfica con más de 7 años de experiencia en identidad visual, diseño editorial y campañas digitales.
+      - Especializada en la creación de sistemas de marca coherentes y en la dirección de arte para proyectos impresos y digitales.
+      - Dominio avanzado de Adobe Creative Suite y Figma, con enfoque en diseño centrado en las personas y accesibilidad.
+      - Colaboradora habitual en equipos multidisciplinares, con capacidad para gestionar varios proyectos y cumplir plazos ajustados.
+  location:
+    address: 'Calle de Alcalá 45, 3ºB'
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: '28014'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/luciaferrer
+      username: luciaferrer
+    - network: Behance
+      url: https://www.behance.net/luciaferrer
+      username: luciaferrer
+    - network: Dribbble
+      url: https://dribbble.com/luciaferrer
+      username: luciaferrer
+  education:
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Diseño Gráfico y Comunicación Visual
+      score: '8.7/10'
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2018
+      courses:
+        - Tipografía y composición
+        - Diseño editorial
+        - Identidad corporativa
+        - Ilustración digital
+        - Fotografía publicitaria
+        - Diseño de interfaces
+      summary: |
+        - Formación sólida en fundamentos del diseño, teoría del color y comunicación visual.
+        - Proyecto final centrado en la creación de una identidad de marca para una editorial independiente.
+        - Participación en talleres de serigrafía y encuadernación artesanal.
+  work:
+    - name: Estudio Visual Áurea
+      url: https://www.estudioaurea.es
+      position: Diseñadora Gráfica Senior
+      startDate: Jan 1, 2021
+      summary: |
+        - Dirijo proyectos de identidad visual para clientes de los sectores cultural, gastronómico y tecnológico.
+        - Desarrollo manuales de marca, sistemas tipográficos y aplicaciones digitales e impresas.
+        - Coordino un equipo de tres diseñadores junior y colaboro con copywriters y desarrolladores web.
+        - He optimizado el flujo de trabajo del estudio mediante plantillas de Figma y bibliotecas compartidas.
+      keywords:
+        - Identidad visual
+        - Dirección de arte
+        - Branding
+        - Figma
+    - name: Editorial Nexo
+      url: https://www.editorialnexo.es
+      position: Diseñadora Gráfica
+      startDate: Mar 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - Diseñé cubiertas, maquetas interiores y material promocional para más de 60 títulos.
+        - Adapté colecciones completas a formatos digitales y preparé archivos para imprenta.
+        - Colaboré con ilustradores y autores para asegurar la coherencia visual de cada colección.
+        - Implementé una guía de estilo editorial que redujo los tiempos de revisión en un 20%.
+      keywords:
+        - Diseño editorial
+        - Maquetación
+        - InDesign
+        - Preprensa
+  skills:
+    - name: Diseño de marca
+      level: Expert
+      keywords:
+        - Identidad visual
+        - Manuales de marca
+        - Tipografía
+        - Dirección de arte
+    - name: Herramientas Adobe
+      level: Advanced
+      keywords:
+        - Illustrator
+        - Photoshop
+        - InDesign
+        - After Effects
+    - name: Diseño digital
+      level: Advanced
+      keywords:
+        - Figma
+        - Prototipado
+        - Diseño UX/UI
+        - Accesibilidad
+    - name: Ilustración y fotografía
+      level: Intermediate
+      keywords:
+        - Ilustración digital
+        - Retoque fotográfico
+        - Serigrafía
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Lengua materna
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 115
+        - Certificado C1
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B1
+  awards:
+    - title: Premio Nacional de Diseño Editorial
+      awarder: Ministerio de Cultura de España
+      date: Nov 2022
+      summary: |
+        Reconocimiento a la colección «Voces del Mediterráneo» por su innovación tipográfica y cuidado en la maquetación.
+  certificates:
+    - name: Certificación Adobe en Diseño Gráfico
+      issuer: Adobe
+      date: Mar 2021
+      url: https://www.adobe.com/certification
+  publications:
+    - name: El papel de la tipografía en la identidad de marca contemporánea
+      publisher: Revista Diseño y Comunicación
+      releaseDate: Jun 2023
+      url: https://www.revistadiscom.es/articulos/tipografia-identidad-marca
+      summary: |
+        - Artículo sobre la relación entre tipografía, legibilidad y personalidad de marca.
+        - Incluye casos de estudio de proyectos editoriales y digitales desarrollados en España.
+  projects:
+    - name: Identidad visual para Casa Botánica
+      url: https://www.behance.net/luciaferrer/casa-botanica
+      description: Identidad de marca para una tienda de plantas y talleres creativos.
+      startDate: Feb 2023
+      endDate: May 2023
+      summary: |
+        - Creación de logotipo, paleta cromática, tipografía y aplicaciones para papelería y packaging.
+        - Diseño de señalética y materiales para talleres presenciales.
+        - Implementación de un sistema modular que facilita la producción local y sostenible.
+      keywords:
+        - Branding
+        - Packaging
+        - Sostenibilidad
+    - name: Campaña editorial «Leer en voz alta»
+      url: https://www.behance.net/luciaferrer/leer-en-voz-alta
+      description: Campaña gráfica para fomentar la lectura en bibliotecas públicas.
+      startDate: Sep 2021
+      endDate: Nov 2021
+      summary: |
+        - Desarrollo de carteles, folletos y piezas para redes sociales.
+        - Dirección de arte de una sesión fotográfica con usuarios reales de bibliotecas.
+        - Adaptación de la campaña a formatos impresos y digitales accesibles.
+      keywords:
+        - Campaña
+        - Editorial
+        - Accesibilidad
+  interests:
+    - name: Tipografía
+      keywords:
+        - Caligrafía
+        - Diseño de letras
+        - Historia del libro
+    - name: Fotografía
+      keywords:
+        - Analógica
+        - Retrato
+        - Naturaleza
+  volunteer:
+    - organization: Escuela de Diseño de Madrid
+      url: https://www.escueladedisenomadrid.es
+      position: Mentora de proyectos
+      startDate: Sep 2019
+      endDate: Jun 2023
+      summary: |
+        - Acompañé a estudiantes de último curso en sus proyectos de fin de grado.
+        - Impartí talleres sobre presentación de portfolios y comunicación visual.
+        - Evalué propuestas de identidad y editorial, ofreciendo retroalimentación práctica.
+
+locale:
+  language: es

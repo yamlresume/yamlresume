@@ -1,0 +1,243 @@
+content:
+  basics:
+    name: 林雅婷
+    headline: 資深會計師｜財務報表與稅務規劃
+    phone: '+886 2 2345 6789'
+    email: yating.lin.cpa@gmail.com
+    url: https://www.yatinglin-cpa.tw
+    summary: |
+      具備八年以上財務會計與稅務申報經驗，熟悉台灣會計準則、IFRS 及營利事業所得稅申報流程。
+
+      - 擅長月度結帳、財務報表編製與差異分析，能獨立完成管理層報告
+      - 熟悉 ERP 系統與 Excel 自動化，提升結帳效率並降低錯誤率
+      - 具備跨部門溝通與稅務稽核應對經驗，能協助企業健全內控制度
+
+  location:
+    address: 台北市大安區信義路四段 123 號 5 樓
+    city: 台北市
+    region: 大安區
+    country: Taiwan
+    postalCode: '106'
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/yating-lin-cpa
+      username: yating-lin-cpa
+    - network: Medium
+      url: https://medium.com/@yatinglin-accounting
+      username: yatinglin-accounting
+
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Master
+      area: 會計學研究所
+      score: '4.0/4.0'
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2016
+      courses:
+        - 高等財務會計
+        - 審計理論與實務
+        - 稅務規劃
+        - 管理會計
+        - 財務報表分析
+      summary: |
+        - 專研財務會計與審計理論，並以稅務規劃作為研究重點
+        - 參與企業個案分析，培養財務報表解讀與管理決策能力
+        - 透過分組報告與研討，累積跨領域溝通與簡報經驗
+    - institution: 國立政治大學
+      url: https://www.nccu.edu.tw
+      degree: Bachelor
+      area: 會計學系
+      score: '3.9/4.0'
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2014
+      courses:
+        - 初級會計學
+        - 中級會計學
+        - 成本會計
+        - 審計學
+        - 稅務法規
+        - 經濟學
+        - 統計學
+      summary: |
+        - 建立會計、審計與稅務法規的紮實基礎
+        - 曾獲書卷獎，學業成績名列前茅
+        - 積極參與系學會活動，培養團隊合作與活動規劃能力
+
+  work:
+    - name: 宏遠聯合會計師事務所
+      url: https://www.hongyuan-cpa.com.tw
+      position: 資深會計師
+      startDate: Jan 1, 2021
+      summary: |
+        - 負責中小企業客戶之財務報表編製、稅務申報與財務諮詢
+        - 協助客戶因應 IFRS 更新與內控制度建置，降低財報表達風險
+        - 帶領三名會計專員完成月度結帳與年度查核準備工作
+        - 與稅務機關溝通稽核事項，協助客戶完成補正與說明
+      keywords:
+        - 財務報表
+        - 稅務申報
+        - IFRS
+        - 內控制度
+        - 客戶溝通
+    - name: 誠信科技股份有限公司
+      url: https://www.chengxin-tech.com.tw
+      position: 主辦會計
+      startDate: Mar 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - 統籌月度結帳、科目餘額分析與管理報表編製
+        - 負責營業稅、營利事業所得稅與各類扣繳申報作業
+        - 導入 ERP 憑證流程與費用報銷規範，提升作業效率與透明度
+        - 協助年度預算編列與實際差異分析，提供管理層決策參考
+      keywords:
+        - 月結作業
+        - 成本會計
+        - ERP
+        - 營業稅
+        - 營所稅
+    - name: 正德會計師事務所
+      url: https://www.zhengde-cpa.com.tw
+      position: 會計查帳員
+      startDate: Jul 1, 2016
+      endDate: Feb 28, 2017
+      summary: |
+        - 執行財務報表查核程序，編製查核底稿與異常事項說明
+        - 協助客戶整理憑證與帳務資料，確保查核資料完整性
+        - 參與客戶訪談與盤點作業，累積審計實務經驗
+      keywords:
+        - 查帳
+        - 查核底稿
+        - 財務報表
+        - 盤點
+
+  skills:
+    - name: 財務會計
+      level: Expert
+      keywords:
+        - 財務報表編製
+        - 月結與年結
+        - 成本會計
+        - 差異分析
+        - 合併報表
+    - name: 稅務與法規
+      level: Advanced
+      keywords:
+        - 營業稅申報
+        - 營利事業所得稅
+        - 扣繳申報
+        - IFRS
+        - 台灣會計準則
+    - name: 系統與工具
+      level: Advanced
+      keywords:
+        - SAP ERP
+        - Oracle NetSuite
+        - Excel VBA
+        - Power BI
+        - 鼎新 ERP
+    - name: 審計與內控
+      level: Advanced
+      keywords:
+        - 內部控制
+        - 風險評估
+        - 查核底稿
+        - 流程改善
+
+  languages:
+    - language: Mandarin
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 商業書信
+        - 口語溝通
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - 英文財務報告
+        - 跨國溝通
+
+  awards:
+    - title: 年度最佳財務分析專案獎
+      awarder: 誠信科技股份有限公司
+      date: Dec 2019
+      summary: |
+        表揚在年度預算差異分析與管理報表優化專案中的傑出表現，協助管理層即時掌握成本與費用變化。
+    - title: 會計學系書卷獎
+      awarder: 國立政治大學
+      date: Jun 2013
+      summary: |
+        學業成績名列前茅，獲系上所頒發之書卷獎肯定。
+
+  certificates:
+    - name: 專門職業及技術人員高等考試會計師
+      issuer: 考選部
+      date: Sep 2018
+      url: https://www.moex.gov.tw
+    - name: 記帳士
+      issuer: 財政部
+      date: Mar 2015
+      url: https://www.mof.gov.tw
+
+  publications:
+    - name: IFRS 15 收入認列實務解析
+      publisher: 會計研究月刊
+      releaseDate: Aug 2020
+      url: https://www.accounting.org.tw
+      summary: |
+        探討 IFRS 15 對台灣企業收入認列時點與揭露內容之影響，並整理常見實務爭議與因應做法。
+
+  projects:
+    - name: 財務報表自動化專案
+      description: 以 Excel VBA 與 ERP 資料串接自動產生月度管理報表
+      startDate: Mar 2021
+      endDate: Nov 2022
+      summary: |
+        - 整合 ERP 傳票與科目餘額資料，減少人工彙總時間約 60%
+        - 建立異常科目檢核規則，提升月結準確率
+        - 設計管理層儀表板，支援毛利率與費用率分析
+      keywords:
+        - Excel VBA
+        - ERP
+        - 管理報表
+        - 流程自動化
+    - name: 稅務申報流程標準化
+      description: 建立營業稅與營所稅申報檢核清單與檔案管理規範
+      startDate: Jan 2018
+      endDate: Dec 2019
+      summary: |
+        - 制定申報前檢核表，降低漏報與重複申報風險
+        - 統一憑證與申報檔案命名規則，提升稽核追溯效率
+      keywords:
+        - 營業稅
+        - 營所稅
+        - 內控
+        - 標準作業流程
+
+  interests:
+    - name: 專業進修
+      keywords:
+        - IFRS 更新
+        - 稅務法規
+        - 財務分析
+        - 永續報導
+    - name: 休閒活動
+      keywords:
+        - 馬拉松
+        - 閱讀
+        - 攝影
+        - 旅行
+
+  volunteer:
+    - organization: 台灣中小企業財務輔導協會
+      url: https://www.twsme-finance.org.tw
+      position: 稅務諮詢志工
+      startDate: Jan 2020
+      summary: |
+        - 參與中小企業稅務諮詢服務，協助了解申報義務與常見錯誤
+        - 協助協會舉辦會計實務講座與新人培訓活動
+
+locale:
+  language: zh-hant-tw

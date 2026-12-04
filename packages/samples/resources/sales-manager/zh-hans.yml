@@ -1,0 +1,161 @@
+content:
+  basics:
+    name: 张伟
+    headline: 资深销售经理 - 大客户拓展与团队管理
+    phone: "+86 138 0013 8000"
+    email: zhangwei.sales@example.com
+    url: https://www.zhangwei-sales.com
+    summary: |
+      - 8年企业级销售经验，专注大客户开发、渠道拓展与销售团队管理
+      - 擅长制定区域销售策略、拆解业绩目标并推动执行落地
+      - 具备较强的商务谈判、客户关系维护与跨部门协同能力
+      - 熟悉CRM与销售数据分析，能够通过漏斗管理提升转化效率
+  location:
+    address: 上海市浦东新区世纪大道100号
+    city: 上海
+    region: 上海
+    country: China
+    postalCode: "200120"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/zhangwei-sales
+      username: zhangwei-sales
+    - network: WeChat
+      url: https://wechat.com/zhangwei_sales
+      username: zhangwei_sales
+  education:
+    - institution: 复旦大学
+      url: https://www.fudan.edu.cn
+      degree: Bachelor
+      area: 市场营销
+      score: "3.7"
+      startDate: Sep 2014
+      endDate: Jun 2018
+      courses:
+        - 市场营销管理
+        - 消费者行为学
+        - 商务谈判
+        - 销售管理
+        - 数据分析基础
+        - 组织行为学
+      summary: |
+        - 系统学习市场营销、销售管理与消费者行为相关课程
+        - 参与校园商业案例竞赛，获得华东赛区二等奖
+        - 担任商学院学生会外联部负责人，组织多场企业交流活动
+  work:
+    - name: 上海云启科技有限公司
+      url: https://www.yunqi-tech.com
+      position: 销售经理
+      startDate: Dec 2021
+      summary: |
+        - 负责华东区企业级SaaS产品销售，带领8人销售团队完成年度营收目标
+        - 制定区域销售策略与客户分层运营机制，连续两年超额完成业绩指标
+        - 主导重点行业大客户开发与商务谈判，签约多家头部制造与零售企业
+        - 建立销售漏斗与CRM数据看板，提升线索转化率与团队预测准确度
+        - 组织销售培训与陪访辅导，培养3名销售主管并降低团队流失率
+      keywords:
+        - 大客户销售
+        - 团队管理
+        - 销售策略
+        - SaaS
+        - 商务谈判
+    - name: 北京恒达商贸有限公司
+      url: https://www.hengda-trade.com
+      position: 高级销售代表
+      startDate: Jul 2018
+      endDate: Nov 2021
+      summary: |
+        - 负责华北区中型企业客户开发，完成从线索挖掘到合同签署的全流程销售
+        - 维护重点客户关系，推动续约与增购，客户年度留存率保持在85%以上
+        - 协同产品与交付团队制定行业解决方案，提升客户满意度和项目交付质量
+        - 连续三年达成个人销售指标，两次获得季度销售冠军
+      keywords:
+        - 客户开发
+        - 关系维护
+        - 续约增购
+        - 解决方案销售
+  skills:
+    - name: 销售管理
+      level: Expert
+      keywords:
+        - 销售策略
+        - 目标拆解
+        - 销售漏斗
+        - CRM
+        - 团队管理
+    - name: 大客户销售
+      level: Expert
+      keywords:
+        - 客户开发
+        - 商务谈判
+        - 方案销售
+        - 客户关系维护
+    - name: 数据分析
+      level: Intermediate
+      keywords:
+        - Excel
+        - Power BI
+        - SQL
+        - 销售预测
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - CET-6
+        - 商务英语
+  awards:
+    - title: 年度销售冠军
+      awarder: 上海云启科技有限公司
+      date: Dec 2022
+      summary: |
+        - 年度个人业绩排名第一，超额完成销售目标
+        - 带领团队获得华东区最佳销售团队称号
+  certificates:
+    - name: 高级销售管理师
+      issuer: 中国商业联合会
+      date: Mar 2020
+      url: https://www.cgcc.org.cn
+  publications:
+    - name: 企业级SaaS销售增长实践
+      publisher: 销售与管理
+      releaseDate: Aug 2023
+      url: https://www.example.com/article/saas-sales-growth
+      summary: |
+        - 总结企业级SaaS销售中的客户分层与漏斗管理方法
+        - 分享大客户商务谈判与跨部门协同的实战经验
+  projects:
+    - name: 华东区大客户增长计划
+      startDate: Mar 2022
+      endDate: Dec 2023
+      description: 针对华东区制造与零售行业大客户的销售增长项目
+      summary: |
+        - 梳理目标行业客户画像与采购流程，建立重点客户清单
+        - 设计联合拜访与方案共创机制，提升客户高层参与度
+        - 推动标杆案例复制，带动区域新增签约额增长
+      keywords:
+        - 大客户
+        - 增长
+        - 行业解决方案
+  interests:
+    - name: 运动
+      keywords:
+        - 马拉松
+        - 游泳
+    - name: 阅读
+      keywords:
+        - 商业传记
+        - 管理学
+  volunteer:
+    - organization: 上海青年商业协会
+      position: 职业导师
+      startDate: Sep 2020
+      summary: |
+        - 为青年从业者提供销售职业规划与面试辅导
+        - 参与组织行业交流活动，分享大客户销售实战经验
+
+locale:
+  language: zh-hans

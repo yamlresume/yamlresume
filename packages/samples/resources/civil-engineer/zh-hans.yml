@@ -1,0 +1,220 @@
+content:
+  basics:
+    name: 张伟明
+    headline: 一级注册结构工程师 / 大型公共建筑结构设计负责人
+    phone: "+86 21 6888 1024"
+    email: weiming.zhang@civileng.cn
+    url: https://www.zhangweiming.cn
+    summary: |
+      - 一级注册结构工程师，12 年大型公共建筑与综合体结构设计经验
+      - 擅长混凝土结构、钢结构及复杂节点抗震性能化设计
+      - 熟悉 PKPM、YJK、ETABS、SAP2000 等结构分析软件
+      - 具备从方案、初设、施工图到现场配合的全过程设计管理能力
+      - 注重跨专业协同与设计质量，持续推动 BIM 正向设计落地
+  location:
+    address: 上海市浦东新区世纪大道1568号
+    city: 上海
+    region: 上海市
+    country: China
+    postalCode: "200122"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/zhangweiming-civil
+      username: zhangweiming-civil
+    - network: Zhihu
+      url: https://www.zhihu.com/people/zhangweiming-structure
+      username: zhangweiming-structure
+  education:
+    - institution: 同济大学
+      url: https://www.tongji.edu.cn
+      degree: Master
+      area: 结构工程
+      score: "3.8/4.0"
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2013
+      courses:
+        - 高等混凝土结构理论
+        - 钢结构稳定理论
+        - 结构抗震设计
+        - 有限元分析
+        - 高层建筑结构体系
+        - 地基基础工程
+      summary: |
+        - 研究方向为复杂高层建筑结构抗震性能化设计
+        - 参与多项校企合作课题，完成大跨度连体结构动力分析
+        - 获校级优秀研究生奖学金及优秀毕业论文提名
+    - institution: 东南大学
+      url: https://www.seu.edu.cn
+      degree: Bachelor
+      area: 土木工程
+      score: "3.7/4.0"
+      startDate: Sep 1, 2006
+      endDate: Jun 30, 2010
+      courses:
+        - 材料力学
+        - 结构力学
+        - 混凝土结构设计
+        - 钢结构设计
+        - 土力学与基础工程
+        - 工程测量
+      summary: |
+        - 系统学习土木工程设计与施工基础理论
+        - 完成钢筋混凝土框架结构课程设计与毕业设计
+        - 担任班级学习委员，具备良好的组织与沟通能力
+  work:
+    - name: 华东建筑设计研究院有限公司
+      url: https://www.ecadi.com
+      position: 高级结构工程师 / 结构专业负责人
+      startDate: Jan 1, 2018
+      summary: |
+        - 负责大型商业综合体、办公楼及文化建筑的结构专业设计与统筹
+        - 主导抗震性能化分析、超限审查报告编制及专家论证配合
+        - 协调建筑、机电、岩土及幕墙等专业，控制设计接口与出图质量
+        - 推进 BIM 正向设计在结构专业中的应用，提升协同效率
+        - 指导青年工程师完成结构建模、计算书编制及施工图深化
+      keywords:
+        - 结构专业负责人
+        - 抗震性能化设计
+        - 超限审查
+        - BIM 正向设计
+        - 项目管理
+    - name: 上海建筑设计研究院有限公司
+      url: https://www.siad.com.cn
+      position: 结构工程师
+      startDate: Jul 1, 2013
+      endDate: Dec 31, 2017
+      summary: |
+        - 完成高层住宅、办公楼及学校建筑的结构计算与施工图设计
+        - 参与桩基、基坑支护及地下室结构方案比选与优化
+        - 配合施工现场处理钢筋碰撞、节点构造及设计变更
+        - 编制结构计算书、设计说明及报审技术文件
+        - 参与多个项目投标，承担结构方案文本与工程量测算
+      keywords:
+        - 混凝土结构
+        - 桩基设计
+        - 施工图设计
+        - 现场配合
+        - 技术投标
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话
+        - 技术写作
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - CET-6
+        - 英文技术文档
+        - 国际项目沟通
+  skills:
+    - name: 结构设计与分析
+      level: Expert
+      keywords:
+        - 混凝土结构
+        - 钢结构
+        - 抗震设计
+        - PKPM
+        - YJK
+        - ETABS
+        - SAP2000
+        - AutoCAD
+    - name: 岩土与基础工程
+      level: Advanced
+      keywords:
+        - 桩基设计
+        - 基坑支护
+        - 地基处理
+        - PLAXIS
+        - MIDAS GTS
+    - name: 项目管理与协作
+      level: Advanced
+      keywords:
+        - BIM 协同
+        - 施工配合
+        - 招投标
+        - 进度控制
+        - 技术汇报
+  awards:
+    - title: 上海市优秀工程设计奖
+      awarder: 上海市勘察设计行业协会
+      date: Oct 1, 2021
+      summary: |
+        因在浦东云创中心综合体结构设计中的技术创新与工程落地表现突出而获奖。
+    - title: 年度优秀员工
+      awarder: 华东建筑设计研究院有限公司
+      date: Jan 1, 2020
+      summary: |
+        表彰在重大项目结构专业统筹、质量控制和团队带教方面的突出贡献。
+  certificates:
+    - name: 一级注册结构工程师
+      issuer: 中华人民共和国住房和城乡建设部
+      date: Dec 1, 2016
+      url: https://www.mohurd.gov.cn
+    - name: 注册土木工程师（岩土）
+      issuer: 中华人民共和国住房和城乡建设部
+      date: Nov 1, 2019
+      url: https://www.mohurd.gov.cn
+  publications:
+    - name: 大跨度连体结构抗震性能化设计与施工模拟
+      publisher: 《建筑结构》
+      releaseDate: May 1, 2022
+      url: https://www.buildingstructure.cn
+      summary: |
+        - 结合工程案例研究大跨度连体结构的抗震性能目标与分析方法
+        - 讨论连接体刚度、支座形式及施工顺序对整体性能的影响
+        - 提出面向施工图阶段的设计优化建议
+  projects:
+    - name: 浦东云创中心综合体
+      url: https://www.ecadi.com/projects/pudong-yunchuang
+      description: 集办公、商业与轨道交通接驳于一体的城市综合体结构设计
+      startDate: Mar 1, 2019
+      endDate: Jun 30, 2022
+      summary: |
+        - 担任结构专业负责人，统筹塔楼、裙房及地下室结构设计
+        - 完成超限高层抗震性能化分析与专项审查配合
+        - 优化转换桁架与连体节点构造，兼顾安全性与施工可行性
+        - 协调地铁保护要求，控制基坑变形与结构接口设计
+      keywords:
+        - 城市综合体
+        - 超限高层
+        - 转换结构
+        - 地铁保护
+    - name: 虹桥枢纽配套办公楼
+      url: https://www.siad.com.cn/projects/hongqiao-office
+      description: 虹桥交通枢纽周边配套办公楼结构设计与现场配合
+      startDate: Apr 1, 2015
+      endDate: Nov 30, 2017
+      summary: |
+        - 负责框架剪力墙结构计算、施工图设计及节点深化
+        - 参与基础方案比选，优化桩基布置与地下室底板配筋
+        - 配合现场解决施工误差、预留预埋及设计变更问题
+        - 协助完成幕墙、机电与结构专业接口协调
+      keywords:
+        - 框架剪力墙
+        - 桩基优化
+        - 施工配合
+        - 接口协调
+  interests:
+    - name: 摄影
+      keywords:
+        - 建筑摄影
+        - 城市漫步
+        - 旅行记录
+    - name: 运动
+      keywords:
+        - 游泳
+        - 骑行
+        - 徒步
+  volunteer:
+    - organization: 上海市土木工程学会青年工作委员会
+      url: https://www.sstce.org
+      position: 青年工程师志愿者
+      startDate: Mar 1, 2020
+      summary: |
+        - 参与结构工程科普讲座与青年工程师交流活动组织
+        - 为高校学生提供职业发展分享与设计实践指导
+        - 协助学会开展技术沙龙、论文交流及公益活动
+
+locale:
+  language: zh-hans

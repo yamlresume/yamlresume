@@ -1,0 +1,233 @@
+content:
+  basics:
+    name: 张明远
+    headline: 公司并购与商事争议解决律师
+    phone: "+86 21 6888 1234"
+    email: zhangmingyuan@chengminglaw.com
+    url: https://www.zhangmingyuanlaw.com
+    summary: |
+      拥有十余年执业经验的公司并购与商事争议解决律师，长期为制造、能源、互联网及消费行业客户提供交易与合规法律服务，擅长在复杂商业目标与法律风险之间设计可落地的解决方案。
+
+      - 主导多起跨境并购、私募融资及合资项目，覆盖尽职调查、交易结构设计、谈判与交割管理
+      - 代理重大商事诉讼与仲裁案件，注重证据组织、庭审策略与商业结果之间的平衡
+      - 在企业合规、数据治理和内部调查方面具有丰富经验，能够为管理层提供前瞻性建议
+      - 具备良好的团队管理与客户沟通能力，致力于以专业、审慎和高效的方式交付法律服务
+  location:
+    address: 上海市浦东新区世纪大道100号
+    city: 上海
+    region: 上海市
+    country: China
+    postalCode: "200120"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/zhangmingyuan-law
+      username: zhangmingyuan-law
+    - network: WeChat
+      url: https://weixin.qq.com/
+      username: zhangmingyuan_law
+  education:
+    - institution: 华东政法大学
+      url: https://www.ecupl.edu.cn/
+      degree: Bachelor
+      area: 法学
+      score: "3.8/4.0"
+      startDate: Sep 1, 2008
+      endDate: Jul 1, 2012
+      courses:
+        - 民法总论
+        - 合同法
+        - 公司法
+        - 民事诉讼法
+        - 国际私法
+      summary: |
+        - 系统学习民商法、诉讼法与国际私法核心课程，奠定扎实的法学基础
+        - 参与模拟法庭与法律援助社团，提升法律检索、文书写作和口头表达能力
+        - 获校级奖学金及优秀学生干部称号
+    - institution: 复旦大学
+      url: https://www.fudan.edu.cn/
+      degree: Master
+      area: 民商法学
+      score: "3.9/4.0"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2015
+      courses:
+        - 商法专题
+        - 公司治理
+        - 证券法
+        - 比较合同法
+        - 法律研究方法
+      summary: |
+        - 研究方向为公司治理与跨境交易法律问题，完成相关硕士学位论文
+        - 参与导师课题及法律诊所项目，积累合同审查与争议分析经验
+        - 在校园期刊发表法学研究短文，锻炼学术写作与逻辑论证能力
+  work:
+    - name: 上海澄明律师事务所
+      url: https://www.chengminglaw.com
+      position: 合伙人律师
+      startDate: Jan 1, 2023
+      summary: |
+        - 负责公司并购与商事争议解决业务线，统筹项目策略、客户关系与交付质量
+        - 主导跨境并购、合资设立及股权重组项目，协调境内外律师、税务与财务顾问
+        - 代理重大商事仲裁与诉讼案件，制定争议解决方案并参与核心庭审
+        - 参与律所业务管理与青年律师培养，推动团队专业化与知识沉淀
+      keywords:
+        - 公司并购
+        - 跨境投资
+        - 商事仲裁
+        - 团队管理
+    - name: 上海澄明律师事务所
+      url: https://www.chengminglaw.com
+      position: 资深律师
+      startDate: Jan 1, 2019
+      endDate: Dec 31, 2022
+      summary: |
+        - 独立负责并购交易的法律尽职调查、交易文件起草与谈判支持
+        - 为客户设计股权收购、增资扩股及退出安排，识别并提示关键法律风险
+        - 代理多起合同纠纷、公司控制权争议及投资仲裁案件，取得良好结果
+        - 参与企业合规体系建设，起草内部政策、开展培训并处理内部调查
+      keywords:
+        - 尽职调查
+        - 交易文件
+        - 商事诉讼
+        - 企业合规
+    - name: 上海衡正律师事务所
+      url: https://www.hengzhenglaw.com
+      position: 律师
+      startDate: Jul 1, 2015
+      endDate: Dec 31, 2018
+      summary: |
+        - 协助合伙人处理公司常年法律顾问事务，完成合同审查与法律意见书撰写
+        - 参与商事诉讼案件的事实梳理、证据整理、法律检索与庭审准备
+        - 为中小企业提供劳动用工、股权激励和日常经营合规咨询
+        - 在多个交易项目中承担协调与文件管理工作，保证项目按期推进
+      keywords:
+        - 法律顾问
+        - 合同审查
+        - 争议解决
+        - 劳动合规
+  skills:
+    - name: 公司并购
+      level: Expert
+      keywords:
+        - 尽职调查
+        - 交易结构设计
+        - 并购协议
+        - 跨境投资
+    - name: 商事争议解决
+      level: Advanced
+      keywords:
+        - 商事诉讼
+        - 仲裁
+        - 证据管理
+        - 庭审策略
+    - name: 企业合规
+      level: Advanced
+      keywords:
+        - 数据合规
+        - 反商业贿赂
+        - 劳动合规
+        - 内部调查
+    - name: 法律研究与写作
+      level: Advanced
+      keywords:
+        - 法律检索
+        - 法律意见书
+        - 合同审查
+        - 专业文章
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话一级甲等
+        - 法律文书写作
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - 雅思7.5
+        - 法律英语
+    - language: Japanese
+      fluency: Elementary Proficiency
+      keywords:
+        - JLPT N3
+  awards:
+    - title: 上海市优秀青年律师
+      date: Dec 2022
+      awarder: 上海市律师协会
+      summary: |
+        表彰在专业能力、职业操守和社会责任方面表现突出的青年律师，评审重点关注复杂交易与争议解决领域的实务贡献。
+    - title: 年度最佳并购项目奖
+      date: Nov 2021
+      awarder: 中国并购公会
+      summary: |
+        因牵头完成一项跨境新能源并购交易而获奖，项目涉及多法域监管审批、交易谈判与交割管理。
+  certificates:
+    - name: 中华人民共和国律师执业证
+      issuer: 上海市司法局
+      date: Sep 2015
+    - name: 企业合规师（高级）
+      issuer: 中国企业联合会
+      date: Jun 2021
+      url: https://www.cec1979.org.cn/
+  publications:
+    - name: 跨境并购中的数据合规风险与应对
+      publisher: 《中国律师》杂志
+      releaseDate: Mar 2023
+      url: https://www.acla.org.cn/
+      summary: |
+        - 分析跨境并购交易中数据跨境传输、隐私保护与网络安全审查的主要风险
+        - 结合实务案例提出交易文件条款设计、尽调清单和交割后整合建议
+    - name: 商事仲裁中的临时措施研究
+      publisher: 《上海法学研究》
+      releaseDate: Nov 2021
+      url: https://www.shupl.edu.cn/
+      summary: |
+        - 比较主要仲裁规则下临时措施的类型、适用条件与执行路径
+        - 从代理律师视角提出申请策略、担保安排与证据准备建议
+  projects:
+    - name: 新能源企业跨境并购项目
+      description: 为境内新能源企业收购德国电池材料公司提供全程法律服务
+      startDate: Mar 2022
+      endDate: Nov 2022
+      summary: |
+        - 牵头法律尽职调查，识别股权、环保、劳动及知识产权方面的关键风险
+        - 协调德国本地律师与税务顾问，参与交易结构设计和股份购买协议谈判
+        - 协助客户完成境外投资备案、反垄断申报及交割文件管理
+      keywords:
+        - 跨境并购
+        - 德国投资
+        - 数据合规
+        - 反垄断申报
+    - name: 互联网平台数据合规体系建设项目
+      description: 为大型互联网平台搭建数据合规与隐私保护体系
+      startDate: May 2021
+      endDate: Oct 2021
+      summary: |
+        - 梳理平台业务场景与数据流，形成个人信息处理活动清单和风险地图
+        - 起草隐私政策、数据分类分级制度及供应商数据管理规范
+        - 开展管理层与业务团队培训，建立数据安全事件响应流程
+      keywords:
+        - 数据合规
+        - 隐私保护
+        - 内部培训
+  interests:
+    - name: 马拉松
+      keywords:
+        - 长跑
+        - 体能训练
+    - name: 阅读
+      keywords:
+        - 历史
+        - 传记
+        - 法律非虚构
+  volunteer:
+    - organization: 上海市法律援助中心
+      url: https://www.shflyz.gov.cn/
+      position: 公益法律咨询律师
+      startDate: Jun 2018
+      summary: |
+        - 定期参与公益法律咨询，为来访群众解答劳动、婚姻家庭及合同纠纷问题
+        - 为经济困难当事人提供法律文书指导和诉讼程序说明
+        - 参与社区普法讲座，提升居民对常见法律风险的识别能力
+
+locale:
+  language: zh-hans

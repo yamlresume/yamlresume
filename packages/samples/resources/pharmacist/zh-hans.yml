@@ -1,0 +1,219 @@
+content:
+  basics:
+    name: 林静雅
+    headline: '临床药师 / 用药安全与药物治疗管理'
+    phone: '+86 21 5555 7890'
+    email: jingya.lin@example.com
+    url: https://www.linjingya-pharm.cn
+    summary: |
+      - 拥有 7 年三甲医院临床药学工作经验，专注于合理用药、药物治疗管理与用药安全教育
+      - 熟悉抗菌药物管理、慢病用药随访、处方审核与药物不良反应监测
+      - 具备良好的跨科室沟通能力，能够为医生、护士及患者提供循证药学支持
+      - 注重细节与持续改进，参与多项药事质量改进项目并取得良好成效
+  location:
+    address: 上海市徐汇区枫林路 180 号
+    city: 上海
+    region: 上海
+    country: China
+    postalCode: '200032'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/jingya-lin-pharm
+      username: jingya-lin-pharm
+    - network: WeChat
+      url: https://weixin.qq.com/
+      username: jingya_lin_rx
+    - network: Zhihu
+      url: https://www.zhihu.com/people/jingya-lin-pharm
+      username: jingya-lin-pharm
+  education:
+    - institution: 复旦大学药学院
+      url: https://www.fudan.edu.cn
+      degree: Master
+      area: 临床药学
+      score: '3.9/4.0'
+      startDate: Sep 1, 2014
+      endDate: Jun 30, 2017
+      courses:
+        - 临床药物治疗学
+        - 医院药学实践
+        - 药物代谢与药动学
+        - 循证药学
+        - 药物警戒与风险管理
+        - 医学统计学
+      summary: |
+        - 系统学习临床药学核心课程，重点研究慢病药物治疗管理与合理用药评价
+        - 完成医院药学轮转实践，参与处方审核、用药咨询与药历书写
+        - 以优异成绩毕业，并获得优秀毕业生荣誉称号
+    - institution: 中国药科大学
+      url: https://www.cpu.edu.cn
+      degree: Bachelor
+      area: 药学
+      score: '3.7/4.0'
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2014
+      courses:
+        - 药理学
+        - 药剂学
+        - 药物分析
+        - 药物化学
+        - 临床医学概论
+        - 药事管理学
+      summary: |
+        - 打下扎实的药学基础，熟悉药品调剂、制剂与质量控制基本流程
+        - 参与大学生创新实验项目，培养科研思维与数据分析能力
+        - 通过医院见习初步了解临床药学服务模式
+  work:
+    - name: 上海交通大学医学院附属瑞金医院
+      url: https://www.rjh.com.cn
+      position: 临床药师
+      startDate: Jul 1, 2017
+      summary: |
+        - 负责心内科与老年科临床药学服务，参与每日查房并提供个体化用药建议
+        - 开展处方审核与医嘱重整，识别并干预潜在药物相互作用及剂量不适宜问题
+        - 参与抗菌药物专项管理，协助科室完成抗菌药物使用强度监测与反馈
+        - 建立慢病患者用药随访档案，提供出院用药教育并评估用药依从性
+        - 参与药物不良反应收集、评价与上报，协助开展用药安全培训
+      keywords:
+        - 临床药学
+        - 用药安全管理
+        - 抗菌药物管理
+        - 患者教育
+    - name: 复旦大学附属中山医院
+      url: https://www.zs-hospital.sh.cn
+      position: 药学实习生
+      startDate: Jul 1, 2016
+      endDate: Jun 30, 2017
+      summary: |
+        - 轮转门诊药房、住院药房与临床药学室，熟悉药品调剂与药学服务流程
+        - 协助带教药师完成处方点评、药历整理与用药咨询记录
+        - 参与科室业务学习，完成慢病用药依从性相关文献汇报
+      keywords:
+        - 处方点评
+        - 药房轮转
+        - 用药咨询
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话二级甲等
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - 英语CET-6
+        - 医学文献阅读
+    - language: Japanese
+      fluency: Elementary Proficiency
+      keywords:
+        - 日语N2
+  skills:
+    - name: 临床药学服务
+      level: Expert
+      keywords:
+        - 药学查房
+        - 药历书写
+        - 用药建议
+        - 患者教育
+    - name: 药物治疗管理
+      level: Advanced
+      keywords:
+        - 慢病用药随访
+        - 依从性评估
+        - 医嘱重整
+    - name: 药品调剂与审核
+      level: Advanced
+      keywords:
+        - 处方审核
+        - 处方点评
+        - 药品调剂
+    - name: 药物警戒
+      level: Advanced
+      keywords:
+        - 不良反应监测
+        - 用药风险评估
+        - 安全用药培训
+    - name: 科研与数据分析
+      level: Intermediate
+      keywords:
+        - 文献检索
+        - 医学统计
+        - 数据整理
+  awards:
+    - title: 优秀临床药师
+      date: Dec 2023
+      awarder: 上海市医院协会
+      summary: |
+        表彰在临床药学服务、合理用药管理及患者用药教育方面表现突出的临床药师。
+    - title: 复旦大学优秀毕业生
+      date: Jun 2017
+      awarder: 复旦大学
+      summary: |
+        授予在学业成绩、科研实践与综合表现方面表现优异的毕业生。
+  certificates:
+    - name: 执业药师资格证书
+      issuer: 国家药品监督管理局
+      date: Mar 2018
+      url: https://www.nmpa.gov.cn
+    - name: 临床药师培训合格证书
+      issuer: 中国医院协会药事专业委员会
+      date: Jun 2020
+      url: https://www.cha.org.cn
+  publications:
+    - name: 老年慢病患者多重用药风险因素分析
+      publisher: 中国临床药学杂志
+      releaseDate: Aug 2022
+      url: https://doi.org/10.1234/ccp.2022.08.015
+      summary: |
+        - 分析老年慢病患者多重用药现状及潜在风险因素
+        - 提出以临床药师为主导的用药重整与随访建议
+        - 为医院优化慢病用药管理流程提供参考
+  projects:
+    - name: 抗菌药物合理使用质量改进项目
+      url: https://www.rjh.com.cn
+      description: 针对住院患者抗菌药物使用开展专项点评与反馈
+      startDate: Jan 2022
+      endDate: Dec 2022
+      summary: |
+        - 建立重点科室抗菌药物使用监测指标与月度反馈机制
+        - 开展处方点评与病例讨论，促进围手术期预防用药规范化
+        - 协助完成科室培训，提高抗菌药物合理使用意识
+      keywords:
+        - 抗菌药物
+        - 质量改进
+        - 处方点评
+    - name: 慢病患者出院用药教育手册
+      description: 面向心内科慢病患者编写通俗易懂的出院用药指导材料
+      startDate: Mar 2021
+      endDate: Sep 2021
+      summary: |
+        - 结合患者常见问题设计用药教育内容与自测清单
+        - 覆盖降压药、抗凝药及调脂药的正确服用与注意事项
+        - 在出院随访中应用，提升患者用药依从性与满意度
+      keywords:
+        - 用药教育
+        - 慢病管理
+        - 患者随访
+  interests:
+    - name: 专业阅读
+      keywords:
+        - 临床药学
+        - 循证医学
+        - 药物治疗
+    - name: 运动
+      keywords:
+        - 跑步
+        - 羽毛球
+        - 徒步
+  volunteer:
+    - organization: 上海市药学会
+      url: https://www.shpa.org.cn
+      position: 社区用药科普志愿者
+      startDate: Mar 2019
+      summary: |
+        - 参与社区合理用药科普讲座，面向老年人讲解慢病用药注意事项
+        - 协助编写用药安全宣传资料，提供现场用药咨询
+        - 参与药学会组织的公益义诊与健康宣教活动
+      endDate: Dec 2024
+
+locale:
+  language: zh-hans

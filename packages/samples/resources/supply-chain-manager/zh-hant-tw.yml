@@ -1,0 +1,250 @@
+content:
+  basics:
+    name: 林冠宇
+    headline: 資深供應鏈經理 | 需求規劃與物流轉型
+    phone: "+886 912 345 678"
+    email: kuanyu.lin@outlook.com
+    url: https://www.kuanyulin.tw
+    summary: |
+      - 擁有 10 年以上供應鏈管理經驗，專精需求預測、S&OP、採購與物流配送優化。
+      - 曾帶領跨國團隊完成 ERP 與 APS 系統導入，將庫存周轉率提升 28%，缺貨率降低至 2% 以下。
+      - 擅長以數據分析驅動決策，熟悉 SAP、Power BI、Python 與進階 Excel。
+      - 具備跨部門溝通與供應商談判能力，能在高變動環境中平衡成本、服務與風險。
+  location:
+    address: 松高路88號12樓
+    city: 台北市
+    region: 信義區
+    country: Taiwan
+    postalCode: "110"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kuanyu-lin
+      username: kuanyu-lin
+    - network: GitHub
+      url: https://github.com/kuanyulin
+      username: kuanyulin
+  education:
+    - institution: 國立政治大學
+      url: https://www.nccu.edu.tw
+      degree: Bachelor
+      area: 企業管理學系
+      score: "3.9/4.0"
+      startDate: Sep 1, 2005
+      endDate: Jun 30, 2009
+      courses:
+        - 統計學
+        - 作業管理
+        - 供應鏈管理
+        - 財務管理
+        - 資訊管理
+        - 國際貿易實務
+        - 管理科學
+        - 商業數據分析
+      summary: |
+        - 主修企業管理，並選修供應鏈管理與商業數據分析相關課程。
+        - 透過專題研究建立需求預測、流程改善與成本分析基礎。
+        - 擔任系學會活動幹部，累積跨組協作與專案執行經驗。
+  work:
+    - name: 台灣智鏈科技股份有限公司
+      url: https://www.smartchain-tech.tw
+      position: 供應鏈經理
+      startDate: Jan 1, 2020
+      summary: |
+        - 帶領 8 人供應鏈團隊，負責需求規劃、採購、倉儲與進出口作業。
+        - 建立月度 S&OP 流程，整合業務、製造與採購預測，將預測準確率提升 18%。
+        - 主导 ERP 與 APS 系統導入，串接訂單、庫存與產能資料，縮短排程作業時間 35%。
+        - 重整供應商分級與交期管理機制，降低關鍵物料缺料風險並改善現金流。
+        - 與財務及營運團隊協作，年度物流與倉儲成本降低 12%。
+      keywords:
+        - S&OP
+        - 需求預測
+        - 庫存優化
+        - ERP 導入
+        - 供應商管理
+    - name: 宏亞國際物流股份有限公司
+      url: https://www.hongya-logistics.com.tw
+      position: 資深供應鏈專員
+      startDate: Mar 1, 2015
+      endDate: Dec 31, 2019
+      summary: |
+        - 負責亞太區倉儲網路規劃與運輸配送優化，服務電子零件與消費性產品客戶。
+        - 分析各倉庫吞吐量與運輸成本，提出網路重整方案，每年節省約新台幣 1,200 萬元。
+        - 建立供應商交期與異常追蹤看板，將延遲交貨案件降低 25%。
+        - 協調報關行、承運商與海外倉庫，確保進出口作業符合法規與時效要求。
+      keywords:
+        - 倉儲網路
+        - 運輸優化
+        - 進出口作業
+        - 成本分析
+        - 交期管理
+    - name: 大豐電子股份有限公司
+      url: https://www.dafong-electronics.com.tw
+      position: 採購專員
+      startDate: Jul 1, 2009
+      endDate: Feb 28, 2015
+      summary: |
+        - 負責電子零組件與包裝材料採購，管理 60 餘家國內外供應商。
+        - 執行詢價、比價與合約談判，透過集中採購與替代料評估降低採購成本 9%。
+        - 與研發及品保團隊合作處理供應商異常，建立來料品質與交期改善紀錄。
+        - 協助導入採購電子化作業，提升請購與訂單處理效率。
+      keywords:
+        - 策略採購
+        - 合約談判
+        - 替代料評估
+        - 供應商評鑑
+        - 成本控制
+  skills:
+    - name: 供應鏈規劃
+      level: Expert
+      keywords:
+        - S&OP
+        - 需求預測
+        - 庫存優化
+        - 產能規劃
+        - 主生產排程
+    - name: 採購與供應商管理
+      level: Advanced
+      keywords:
+        - 策略採購
+        - 合約談判
+        - 供應商評鑑
+        - 風險管理
+        - 成本控制
+    - name: 物流與倉儲
+      level: Advanced
+      keywords:
+        - 倉儲管理
+        - 運輸規劃
+        - 進出口作業
+        - 冷鏈物流
+        - 配送優化
+    - name: 數據分析與系統
+      level: Advanced
+      keywords:
+        - SAP
+        - Power BI
+        - Python
+        - SQL
+        - 進階 Excel
+    - name: 領導與跨部門協作
+      level: Expert
+      keywords:
+        - 團隊領導
+        - 跨部門溝通
+        - 變革管理
+        - 專案管理
+        - 教練指導
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 商業書信
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - 跨國會議
+    - language: Japanese
+      fluency: Limited Working Proficiency
+      keywords:
+        - JLPT N3
+  awards:
+    - title: 年度供應鏈卓越獎
+      awarder: 台灣智鏈科技股份有限公司
+      date: Nov 2023
+      summary: |
+        - 表揚在 S&OP 流程建置、庫存優化與跨部門協作上的卓越貢獻。
+        - 專案成果使庫存周轉率提升 28%，並有效降低缺貨與呆滯料風險。
+    - title: 最佳流程改善獎
+      awarder: 宏亞國際物流股份有限公司
+      date: Dec 2018
+      summary: |
+        - 肯定亞太倉儲網路重整專案在成本控制與服務效率上的顯著改善。
+        - 透過數據分析與跨單位協調，建立可複製的物流優化方法。
+  certificates:
+    - name: CSCP 供應鏈專業認證
+      issuer: APICS
+      date: Aug 2018
+      url: https://www.ascm.org/credentials/certifications/cscp/
+    - name: PMP 國際專案管理師
+      issuer: 國際專案管理學會
+      date: May 2021
+      url: https://www.pmi.org/certifications/project-management-pmp
+  publications:
+    - name: 以預測分析優化台灣電子業庫存策略
+      publisher: 現代物流管理月刊
+      releaseDate: Mar 2022
+      url: https://www.logistics-monthly.tw/articles/predictive-inventory
+      summary: |
+        - 探討需求預測模型如何應用於電子零組件庫存管理。
+        - 提出結合 S&OP 與數據視覺化的實務做法，協助企業降低缺貨與超儲風險。
+    - name: 供應鏈韌性下的供應商分級管理
+      publisher: 產業管理評論
+      releaseDate: Sep 2021
+      url: https://www.industry-review.tw/articles/supplier-segmentation
+      summary: |
+        - 分析供應商分級管理在風險控管與交期穩定上的關鍵角色。
+        - 提供製造業建立供應商績效指標與備援機制的參考架構。
+  projects:
+    - name: 供應鏈數位轉型專案
+      url: https://www.smartchain-tech.tw/projects/sc-digital
+      description: 導入 APS 與 Power BI 戰情室，整合需求、採購與庫存資料。
+      startDate: Jan 2021
+      endDate: Dec 2022
+      summary: |
+        - 主導需求、採購、倉儲與製造資料整合，建立單一供應鏈數據來源。
+        - 導入 APS 排程與 Power BI 管理看板，提升排程透明度與異常反應速度。
+        - 專案上線後，排程作業時間縮短 35%，庫存周轉率提升 28%。
+      keywords:
+        - 數位轉型
+        - APS
+        - Power BI
+        - 流程優化
+    - name: 亞太倉儲網路重整
+      url: https://www.hongya-logistics.com.tw/projects/apac-warehouse
+      description: 重新規劃亞太區 6 個倉庫與運輸路線，降低整體物流成本。
+      startDate: Mar 2017
+      endDate: Nov 2018
+      summary: |
+        - 分析各倉庫吞吐量、服務水準與運輸成本，提出倉庫整併與路線調整方案。
+        - 協調客戶、承運商與海外營運團隊，分階段完成搬遷與作業移轉。
+        - 每年節省約新台幣 1,200 萬元物流成本，並維持訂單準時交付率。
+      keywords:
+        - 倉儲網路
+        - 運輸優化
+        - 成本降低
+  interests:
+    - name: 戶外運動
+      keywords:
+        - 登山
+        - 馬拉松
+        - 自行車
+    - name: 閱讀
+      keywords:
+        - 供應鏈管理
+        - 商業策略
+        - 歷史
+    - name: 語言學習
+      keywords:
+        - 日文
+        - 英文
+  volunteer:
+    - organization: 台灣供應鏈管理協會
+      url: https://www.tsca.org.tw
+      position: 產業講師
+      startDate: Mar 2021
+      summary: |
+        - 定期分享 S&OP、庫存管理與供應鏈數位轉型實務案例。
+        - 協助協會規劃專業工作坊，促進產業經驗交流。
+    - organization: 天下希望關懷協會
+      url: https://www.hopecare.org.tw
+      position: 物流志工
+      startDate: Jan 2016
+      endDate: Dec 2019
+      summary: |
+        - 協助物資整理、分類與配送安排，支援偏鄉關懷活動。
+        - 運用物流規劃經驗改善物資調度流程，提升配送效率。
+
+locale:
+  language: zh-hant-tw

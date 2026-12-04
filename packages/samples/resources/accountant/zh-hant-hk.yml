@@ -1,0 +1,187 @@
+content:
+  basics:
+    name: 陳家豪
+    headline: 資深會計師 | 香港註冊會計師
+    phone: '+852 9123 4567'
+    email: kaho.chan@example.com
+    url: https://www.kahochan-cpa.com
+    summary: |
+      - 擁有超過8年會計及財務報告經驗，專注於香港財務報告準則（HKFRS）及稅務合規
+      - 擅長編製合併財務報表、管理報告及預算分析，熟悉審計流程與內部控制
+      - 熟練操作SAP、Oracle及QuickBooks等會計系統，具備高級Excel數據分析能力
+      - 持有香港會計師公會（HKICPA）執業資格，工作細心、具責任感，能獨立處理全盤賬目
+  location:
+    address: 香港中環德輔道中88號
+    city: 香港
+    region: 香港島
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kahochan-cpa
+      username: kahochan-cpa
+    - network: Medium
+      url: https://medium.com/@kahochan-cpa
+      username: kahochan-cpa
+  education:
+    - institution: 香港理工大學
+      url: https://www.polyu.edu.hk
+      degree: Bachelor
+      area: 會計學
+      score: '3.7/4.0'
+      startDate: Sep 1, 2012
+      endDate: Jun 30, 2016
+      courses:
+        - 財務會計
+        - 管理會計
+        - 審計學
+        - 稅務法規
+        - 公司治理
+        - 財務管理
+        - 商業法律
+        - 資訊系統審計
+      summary: |
+        - 主修會計學，成績優異，連續三年獲列入院長嘉許名單
+        - 完成畢業論文「香港中小企業稅務筹划策略」並獲A級評分
+        - 曾任會計系學生會財務秘書，負責管理系會預算及財務報告
+  work:
+    - name: 恒信會計師事務所有限公司
+      url: https://www.hangshuncpa.com.hk
+      position: 高級會計師
+      startDate: Jan 2, 2020
+      summary: |
+        - 負責為超過30間中小企業及上市公司客戶編製月度及年度財務報表，確保符合HKFRS及公司條例要求
+        - 領導3人團隊完成審計項目，規劃審計程序、評估內部控制及編寫審計報告
+        - 處理利得稅報稅表、雇主報稅表及個人入息稅申報，並與稅務局溝通解決稅務爭議
+        - 協助客戶完成香港首次公開招股（IPO）前的財務盡職調查及財務報表重組
+        - 培訓初級會計師及實習生，提升團隊專業水平及工作效率
+      keywords:
+        - 財務報告
+        - 審計
+        - 稅務申報
+        - HKFRS
+        - 團隊管理
+    - name: 駿威集團有限公司
+      url: https://www.chunwaigroup.com.hk
+      position: 會計師
+      startDate: Jul 1, 2016
+      endDate: Dec 31, 2019
+      summary: |
+        - 負責集團旗下5間附屬公司的全盤會計賬目，包括應收應付、總賬及銀行對賬
+        - 編製每月管理報告、預算差異分析及現金流量預測，供管理層決策使用
+        - 協助年度審計工作，準備審計所需文件及回答審計師查詢
+        - 參與ERP系統（SAP）升級項目，負責會計模組的數據遷移及用戶驗收測試
+        - 處理季度利得稅暫繳稅及年度報稅事宜
+      keywords:
+        - 全盤會計
+        - 管理報告
+        - SAP
+        - 預算分析
+        - 審計協調
+  skills:
+    - name: 財務會計
+      level: Expert
+      keywords:
+        - 財務報表編製
+        - 合併報表
+        - HKFRS
+        - 管理會計
+        - 預算編製
+    - name: 稅務
+      level: Advanced
+      keywords:
+        - 利得稅
+        - 薪俸稅
+        - 稅務筹划
+        - 稅務局溝通
+    - name: 審計與內控
+      level: Advanced
+      keywords:
+        - 審計程序
+        - 內部控制
+        - 風險評估
+        - 盡職調查
+    - name: 會計軟件
+      level: Expert
+      keywords:
+        - SAP
+        - Oracle
+        - QuickBooks
+        - Excel
+        - Xero
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - 商業書寫
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 流利溝通
+  certificates:
+    - name: 香港註冊會計師 (CPA)
+      issuer: 香港會計師公會 (HKICPA)
+      date: Mar 2019
+      url: https://www.hkicpa.org.hk
+    - name: 特許公認會計師 (ACCA)
+      issuer: ACCA
+      date: Dec 2017
+      url: https://www.accaglobal.com
+    - name: 註冊內部審計師 (CIA)
+      issuer: The Institute of Internal Auditors
+      date: Jun 2021
+      url: https://www.theiia.org
+  awards:
+    - title: 年度最佳員工
+      awarder: 恒信會計師事務所有限公司
+      date: Dec 2022
+      summary: |
+        表揚在大型審計項目中的卓越領導及客戶滿意度表現。
+    - title: 院長嘉許名單
+      awarder: 香港理工大學
+      date: Jun 2015
+      summary: |
+        連續三年獲學術成績優異嘉許，以表彰在會計學課程中的卓越學術表現。
+  projects:
+    - name: SAP ERP 會計模組升級項目
+      url: https://www.chunwaigroup.com.hk/projects/sap-upgrade
+      description: 集團ERP系統會計模組升級及數據遷移
+      startDate: Mar 2018
+      endDate: Nov 2018
+      summary: |
+        - 負責協調會計部門與IT團隊，定義新系統的會計流程及報表需求
+        - 完成總賬、應收應付及固定資產模組的數據遷移及驗證
+        - 設計用戶培訓教材並主持超過20場培訓工作坊
+        - 項目成功上線，月結時間縮短30%
+      keywords:
+        - ERP
+        - SAP
+        - 數據遷移
+        - 流程優化
+  interests:
+    - name: 專業發展
+      keywords:
+        - 稅務講座
+        - 會計準則更新
+        - 財務科技
+    - name: 戶外活動
+      keywords:
+        - 行山
+        - 跑步
+        - 攝影
+  volunteer:
+    - organization: 香港會計師公會青年會員委員會
+      url: https://www.hkicpa.org.hk
+      position: 義務財務顧問
+      startDate: Sep 2021
+      summary: |
+        - 為非牟利機構提供義務財務諮詢及預算編製指導
+        - 參與籌辦「理財教育日」社區活動，向中小學生推廣基礎理財知識
+        - 協助委員會審閱年度財務報告及活動預算
+
+locale:
+  language: zh-hant-hk

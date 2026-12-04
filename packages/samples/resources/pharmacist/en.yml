@@ -1,0 +1,169 @@
+content:
+  basics:
+    name: Marcus Ellery Thompson
+    headline: Licensed Clinical Pharmacist
+    phone: "(503) 555-0182"
+    email: marcus.thompson@example.com
+    url: https://marcusthompson.example.com
+    summary: |
+      - Board-certified clinical pharmacist with 8+ years of experience across hospital and community pharmacy settings
+      - Skilled in medication therapy management, pharmacokinetic dosing, and antimicrobial stewardship
+      - Proven record of reducing adverse drug events through interdisciplinary rounding and patient counselling
+      - Detail-oriented, safety-focused, and committed to delivering evidence-based pharmaceutical care
+  location:
+    address: 418 Alder Creek Lane
+    city: Portland
+    region: Oregon
+    country: United States
+    postalCode: "97205"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marcus-thompson-pharmd
+      username: marcus-thompson-pharmd
+    - network: Twitter
+      url: https://twitter.com/mthompsonrph
+      username: mthompsonrph
+  education:
+    - institution: University of Washington
+      url: https://www.washington.edu
+      degree: Doctor
+      area: Pharmacy
+      score: "3.9"
+      startDate: Sep 1, 2011
+      endDate: Jun 1, 2015
+      courses:
+        - Pharmacotherapy
+        - Medicinal Chemistry
+        - Pharmacokinetics
+        - Pharmacology
+        - Clinical Pharmacy Practice
+        - Infectious Disease Therapeutics
+        - Pharmacy Law and Ethics
+        - Health Outcomes Research
+      summary: |
+        - Completed advanced clinical rotations in internal medicine, oncology, and ambulatory care
+        - Conducted a capstone study on anticoagulation adherence in geriatric populations
+        - Served as treasurer of the student chapter of the American Pharmacists Association
+  work:
+    - name: Providence St. Vincent Medical Center
+      url: https://www.providence.org
+      position: Clinical Pharmacist
+      startDate: Mar 1, 2018
+      summary: |
+        - Lead clinical pharmacist for a 40-bed internal medicine unit, contributing to daily multidisciplinary rounds
+        - Implemented a pharmacokinetic dosing service for vancomycin and aminoglycosides, improving therapeutic target attainment
+        - Co-chaired the antimicrobial stewardship committee, reducing broad-spectrum antibiotic days of therapy
+        - Developed patient education materials and counselling protocols for high-risk medications
+        - Precepted pharmacy residents and students on clinical rotations
+      keywords:
+        - Clinical Pharmacy
+        - Antimicrobial Stewardship
+        - Pharmacokinetics
+        - Patient Safety
+    - name: Greenleaf Community Pharmacy
+      url: https://www.greenleafpharmacy.example.com
+      position: Staff Pharmacist
+      startDate: Aug 1, 2015
+      endDate: Feb 28, 2018
+      summary: |
+        - Verified and dispensed prescriptions while ensuring compliance with state and federal regulations
+        - Delivered medication therapy management consultations to patients with chronic conditions
+        - Administered immunizations and managed vaccine inventory
+        - Trained pharmacy technicians on workflow, labeling, and inventory best practices
+        - Improved customer satisfaction scores through attentive counselling and follow-up
+      keywords:
+        - Dispensing
+        - MTM
+        - Immunization
+        - Inventory Management
+  skills:
+    - name: Clinical Practice
+      level: Expert
+      keywords:
+        - Medication Therapy Management
+        - Pharmacokinetic Dosing
+        - Antimicrobial Stewardship
+        - Anticoagulation
+    - name: Pharmacy Operations
+      level: Advanced
+      keywords:
+        - Prescription Verification
+        - Inventory Control
+        - Regulatory Compliance
+        - Immunization Delivery
+    - name: Tools and Systems
+      level: Advanced
+      keywords:
+        - Epic Willow
+        - Cerner Millennium
+        - Omnicell
+        - Pyxis
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+    - language: Spanish
+      fluency: Full Professional Proficiency
+      keywords:
+        - Patient Counselling
+        - Medical Terminology
+  certificates:
+    - name: Board Certified Pharmacotherapy Specialist (BCPS)
+      issuer: Board of Pharmacy Specialties
+      date: Nov 2017
+      url: https://www.bpsweb.org
+    - name: Licensed Pharmacist, Oregon Board of Pharmacy
+      issuer: Oregon Board of Pharmacy
+      date: Jul 2015
+      url: https://www.oregon.gov/pharmacy
+  awards:
+    - title: Pharmacist of the Year
+      awarder: Providence St. Vincent Medical Center
+      date: Dec 2021
+      summary: |
+        Recognized for outstanding contributions to antimicrobial stewardship and patient safety initiatives across the internal medicine service line.
+  publications:
+    - name: Improving Anticoagulation Adherence in Older Adults Through Structured
+        Counselling
+      publisher: Journal of the American Pharmacists Association
+      releaseDate: Apr 2019
+      url: https://www.japha.org
+      summary: |
+        - Evaluated adherence outcomes for 180 geriatric patients following a structured pharmacist-led counselling program
+        - Demonstrated a measurable reduction in missed doses and adverse events
+  projects:
+    - name: Medication Reconciliation Redesign
+      url: https://www.providence.org
+      description: An initiative to standardize medication reconciliation at hospital
+        discharge
+      startDate: Jan 2020
+      endDate: Aug 2020
+      summary: |
+        - Mapped the existing discharge workflow and identified high-risk handoff gaps
+        - Introduced a pharmacist-led reconciliation checklist adopted by three inpatient units
+        - Reduced discharge medication discrepancies in a post-implementation audit
+      keywords:
+        - Medication Reconciliation
+        - Transitions of Care
+        - Quality Improvement
+  interests:
+    - name: Outdoor Activities
+      keywords:
+        - Hiking
+        - Trail Running
+        - Kayaking
+    - name: Community Service
+      keywords:
+        - Health Fairs
+        - Vaccination Clinics
+  volunteer:
+    - organization: Oregon Health Literacy Coalition
+      url: https://www.oregonhealthliteracy.example.com
+      position: Volunteer Pharmacist
+      startDate: Jun 2016
+      summary: |
+        - Provided free medication reviews at community health fairs across the Portland metro area
+        - Educated seniors on safe medication storage, adherence, and drug interaction awareness
+        - Partnered with local clinics to support underserved populations with limited pharmacy access
+
+locale:
+  language: en

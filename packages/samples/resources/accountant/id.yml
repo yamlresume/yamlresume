@@ -1,0 +1,172 @@
+content:
+  basics:
+    name: Ratna Puspitasari
+    headline: 'Akuntan Senior | Pelaporan Keuangan & Perpajakan'
+    phone: '+62 812 3456 7890'
+    email: ratna.puspitasari@example.co.id
+    url: https://ratnapuspitasari.id
+    summary: |
+      Akuntan profesional dengan pengalaman lebih dari 8 tahun dalam pelaporan keuangan, perpajakan, dan audit internal untuk perusahaan manufaktur dan ritel. Terbiasa menyusun laporan keuangan konsolidasi sesuai PSAK, mengelola kepatuhan pajak, serta meningkatkan efisiensi proses tutup buku bulanan.
+
+      - Menguasai penyusunan laporan keuangan, rekonsiliasi, dan analisis varians.
+      - Berpengalaman memimpin tim kecil dan berkoordinasi dengan auditor eksternal.
+      - Teliti, berorientasi pada tenggat waktu, dan komunikatif dalam menjelaskan data keuangan kepada manajemen.
+  location:
+    address: Jl. Jenderal Sudirman Kav. 52-53
+    city: Jakarta
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: "12190"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ratnapuspitasari
+      username: ratnapuspitasari
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Akuntansi
+      score: "3.72"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - Akuntansi Keuangan Menengah
+        - Akuntansi Keuangan Lanjutan
+        - Akuntansi Biaya
+        - Perpajakan
+        - Audit
+        - Sistem Informasi Akuntansi
+        - Manajemen Keuangan
+        - Ekonomi Mikro dan Makro
+      summary: |
+        - Menyelesaikan studi dengan predikat cum laude dan fokus pada akuntansi keuangan serta perpajakan.
+        - Aktif dalam organisasi kemahasiswaan bidang akuntansi dan kegiatan pelatihan penyusunan laporan keuangan.
+        - Mengembangkan keterampilan analisis data keuangan melalui tugas akhir tentang pengendalian internal.
+  work:
+    - name: PT Sinar Nusantara Finansial
+      url: https://www.sinarfin.co.id
+      startDate: Jan 1, 2021
+      position: Akuntan Senior
+      summary: |
+        - Menyusun dan meninjau laporan keuangan bulanan serta laporan konsolidasi sesuai PSAK.
+        - Mengelola proses tutup buku, rekonsiliasi akun, dan analisis varians untuk manajemen.
+        - Memimpin tim berisi tiga staf akuntansi dalam penyelesaian laporan dan kepatuhan pajak.
+        - Berkoordinasi dengan auditor eksternal dan memastikan temuan audit ditindaklanjuti tepat waktu.
+        - Meningkatkan efisiensi rekonsiliasi bank melalui otomasi template dan kontrol internal.
+      keywords:
+        - Pelaporan Keuangan
+        - Konsolidasi
+        - Audit Internal
+        - Perpajakan
+    - name: PT Cahaya Mandiri Retail
+      url: https://www.cahayamandiri.co.id
+      startDate: Aug 1, 2016
+      endDate: Dec 1, 2020
+      position: Akuntan
+      summary: |
+        - Menyiapkan jurnal, buku besar, dan laporan keuangan bulanan untuk lima cabang ritel.
+        - Menangani rekonsiliasi piutang, utang, persediaan, dan kas serta memantau selisih transaksi.
+        - Menyusun SPT PPh dan PPN, menerbitkan e-Faktur, dan memastikan kepatuhan administrasi pajak.
+        - Membantu proses audit tahunan dan penyusunan dokumentasi pendukung laporan keuangan.
+      keywords:
+        - Rekonsiliasi
+        - PPh
+        - PPN
+        - e-Faktur
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa Ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 620
+        - Komunikasi Bisnis
+  skills:
+    - name: Akuntansi Keuangan
+      level: Expert
+      keywords:
+        - Standar Akuntansi Keuangan
+        - PSAK
+        - Konsolidasi
+        - Laporan Keuangan
+    - name: Perpajakan
+      level: Advanced
+      keywords:
+        - PPh
+        - PPN
+        - SPT
+        - e-Faktur
+    - name: Audit dan Pengendalian
+      level: Advanced
+      keywords:
+        - Audit Internal
+        - Pengendalian Internal
+        - Manajemen Risiko
+    - name: Perangkat Lunak Akuntansi
+      level: Advanced
+      keywords:
+        - SAP
+        - Accurate
+        - Microsoft Excel
+        - Xero
+  awards:
+    - title: Penghargaan Kinerja Terbaik
+      awarder: PT Sinar Nusantara Finansial
+      date: Dec 2022
+      summary: |
+        Diberikan atas kontribusi dalam mempercepat proses tutup buku bulanan dan meningkatkan akurasi laporan keuangan konsolidasi.
+  certificates:
+    - name: Brevet A & B
+      url: https://www.iaiglobal.or.id
+      issuer: Ikatan Akuntan Indonesia
+      date: Mar 2018
+    - name: Sertifikasi Pengadaan Barang dan Jasa
+      url: https://www.lkpp.go.id
+      issuer: LKPP
+      date: Aug 2019
+  publications:
+    - publisher: Jurnal Akuntansi Indonesia
+      url: https://www.jurnalakuntansiindonesia.id/artikel/rekonsiliasi-pajak-ritel
+      name: Praktik Rekonsiliasi Pajak untuk Perusahaan Ritel
+      releaseDate: Apr 2023
+      summary: |
+        - Membahas langkah praktis rekonsiliasi antara laporan keuangan komersial dan fiskal.
+        - Memberikan contoh kontrol internal untuk mengurangi selisih pajak pada transaksi ritel.
+        - Menjelaskan pentingnya dokumentasi pendukung dalam menghadapi pemeriksaan pajak.
+  projects:
+    - name: Otomasi Rekonsiliasi Bank
+      description: Inisiatif internal untuk mengotomatisasi rekonsiliasi bank bulanan.
+      startDate: Feb 2022
+      endDate: Nov 2023
+      summary: |
+        - Merancang template otomatis untuk mencocokkan mutasi bank dengan buku besar.
+        - Mengurangi waktu rekonsiliasi bulanan hingga 40 persen.
+        - Meningkatkan akurasi pencatatan kas dan mempermudah audit internal.
+      keywords:
+        - Otomasi
+        - Rekonsiliasi
+        - Efisiensi
+  interests:
+    - name: Keuangan Pribadi
+      keywords:
+        - Perencanaan Investasi
+        - Anggaran Rumah Tangga
+    - name: Olahraga
+      keywords:
+        - Lari
+        - Bersepeda
+  volunteer:
+    - organization: Ikatan Akuntan Indonesia
+      url: https://www.iaiglobal.or.id
+      position: Relawan Pengajar Akuntansi
+      startDate: Jan 2019
+      endDate: Dec 2023
+      summary: |
+        - Mengajar dasar akuntansi dan penyusunan laporan keuangan bagi pelaku usaha kecil.
+        - Menyusun modul pelatihan sederhana tentang pencatatan transaksi dan pengelolaan kas.
+        - Membantu peserta memahami kewajiban perpajakan dasar secara praktis.
+
+locale:
+  language: id

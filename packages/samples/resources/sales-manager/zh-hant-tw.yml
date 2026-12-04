@@ -1,0 +1,205 @@
+content:
+  basics:
+    name: 陳志豪
+    headline: 資深業務經理 | B2B 企業解決方案
+    phone: "+886 912 345 678"
+    email: chihhao.chen@example.com
+    url: https://www.chihhao-chen.com
+    summary: |
+      具備 10 年以上 B2B 業務開發與團隊管理經驗的業務經理，專精於科技與軟體解決方案銷售。擅長制定市場策略、領導業務團隊達成營收目標，並建立長期客戶夥伴關係。
+
+      - 曾帶領 12 人業務團隊，連續三年達成 120% 以上業績目標
+      - 精通客戶關係管理（CRM）與銷售流程優化，提升成交率 35%
+      - 擅長跨部門協作，與產品、行銷及技術團隊緊密合作，推動解決方案落地
+      - 具備卓越的談判技巧與商業敏銳度，成功簽下多家 Fortune 500 客戶
+  location:
+    address: 台北市信義區松仁路100號
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: "110"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chihhao-chen
+      username: chihhao-chen
+    - network: Twitter
+      url: https://twitter.com/chihhao_chen
+      username: chihhao_chen
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Bachelor
+      area: 企業管理學系
+      score: "3.9/4.0"
+      startDate: Sep 1, 2008
+      endDate: Jun 30, 2012
+      courses:
+        - 行銷管理
+        - 財務管理
+        - 組織行為
+        - 策略管理
+        - 商業分析
+        - 消費者行為
+      summary: |
+        - 主修企業管理，副修國際貿易
+        - 畢業專題研究「台灣科技業 B2B 銷售模式之轉型」
+        - 曾獲書卷獎兩次，並擔任系學會公關長
+  work:
+    - name: 台灣雲端科技股份有限公司
+      url: https://www.twcloudtech.com
+      position: 業務經理
+      startDate: Jan 1, 2020
+      summary: |
+        - 領導 12 人業務團隊，負責企業級 SaaS 解決方案銷售
+        - 制定年度業務策略與目標，連續三年達成 120% 以上業績
+        - 開發新市場與通路，成功拓展製造業與金融業客戶群
+        - 優化銷售流程與 CRM 系統，提升團隊效率與成交率 35%
+        - 與產品及行銷團隊協作，推動新產品上市與市場定位
+      keywords:
+        - B2B銷售
+        - 團隊領導
+        - 客戶關係管理
+        - 業績成長
+        - 市場開發
+    - name: 智匯資訊股份有限公司
+      url: https://www.zhihui-info.com
+      position: 資深業務專員
+      startDate: Jul 1, 2015
+      endDate: Dec 31, 2019
+      summary: |
+        - 負責大中華區企業客戶開發與維護，年度業績達 8,000 萬元
+        - 成功簽下 20 家以上中大型企業客戶，包括多家上市櫃公司
+        - 協助推動解決方案銷售，提升客戶續約率至 90%
+        - 指導新進業務專員，協助團隊達成季度目標
+      keywords:
+        - 企業客戶開發
+        - 解決方案銷售
+        - 客戶續約
+        - 大中華區
+    - name: 宏遠貿易有限公司
+      url: https://www.hongyuan-trade.com
+      position: 業務專員
+      startDate: Jul 1, 2012
+      endDate: Jun 30, 2015
+      summary: |
+        - 負責國內外客戶訂單處理與業務推廣
+        - 開發 50 家以上新客戶，提升年度營收 25%
+        - 參與國際商展，拓展東南亞市場
+      keywords:
+        - 業務推廣
+        - 客戶開發
+        - 國際貿易
+  skills:
+    - name: 銷售策略
+      level: Expert
+      keywords:
+        - B2B銷售
+        - 市場分析
+        - 競爭策略
+        - 目標設定
+    - name: 客戶關係管理
+      level: Expert
+      keywords:
+        - CRM
+        - 客戶維繫
+        - 客戶開發
+        - 滿意度管理
+    - name: 團隊領導
+      level: Advanced
+      keywords:
+        - 團隊激勵
+        - 績效管理
+        - 人才培育
+        - 跨部門協作
+    - name: 談判技巧
+      level: Advanced
+      keywords:
+        - 商業談判
+        - 合約協商
+        - 價格策略
+    - name: 數據分析
+      level: Intermediate
+      keywords:
+        - Excel
+        - Salesforce
+        - Tableau
+        - 銷售預測
+  languages:
+    - language: Mandarin
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+        - 商業溝通
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - 商務談判
+        - 國際業務
+  awards:
+    - title: 年度最佳業務經理
+      date: Dec 2022
+      awarder: 台灣雲端科技股份有限公司
+      summary: |
+        表揚帶領團隊連續三年超標達成業績目標，並成功拓展新市場。
+    - title: 業務卓越獎
+      date: Jan 2019
+      awarder: 智匯資訊股份有限公司
+      summary: |
+        年度業績排名第一，客戶續約率達 95%。
+  certificates:
+    - name: 國際專案管理師 (PMP)
+      issuer: Project Management Institute
+      date: Mar 2021
+      url: https://www.pmi.org/certifications/project-management-pmp
+    - name: 銷售管理認證
+      issuer: 台灣商業總會
+      date: Jun 2018
+      url: https://www.roccoc.org.tw
+  publications:
+    - name: B2B 銷售數位轉型：從流程優化到客戶體驗
+      publisher: 商業周刊
+      releaseDate: Aug 2023
+      url: https://www.businessweekly.com.tw
+      summary: |
+        探討科技業如何透過 CRM 與數據分析提升銷售效率，並分享實務案例。
+  projects:
+    - name: CRM 系統導入與銷售流程優化
+      startDate: Mar 2021
+      endDate: Sep 2021
+      description: 帶領團隊導入 Salesforce CRM，重新設計銷售流程。
+      summary: |
+        - 主導需求訪談與流程盤點，定義 15 項關鍵銷售指標
+        - 協同 IT 部門完成系統客製化與資料遷移
+        - 培訓 30 位業務同仁，提升系統使用率至 95%
+        - 導入後成交率提升 25%，平均銷售週期縮短 20%
+      keywords:
+        - CRM
+        - 銷售流程
+        - 數位轉型
+      url: https://www.twcloudtech.com/crm-project
+  interests:
+    - name: 高爾夫球
+      keywords:
+        - 休閒運動
+        - 商務聯誼
+    - name: 閱讀
+      keywords:
+        - 商業管理
+        - 歷史傳記
+    - name: 旅行
+      keywords:
+        - 文化探索
+        - 美食體驗
+  volunteer:
+    - organization: 台灣業務與行銷協會
+      url: https://www.tsma.org.tw
+      position: 理事
+      startDate: Jan 2022
+      summary: |
+        - 擔任理事，參與協會年度策略規劃與活動籌辦
+        - 主辦「B2B 銷售趨勢論壇」，吸引 200 位業界人士參與
+        - 協助建立青年業務人才培育計畫
+
+locale:
+  language: zh-hant-tw

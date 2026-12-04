@@ -1,0 +1,222 @@
+content:
+  basics:
+    name: 高橋 圭介
+    headline: '法人営業マネージャー | B2B SaaS事業成長'
+    phone: '+81 90-1234-5678'
+    email: keisuke.takahashi@example.jp
+    url: https://www.keisuke-takahashi.jp
+    summary: |
+      - B2B SaaS領域で12年以上の法人営業経験を持ち、直近6年は営業マネージャーとして組織をリード
+      - 新規開拓から大型商談、既存顧客深耕まで一貫した営業プロセスを設計し、チーム売上を3年で2.2倍に拡大
+      - データに基づくパイプライン管理とコーチングを重視し、若手営業の立ち上げと定着を支援
+      - 英語での商談・契約交渉が可能で、海外拠点やグローバル顧客との折衝経験も豊富
+      - 顧客課題の本質を捉えたソリューション提案と、現場を巻き込むリーダーシップに強み
+  location:
+    address: 東京都千代田区丸の内1-2-3
+    city: 千代田区
+    region: 東京都
+    country: Japan
+    postalCode: '100-0005'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/keisuke-takahashi-sales
+      username: keisuke-takahashi-sales
+    - network: Twitter
+      url: https://twitter.com/keisuke_sales
+      username: keisuke_sales
+  education:
+    - institution: 慶應義塾大学
+      url: https://www.keio.ac.jp/
+      degree: Bachelor
+      area: 商学部 商学科
+      score: '3.7/4.0'
+      startDate: 'Apr 1, 2005'
+      endDate: 'Mar 31, 2009'
+      courses:
+        - マーケティング論
+        - 消費者行動論
+        - 企業戦略論
+        - 財務会計
+        - 組織行動学
+        - 国際経営論
+      summary: |
+        - マーケティングと企業戦略を中心に履修し、顧客価値の創造と競争優位性について学ぶ
+        - ゼミではB2B企業の営業戦略に関する事例研究に取り組み、チームで成果発表を実施
+        - 海外提携校との合同プログラムに参加し、異文化環境でのコミュニケーション力を養う
+  work:
+    - name: 株式会社クラウドブリッジ
+      url: https://www.cloudbridge.co.jp
+      position: 営業本部 営業マネージャー
+      startDate: 'Apr 1, 2019'
+      summary: |
+        - エンタープライズ向けB2B SaaSの営業チームを統括し、年間売上目標120%達成を3期連続で実現
+        - 営業プロセスの標準化とCRM活用を推進し、商談化率を18%から27%へ改善
+        - 新規開拓担当・インサイドセールス・カスタマーサクセス間の連携体制を構築し、顧客ライフサイクル全体の収益を拡大
+        - メンバー12名の採用・育成・評価を担当し、若手営業の早期戦力化を支援
+        - 大型商談では自らエグゼクティブスポンサーとして顧客経営層と折衝し、複数年契約の獲得をリード
+      keywords:
+        - 法人営業
+        - チームマネジメント
+        - 収益成長
+        - Salesforce
+        - エンタープライズ
+    - name: 株式会社日本ビジネスソリューションズ
+      url: https://www.nbs-solutions.co.jp
+      position: シニアアカウントエグゼクティブ
+      startDate: 'Apr 1, 2014'
+      endDate: 'Mar 31, 2019'
+      summary: |
+        - 製造業・流通業向けに業務改善ソリューションを提案し、年間売上目標を5期連続で達成
+        - 新規顧客開拓と既存顧客のアップセルを両立し、担当ポートフォリオの売上を2.4倍に拡大
+        - 顧客の経営課題をヒアリングし、ROI試算を含む提案書を作成して意思決定層へのプレゼンテーションを実施
+        - 海外拠点との共同提案プロジェクトに参画し、英語での商談・契約交渉を担当
+      keywords:
+        - ソリューション営業
+        - 新規開拓
+        - アップセル
+        - 英語商談
+        - ROI提案
+    - name: 株式会社東都商事
+      url: https://www.toto-shoji.co.jp
+      position: 法人営業担当
+      startDate: 'Apr 1, 2009'
+      endDate: 'Mar 31, 2014'
+      summary: |
+        - 中小企業向けに事務機器・IT関連商材の法人営業を担当し、新規顧客を年間45社開拓
+        - テレアポから訪問、提案、クロージングまでの営業活動を一貫して実施
+        - 顧客データベースを整備し、定期的なフォローアップによるリピート受注率の向上に貢献
+      keywords:
+        - 新規開拓
+        - テレアポ
+        - 法人営業
+        - 顧客管理
+  skills:
+    - name: 法人営業
+      level: Expert
+      keywords:
+        - 新規開拓
+        - 既存顧客深耕
+        - ソリューション営業
+        - 大型商談
+        - パイプライン管理
+    - name: 営業マネジメント
+      level: Advanced
+      keywords:
+        - 採用・育成
+        - 目標管理
+        - コーチング
+        - 組織設計
+        - 予実管理
+    - name: データ分析・CRM
+      level: Advanced
+      keywords:
+        - Salesforce
+        - Tableau
+        - HubSpot
+        - Excel
+        - 売上予測
+    - name: 語学・折衝
+      level: Advanced
+      keywords:
+        - 英語商談
+        - 海外顧客
+        - 契約交渉
+        - プレゼンテーション
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 日本語
+        - ビジネス文書
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 935
+        - 英語商談
+    - language: Chinese
+      fluency: Limited Working Proficiency
+      keywords:
+        - 日常会話
+  awards:
+    - title: 年間最優秀営業マネージャー
+      date: 'Feb 2023'
+      awarder: 株式会社クラウドブリッジ
+      summary: |
+        - チーム売上目標の達成率とメンバー育成への貢献が評価され、全社表彰を受賞
+        - 前年比135%の売上成長を実現し、顧客満足度調査でも部門トップの評価を獲得
+    - title: プレジデントクラブ 2021
+      date: 'Jan 2022'
+      awarder: 株式会社クラウドブリッジ
+      summary: |
+        - 年間を通じて卓越した営業成果を上げた上位5%のメンバーとして選出
+        - 大型エンタープライズ案件の獲得と、新規開拓プロセスの改善への貢献が評価される
+  certificates:
+    - name: Salesforce Certified Sales Cloud Consultant
+      issuer: Salesforce
+      date: 'Aug 2021'
+      url: https://trailhead.salesforce.com/credentials/salescloudconsultant
+    - name: 日商簿記2級
+      issuer: 日本商工会議所
+      date: 'Nov 2010'
+      url: https://www.kentei.ne.jp/bookkeeping
+  publications:
+    - name: B2B営業におけるデータドリブンなパイプライン管理
+      publisher: 販促会議
+      releaseDate: 'Jun 2023'
+      url: https://www.hanbai-kaigi.jp/example-article
+      summary: |
+        - 営業組織の生産性向上に向けたCRMデータの活用方法を解説
+        - 商談ステージの定義と売上予測精度の改善事例を紹介
+        - 営業マネージャー向けの実践的な指標設計を提言
+  projects:
+    - name: エンタープライズ営業プロセス改革
+      url: https://www.cloudbridge.co.jp/case-study/enterprise-sales-transformation
+      description: 大手製造業向けに商談プロセスを標準化した社内改革プロジェクト
+      startDate: 'Jan 2022'
+      endDate: 'Dec 2022'
+      summary: |
+        - 営業・マーケティング・カスタマーサクセスの役割を再定義し、商談ステージごとの責任とKPIを明確化
+        - CRMデータの入力品質を改善し、売上予測の精度を従来比20ポイント向上
+        - 営業担当向けの商談ガイドとテンプレートを整備し、チーム全体の提案品質を底上げ
+      keywords:
+        - 営業プロセス
+        - CRM
+        - 売上予測
+        - 組織改革
+    - name: 新規開拓プレイブック策定
+      url: https://www.cloudbridge.co.jp/case-study/sales-playbook
+      description: 中小企業向けB2B SaaSの新規開拓手法を標準化したプロジェクト
+      startDate: 'Apr 2020'
+      endDate: 'Mar 2021'
+      summary: |
+        - ターゲットセグメントの定義からアプローチ方法、商談トークまでをプレイブック化
+        - インサイドセールスとフィールドセールスの分業体制を設計し、商談化率を16%向上
+        - 新人営業の立ち上がり期間を平均3か月短縮
+      keywords:
+        - 新規開拓
+        - プレイブック
+        - インサイドセールス
+        - 営業育成
+  interests:
+    - name: ランニング
+      keywords:
+        - フルマラソン
+        - 週末練習
+        - 大会出場
+    - name: 読書
+      keywords:
+        - 経営書
+        - 行動経済学
+        - 歴史小説
+  volunteer:
+    - organization: 一般社団法人 次世代営業人材育成協会
+      url: https://www.sales-education.or.jp/
+      position: メンター
+      startDate: 'Apr 1, 2021'
+      summary: |
+        - 営業職を目指す学生や若手社会人に対して、商談ロールプレイとキャリア相談を実施
+        - 年4回の営業基礎講座に講師として参加し、実践的な提案スキルの指導を担当
+        - 若手営業コミュニティの運営を支援し、業界を越えた学び合いの場を創出
+
+locale:
+  language: ja

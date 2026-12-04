@@ -1,0 +1,202 @@
+content:
+  basics:
+    name: 佐藤 美咲
+    headline: 病院薬剤師・臨床薬学専門家
+    phone: '+81 3-1234-5678'
+    email: misaki.sato@example.jp
+    url: https://misaki-sato-pharm.example.jp
+    summary: |
+      - 6年制薬学課程を修了し、薬剤師免許を取得した臨床志向の病院薬剤師
+      - 入院・外来・在宅医療を通じて、服薬指導、薬物療法管理、多職種連携を実践
+      - 抗がん剤無菌調製や副作用モニタリング、医薬品情報評価に強み
+      - 後進指導と医療安全研修の企画・運営経験を有し、チーム医療に貢献
+  location:
+    address: 東京都渋谷区神南1-2-3
+    city: 渋谷区
+    region: 東京都
+    country: Japan
+    postalCode: '150-0041'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/misaki-sato-pharm
+      username: misaki-sato-pharm
+    - network: Twitter
+      url: https://twitter.com/misaki_pharm
+      username: misaki_pharm
+  education:
+    - institution: 東京薬科大学
+      url: https://www.toyaku.ac.jp
+      degree: Bachelor
+      area: 薬学
+      score: '3.8/4.0'
+      startDate: 'Apr 1, 2008'
+      endDate: 'Mar 31, 2014'
+      courses:
+        - 薬理学
+        - 薬物動態学
+        - 臨床薬学
+        - 病態生理学
+        - 医薬品情報学
+        - 製剤学
+        - 医療倫理学
+        - 感染症治療学
+      summary: |
+        - 薬物療法の基礎から臨床応用までを体系的に学習
+        - 学内実習および病院・薬局実務実習で調剤と服薬指導を経験
+        - 卒業研究では高齢者の多剤併用と服薬アドヒアランスを調査
+  work:
+    - name: みなと中央総合病院
+      url: https://www.minato-chuo-hp.example.jp
+      position: 病院薬剤師
+      startDate: 'Apr 1, 2014'
+      endDate: 'Mar 31, 2019'
+      summary: |
+        - 入院・外来処方箋の調剤、監査、交付を担当し、調剤過誤の防止に貢献
+        - 入院患者への服薬指導や退院時指導を実施し、服薬アドヒアランスを支援
+        - 抗がん剤の無菌調製とレジメン監査に従事し、安全な薬物療法を推進
+        - 病棟薬剤業務で医師・看護師と連携し、副作用モニタリングと処方提案を実施
+        - 院内感染対策チームの抗菌薬適正使用ラウンドに参加
+      keywords:
+        - 入院調剤
+        - 服薬指導
+        - 抗がん剤調製
+        - 病棟薬剤業務
+        - 抗菌薬適正使用
+    - name: さくら在宅クリニック
+      url: https://www.sakura-zaitaku.example.jp
+      position: 管理薬剤師
+      startDate: 'Apr 1, 2019'
+      summary: |
+        - 在宅患者への訪問薬剤管理指導を実施し、服薬状況と副作用を継続的に評価
+        - 多職種カンファレンスで薬学的見解を提供し、処方変更や服薬支援策を提案
+        - 医療安全対策委員会を主導し、ヒヤリハット分析と再発防止研修を企画
+        - 後進薬剤師の実務指導および薬学生の実習指導を担当
+        - 地域薬剤師会との連携を通じて、災害時の医薬品供給体制整備に参画
+      keywords:
+        - 在宅医療
+        - 訪問薬剤管理指導
+        - 多職種連携
+        - 医療安全
+        - 後進育成
+  skills:
+    - name: 臨床薬学
+      level: Expert
+      keywords:
+        - 服薬指導
+        - 薬物療法管理
+        - 副作用モニタリング
+        - チーム医療
+    - name: 調剤・製剤
+      level: Advanced
+      keywords:
+        - 無菌調製
+        - 抗がん剤調製
+        - 一包化
+        - 監査
+    - name: 在宅医療
+      level: Advanced
+      keywords:
+        - 訪問薬剤管理指導
+        - 地域連携
+        - 医療安全
+        - 服薬支援
+    - name: 医薬品情報
+      level: Advanced
+      keywords:
+        - 文献検索
+        - エビデンス評価
+        - 添付文書管理
+    - name: 電子カルテ
+      level: Intermediate
+      keywords:
+        - オーダー入力
+        - 薬歴管理
+        - データ分析
+    - name: 後進育成
+      level: Advanced
+      keywords:
+        - 実習指導
+        - 研修企画
+        - フィードバック
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 日本語母語
+        - 医療面接
+        - 文書作成
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL iBT 105
+        - 医学英語論文読解
+        - プレゼンテーション
+  awards:
+    - title: 日本病院薬剤師会 学術奨励賞
+      date: 'Nov 2021'
+      awarder: 日本病院薬剤師会
+      summary: |
+        在宅高齢者の服薬支援と多職種連携に関する研究発表が評価され受賞。
+  certificates:
+    - name: 薬剤師免許
+      issuer: 厚生労働省
+      date: 'Jun 2014'
+    - name: 日病薬病院薬学認定薬剤師
+      issuer: 日本病院薬剤師会
+      date: 'Apr 2019'
+      url: https://www.jshp.or.jp/
+    - name: がん薬物療法専門薬剤師
+      issuer: 日本病院薬剤師会
+      date: 'Oct 2022'
+      url: https://www.jshp.or.jp/
+  publications:
+    - name: 在宅高齢者における多職種連携服薬支援の効果検証
+      publisher: 日本病院薬剤師会雑誌
+      releaseDate: 'Dec 2021'
+      url: https://www.jshp.or.jp/publication/
+      summary: |
+        - 訪問薬剤管理指導を受ける高齢者の服薬アドヒアランスと有害事象を後方視的に調査
+        - 多職種連携による服薬支援が入院回避とQOL向上に寄与する可能性を示唆
+        - 地域包括ケアにおける薬剤師の役割と課題を考察
+  projects:
+    - name: 在宅服薬支援アプリ導入プロジェクト
+      url: https://www.sakura-zaitaku.example.jp/project
+      description: 在宅患者の服薬アドヒアランス向上を目指したアプリ導入
+      startDate: 'Apr 2020'
+      endDate: 'Mar 2022'
+      summary: |
+        - 服薬提醒、症状記録、薬剤師への相談機能を備えたアプリを導入
+        - 患者・家族向けの操作研修と服薬指導資料を作成
+        - 導入前後で服薬忘れ件数と患者満足度を比較し、運用改善を実施
+      keywords:
+        - 在宅医療
+        - 服薬支援
+        - デジタルヘルス
+  interests:
+    - name: 登山
+      keywords:
+        - 低山ハイキング
+        - テント泊
+        - 山岳写真
+    - name: 読書
+      keywords:
+        - 医療ノンフィクション
+        - 日本の近代文学
+        - 科学史
+    - name: 料理
+      keywords:
+        - 発酵食品
+        - 減塩レシピ
+        - お弁当
+  volunteer:
+    - organization: 渋谷区薬剤師会
+      url: https://www.shibuya-yaku.or.jp/
+      position: 災害医療支援ボランティア
+      startDate: 'May 2018'
+      summary: |
+        - 地域防災訓練で医薬品供給および服薬支援の模擬訓練を担当
+        - 災害時用医薬品リストの見直しと備蓄品管理を支援
+        - 住民向けの薬に関する相談会に参加し、健康リテラシー向上に貢献
+
+locale:
+  language: ja

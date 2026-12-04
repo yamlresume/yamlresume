@@ -1,0 +1,216 @@
+content:
+  basics:
+    name: 陳偉明
+    headline: '資深招聘顧問 | 科技與金融人才招募'
+    phone: '+852 9123 4567'
+    email: waiming.chan@talentbridgehk.com
+    url: https://www.talentbridgehk.com/consultants/waiming-chan
+    summary: |
+      具備十年以上科技與金融行業招聘經驗，專注於中高層人才搜尋、僱主品牌及人才市場分析。
+
+      - 熟悉香港、大灣區及亞太區人才市場，能獨立管理由需求分析至入職跟進的完整招聘流程
+      - 擅長運用數據分析及人才地圖，為客戶制定具競爭力的人才策略
+      - 重視候選人體驗與長期關係，累積超過 500 位專業人士網絡
+  location:
+    address: 中環皇后大道中 88 號 18 樓
+    city: 香港
+    region: 香港島
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chanwaiming
+      username: chanwaiming
+    - network: Medium
+      url: https://medium.com/@chanwaiming
+      username: chanwaiming
+  education:
+    - institution: 香港中文大學
+      url: https://www.cuhk.edu.hk
+      degree: Master
+      area: 人力資源管理
+      score: '3.8'
+      startDate: Sep 1, 2012
+      endDate: Jun 30, 2014
+      courses:
+        - 策略人力資源管理
+        - 組織行為與領導力
+        - 薪酬與績效管理
+        - 人才分析與人力規劃
+        - 僱傭法與合規
+      summary: |
+        - 主修人力資源管理，深入研究人才策略、組織發展及薪酬制度設計
+        - 透過案例分析及企業項目，建立以數據支援人力資源決策的能力
+        - 畢業論文探討金融業人才留任因素，獲學院嘉許
+    - institution: 香港大學
+      url: https://www.hku.hk
+      degree: Bachelor
+      area: 心理學
+      score: '3.6'
+      startDate: Sep 1, 2008
+      endDate: Jun 30, 2011
+      courses:
+        - 社會心理學
+        - 認知心理學
+        - 研究方法與統計
+        - 組織心理學
+        - 消費者行為
+      summary: |
+        - 建立心理學研究及行為分析基礎，有助理解候選人動機與團隊適配度
+        - 曾參與校內職業輔導計劃，協助同學規劃實習及求職方向
+  work:
+    - name: 博盛人才顧問有限公司
+      url: https://www.boshengcareers.com.hk
+      position: 資深招聘顧問
+      startDate: Jan 1, 2020
+      summary: |
+        - 帶領三人招聘團隊，專責科技、金融及專業服務行業的中高層職位
+        - 與客戶管理層合作界定人才需求，設計搜尋策略及面試評估框架
+        - 每年完成超過 40 個中高層職位，候選人首年留任率達 92%
+        - 建立亞太區人才地圖及候選人資料庫，縮短平均招聘週期 25%
+        - 培訓初級顧問，制定標準化候選人體驗流程
+      keywords:
+        - 高管搜尋
+        - 人才策略
+        - 客戶管理
+        - 團隊領導
+        - 招聘流程優化
+    - name: 寰宇人力資源顧問
+      url: https://www.universalhr.com.hk
+      position: 招聘顧問
+      startDate: Mar 1, 2015
+      endDate: Dec 31, 2019
+      summary: |
+        - 負責香港及華南地區的科技及金融職位招聘，涵蓋產品、工程、風險及合規領域
+        - 主動發掘被動候選人，透過市場研究及人脈網絡建立人才管道
+        - 協助客戶優化職位描述及面試流程，提升 offer 接受率至 85%
+        - 定期向客戶匯報市場薪酬趨勢及人才供需分析
+      keywords:
+        - 人才搜尋
+        - 市場研究
+        - 薪酬分析
+        - 候選人評估
+        - 科技招聘
+    - name: 駿豐金融集團
+      url: https://www.junfengfinancial.com.hk
+      position: 人力資源助理
+      startDate: Jul 1, 2014
+      endDate: Feb 28, 2015
+      summary: |
+        - 支援招聘行政工作，包括職位刊登、面試安排及候選人資料整理
+        - 協助校園招聘活動及實習生計劃，處理超過 300 份申請
+        - 維護人力資源系統資料，確保招聘紀錄準確及合規
+      keywords:
+        - 招聘行政
+        - 校園招聘
+        - 人力資源系統
+  skills:
+    - name: 人才招募
+      level: Expert
+      keywords:
+        - 全流程招聘
+        - 高管搜尋
+        - 被動候選人發掘
+        - 人才盤點
+        - 薪酬談判
+    - name: 客戶與市場洞察
+      level: Advanced
+      keywords:
+        - 客戶關係管理
+        - 市場薪酬分析
+        - 人才地圖
+        - 僱主品牌
+        - 需求分析
+    - name: 人力資源科技
+      level: Advanced
+      keywords:
+        - 申請人追蹤系統
+        - 人才搜尋平台
+        - 數據儀表板
+        - 客戶關係管理
+        - 招聘分析
+    - name: 溝通與影響力
+      level: Expert
+      keywords:
+        - 跨文化溝通
+        - 談判技巧
+        - 公開演講
+        - 導師指導
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 8.0
+        - 商業寫作
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 普通話水平測試二級甲等
+  awards:
+    - title: 年度最佳招聘顧問
+      awarder: 香港人力資源管理學會
+      date: Nov 2021
+      summary: |
+        表揚在科技及金融行業中高層招聘的卓越表現，以及對候選人體驗和客戶服務的持續投入。
+  certificates:
+    - name: 全球人力資源專業人士認證 (GPHR)
+      issuer: 人力資源認證協會
+      date: Aug 2018
+      url: https://www.hrci.org/certifications
+  publications:
+    - name: 科技人才招聘的五大趨勢
+      publisher: 香港人力資源雜誌
+      releaseDate: Mar 2023
+      url: https://www.hkhrjournal.com/insights/tech-talent-trends
+      summary: |
+        - 分析香港科技人才市場的供需變化及薪酬走勢
+        - 探討混合辦公、技能導向招聘及僱主品牌對人才吸引力的影響
+        - 提出企業建立長期人才管道的實務建議
+  projects:
+    - name: 粵港澳大灣區人才庫建置計劃
+      url: https://www.boshengcareers.com.hk/projects/gba-talent-pool
+      description: 建立跨區域候選人資料庫，支援科技及金融客戶的長期招聘需求
+      startDate: Feb 1, 2022
+      endDate: Nov 30, 2022
+      summary: |
+        - 統籌大灣區六個城市的候選人 mapping，覆蓋軟件工程、數據及風險管理職能
+        - 設計候選人標籤及評分機制，提升職位與人才配對效率
+        - 與客戶人力資源團隊定期檢視人才庫健康度及招聘轉化率
+        - 項目完成後，客戶平均招聘週期縮短 20%
+      keywords:
+        - 大灣區
+        - 人才地圖
+        - 資料庫建置
+        - 招聘分析
+  interests:
+    - name: 運動
+      keywords:
+        - 馬拉松
+        - 游泳
+        - 遠足
+    - name: 攝影
+      keywords:
+        - 紀實攝影
+        - 城市景觀
+  volunteer:
+    - organization: 香港青年協會
+      url: https://www.hkfyg.org.hk
+      position: 職涯規劃導師
+      startDate: Sep 1, 2017
+      summary: |
+        - 為大專生及初職青年提供履歷指導、模擬面試及職涯規劃建議
+        - 協助舉辦行業分享會及招聘工作坊，每年服務超過 100 名青年
+        - 與社工及企業義工合作，設計針對基層青年的職場準備活動
+  references:
+    - name: 李美玲
+      relationship: 博盛人才顧問有限公司 董事總經理
+      email: mlee@boshengcareers.com.hk
+      phone: '+852 9876 5432'
+      summary: |
+        陳偉明具備出色的客戶洞察及人才判斷能力，能有效帶領團隊交付高質量招聘項目，是值得信賴的招聘夥伴。
+
+locale:
+  language: zh-hant-hk

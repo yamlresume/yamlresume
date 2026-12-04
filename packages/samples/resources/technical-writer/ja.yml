@@ -1,0 +1,195 @@
+content:
+  basics:
+    name: 佐藤 美咲
+    headline: テクニカルライター / ドキュメントエンジニア
+    phone: "+81 90-1234-5678"
+    email: misaki.sato@example.jp
+    url: https://misaki-sato.example.jp
+    summary: |
+      - ソフトウェア製品のユーザーガイド、APIリファレンス、リリースノートを一貫して作成してきたテクニカルライターです。
+      - エンジニアと協働し、複雑な技術情報を読み手に寄り添った明確なドキュメントへ変換します。
+      - Docs-as-Code、Markdown、DITA、CI/CDを活用したドキュメント公開プロセスに強みがあります。
+      - 日本語ネイティブで、英語での技術取材とレビューにも対応できます。
+  location:
+    address: 東京都渋谷区神宮前1-2-3
+    city: 渋谷区
+    region: 東京都
+    country: Japan
+    postalCode: "150-0001"
+  profiles:
+    - network: GitHub
+      url: https://github.com/misaki-sato-docs
+      username: misaki-sato-docs
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/misaki-sato-docs
+      username: misaki-sato-docs
+    - network: Twitter
+      url: https://twitter.com/misaki_docs
+      username: misaki_docs
+  education:
+    - institution: 東京外国語大学
+      url: https://www.tufs.ac.jp/
+      degree: Bachelor
+      area: 英語英文学
+      score: "3.7"
+      startDate: Apr 1, 2012
+      endDate: Mar 31, 2016
+      courses:
+        - 英語文献講読
+        - 言語学概論
+        - 科学技術英語
+        - 情報リテラシー
+        - メディア翻訳演習
+      summary: |
+        - 英語による技術文書の読解と翻訳を中心に学び、科学技術英語の表現を体系的に習得
+        - 卒業研究では、ソフトウェアマニュアルの平易化に関する事例研究を実施
+  work:
+    - name: 株式会社クラウドスケール
+      startDate: Apr 1, 2022
+      position: シニアテクニカルライター
+      summary: |
+        - SaaS製品の管理者ガイド、APIリファレンス、チュートリアルを企画・執筆し、月間10万PVのヘルプセンターを運用
+        - プロダクトマネージャー、エンジニア、カスタマーサポートと連携し、リリースごとのドキュメント要件を定義
+        - Markdownと静的サイトジェネレーターを導入し、レビューと公開のリードタイムを40%短縮
+        - 用語集とスタイルガイドを整備し、執筆品質の標準化と新人ライターの育成を担当
+      keywords:
+        - テクニカルライティング
+        - APIドキュメント
+        - Docs-as-Code
+        - スタイルガイド
+    - name: 株式会社データブリッジ
+      startDate: Apr 1, 2018
+      endDate: Mar 31, 2022
+      position: テクニカルライター
+      summary: |
+        - 業務用データ分析ツールの操作マニュアル、FAQ、リリースノートを日本語・英語で作成
+        - 海外拠点のエンジニアと英語で仕様確認を行い、翻訳ベンダーへの指示と品質チェックを担当
+        - DITA XMLへの移行プロジェクトに参加し、トピック再利用による翻訳コスト削減に貢献
+      keywords:
+        - DITA
+        - 英語執筆
+        - リリースノート
+        - 翻訳管理
+    - name: 株式会社メディアリンク
+      startDate: Apr 1, 2016
+      endDate: Mar 31, 2018
+      position: 編集アシスタント
+      summary: |
+        - 技術書の編集補助として、著者・翻訳者との連絡調整、原稿整理、校正を担当
+        - 図版や表の作成、索引作成を通じて出版物の品質向上に貢献
+      keywords:
+        - 編集
+        - 校正
+        - 技術書
+  skills:
+    - name: テクニカルライティング
+      level: Expert
+      keywords:
+        - ユーザーガイド
+        - APIリファレンス
+        - チュートリアル
+        - リリースノート
+        - 用語集
+    - name: ドキュメントツール
+      level: Advanced
+      keywords:
+        - Markdown
+        - DITA
+        - Sphinx
+        - MkDocs
+        - Git
+    - name: プログラミング / 自動化
+      level: Intermediate
+      keywords:
+        - Python
+        - Shell
+        - GitHub Actions
+        - HTML
+        - CSS
+    - name: 翻訳・ローカリゼーション
+      level: Advanced
+      keywords:
+        - 英語
+        - 翻訳管理
+        - 用語管理
+        - スタイルガイド
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - ビジネス文書
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - 技術取材
+        - 英語執筆
+  awards:
+    - title: テクニカルコミュニケーション賞
+      date: Nov 2023
+      awarder: 一般社団法人日本テクニカルコミュニケーター協会
+      summary: |
+        ユーザー中心のドキュメント設計とヘルプセンター改善の功績により受賞。
+    - title: 社内ベストドキュメント賞
+      date: Dec 2021
+      awarder: 株式会社データブリッジ
+      summary: |
+        四半期ごとに優れたドキュメントを表彰する制度において、API移行ガイドが選出。
+  certificates:
+    - name: テクニカルライティング基礎資格
+      issuer: 日本テクニカルコミュニケーション協会
+      date: Jun 2019
+      url: https://www.jtca.example.org/certification
+    - name: TOEIC Listening & Reading 950
+      issuer: IIBC
+      date: Mar 2020
+      url: https://www.iibc-global.org/toeic.html
+  publications:
+    - name: クラウドAPI設計のためのドキュメント実践ガイド
+      publisher: 技術出版サクラ
+      releaseDate: Aug 2023
+      url: https://example.jp/books/api-docs-guide
+      summary: |
+        - APIドキュメントの構造化、サンプルコードの管理、レビュー体制を解説
+        - エンジニアとライターの協働プロセスを実例とともに紹介
+  projects:
+    - name: ヘルプセンターポータル刷新
+      startDate: Jan 2023
+      endDate: Sep 2023
+      description: サポート記事の検索体験を改善するポータル刷新プロジェクト
+      summary: |
+        - 記事のタグ設計と検索キーワードを見直し、検索成功率を25%向上
+        - 静的サイトジェネレーターとGitHub Actionsによる自動公開を導入
+        - カスタマーサポートと協働し、問い合わせの多い上位50記事を優先的に改善
+      keywords:
+        - ヘルプセンター
+        - 情報設計
+        - 静的サイト
+        - SEO
+      url: https://help.example.jp
+  interests:
+    - name: 読書
+      keywords:
+        - 技術書
+        - 科学ノンフィクション
+        - 海外SF
+    - name: 旅行
+      keywords:
+        - 温泉
+        - 歴史散策
+        - 写真
+    - name: コミュニティ
+      keywords:
+        - Write the Docs
+        - 勉強会運営
+  volunteer:
+    - organization: Write the Docs Japan コミュニティ
+      url: https://www.writethedocs.org/
+      position: 勉強会スタッフ
+      startDate: May 2019
+      summary: |
+        - ドキュメントに関心を持つ人々向けの勉強会を企画・運営
+        - 登壇者の調整、会場交渉、広報を担当し、毎回50名以上を集客
+
+locale:
+  language: ja

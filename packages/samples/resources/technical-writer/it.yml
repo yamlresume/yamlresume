@@ -1,0 +1,242 @@
+content:
+  basics:
+    name: Marta Bianchi
+    headline: Redattrice tecnica senior specializzata in documentazione software e
+      docs-as-code
+    phone: "+39 347 812 3456"
+    email: marta.bianchi@docswrite.it
+    url: https://martabianchi.it
+    summary: |
+      Redattrice tecnica con oltre 8 anni di esperienza nella creazione e gestione di documentazione software per prodotti SaaS e API. Specializzata in approcci docs-as-code, standard DITA e localizzazione multilingue. Collaboro con team di sviluppo e product management per trasformare requisiti complessi in guide chiare, accurate e facili da mantenere.
+  location:
+    address: Via Brera 12
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20121"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marta-bianchi-docs
+      username: marta-bianchi-docs
+    - network: GitHub
+      url: https://github.com/martabianchi
+      username: martabianchi
+    - network: Medium
+      url: https://medium.com/@martabianchi
+      username: martabianchi
+  education:
+    - institution: Università degli Studi di Milano
+      url: https://www.unimi.it
+      degree: Master
+      area: Traduzione Specialistica e Tecnologie del Linguaggio
+      score: "110/110 e lode"
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Terminologia e Documentazione Tecnica
+        - Localizzazione Software
+        - Linguistica Computazionale
+        - Gestione della Qualità nella Traduzione
+        - Editoria Digitale
+      summary: |
+        - Approfondimento delle metodologie di redazione tecnica e gestione terminologica
+        - Progetti di localizzazione di interfacce software e manuali utente
+        - Tesi sperimentale su standard DITA e documentazione modulare
+    - institution: Università degli Studi di Bologna
+      url: https://www.unibo.it
+      degree: Bachelor
+      area: Scienze della Comunicazione
+      score: "108/110"
+      startDate: Sep 1, 2011
+      endDate: Jul 1, 2014
+      courses:
+        - Teorie della Comunicazione
+        - Scrittura Professionale
+        - Informatica Umanistica
+        - Sociologia dei Media
+      summary: |
+        - Basi di comunicazione scritta, analisi dei pubblici e progettazione editoriale
+        - Laboratori di scrittura documentale e usabilità dei testi
+  work:
+    - name: NexaDocs S.r.l.
+      url: https://www.nexadocs.it
+      position: Redattrice Tecnica Senior
+      startDate: Mar 1, 2021
+      summary: |
+        - Responsabile della documentazione utente e API per una piattaforma SaaS con oltre 50.000 utenti attivi
+        - Progettazione e mantenimento di un sistema di documentazione modulare basato su DITA XML e pubblicazione automatizzata con CI/CD
+        - Collaborazione con team di prodotto, sviluppo e supporto per raccogliere requisiti e validare i contenuti
+        - Definizione di linee guida redazionali, template e checklist di qualità per tre linee di prodotto
+        - Mentoring di due redattori junior e coordinamento delle attività di localizzazione in inglese, tedesco e francese
+      keywords:
+        - DITA XML
+        - docs-as-code
+        - API documentation
+        - CI/CD
+        - Localizzazione
+    - name: CloudWave Solutions S.p.A.
+      url: https://www.cloudwave.it
+      position: Redattrice Tecnica
+      startDate: Sep 1, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - Redazione di guide utente, release note e knowledge base per applicazioni cloud
+        - Migrazione di oltre 300 articoli da un CMS legacy a una piattaforma basata su Markdown e Git
+        - Creazione di tutorial passo-passo e video script per il team di customer success
+        - Collaborazione con QA per verificare l'accuratezza delle istruzioni e ridurre i ticket di supporto del 18%
+      keywords:
+        - Markdown
+        - Knowledge base
+        - Release note
+        - Git
+        - Customer success
+    - name: SoftLab Italia S.r.l.
+      url: https://www.softlabitalia.it
+      position: Redattrice Tecnica Junior
+      startDate: Jul 1, 2016
+      endDate: Aug 31, 2018
+      summary: |
+        - Produzione di manuali di installazione, configurazione e amministrazione per software gestionali
+        - Aggiornamento della documentazione in base ai feedback del supporto tecnico e dei clienti
+        - Uso di FrameMaker e Oxygen XML per documenti strutturati e output PDF/HTML
+        - Partecipazione a revisioni editoriali e controlli terminologici
+      keywords:
+        - FrameMaker
+        - Oxygen XML
+        - Manuali utente
+        - PDF/HTML
+        - Controllo qualità
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Madrelingua
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1
+        - TOEIC 950
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - B1
+        - DELF B1
+  skills:
+    - name: Documentazione Tecnica
+      level: Expert
+      keywords:
+        - DITA XML
+        - Markdown
+        - docs-as-code
+        - API reference
+        - Guide utente
+    - name: Strumenti di Authoring
+      level: Advanced
+      keywords:
+        - Oxygen XML
+        - MadCap Flare
+        - FrameMaker
+        - Sphinx
+        - Asciidoctor
+    - name: Localizzazione
+      level: Advanced
+      keywords:
+        - MemoQ
+        - Trados Studio
+        - QA linguistico
+        - Terminologia
+        - Unicode
+    - name: Gestione e Collaborazione
+      level: Intermediate
+      keywords:
+        - Jira
+        - Confluence
+        - Scrum
+        - Git
+        - GitHub
+  awards:
+    - title: Premio Qualità Documentazione 2023
+      date: Oct 2023
+      awarder: Associazione Italiana Documentazione Tecnica
+      summary: |
+        Riconoscimento per il progetto di documentazione self-service che ha ridotto del 30% le richieste di assistenza di primo livello.
+  certificates:
+    - name: Certificazione Professional Technical Communicator
+      issuer: Society for Technical Communication
+      date: Jun 2022
+      url: https://www.stc.org/certification/
+    - name: Certificazione Scrum Product Owner
+      issuer: Scrum Alliance
+      date: Mar 2021
+      url: https://www.scrumalliance.org
+  publications:
+    - name: "Documentazione as Code: best practice per team distribuiti"
+      publisher: Rivista Italiana di Documentazione Tecnica
+      releaseDate: Mar 2023
+      url: https://www.ridt.it/articoli/docs-as-code
+      summary: |
+        - Articolo su modelli di collaborazione tra redattori e sviluppatori
+        - Casi di studio di pipeline editoriali automatizzate
+    - name: Glossari controllati per la localizzazione software
+      publisher: Lingua e Tecnologia
+      releaseDate: Nov 2021
+      url: https://www.linguatecnologia.it/glossari-controllati
+      summary: |
+        - Metodologie per la creazione e manutenzione di glossari multilingue
+        - Impatto della terminologia sulla qualità delle traduzioni
+  projects:
+    - name: Portale di Documentazione Self-Service
+      url: https://docs.nexadocs.it
+      description: Portale unificato per guide utente, API e FAQ.
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - Progettazione dell'architettura informativa e della tassonomia dei contenuti
+        - Implementazione di una pipeline docs-as-code con revisione tramite pull request
+        - Integrazione della ricerca full-text e dei feedback degli utenti
+        - Riduzione del 25% dei ticket di supporto ricorrenti
+      keywords:
+        - Docs-as-code
+        - Architettura informativa
+        - Ricerca full-text
+        - Feedback utenti
+    - name: Linee Guida Editoriali NexaDocs
+      startDate: Mar 2021
+      endDate: Jun 2022
+      description: Manuale di stile interno per la redazione tecnica.
+      summary: |
+        - Definizione di regole di tono di voce, terminologia e formattazione
+        - Creazione di template riutilizzabili per guide, tutorial e release note
+        - Formazione del team di supporto all'uso delle linee guida
+      keywords:
+        - Style guide
+        - Template
+        - Formazione
+        - Terminologia
+  interests:
+    - name: Lettura
+      keywords:
+        - Saggistica
+        - Narrativa contemporanea
+        - Manuali tecnici
+    - name: Escursionismo
+      keywords:
+        - Alpi
+        - Sentieri
+        - Fotografia naturalistica
+    - name: Fotografia
+      keywords:
+        - Fotografia urbana
+        - Post-produzione
+  volunteer:
+    - organization: Associazione Italiana Documentazione Tecnica
+      url: https://www.aidot.it
+      position: Mentor e relatrice
+      startDate: Feb 2020
+      summary: |
+        - Mentoring per giovani redattori tecnici su portfolio, ricerca lavoro e competenze docs-as-code
+        - Organizzazione di workshop su DITA XML e documentazione API
+        - Interventi a convegni nazionali sulla qualità della documentazione
+
+locale:
+  language: it

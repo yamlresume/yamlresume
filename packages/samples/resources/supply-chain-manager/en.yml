@@ -1,0 +1,214 @@
+content:
+  basics:
+    name: Marcus Reinhardt
+    headline: Senior Supply Chain Manager | Global Logistics & Procurement
+    phone: "(312) 555-0184"
+    email: marcus.reinhardt@example.com
+    url: https://marcusreinhardt.example.com
+    summary: |
+      - Results-driven supply chain leader with 12+ years of experience optimizing end-to-end logistics, procurement, and inventory operations for multinational manufacturers
+      - Proven track record of reducing costs by 18-25% through strategic sourcing, supplier consolidation, and lean inventory management
+      - Expertise in ERP systems (SAP S/4HANA, Oracle SCM), demand forecasting, S&OP, and cross-functional stakeholder alignment
+      - Adept at leading distributed teams across North America, EMEA, and APAC while driving sustainability and supplier diversity initiatives
+  location:
+    address: 845 North Wabash Avenue
+    city: Chicago
+    region: Illinois
+    country: United States
+    postalCode: "60611"
+  profiles:
+    - network: LinkedIn
+      url: https://linkedin.com/in/marcus-reinhardt-scm
+      username: marcus-reinhardt-scm
+    - network: Twitter
+      url: https://twitter.com/marcus_scm
+      username: marcus_scm
+  education:
+    - institution: Northwestern University
+      url: https://www.northwestern.edu
+      degree: Master
+      area: Operations Management
+      score: '3.9'
+      startDate: Sep 2010
+      endDate: Jun 2012
+      courses:
+        - Supply Chain Analytics
+        - Procurement Strategy
+        - Lean Six Sigma
+        - Demand Forecasting
+        - Global Logistics Management
+        - Operations Research
+      summary: |
+        - Focused on quantitative methods for supply chain optimization and strategic sourcing
+        - Completed capstone on multi-echelon inventory optimization for consumer goods manufacturer
+    - institution: University of Michigan
+      url: https://www.umich.edu
+      degree: Bachelor
+      area: Industrial and Operations Engineering
+      score: '3.7'
+      startDate: Sep 2006
+      endDate: May 2010
+      courses:
+        - Production Planning
+        - Statistics for Engineers
+        - Engineering Economics
+        - Manufacturing Systems
+        - Quality Control
+      summary: |
+        - Graduated with honors; member of the Institute of Industrial and Systems Engineers
+        - Led senior design project on warehouse layout optimization for a regional distributor
+  work:
+    - name: Northwind Industrial Group
+      url: https://www.northwindindustrial.example.com
+      position: Senior Supply Chain Manager
+      startDate: Mar 2018
+      endDate:
+      summary: |
+        - Oversee a $420M annual spend across 140+ suppliers and 9 distribution centers, delivering $38M in cumulative savings through strategic sourcing and renegotiated contracts
+        - Redesigned the S&OP process, improving forecast accuracy from 68% to 91% and cutting stockouts by 42% across key product lines
+        - Led implementation of SAP S/4HANA supply chain modules, reducing manual reconciliation work by 30 hours per week
+        - Built and mentored a team of 14 planners, buyers, and logistics analysts across three regions
+        - Launched a supplier diversity program that added 22 certified minority- and women-owned suppliers within 18 months
+      keywords:
+        - Strategic Sourcing
+        - S&OP
+        - SAP S/4HANA
+        - Cost Reduction
+        - Team Leadership
+    - name: Meridian Consumer Products
+      url: https://www.meridiancp.example.com
+      position: Supply Chain Manager
+      startDate: Jun 2014
+      endDate: Feb 2018
+      summary: |
+        - Managed end-to-end procurement and inbound logistics for a $180M product portfolio spanning 60 suppliers in 11 countries
+        - Negotiated freight contracts that reduced landed cost by 14% while improving on-time delivery to 96.5%
+        - Implemented a vendor-managed inventory program for top 20 SKUs, freeing $6.2M in working capital
+        - Partnered with R&D and finance to establish cost targets during new product introduction cycles
+      keywords:
+        - Procurement
+        - Freight Negotiation
+        - Vendor Managed Inventory
+        - Working Capital
+    - name: Brookes Automotive Systems
+      url: https://www.brookesauto.example.com
+      position: Supply Chain Analyst
+      startDate: Jul 2012
+      endDate: May 2014
+      summary: |
+        - Analyzed demand and inventory data across 5 plants, identifying excess stock that unlocked $2.1M in cash
+        - Developed Excel and SQL dashboards adopted by 40+ planners for weekly materials review
+        - Supported the transition of two product lines to a new contract manufacturer with zero customer disruption
+      keywords:
+        - Demand Analysis
+        - Inventory Optimization
+        - SQL
+        - Contract Manufacturing
+  skills:
+    - name: Supply Chain Planning
+      level: Expert
+      keywords:
+        - S&OP
+        - Demand Forecasting
+        - Inventory Optimization
+        - MRP
+        - Capacity Planning
+    - name: Procurement & Sourcing
+      level: Expert
+      keywords:
+        - Strategic Sourcing
+        - Contract Negotiation
+        - Supplier Management
+        - Category Management
+        - Spend Analysis
+    - name: Systems & Tools
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - Oracle SCM
+        - Blue Yonder
+        - SQL
+        - Power BI
+    - name: Leadership
+      level: Advanced
+      keywords:
+        - Cross-functional Teams
+        - Change Management
+        - Stakeholder Alignment
+        - Mentoring
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - TOEFL 115
+    - language: German
+      fluency: Full Professional Proficiency
+      keywords:
+        - Business fluent
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords: []
+  awards:
+    - title: Supply Chain Leader of the Year
+      awarder: Northwind Industrial Group
+      date: Dec 2022
+      summary: |
+        Recognized for delivering $24M in verified savings and leading the company's most successful ERP supply chain rollout.
+  certificates:
+    - name: Certified Supply Chain Professional (CSCP)
+      issuer: Association for Supply Chain Management
+      date: Aug 2016
+      url: https://www.ascm.org
+    - name: Lean Six Sigma Black Belt
+      issuer: ASQ
+      date: Apr 2015
+      url: https://asq.org
+  projects:
+    - name: Multi-Echelon Inventory Redesign
+      url: https://www.northwindindustrial.example.com/case-studies/inventory
+      description: Company-wide inventory optimization initiative across 9
+        distribution centers
+      startDate: Jan 2021
+      endDate: Nov 2022
+      summary: |
+        - Modeled demand variability and lead times to set safety stock targets by SKU and location
+        - Reduced total inventory by 19% ($31M) while increasing fill rate from 92% to 98%
+        - Presented results to the executive committee and secured follow-on funding for phase two
+      keywords:
+        - Inventory
+        - Optimization
+        - Analytics
+    - name: Sustainable Packaging Sourcing Program
+      description: Sourced recyclable packaging across three product families
+      startDate: Mar 2020
+      endDate: Aug 2021
+      summary: |
+        - Qualified six new packaging suppliers with verified recycled content and audited labor practices
+        - Achieved 27% reduction in packaging spend and a 4,000-ton annual carbon reduction
+      keywords:
+        - Sustainability
+        - Sourcing
+        - ESG
+  interests:
+    - name: Logistics & Industry
+      keywords:
+        - Maritime Shipping
+        - Trade Policy
+        - Warehouse Automation
+    - name: Personal
+      keywords:
+        - Cycling
+        - Woodworking
+        - Travel
+  volunteer:
+    - organization: Chicago Regional Food Bank
+      url: https://www.chicagofoodbank.example.org
+      position: Logistics Coordinator
+      startDate: Jan 2019
+      endDate:
+      summary: |
+        - Coordinate weekly intake and distribution of donated goods across a network of partner pantries
+        - Redesigned the volunteer scheduling process, increasing throughput by 15% during holiday drives
+
+locale:
+  language: en

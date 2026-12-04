@@ -1,0 +1,216 @@
+content:
+  basics:
+    name: Rahmat Hidayat
+    headline: Manajer Penjualan Senior dengan 14 tahun pengalaman di penjualan B2B
+      dan pengembangan pasar
+    phone: '+62 21 555 0198'
+    email: rahmat.hidayat@contoh.co.id
+    url: https://rahmathidayat.id
+    summary: |
+      Manajer Penjualan dengan pengalaman lebih dari 14 tahun dalam membangun tim berkinerja tinggi, merancang strategi penjualan B2B, dan memperluas pangsa pasar di Indonesia. Terbiasa memimpin tim lintas wilayah, mengelola saluran prospek bernilai miliaran rupiah, serta membangun hubungan jangka panjang dengan pelanggan korporat.
+
+      - Meningkatkan pendapatan regional sebesar 35% dalam dua tahun melalui perencanaan penjualan berbasis data
+      - Memimpin tim 18 orang dengan tingkat pencapaian target rata-rata 112% selama tiga tahun berturut-turut
+      - Mengembangkan program pelatihan negosiasi dan CRM yang meningkatkan konversi prospek sebesar 24%
+      - Berpengalaman dalam analisis pasar, penetapan harga, dan pengelolaan saluran distribusi di sektor ritel dan teknologi
+  location:
+    address: Jl. Letjen S. Parman No. 45
+    city: Jakarta Barat
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: '11470'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/rahmat-hidayat-sales
+      username: rahmat-hidayat-sales
+    - network: Twitter
+      url: https://twitter.com/rahmat_sales
+      username: rahmat_sales
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Manajemen
+      score: '3.72'
+      startDate: Sep 1, 2006
+      endDate: Jul 1, 2010
+      courses:
+        - Manajemen Penjualan
+        - Perilaku Konsumen
+        - Riset Pemasaran
+        - Strategi Bisnis
+        - Negosiasi Bisnis
+        - Analisis Keuangan
+      summary: |
+        - Memperoleh pemahaman kuat dalam manajemen penjualan, riset pasar, dan perilaku konsumen
+        - Aktif sebagai koordinator acara karier di organisasi kemahasiswaan
+        - Menyelesaikan skripsi tentang strategi penetapan harga produk ritel
+  work:
+    - name: PT Maju Sentosa Nusantara
+      url: https://www.majusentosa.co.id
+      position: Manajer Penjualan Senior
+      startDate: Jan 1, 2024
+      summary: |
+        - Memimpin tim penjualan nasional yang terdiri dari 24 profesional di 6 wilayah
+        - Menyusun strategi masuk pasar dan rencana penjualan tahunan dengan target pertumbuhan 25%
+        - Membangun kemitraan dengan 40 pelanggan korporat dan distributor utama
+        - Meningkatkan akurasi prakiraan penjualan dari 78% menjadi 94% melalui optimalisasi CRM
+        - Mengelola anggaran promosi dan insentif penjualan secara disiplin
+      keywords:
+        - Strategi Penjualan
+        - Kepemimpinan Tim
+        - Kemitraan Strategis
+        - CRM
+    - name: PT Sentosa Retail Indonesia
+      url: https://www.sentosaretail.co.id
+      position: Manajer Penjualan Regional
+      startDate: Feb 1, 2019
+      endDate: Dec 31, 2023
+      summary: |
+        - Mengelola portofolio pelanggan ritel modern dan grosir di wilayah Jabodetabek
+        - Mencapai pertumbuhan pendapatan regional 35% dalam dua tahun melalui perencanaan berbasis data
+        - Memimpin negosiasi kontrak tahunan dengan 15 jaringan ritel utama
+        - Mengembangkan program pelatihan negosiasi yang meningkatkan konversi prospek sebesar 24%
+        - Menyusun laporan kinerja penjualan bulanan untuk manajemen senior
+      keywords:
+        - Penjualan Regional
+        - Negosiasi
+        - Ritel Modern
+        - Analisis Kinerja
+    - name: PT Karya Digital Nusantara
+      url: https://www.karyadigital.co.id
+      position: Eksekutif Penjualan Senior
+      startDate: Mar 1, 2014
+      endDate: Jan 31, 2019
+      summary: |
+        - Mengelola siklus penjualan solusi perangkat lunak B2B dari prospek hingga penutupan
+        - Mencapai 118% dari target penjualan tahunan selama tiga tahun berturut-turut
+        - Membangun hubungan dengan pelanggan korporat di sektor keuangan dan manufaktur
+        - Berkolaborasi dengan tim produk untuk menyusun penawaran dan demonstrasi solusi
+      keywords:
+        - Penjualan B2B
+        - Solusi Perangkat Lunak
+        - Manajemen Prospek
+        - Presentasi Bisnis
+    - name: PT Sinar Niaga Abadi
+      url: https://www.sinarniaga.co.id
+      position: Staf Penjualan
+      startDate: Jul 1, 2010
+      endDate: Feb 28, 2014
+      summary: |
+        - Menangani penjualan langsung dan pengembangan basis pelanggan baru
+        - Menyusun laporan kunjungan dan aktivitas penjualan harian
+        - Membantu proses penagihan dan penyelesaian keluhan pelanggan
+        - Meraih penghargaan staf penjualan terbaik pada tahun 2013
+      keywords:
+        - Penjualan Langsung
+        - Pelayanan Pelanggan
+        - Administrasi Penjualan
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 610
+        - Presentasi bisnis
+        - Negosiasi
+  skills:
+    - name: Manajemen Penjualan
+      level: Expert
+      keywords:
+        - Perencanaan Penjualan
+        - Prakiraan Penjualan
+        - Manajemen Saluran Penjualan
+        - Penetapan Target
+    - name: Pengembangan Bisnis
+      level: Advanced
+      keywords:
+        - Riset Pasar
+        - Analisis Kompetitor
+        - Strategi Masuk Pasar
+    - name: Negosiasi
+      level: Advanced
+      keywords:
+        - Negosiasi Kontrak
+        - Presentasi Bisnis
+        - Hubungan Pelanggan
+    - name: Kepemimpinan Tim
+      level: Advanced
+      keywords:
+        - Rekrutmen Tim
+        - Pelatihan Penjualan
+        - Manajemen Kinerja
+    - name: Analisis Pasar
+      level: Intermediate
+      keywords:
+        - Analisis Data Penjualan
+        - Segmentasi Pelanggan
+    - name: Manajemen Hubungan Pelanggan
+      level: Advanced
+      keywords:
+        - CRM
+        - Retensi Pelanggan
+        - Kepuasan Pelanggan
+  awards:
+    - title: Sales Manager Terbaik Regional Jabodetabek
+      date: Nov 2023
+      awarder: PT Sentosa Retail Indonesia
+      summary: |
+        Diberikan kepada manajer penjualan dengan pencapaian target regional tertinggi, pertumbuhan pendapatan berkelanjutan, dan kepemimpinan tim yang konsisten.
+  certificates:
+    - name: Sertifikasi Manajemen Penjualan Profesional
+      issuer: Asosiasi Manajemen Penjualan Indonesia
+      date: Mar 2022
+      url: https://www.amji.or.id/sertifikasi
+  publications:
+    - name: Membangun Tim Penjualan Berkinerja Tinggi di Era Digital
+      publisher: Jurnal Manajemen dan Pemasaran Indonesia
+      releaseDate: Aug 2021
+      url: https://jurnal.ui.ac.id/index.php/jmpi
+      summary: |
+        - Membahas praktik terbaik dalam membangun tim penjualan yang adaptif terhadap kanal digital
+        - Menganalisis peran data pelanggan dan CRM dalam meningkatkan produktivitas penjualan
+        - Memberikan kerangka kerja untuk evaluasi kinerja dan pengembangan kompetensi tim
+  projects:
+    - name: Program Akselerasi Penjualan Regional
+      url: https://rahmathidayat.id/proyek/akselerasi-penjualan
+      description: Program peningkatan penjualan regional melalui pelatihan dan
+        optimalisasi CRM.
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - Merancang kurikulum pelatihan negosiasi dan penjualan konsultatif untuk 45 tenaga penjualan
+        - Mengoptimalkan penggunaan CRM untuk pelacakan prospek dan prakiraan penjualan
+        - Meningkatkan konversi prospek sebesar 24% dan memperpendek siklus penjualan rata-rata 18 hari
+        - Membangun dasbor kinerja mingguan untuk memantau pencapaian target per wilayah
+      keywords:
+        - Akselerasi Penjualan
+        - CRM
+        - Pelatihan Tim
+  interests:
+    - name: Olahraga
+      keywords:
+        - Futsal
+        - Bersepeda
+        - Renang
+    - name: Musik
+      keywords:
+        - Gitar
+        - Musik Jazz
+  volunteer:
+    - organization: Yayasan Pendidikan Kewirausahaan Nusantara
+      url: https://ypkn.or.id
+      position: Mentor Kewirausahaan
+      startDate: Mar 2018
+      endDate: Dec 2022
+      summary: |
+        - Mendampingi pelaku usaha muda dalam menyusun rencana penjualan dan strategi pemasaran
+        - Memberikan pelatihan dasar negosiasi dan pengelolaan hubungan pelanggan
+        - Membantu evaluasi model bisnis peserta program inkubasi
+        - Berkontribusi pada pengembangan modul pelatihan penjualan untuk komunitas lokal
+
+locale:
+  language: id

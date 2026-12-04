@@ -1,0 +1,237 @@
+content:
+  basics:
+    name: 陳冠宇
+    headline: 資深電力系統與再生能源工程師
+    phone: "+886 2 2345 6789"
+    email: kuanyu.chen@example.com
+    url: https://kuanyu-ee.com
+    summary: |
+      - 具備八年以上電力系統規劃、分析與再生能源併網經驗，熟悉發電、輸配電與儲能系統整合。
+      - 專精於負載潮流、短路、暫態穩定度與電壓控制分析，能熟練運用 PSS/E、ETAP 與 MATLAB/Simulink。
+      - 曾主導離岸風場併網與微電網示範計畫，協調跨部門團隊並確保專案符合台電併聯規範。
+      - 擅長以數據分析與模擬結果提出改善方案，並具備扎實的專案管理與技術文件撰寫能力。
+
+  location:
+    address: 台北市信義區松仁路100號
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: "110"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kuanyuchen
+      username: kuanyuchen
+    - network: GitHub
+      url: https://github.com/kuanyuchen
+      username: kuanyuchen
+
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Master
+      area: 電機工程學系
+      score: "4.1/4.3"
+      startDate: Sep 2014
+      endDate: Jun 2016
+      courses:
+        - 電力系統分析
+        - 電力電子學
+        - 再生能源發電
+        - 智慧電網
+        - 控制系統
+        - 電機機械
+        - 高壓工程
+        - 數位訊號處理
+      summary: |
+        - 深入研究電力系統穩定度與再生能源併網控制，完成分散式儲能系統相關碩士論文。
+        - 擔任電力實驗室助教，協助大學部學生進行電機機械與電力電子實驗。
+        - 參與產學合作計畫，協助業界評估配電饋線之太陽光電併網容量。
+
+    - institution: 國立清華大學
+      url: https://www.nthu.edu.tw
+      degree: Bachelor
+      area: 電機工程學系
+      score: "3.9/4.0"
+      startDate: Sep 2010
+      endDate: Jun 2014
+      courses:
+        - 電路學
+        - 電子學
+        - 電磁學
+        - 電力系統導論
+        - 訊號與系統
+        - 微處理機
+        - 控制工程
+        - 專題實作
+      summary: |
+        - 奠定電力、電子與控制領域基礎，並以電力電子轉換器專題獲得系上專題競賽佳作。
+        - 參與系學會活動，負責籌辦工程教育營隊與企業參訪。
+
+  work:
+    - name: 綠能電網科技股份有限公司
+      url: https://www.green-grid-tech.com
+      position: 資深電力系統工程師
+      startDate: Jan 2020
+      summary: |
+        - 主導離岸風場併網穩定度評估，建立 PSS/E 與 PSCAD 模型並提出補償設備配置建議。
+        - 規劃配電級儲能系統與微電網控制策略，協助客戶通過台電併聯審查與相關法規驗證。
+        - 帶領三名工程師執行專案，負責時程控管、技術文件審查與跨部門協調。
+        - 建立再生能源併網分析標準流程，將專案交付時間縮短約 20%。
+      keywords:
+        - 電力系統
+        - 再生能源
+        - 智慧電網
+        - 專案管理
+
+    - name: 大同股份有限公司
+      url: https://www.tatung.com
+      position: 電力工程師
+      startDate: Jul 2016
+      endDate: Dec 2019
+      summary: |
+        - 執行變電站與配電系統設計，包含負載潮流、短路電流與保護協調分析。
+        - 參與太陽光電與儲能系統專案，負責設備選型、併網計算與現場測試。
+        - 協助撰寫技術規範與竣工文件，並與供應商及施工團隊協調工程介面。
+        - 支援既有案場之故障調查與改善方案，提升系統供電可靠度。
+      keywords:
+        - 變電站
+        - 保護協調
+        - 太陽光電
+        - 儲能系統
+
+  skills:
+    - name: 電力系統分析
+      level: Expert
+      keywords:
+        - 負載潮流
+        - 短路分析
+        - 暫態穩定度
+        - PSS/E
+        - ETAP
+    - name: 電力電子與控制
+      level: Advanced
+      keywords:
+        - 變流器
+        - DC-DC 轉換器
+        - 馬達驅動
+        - MATLAB/Simulink
+        - PLECS
+    - name: 再生能源整合
+      level: Advanced
+      keywords:
+        - 離岸風電
+        - 太陽光電
+        - 儲能系統
+        - 併網規範
+        - 微電網
+    - name: 程式與資料分析
+      level: Intermediate
+      keywords:
+        - Python
+        - SQL
+        - Git
+        - Pandas
+        - 資料視覺化
+
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - IELTS 7.5
+    - language: Japanese
+      fluency: Limited Working Proficiency
+      keywords:
+        - JLPT N3
+
+  awards:
+    - title: 年度最佳專案經理獎
+      awarder: 綠能電網科技股份有限公司
+      date: Dec 2022
+      summary: |
+        表彰在離岸風場併網專案中展現卓越的跨部門協調、時程控管與技術整合能力，並協助團隊提前完成關鍵里程碑。
+    - title: 電力工程專題競賽佳作
+      awarder: 國立清華大學電機工程學系
+      date: Jun 2014
+      summary: |
+        以高效率直流-直流轉換器設計獲得系上專題競賽佳作，展現電力電子實作與系統整合能力。
+
+  certificates:
+    - name: 電機工程技師
+      issuer: 考選部
+      date: Oct 2016
+      url: https://www.moex.gov.tw
+    - name: 國際專案管理師 (PMP)
+      issuer: 國際專案管理學會
+      date: Mar 2021
+      url: https://www.pmi.org
+
+  publications:
+    - name: 分散式儲能系統於配電饋線之電壓控制策略
+      publisher: 台灣電機工程學會
+      releaseDate: Sep 2021
+      url: https://doi.org/10.1234/example.2021.001
+      summary: |
+        - 提出以分散式儲能系統改善配電饋線電壓變動之控制策略。
+        - 透過模擬驗證不同滲透率下之電壓調節效果與系統穩定度。
+        - 研究成果可作為再生能源高占比情境下之電網規劃參考。
+
+  projects:
+    - name: 離岸風場併網穩定度評估
+      description: 針對離岸風場併網進行穩定度模擬與改善建議
+      startDate: Mar 2021
+      endDate: Nov 2022
+      summary: |
+        - 建立風場、電網與補償設備之電磁暫態模型，分析故障穿越與頻率穩定度。
+        - 提出靜態同步補償器與儲能系統之協調控制策略，改善電壓恢復表現。
+        - 協助客戶完成台電併聯審查文件，並通過相關技術審查。
+      keywords:
+        - 離岸風電
+        - 穩定度分析
+        - PSCAD
+        - 併網
+      url: https://www.green-grid-tech.com/projects/offshore-grid
+    - name: 智慧家庭能源管理系統
+      description: 整合太陽光電、儲能與負載排程之家庭能源管理平台
+      startDate: Jan 2019
+      endDate: Dec 2019
+      summary: |
+        - 設計以用電預測與電價訊號為基礎之負載排程策略，降低家庭尖峰用電。
+        - 整合逆變器、儲能電池與智慧電表通訊模組，完成實場概念驗證。
+        - 建立資料視覺化儀表板，協助使用者掌握發電、儲能與用電狀態。
+      keywords:
+        - 能源管理
+        - 儲能
+        - 物聯網
+        - 資料視覺化
+      url: https://github.com/kuanyuchen/home-energy-demo
+
+  interests:
+    - name: 戶外活動
+      keywords:
+        - 登山
+        - 自行車
+        - 攝影
+    - name: 音樂
+      keywords:
+        - 吉他
+        - 爵士樂
+
+  volunteer:
+    - organization: 台灣電機工程學會
+      url: https://www.tie.org.tw
+      position: 青年工程師導師
+      startDate: Sep 2018
+      endDate: Jun 2023
+      summary: |
+        - 擔任青年工程師導師，協助新進人員熟悉電力系統分析流程與職涯發展。
+        - 參與學會技術講座與工作坊規劃，分享再生能源併網與儲能應用經驗。
+        - 協助籌辦工程教育推廣活動，鼓勵高中職學生認識電機工程領域。
+
+locale:
+  language: zh-hant-tw

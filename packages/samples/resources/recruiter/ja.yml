@@ -1,0 +1,187 @@
+content:
+  basics:
+    name: 佐藤 美咲
+    headline: フルサイクルリクルーター / 人材採用スペシャリスト
+    phone: '+81 90 1234 5678'
+    email: misaki.sato@example.jp
+    url: https://example.com/misaki-sato
+    summary: |
+      - IT・スタートアップ領域を中心に、エンジニア採用からコーポレート採用まで幅広く担当してきたフルサイクルリクルーター
+      - 採用戦略の立案、求人票の作成、ダイレクトソーシング、面接設計、候補者体験の改善まで一貫して対応
+      - 採用データの分析とATSの活用により、採用プロセスの効率化と採用品質の向上を実現
+      - 面接官トレーニングや採用チームの育成を通じて、組織全体の採用力を高めることに強み
+  location:
+    address: 東京都渋谷区神南1-2-3
+    city: 渋谷区
+    region: 東京都
+    country: Japan
+    postalCode: "150-0001"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/misaki-sato-recruiter
+      username: misaki-sato-recruiter
+    - network: Twitter
+      url: https://twitter.com/misaki_recruits
+      username: misaki_recruits
+  education:
+    - institution: 青山学院大学
+      url: https://www.aoyama.ac.jp/
+      degree: Bachelor
+      area: 経営学部 経営学科
+      score: '3.8/4.0'
+      startDate: 2012-04-01
+      endDate: 2016-03-31
+      courses:
+        - 組織行動論
+        - 人的資源管理
+        - 労働法
+        - 産業心理学
+        - マーケティング論
+        - 統計学
+      summary: |
+        - 人的資源管理を専攻し、採用・育成・組織開発に関する理論と実務を学ぶ
+        - ゼミでは企業の採用課題に関する調査研究を実施
+        - 学生団体の運営を通じてチームマネジメントと合意形成を経験
+  work:
+    - name: 株式会社テックブリッジ
+      url: https://example.com/techbridge
+      position: シニアリクルーター
+      startDate: 2021-04-01
+      summary: |
+        - IT企業向けにソフトウェアエンジニア、プロダクトマネージャー、デザイナーの採用を担当
+        - 年間30名以上の採用を達成し、採用コストを20%削減
+        - 採用ブランディングと候補者体験の改善を主導
+        - 採用担当者の育成と面接官トレーニングを実施
+        - ATSと採用データ分析を活用した採用プロセスの最適化
+      keywords:
+        - フルサイクル採用
+        - エンジニア採用
+        - 採用戦略
+        - 候補者体験
+        - データ分析
+        - 面接設計
+    - name: 株式会社ピープルリンク
+      url: https://example.com/peoplelink
+      position: リクルーター
+      startDate: 2018-04-01
+      endDate: 2021-03-31
+      summary: |
+        - 事業成長に伴う採用強化のため、年間20名規模の採用を担当
+        - 求人票作成、媒体選定、ダイレクトソーシング、面接調整まで一貫して対応
+        - 採用広報としてオウンドメディアの記事企画・執筆
+        - 入社後のオンボーディング改善に採用側から貢献
+      keywords:
+        - ダイレクトソーシング
+        - 採用広報
+        - オンボーディング
+        - 求人票作成
+        - 媒体運用
+    - name: 株式会社キャリアステップ
+      url: https://example.com/careerstep
+      position: 採用アシスタント
+      startDate: 2016-04-01
+      endDate: 2018-03-31
+      summary: |
+        - 新卒採用と中途採用の採用事務を担当
+        - 説明会運営、面接日程調整、候補者データベース管理
+        - 採用担当者のサポートとして求人票の更新や応募者対応
+      keywords:
+        - 新卒採用
+        - 中途採用
+        - 採用事務
+        - 日程調整
+        - データ管理
+  skills:
+    - name: 採用・人材獲得
+      level: Expert
+      keywords:
+        - フルサイクル採用
+        - ダイレクトソーシング
+        - 採用戦略
+        - 採用ブランディング
+        - 候補者体験
+    - name: 面接・評価
+      level: Advanced
+      keywords:
+        - 構造化面接
+        - コンピテンシー面接
+        - 面接官トレーニング
+        - 採用評価設計
+    - name: 採用ツール・データ
+      level: Advanced
+      keywords:
+        - ATS
+        - LinkedIn Recruiter
+        - 採用データ分析
+        - Excel
+        - Google Workspace
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 日本語母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 900
+        - ビジネス英語
+    - language: Chinese
+      fluency: Limited Working Proficiency
+      keywords:
+        - HSK 4
+  awards:
+    - title: 年間最優秀採用担当者
+      awarder: 株式会社テックブリッジ
+      date: 2023-12
+      summary: |
+        - 年間採用目標の達成と候補者体験の改善が評価され受賞
+  certificates:
+    - name: 国家資格キャリアコンサルタント
+      issuer: 厚生労働省
+      date: 2020-11
+      url: https://www.mhlw.go.jp/
+    - name: LinkedIn Recruiter Certification
+      issuer: LinkedIn
+      date: 2022-06
+      url: https://www.linkedin.com/learning/
+  publications:
+    - name: エンジニア採用における候補者体験の設計
+      publisher: PeopleTech Media
+      releaseDate: 2023-08
+      url: https://note.com/misaki_recruiter/n/abc123
+      summary: |
+        - 採用プロセスにおける候補者体験の重要性と改善手法を解説
+  projects:
+    - name: 採用ブランディングプロジェクト
+      url: https://example.com/projects/employer-branding
+      description: エンジニア向け採用広報と候補者体験の改善プロジェクト
+      startDate: 2022-01
+      endDate: 2023-06
+      summary: |
+        - 採用広報の企画から運用までをリード
+        - 候補者アンケートをもとに選考体験を再設計
+        - 採用ページのリニューアルと技術ブログの強化を実施
+      keywords:
+        - 採用ブランディング
+        - コンテンツマーケティング
+        - 候補者体験
+  interests:
+    - name: 人事・採用コミュニティ
+      keywords:
+        - 採用勉強会
+        - 人事交流会
+    - name: 読書
+      keywords:
+        - ビジネス書
+        - 組織論
+  volunteer:
+    - organization: 一般社団法人キャリア教育支援協会
+      position: キャリア教育ボランティア
+      startDate: 2019-04
+      endDate: 2023-03
+      summary: |
+        - 大学生向けのキャリア形成ワークショップを企画・運営
+        - 履歴書添削や模擬面接を実施
+
+locale:
+  language: ja

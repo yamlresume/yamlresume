@@ -1,0 +1,198 @@
+content:
+  basics:
+    name: Marta Ruiz Salazar
+    headline: 'Gerente de Ventas B2B | Desarrollo de equipos de alto rendimiento'
+    phone: +34 612 345 678
+    email: marta.ruiz@example.com
+    url: https://www.martaruiz.es
+    summary: |
+      - Gerente de ventas con más de 10 años de experiencia en entornos B2B, especializada en diseño de estrategias comerciales y crecimiento sostenible.
+      - Liderazgo de equipos comerciales de alto rendimiento, con enfoque en coaching, definición de objetivos y mejora continua de procesos.
+      - Experiencia demostrada en venta consultiva, gestión de cuentas clave, negociación compleja y desarrollo de negocio en mercados nacionales e internacionales.
+      - Orientada a resultados, con sólida capacidad analítica para transformar datos comerciales en decisiones accionables.
+  location:
+    address: Calle de Alcalá 120
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28009"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marta-ruiz-ventas
+      username: marta-ruiz-ventas
+    - network: Twitter
+      url: https://twitter.com/martaruizsales
+      username: martaruizsales
+  education:
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Administración y Dirección de Empresas
+      score: "8.9"
+      startDate: Sep 1, 2005
+      endDate: Jul 1, 2009
+      courses:
+        - Dirección Comercial
+        - Marketing Estratégico
+        - Negociación y Ventas
+        - Análisis Financiero
+        - Comportamiento Organizacional
+      summary: |
+        - Formación orientada a la dirección comercial, el análisis financiero y la toma de decisiones estratégicas.
+        - Participación en proyectos de simulación empresarial y casos prácticos de ventas.
+    - institution: IE Business School
+      url: https://www.ie.edu
+      degree: Master
+      area: Dirección Comercial y Marketing
+      score: "9.1"
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2011
+      courses:
+        - Estrategia Comercial
+        - Marketing Digital
+        - Gestión de Equipos de Ventas
+        - Negociación Avanzada
+      summary: |
+        - Programa especializado en liderazgo comercial, marketing estratégico y gestión de equipos de alto desempeño.
+        - Desarrollo de un plan de crecimiento comercial para una empresa del sector tecnológico.
+  work:
+    - name: Nexo Soluciones Empresariales
+      url: https://www.nexosoluciones.es
+      position: Gerente de Ventas
+      startDate: Jan 1, 2018
+      summary: |
+        - Lidero un equipo de 12 personas entre ejecutivos de ventas y especialistas en desarrollo de negocio.
+        - Diseñé y ejecuté un plan comercial anual que permitió incrementar los ingresos un 32% en dos ejercicios consecutivos.
+        - Implanté una metodología de venta consultiva y un proceso de seguimiento basado en CRM, mejorando la previsibilidad del pipeline.
+        - Gestiono cuentas clave y negociones de contratos de alto valor con clientes corporativos.
+        - Impulso planes de formación y coaching individual para elevar la productividad y la retención del equipo.
+      keywords:
+        - Ventas B2B
+        - Gestión de equipos
+        - CRM
+        - Pronóstico de ventas
+    - name: Iberia Tech Consulting
+      url: https://www.iberiatechconsulting.es
+      position: Responsable de Desarrollo de Negocio
+      startDate: Mar 1, 2013
+      endDate: Dec 1, 2017
+      summary: |
+        - Desarrollé nuevas oportunidades de negocio en los sectores de tecnología, industria y servicios financieros.
+        - Aumenté la cartera de clientes activos en un 45% mediante prospección estratégica y alianzas comerciales.
+        - Coordiné propuestas comerciales complejas y presentaciones de alto impacto ante comités de compra.
+        - Colaboré con marketing en la definición de campañas basadas en cuentas objetivo y segmentación de mercado.
+      keywords:
+        - Desarrollo de negocio
+        - Cuentas clave
+        - Negociación
+        - Alianzas
+    - name: Grupo Meridiano
+      url: https://www.grupomeridiano.es
+      position: Ejecutiva de Ventas
+      startDate: Sep 1, 2009
+      endDate: Feb 1, 2013
+      summary: |
+        - Gestioné una cartera de clientes empresariales y superé el objetivo de ventas anual en cuatro ocasiones.
+        - Realicé prospección, análisis de necesidades y presentación de soluciones adaptadas a cada cliente.
+        - Mantengo una base sólida en atención al cliente, seguimiento posventa y fidelización de cuentas.
+      keywords:
+        - Venta directa
+        - Prospección
+        - Atención al cliente
+        - Fidelización
+  skills:
+    - name: Gestión Comercial
+      level: Expert
+      keywords:
+        - Planificación comercial
+        - Pronóstico de ventas
+        - Análisis de pipeline
+        - Gestión de presupuestos
+    - name: Liderazgo y Desarrollo de Equipos
+      level: Advanced
+      keywords:
+        - Coaching comercial
+        - Gestión del desempeño
+        - Motivación de equipos
+        - Selección de talento
+    - name: CRM y Herramientas
+      level: Advanced
+      keywords:
+        - Salesforce
+        - HubSpot
+        - Power BI
+        - Excel avanzado
+    - name: Negociación
+      level: Expert
+      keywords:
+        - Ventas B2B
+        - Cuentas clave
+        - Cierre de contratos
+        - Gestión de objeciones
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1
+        - Negociación internacional
+  awards:
+    - title: Premio a la Excelencia Comercial
+      awarder: Nexo Soluciones Empresariales
+      date: Nov 2022
+      summary: |
+        Reconocimiento por superar el objetivo anual de ventas en un 128% y por liderar la transformación del modelo comercial hacia soluciones de valor.
+  certificates:
+    - name: Certificación en Ventas Consultivas
+      issuer: Sales Business School
+      date: Jun 2021
+      url: https://www.salesbusinessschool.es/certificaciones/ventas-consultivas
+    - name: Google Ads Search Certification
+      issuer: Google
+      date: Feb 2023
+      url: https://skillshop.exceedlms.com/student/catalog
+  publications:
+    - name: El arte de vender soluciones en el mercado B2B
+      publisher: Revista Dirección Comercial
+      releaseDate: Oct 2020
+      url: https://www.revistadireccioncomercial.es/articulos/venta-soluciones-b2b
+      summary: |
+        Artículo sobre metodologías de venta consultiva, gestión de cuentas clave y construcción de equipos comerciales orientados al valor.
+  projects:
+    - name: Programa de Recuperación de Clientes Inactivos
+      startDate: Mar 2021
+      endDate: Dec 2021
+      description: Iniciativa para reactivar cuentas B2B sin actividad en los últimos
+        18 meses.
+      summary: |
+        - Diseñé un programa de contacto personalizado y segmentación por valor potencial de cada cuenta.
+        - Coordiné al equipo comercial y automatizaciones de CRM para priorizar oportunidades con mayor probabilidad de cierre.
+        - Se recuperaron 38 cuentas y se generaron ingresos adicionales equivalentes al 12% del objetivo anual.
+      keywords:
+        - Retención de clientes
+        - Ventas B2B
+        - Automatización
+  interests:
+    - name: Deporte
+      keywords:
+        - Tenis
+        - Senderismo
+        - Natación
+    - name: Lectura y formación
+      keywords:
+        - Biografías de liderazgo
+        - Estrategia comercial
+        - Novela histórica
+  volunteer:
+    - organization: Fundación Impulsa Talento
+      url: https://www.fundacionimpulsatalento.org
+      position: Mentora de Jóvenes Profesionales
+      startDate: Sep 2019
+      summary: |
+        - Acompaño a jóvenes en el desarrollo de habilidades comerciales y de comunicación profesional.
+        - Facilito talleres prácticos sobre entrevistas, negociación y planificación de carrera.
+        - Colaboro en la organización de encuentros de networking entre profesionales y estudiantes.
+
+locale:
+  language: es

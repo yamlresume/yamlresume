@@ -1,0 +1,246 @@
+content:
+  basics:
+    name: Dr. Katharina Vogel
+    headline: Senior Supply Chain Manager | Strategische Beschaffung & Logistik
+    phone: "+49 89 1234 5678"
+    email: katharina.vogel@scm-vogel.de
+    url: https://www.katharina-vogel.de
+    summary: |
+      - Senior Supply Chain Manager mit über zehn Jahren Erfahrung in der strategischen Beschaffung, Logistikplanung und Lieferkettenoptimierung
+      - Nachweisliche Erfolge bei der Senkung von Beschaffungskosten, der Verbesserung der Liefertreue und der Erhöhung der Lieferkettenresilienz
+      - Erfahrung in der Führung crossfunktionaler Teams sowie in der Steuerung komplexer S&OP- und Transformationsprozesse
+      - Fundierte Kenntnisse in SAP S/4HANA, SAP APO, Power BI und datengetriebener Szenarioplanung
+      - Ausgeprägte Kommunikations- und Verhandlungsfähigkeiten in Deutsch und Englisch
+  location:
+    address: Leopoldstraße 45
+    city: München
+    region: Bayern
+    country: Germany
+    postalCode: "80802"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/katharina-vogel-sc
+      username: katharina-vogel-sc
+    - network: Twitter
+      url: https://twitter.com/katharinavogel
+      username: katharinavogel
+  education:
+    - institution: Technische Universität München
+      url: https://www.tum.de
+      degree: Master
+      area: Management und Technologie
+      score: '1,3'
+      startDate: Oct 1, 2012
+      endDate: Sep 30, 2014
+      courses:
+        - Produktionsmanagement
+        - Logistik und Supply Chain Management
+        - Operations Research
+        - Beschaffungsstrategien
+        - Prozessoptimierung
+        - Datenanalyse für Betriebswirte
+      summary: |
+        - Schwerpunkt auf der Verbindung von betriebswirtschaftlichen und technischen Fragestellungen in globalen Lieferketten
+        - Masterarbeit zur Resilienz kritischer Lieferantenbeziehungen mit Auszeichnung bewertet
+        - Mitarbeit in einem Forschungsprojekt zur datengetriebenen Bestandsoptimierung
+    - institution: Universität Mannheim
+      url: https://www.uni-mannheim.de
+      degree: Bachelor
+      area: Betriebswirtschaftslehre
+      score: '1,7'
+      startDate: Oct 1, 2009
+      endDate: Sep 30, 2012
+      courses:
+        - Allgemeine Betriebswirtschaftslehre
+        - Mikroökonomie
+        - Statistik
+        - Produktion und Logistik
+        - Kostenrechnung
+        - Internationales Management
+      summary: |
+        - Fundierte betriebswirtschaftliche Grundausbildung mit quantitativem Schwerpunkt
+        - Praktikum in der Beschaffung eines mittelständischen Automobilzulieferers
+        - Mitglied der Hochschulgruppe für Logistik und Operations Management
+  work:
+    - name: Siemens AG
+      url: https://www.siemens.com
+      position: Senior Supply Chain Manager
+      startDate: Mar 1, 2021
+      summary: |
+        - Verantwortung für die strategische Lieferkettenplanung eines Geschäftsbereichs mit einem Beschaffungsvolumen von über 180 Mio. EUR
+        - Einführung eines monatlichen S&OP-Prozesses über vier Produktlinien und Reduktion von Planungsabweichungen um 23 Prozent
+        - Aufbau eines Frühwarnsystems zur Bewertung von Lieferantenrisiken und Sicherung kritischer Materialverfügbarkeiten
+        - Leitung eines Teams von sieben Mitarbeitenden in Beschaffung, Disposition und Logistikplanung
+        - Verhandlung langfristiger Rahmenverträge und Erzielung jährlicher Einsparungen von durchschnittlich 6,5 Prozent
+      keywords:
+        - Strategische Beschaffung
+        - Lieferantenmanagement
+        - S&OP
+        - Kostenoptimierung
+        - Risikomanagement
+    - name: BMW Group
+      url: https://www.bmwgroup.com
+      position: Supply Chain Manager
+      startDate: Apr 1, 2016
+      endDate: Feb 28, 2021
+      summary: |
+        - Steuerung der Logistikplanung für internationale Fahrzeugprojekte mit über 40 Lieferantenstandorten
+        - Optimierung von Bestandsstrategien und Reduktion der Lagerkosten um 14 Prozent bei gleichbleibender Liefertreue
+        - Einführung standardisierter KPI-Dashboards zur Transparenz von Lieferperformance und Bestandsreichweite
+        - Mitarbeit an der ERP-Einführung von SAP S/4HANA in der Beschaffungs- und Logistikdomäne
+        - Moderation von Cross-Docking-Workshops zur Verbesserung der Anlieferlogistik
+      keywords:
+        - Logistikplanung
+        - Bestandsmanagement
+        - ERP
+        - Prozessautomatisierung
+        - Cross-Docking
+    - name: Bosch Rexroth AG
+      url: https://www.boschrexroth.com
+      position: Junior Supply Chain Analyst
+      startDate: Jul 1, 2014
+      endDate: Mar 31, 2016
+      summary: |
+        - Analyse von Beschaffungs- und Logistikkennzahlen zur Identifikation von Optimierungspotenzialen
+        - Erstellung monatlicher Forecasts und Szenarioanalysen für kritische Komponenten
+        - Unterstützung der Beschaffungsleitung bei Lieferantenbewertungen und Verhandlungsvorbereitungen
+        - Automatisierung wiederkehrender Auswertungen mit Excel VBA und SAP APO
+      keywords:
+        - Datenanalyse
+        - KPIs
+        - Beschaffungscontrolling
+        - SAP APO
+        - Forecasting
+  skills:
+    - name: Supply Chain Management
+      level: Expert
+      keywords:
+        - Strategische Beschaffung
+        - Lieferantenmanagement
+        - S&OP
+        - Bestandsplanung
+        - Logistiknetzwerke
+    - name: Prozess- und Systemkompetenz
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - SAP APO
+        - Power BI
+        - Excel VBA
+        - SQL
+    - name: Projekt- und Changemanagement
+      level: Advanced
+      keywords:
+        - Lean Six Sigma
+        - Agile Methoden
+        - Stakeholder-Management
+        - Veränderungsmanagement
+    - name: Datenanalyse
+      level: Intermediate
+      keywords:
+        - Forecasting
+        - Szenarioanalyse
+        - KPI-Reporting
+        - Python
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Verhandlungssicher
+        - C1
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grundkenntnisse
+  awards:
+    - title: Supply Chain Excellence Award
+      date: Nov 2019
+      awarder: BMW Group
+      summary: |
+        - Auszeichnung für die erfolgreiche Optimierung der Bestandsstrategie in einem internationalen Fahrzeugprojekt
+        - Anerkennung für die Einführung eines transparenten KPI-Reportings in der Logistikplanung
+    - title: Preis für herausragende Masterarbeit
+      date: Oct 2014
+      awarder: Technische Universität München
+      summary: |
+        - Auszeichnung für die Masterarbeit zur Resilienz kritischer Lieferantenbeziehungen
+        - Bewertung der Arbeit mit sehr guter Note und Praxisrelevanz für globale Beschaffungsnetzwerke
+  certificates:
+    - name: Lean Six Sigma Green Belt
+      issuer: TÜV Rheinland
+      date: Jun 2018
+      url: https://www.tuv.com/lean-six-sigma-green-belt
+    - name: SAP Certified Application Associate - Supply Chain Planning
+      issuer: SAP SE
+      date: Feb 2017
+      url: https://www.sap.com/certification.html
+  publications:
+    - publisher: Zeitschrift für Logistik und Supply Chain Management
+      url: https://www.zf-logistik.de
+      name: Resiliente Lieferketten durch datengetriebene Szenarioplanung
+      releaseDate: Sep 2020
+      summary: |
+        - Praxisorientierter Fachbeitrag zur Verbesserung der Lieferkettenresilienz durch Szenarioanalysen
+        - Diskussion von Frühwarnindikatoren und Governance-Strukturen für kritische Lieferanten
+        - Handlungsempfehlungen für Beschaffung, Disposition und Logistikplanung
+  projects:
+    - name: Lieferketten-Resilienzprogramm
+      startDate: Jan 2022
+      endDate: Dec 2023
+      description: Aufbau eines Frühwarnsystems für kritische Lieferanten und Materialien.
+      summary: |
+        - Entwicklung eines Risikomodells zur Bewertung von Lieferanten nach Ausfallwahrscheinlichkeit und Auswirkung
+        - Einführung eines monatlichen Risikoreviews mit Einkauf, Qualität und Logistik
+        - Reduktion kritischer Materialengpässe um 31 Prozent innerhalb von zwölf Monaten
+      keywords:
+        - Resilienz
+        - Lieferantenrisiko
+        - Frühwarnsystem
+    - name: S&OP-Prozessoptimierung
+      startDate: Mar 2018
+      endDate: Nov 2019
+      description: Neugestaltung des monatlichen Planungszyklus für drei Produktbereiche.
+      summary: |
+        - Harmonisierung von Forecast-, Nachfrage- und Kapazitätsplanung über drei Produktbereiche
+        - Definition klarer Rollen und Entscheidungswege im monatlichen S&OP-Zyklus
+        - Verbesserung der Forecast-Genauigkeit um 18 Prozent und Reduktion von Sonderfreigaben
+      keywords:
+        - S&OP
+        - Forecast
+        - Prozessoptimierung
+  interests:
+    - name: Logistik und Mobilität
+      keywords:
+        - Fahrradfahren
+        - Schienenverkehr
+        - Städteplanung
+    - name: Weiterbildung
+      keywords:
+        - Fachliteratur
+        - Podcasts
+        - Zertifizierungen
+  volunteer:
+    - organization: Bundesverband Materialwirtschaft, Einkauf und Logistik e.V.
+      url: https://www.bme.de
+      position: Mentorin für Nachwuchskräfte
+      startDate: Sep 2019
+      summary: |
+        - Mentoring von Nachwuchskräften in den Bereichen Beschaffung und Supply Chain Management
+        - Mitwirkung an Workshops zu Lieferantenmanagement und Karriereentwicklung
+        - Unterstützung beim Aufbau eines regionalen Netzwerks für junge Einkäuferinnen und Einkäufer
+    - organization: Münchner Tafel e.V.
+      url: https://www.muenchner-tafel.de
+      position: Logistikhelferin
+      startDate: Jan 2017
+      endDate: Dec 2019
+      summary: |
+        - Unterstützung bei der Planung und Durchführung wöchentlicher Warenverteilungen
+        - Koordination von Fahrtrouten und Ehrenamtlichen im Logistikteam
+        - Mitwirkung an der Optimierung von Lager- und Sortierprozessen
+
+locale:
+  language: de

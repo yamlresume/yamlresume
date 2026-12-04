@@ -1,0 +1,192 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Senior elektroingeniør – kraftsystemer og automasjon
+    phone: "+47 912 34 567"
+    email: ingrid.solberg@example.no
+    url: https://www.ingridsolberg.no
+    summary: |
+      Elektroingeniør med 8 års erfaring fra kraftforsyning, industriautomasjon og tekniske prosjekter. Sterk bakgrunn i høyspenningsanlegg, relébeskyttelse og systemdesign.
+
+      - Prosjektledelse fra konseptfase til idriftsettelse
+      - Erfaring med NEK 400, IEC 61850 og risikovurderinger
+      - Gode samarbeids- og dokumentasjonsevner
+  location:
+    address: Storgata 42
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0182"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingrid-solberg
+      username: ingrid-solberg
+    - network: GitHub
+      url: https://github.com/ingridsolberg
+      username: ingridsolberg
+  education:
+    - institution: NTNU – Norges teknisk-naturvitenskapelige universitet
+      url: https://www.ntnu.no
+      degree: Master
+      area: Elektrisk energiteknikk
+      score: "3.9"
+      startDate: Aug 2011
+      endDate: Jun 2016
+      courses:
+        - Kraftsystemanalyse
+        - Høyspenningsteknikk
+        - Elektriske maskiner
+        - Reguleringsteknikk
+        - Automatisering og industrielle nettverk
+        - Prosjektledelse for teknologiprosjekter
+      summary: |
+        - Fordypning i kraftsystemer, beskyttelse og stasjonsteknikk
+        - Masteroppgave om modellering av relébeskyttelse i distribusjonsnett
+        - Gjennomførte laboratorieprosjekter med høyspenningskomponenter
+  work:
+    - name: Nordkraft Nett AS
+      url: https://www.nordkraftnett.no
+      position: Senior elektroingeniør
+      startDate: Jan 2021
+      summary: |
+        - Ansvarlig for teknisk design og oppgradering av 132 kV transformatorstasjoner
+        - Ledet tverrfaglige prosjekter med entreprenører, drift og myndigheter
+        - Utviklet beskyttelses- og kontrollstrategier basert på IEC 61850
+        - Gjennomførte risikovurderinger, verifikasjoner og idriftsettelser
+        - Bidro til standardisering av tekniske krav og dokumentasjonsmaler
+      keywords:
+        - Høyspenning
+        - IEC 61850
+        - Relébeskyttelse
+        - Prosjektledelse
+    - name: IndustriAutomasjon AS
+      url: https://www.industriautomasjon.no
+      position: Elektroingeniør
+      startDate: Aug 2016
+      endDate: Dec 2020
+      summary: |
+        - Prosjekterte elektriske anlegg og automasjonsløsninger for industrianlegg
+        - Programmerte PLC- og HMI-systemer for prosess- og produksjonslinjer
+        - Utførte feilsøking, testing og teknisk dokumentasjon ved idriftsettelse
+        - Samarbeidet med drift og vedlikehold om kontinuerlig forbedring
+      keywords:
+        - PLC
+        - SCADA
+        - HMI
+        - Elektrisk prosjektering
+  skills:
+    - name: Kraftsystemer
+      level: Expert
+      keywords:
+        - Høyspenning
+        - Relébeskyttelse
+        - IEC 61850
+        - Lastflytanalyse
+        - Jordfeil
+    - name: Automasjon
+      level: Advanced
+      keywords:
+        - PLC-programmering
+        - SCADA
+        - HMI-design
+        - Modbus
+        - Profibus
+    - name: Prosjektledelse
+      level: Advanced
+      keywords:
+        - Risikostyring
+        - Idriftsettelse
+        - Tverrfaglig samarbeid
+        - Dokumentasjon
+        - Tidligfase
+    - name: Tekniske verktøy
+      level: Advanced
+      keywords:
+        - AutoCAD Electrical
+        - ETAP
+        - MATLAB/Simulink
+        - SAP
+        - Microsoft Project
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Morsmål
+        - Teknisk formidling
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Teknisk dokumentasjon
+  awards:
+    - title: Årets prosjektleder
+      awarder: Nordkraft Nett AS
+      date: Nov 2023
+      summary: |
+        Tildelt for vellykket modernisering av en kritisk transformatorstasjon med høy sikkerhet og god fremdrift.
+  certificates:
+    - name: Project Management Professional (PMP)
+      issuer: Project Management Institute
+      date: Mar 2022
+      url: https://www.pmi.org/certifications/project-management-pmp
+    - name: NEK 400 – Elektriske lavspenningsinstallasjoner
+      issuer: Norsk Elektroteknisk Komité
+      date: Sep 2019
+      url: https://www.nek.no
+  publications:
+    - name: Tilstandsovervåking av transformatorer med digital tvilling
+      publisher: Norsk Elektroteknisk Forening
+      releaseDate: May 2023
+      url: https://www.nek.no/fagartikler
+      summary: |
+        - Beskriver praktisk bruk av sensordata og modellering for å oppdage avvik i transformatorstasjoner
+        - Diskuterer gevinstene ved prediktivt vedlikehold og sikrere drift
+  projects:
+    - name: Fjernstyrt transformatorstasjon
+      url: https://www.nordkraftnett.no/prosjekter/fjernstyrt-stasjon
+      description: Modernisering av 132 kV stasjon med digital styring og overvåking
+      startDate: Jan 2022
+      endDate: Nov 2023
+      summary: |
+        - Ledet prosjektering og idriftsettelse av ny kontroll- og beskyttelsesløsning
+        - Reduserte behovet for manuelle driftsinspeksjoner gjennom fjernstyring
+        - Sikret sporbarhet og dokumentasjon i tråd med interne og regulatoriske krav
+      keywords:
+        - Transformatorstasjon
+        - Fjernstyring
+        - IEC 61850
+    - name: Solcelleanlegg på industritak
+      description: Prosjektering av 850 kWp solcelleanlegg for et produksjonsanlegg
+      startDate: Mar 2024
+      endDate: Oct 2024
+      summary: |
+        - Beregnet produksjon, dimensjonerte vekselrettere og planla nettilkobling
+        - Koordinerte leverandører og utførte verifikasjon før idriftsettelse
+        - Dokumenterte anlegget for drift, vedlikehold og sikkerhet
+      keywords:
+        - Solenergi
+        - Nettilkobling
+        - Prosjektering
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Langrenn
+        - Kajakk
+    - name: Teknologi
+      keywords:
+        - Åpen kildekode
+        - 3D-printing
+        - IoT
+  volunteer:
+    - organization: Norsk Elektroteknisk Forening
+      url: https://www.nek.no
+      position: Fagansvarlig for unge ingeniører
+      startDate: Sep 2018
+      summary: |
+        - Bidro til faglige møter, kurs og nettverksarrangementer for unge ingeniører
+        - Veiledet studenter og nyutdannede innen elektrofag og prosjektarbeid
+        - Fremmet deling av kunnskap om kraftsystemer og automasjon
+
+locale:
+  language: 'no'

@@ -1,0 +1,186 @@
+content:
+  basics:
+    name: Maya Chen
+    headline: 'Senior Graphic Designer | Brand Identity & Visual Storytelling'
+    phone: "(503) 555-0184"
+    email: maya.chen@example.com
+    url: https://mayachen.design
+    summary: |
+      - Senior graphic designer with 8+ years of experience creating brand identities, campaign systems, and packaging for mission-driven organizations.
+      - Skilled at translating complex strategy into clear, emotionally resonant visual systems across print, digital, and environmental touchpoints.
+      - Experienced in leading projects from concept through production, including client presentations, art direction, and vendor management.
+      - Collaborative team player with a strong eye for typography, color, and craft, and a commitment to inclusive, accessible design.
+  location:
+    address: 4827 NW Alder Street
+    city: Portland
+    region: Oregon
+    country: United States
+    postalCode: "97210"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/mayachen-design
+      username: mayachen-design
+    - network: Behance
+      url: https://www.behance.net/mayachen
+      username: mayachen
+    - network: Dribbble
+      url: https://dribbble.com/mayachen
+      username: mayachen
+  education:
+    - institution: Pacific Northwest College of Art
+      url: https://pnca.edu
+      degree: Bachelor
+      area: Graphic Design
+      score: "3.9"
+      startDate: Sep 1, 2014
+      endDate: Jun 15, 2018
+      courses:
+        - Typography I
+        - Brand Identity Systems
+        - Editorial Design
+        - Packaging Design
+        - Digital Illustration
+        - Motion Design Fundamentals
+        - Design History
+        - Portfolio Development
+      summary: |
+        - Graduated with honors and received the departmental portfolio award for excellence in visual communication.
+        - Built a foundation in typography, grid systems, and brand strategy through studio coursework and critique-driven projects.
+        - Completed a capstone identity system for a local nonprofit, including logo development, print collateral, and digital guidelines.
+  work:
+    - name: Lumen & Co. Studio
+      url: https://lumenandco.studio
+      position: Senior Graphic Designer
+      startDate: Mar 1, 2021
+      summary: |
+        - Lead visual identity and campaign design for cultural, hospitality, and nonprofit clients from discovery through launch.
+        - Art direct photo shoots, illustration commissions, and motion assets to ensure a cohesive brand expression across channels.
+        - Present concepts to executive stakeholders and translate feedback into refined, production-ready design systems.
+        - Mentor two junior designers and establish studio templates, critique rituals, and file-organization standards.
+      keywords:
+        - Brand Identity
+        - Art Direction
+        - Campaign Design
+        - Team Leadership
+    - name: Northstar Creative Agency
+      url: https://northstarcreative.com
+      position: Graphic Designer
+      startDate: Jun 1, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - Designed brand collateral, social campaigns, and packaging for consumer and B2B clients across print and digital.
+        - Collaborated with copywriters, strategists, and developers to deliver integrated campaigns on tight timelines.
+        - Prepared production files, conducted press checks, and resolved prepress issues with print vendors.
+        - Contributed to new-business pitches with mood boards, visual territories, and design rationale.
+      keywords:
+        - Print Design
+        - Packaging
+        - Social Media
+        - Production
+  skills:
+    - name: Brand Identity
+      level: Expert
+      keywords:
+        - Logo Design
+        - Visual Systems
+        - Typography
+        - Color Theory
+        - Art Direction
+    - name: Digital & Print
+      level: Advanced
+      keywords:
+        - Adobe Illustrator
+        - Adobe Photoshop
+        - Adobe InDesign
+        - Figma
+        - After Effects
+    - name: Production
+      level: Intermediate
+      keywords:
+        - Print Production
+        - Prepress
+        - Packaging
+        - Project Management
+        - Client Presentations
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Professional Writing
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Client Communication
+    - language: French
+      fluency: Elementary Proficiency
+      keywords:
+        - Reading
+  awards:
+    - title: AIGA Portland Emerging Designer Award
+      date: May 2019
+      awarder: AIGA Portland
+      summary: |
+        Recognized for distinctive brand identity work and community-focused design contributions in the Portland creative sector.
+  certificates:
+    - name: Adobe Certified Professional in Graphic Design & Illustration
+      issuer: Adobe
+      date: Jun 2022
+      url: https://www.adobe.com/certification.html
+  publications:
+    - name: 'Designing for Community: A Visual Identity Case Study'
+      publisher: Portland Design Week Journal
+      releaseDate: Oct 2023
+      url: https://www.portlanddesignweek.org/journal/designing-for-community
+      summary: |
+        - Case study documenting the rebrand of a neighborhood food festival, including research, stakeholder workshops, and rollout.
+        - Discusses how accessible typography and flexible layout systems supported multilingual audiences.
+  projects:
+    - name: Riverfront Food Festival Brand Refresh
+      url: https://mayachen.design/work/riverfront-food-festival
+      description: A cohesive identity for a beloved annual food festival
+      startDate: Jan 2023
+      endDate: Apr 2023
+      summary: |
+        - Developed a flexible identity system with custom lettering, a warm color palette, and modular wayfinding graphics.
+        - Created print and digital toolkits for vendors, sponsors, and volunteers to use across the festival footprint.
+        - Increased sponsor visibility and improved attendee navigation through clear hierarchy and accessible signage.
+      keywords:
+        - Brand Identity
+        - Event Design
+        - Wayfinding
+    - name: Bloom & Birch Packaging System
+      url: https://mayachen.design/work/bloom-and-birch
+      description: A sustainable packaging line for a botanical skincare brand
+      startDate: Aug 2022
+      endDate: Dec 2022
+      summary: |
+        - Designed a modular packaging system using recycled papers, soy-based inks, and minimal secondary materials.
+        - Built a typographic hierarchy that helped customers compare product lines quickly on shelf and online.
+        - Produced dielines, mockups, and vendor-ready artwork for six SKUs across cartons, labels, and shipping mailers.
+      keywords:
+        - Packaging
+        - Sustainability
+        - Art Direction
+  interests:
+    - name: Making
+      keywords:
+        - Letterpress Printing
+        - Urban Sketching
+        - Ceramics
+    - name: Community
+      keywords:
+        - Design Mentorship
+        - Creative Workshops
+        - Gallery Visits
+  volunteer:
+    - organization: Portland Creative Alliance
+      url: https://portlandcreativealliance.org
+      position: Design Mentor
+      startDate: Sep 2020
+      summary: |
+        - Mentor early-career designers through portfolio reviews, mock client projects, and career-planning conversations.
+        - Facilitate quarterly workshops on typography, presentation skills, and inclusive design practices.
+        - Help organize the alliance’s annual community showcase and volunteer design support for local nonprofits.
+
+locale:
+  language: en

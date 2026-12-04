@@ -1,0 +1,201 @@
+content:
+  basics:
+    name: Giulia Bianchi
+    headline: 'Contabile Senior | Contabilità generale e bilancio'
+    phone: "+39 02 8765 4321"
+    email: giulia.bianchi@example.it
+    url: https://www.giuliabianchi-contabile.it
+    summary: |
+      Contabile senior con oltre otto anni di esperienza nella gestione della contabilità generale, nella redazione del bilancio e negli adempimenti fiscali per PMI e studi professionali.
+
+      - Solida conoscenza dei principi contabili nazionali e delle procedure di chiusura mensile e annuale
+      - Esperienza nella gestione IVA, F24, dichiarazioni dei redditi e rapporti con l'Agenzia delle Entrate
+      - Utilizzo quotidiano di gestionali come Zucchetti, TeamSystem e SAP FI, con Excel avanzato
+      - Attitudine al controllo di gestione, alla reportistica direzionale e al miglioramento dei processi amministrativi
+  location:
+    address: Via Giuseppe Mazzini 24
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20121"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/giulia-bianchi-contabile
+      username: giulia-bianchi-contabile
+  education:
+    - institution: Università Bocconi
+      url: https://www.unibocconi.it
+      degree: Master
+      area: Amministrazione, Finanza e Controllo
+      score: "110/110 e lode"
+      startDate: 2014-09-01
+      endDate: 2016-07-01
+      courses:
+        - Contabilità e bilancio
+        - Diritto tributario
+        - Controllo di gestione
+        - Revisione aziendale
+        - Finanza aziendale
+        - Sistemi informativi aziendali
+      summary: |
+        - Approfondimento dei principi contabili nazionali e internazionali
+        - Partecipazione a laboratori di analisi di bilancio e valutazione d'azienda
+        - Tesi sperimentale sulla digitalizzazione dei processi amministrativi nelle PMI
+    - institution: Università degli Studi di Padova
+      url: https://www.unipd.it
+      degree: Bachelor
+      area: Economia Aziendale
+      score: "108/110"
+      startDate: 2011-09-01
+      endDate: 2014-07-01
+      courses:
+        - Ragioneria generale ed applicata
+        - Economia aziendale
+        - Diritto commerciale
+        - Statistica
+        - Matematica finanziaria
+      summary: |
+        - Formazione di base in contabilità, bilancio e diritto d'impresa
+        - Esperienza di stage presso uno studio contabile locale
+        - Sviluppo di competenze analitiche e di problem solving
+  work:
+    - name: Studio Fiscale Marchetti & Associati
+      url: https://www.studiomarchetti.it
+      position: Contabile Senior
+      startDate: 2020-01-01
+      summary: |
+        - Gestione autonoma della contabilità generale di circa 25 clienti PMI, con chiusure mensili e annuali
+        - Redazione del bilancio d'esercizio e dei relativi allegati, nel rispetto dei principi contabili nazionali
+        - Predisposizione di liquidazioni IVA, F24, dichiarazioni dei redditi e comunicazioni all'Agenzia delle Entrate
+        - Supporto al controllo di gestione mediante report periodici su costi, ricavi e marginalità
+        - Coordinamento di due collaboratori junior e revisione delle loro registrazioni contabili
+      keywords:
+        - Contabilità generale
+        - Bilancio d'esercizio
+        - Fiscalità
+        - Controllo di gestione
+        - Coordinamento
+    - name: Tessitura Lombarda S.p.A.
+      url: https://www.tessituralombarda.it
+      position: Contabile
+      startDate: 2016-09-01
+      endDate: 2019-12-31
+      summary: |
+        - Registrazione di fatture attive e passive, prima nota e riconciliazioni bancarie
+        - Gestione del ciclo passivo e rapporti con fornitori italiani ed esteri
+        - Predisposizione di report mensili per la direzione amministrativa
+        - Supporto alla chiusura del bilancio e agli adempimenti fiscali periodici
+        - Collaborazione con il revisore esterno durante le verifiche annuali
+      keywords:
+        - Prima nota
+        - Riconciliazioni bancarie
+        - Ciclo passivo
+        - IVA
+        - Reportistica
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Madrelingua
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Business English
+        - IELTS 7.5
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversazione tecnica
+  skills:
+    - name: Contabilità e bilancio
+      level: Expert
+      keywords:
+        - Contabilità generale
+        - Bilancio d'esercizio
+        - Chiusure mensili
+        - Partita doppia
+    - name: Fiscalità e adempimenti
+      level: Advanced
+      keywords:
+        - IVA
+        - F24
+        - Dichiarazioni dei redditi
+        - Liquidazioni periodiche
+    - name: Software gestionali
+      level: Advanced
+      keywords:
+        - Zucchetti
+        - TeamSystem
+        - SAP FI
+        - Excel avanzato
+    - name: Analisi e controllo
+      level: Intermediate
+      keywords:
+        - Budget e previsioni
+        - Controllo di gestione
+        - Reportistica
+        - Analisi degli scostamenti
+  awards:
+    - title: Premio Eccellenza Accademica
+      date: 2016-10-01
+      awarder: Università Bocconi
+      summary: |
+        Riconoscimento assegnato agli studenti con media particolarmente elevata e risultati eccellenti nel percorso di laurea magistrale.
+  certificates:
+    - name: Abilitazione alla professione di Dottore Commercialista
+      issuer: Ordine dei Dottori Commercialisti e degli Esperti Contabili di Milano
+      date: 2018-11-01
+      url: https://www.odcec.mi.it
+    - name: Certificazione Excel Avanzato
+      issuer: Microsoft
+      date: 2019-02-01
+      url: https://learn.microsoft.com
+  publications:
+    - name: La digitalizzazione della contabilità nelle PMI italiane
+      publisher: Rivista dei Dottori Commercialisti
+      releaseDate: 2022-06-01
+      url: https://www.odcec.mi.it/rivista
+      summary: |
+        - Analisi dei benefici della digitalizzazione nel ciclo contabile delle PMI
+        - Approfondimento su strumenti gestionali, controllo interno e conformità fiscale
+        - Casi studio di aziende manifatturiere lombarde
+  projects:
+    - name: Digitalizzazione del ciclo passivo
+      url: https://www.studiomarchetti.it/progetti
+      description: Progetto di digitalizzazione della contabilità fornitori e del
+        ciclo passivo
+      startDate: 2021-03-01
+      endDate: 2021-09-30
+      summary: |
+        - Mappatura dei processi amministrativi e individuazione delle attività a maggior rischio di errore
+        - Introduzione di flussi digitali per la registrazione e l'approvazione delle fatture passive
+        - Riduzione dei tempi di registrazione e miglioramento della tracciabilità documentale
+        - Formazione del personale amministrativo sulle nuove procedure
+      keywords:
+        - Digitalizzazione
+        - Ciclo passivo
+        - Processi
+        - Formazione
+  interests:
+    - name: Finanza personale
+      keywords:
+        - Investimenti
+        - Risparmio
+        - Mercati finanziari
+    - name: Sport
+      keywords:
+        - Running
+        - Sci
+        - Escursionismo
+  volunteer:
+    - organization: Associazione Italiana Giovani Commercialisti
+      url: https://www.aigc.it
+      position: Mentor fiscale
+      startDate: 2021-09-01
+      summary: |
+        - Supporto a giovani professionisti nella preparazione all'esame di abilitazione
+        - Organizzazione di incontri formativi su contabilità, bilancio e adempimenti fiscali
+        - Orientamento su strumenti digitali e buone pratiche amministrative
+
+locale:
+  language: it

@@ -1,0 +1,190 @@
+content:
+  basics:
+    name: Mariana Costa Almeida
+    headline: Gerente de Vendas B2B | Expansão de Receita e Liderança
+    phone: "+55 11 98765-4321"
+    email: mariana.almeida@technovasolucoes.com.br
+    url: https://www.marianaalmeida.com.br
+    summary: |
+      Gerente de Vendas com mais de 10 anos de experiência em ambientes B2B de tecnologia e serviços, especializada em estruturação de times de alta performance e crescimento sustentável de receita. Histórico comprovado em gestão de pipeline, forecast e negociações complexas com clientes enterprise.
+
+      - Liderança orientada por dados, com foco em desenvolvimento de pessoas e previsibilidade comercial
+      - Experiência em expansão de mercado, gestão de metas e relacionamento com clientes estratégicos
+      - Forte atuação em vendas consultivas, coaching de equipes e melhoria contínua de processos comerciais
+  location:
+    address: Av. Paulista, 1578
+    city: São Paulo
+    region: SP
+    country: Brazil
+    postalCode: "01310-200"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/mariana-costa-almeida
+      username: mariana-costa-almeida
+    - network: Instagram
+      url: https://www.instagram.com/marianacostaalmeida
+      username: marianacostaalmeida
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Administração de Empresas
+      score: "8.7/10"
+      startDate: Feb 1, 2010
+      endDate: Dec 15, 2014
+      courses:
+        - Estratégia Empresarial
+        - Marketing
+        - Comportamento Organizacional
+        - Finanças Corporativas
+        - Negociação
+        - Gestão de Pessoas
+        - Estatística Aplicada
+        - Direito Empresarial
+      summary: |
+        - Formação com foco em gestão comercial, estratégia e desenvolvimento de negócios
+        - Participação em empresa júnior, com atuação em prospecção e atendimento a clientes
+        - Intercâmbio acadêmico com disciplinas voltadas a negociação internacional
+  work:
+    - name: TechNova Soluções
+      url: https://www.technovasolucoes.com.br
+      position: Gerente de Vendas
+      startDate: Jan 10, 2021
+      summary: |
+        - Lidero equipe de 12 executivos de vendas, com metas individuais e coletivas voltadas ao segmento enterprise
+        - Responsável por receita anual de R$ 45 milhões, com crescimento médio de 22% ao ano
+        - Implementei funil de vendas consultivo e rotinas de pipeline review, elevando a previsibilidade comercial
+        - Desenvolvi programas de treinamento em negociação, prospecção e gestão de contas estratégicas
+        - Aumentei a taxa de conversão de oportunidades qualificadas em 18% em dois anos
+      keywords:
+        - Gestão de Equipe
+        - Receita Recorrente
+        - Funil de Vendas
+        - Negociação Enterprise
+        - Forecast
+    - name: DataCore Brasil
+      url: https://www.datacorebrasil.com.br
+      position: Executivo de Vendas Sênior
+      startDate: Mar 1, 2017
+      endDate: Dec 20, 2020
+      summary: |
+        - Gerenciei carteira de clientes enterprise nos setores de varejo, indústria e serviços financeiros
+        - Alcancei 118% da meta anual em média, com destaque para contratos de longo prazo e renovação de receita
+        - Conduzi negociações complexas com múltiplos decisores e ciclos de venda superiores a seis meses
+        - Atuei em conjunto com pré-vendas e marketing para geração de demanda e qualificação de oportunidades
+      keywords:
+        - Vendas Consultivas
+        - Clientes Enterprise
+        - Gestão de Contratos
+        - Pipeline
+    - name: Comercial Sul Distribuidora
+      url: https://www.comercialsul.com.br
+      position: Analista de Vendas
+      startDate: Jan 5, 2015
+      endDate: Feb 25, 2017
+      summary: |
+        - Responsável por análise de desempenho comercial, acompanhamento de metas e suporte à equipe de vendas
+        - Elaborei relatórios gerenciais e dashboards para monitoramento de indicadores de conversão e receita
+        - Apoiei a estruturação de campanhas de prospecção e o cadastro de oportunidades no CRM
+      keywords:
+        - Análise de Dados
+        - CRM
+        - Relatórios Comerciais
+  skills:
+    - name: Gestão de Vendas
+      level: Expert
+      keywords:
+        - CRM
+        - Salesforce
+        - Pipeline
+        - Forecast
+        - Negociação
+    - name: Liderança de Equipes
+      level: Expert
+      keywords:
+        - Coaching
+        - Feedback
+        - Metas
+        - Desenvolvimento
+    - name: Análise Comercial
+      level: Advanced
+      keywords:
+        - Power BI
+        - Excel Avançado
+        - KPIs
+        - Dashboards
+    - name: Marketing B2B
+      level: Advanced
+      keywords:
+        - Geração de Leads
+        - Account-Based Marketing
+        - Funil de Vendas
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Idioma nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Reuniões internacionais
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Comunicação comercial
+  awards:
+    - title: Prêmio Vendedor do Ano
+      date: Dec 2023
+      awarder: TechNova Soluções
+      summary: |
+        Reconhecimento por superar a meta anual em 32% e liderar a equipe com o maior índice de satisfação de clientes da companhia.
+  certificates:
+    - name: Certificação em Vendas Consultivas
+      issuer: Fundação Getulio Vargas
+      date: Aug 2022
+      url: https://www.fgv.br/educacao-executiva
+    - name: Salesforce Certified Administrator
+      issuer: Salesforce
+      date: Jun 2021
+      url: https://trailhead.salesforce.com/credentials
+  projects:
+    - name: Programa de Expansão Sul
+      startDate: Mar 2022
+      endDate: Nov 2023
+      description: Projeto de expansão comercial para a região Sul do Brasil com foco
+        em clientes de médio e grande porte.
+      summary: |
+        - Estruturei plano de go-to-market com segmentação de carteira e definição de metas por vertical
+        - Contratei e treinei quatro novos executivos de vendas para atuação regional
+        - Resultado: crescimento de 28% na receita da região e aumento de 15% na cobertura de pipeline
+      keywords:
+        - Expansão Comercial
+        - Go-to-Market
+        - Região Sul
+      url: https://www.technovasolucoes.com.br/cases
+  interests:
+    - name: Corrida
+      keywords:
+        - Meia maratona
+        - Treinos ao ar livre
+    - name: Fotografia
+      keywords:
+        - Fotografia urbana
+        - Retratos
+    - name: Voluntariado
+      keywords:
+        - Mentoria
+        - Educação
+  volunteer:
+    - organization: Instituto Jovem Talento
+      url: https://www.institutojovemtalento.org.br
+      position: Mentora de Carreira
+      startDate: Apr 2019
+      summary: |
+        - Acompanho jovens em início de carreira na definição de objetivos profissionais e plano de desenvolvimento
+        - Conduzo workshops sobre comunicação, entrevistas e postura profissional
+        - Apoio na preparação de currículos e na conexão com oportunidades no mercado de trabalho
+
+locale:
+  language: pt-br

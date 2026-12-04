@@ -1,0 +1,178 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Klinisk farmasøyt med mastergrad i farmasi
+    phone: "+47 22 55 10 20"
+    email: ingrid.solberg@farmasi.no
+    url: https://www.ingridsolberg.no
+    summary: |
+      Erfaren farmasøyt med mastergrad i farmasi og seks års praksis fra apotek og primærhelsetjeneste. Spesialisert i klinisk farmasi, legemiddelsamstemming og pasientrådgivning.
+
+      - Leder legemiddelgjennomganger og sikrer trygg og riktig legemiddelbruk for pasienter med sammensatte behov
+      - Sterk kompetanse på legemiddelhåndtering, kvalitetsforbedring og tverrfaglig samarbeid
+      - Opptatt av å formidle kompleks farmakologisk informasjon på en klar og forståelig måte
+  location:
+    address: Storgata 12
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0158"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingrid-solberg-farmasi
+      username: ingrid-solberg-farmasi
+  education:
+    - institution: Universitetet i Oslo
+      url: https://www.uio.no
+      degree: Master
+      area: Farmasi
+      score: "3,9"
+      startDate: Aug 15, 2014
+      endDate: Jun 20, 2019
+      courses:
+        - Farmakognosi
+        - Farmakologi
+        - Legemiddelkjemi
+        - Galenisk farmasi
+        - Klinisk farmasi
+        - Farmasøytisk lovgivning
+        - Legemiddelanalytisk kjemi
+        - Samfunnsfarmasi
+      summary: |
+        - Fordypning i klinisk farmasi, farmakoterapi og legemiddelsikkerhet
+        - Gjennomførte praksisperioder ved sykehusapotek og offentlig apotek
+        - Masteroppgave om legemiddelsamstemming i primærhelsetjenesten
+  work:
+    - name: Apotek 1
+      url: https://www.apotek1.no
+      position: Klinisk farmasøyt
+      startDate: Jan 1, 2022
+      summary: |
+        - Leder legemiddelgjennomganger for pasienter i samarbeid med fastleger og hjemmetjeneste
+        - Gir strukturert pasientrådgivning om dosering, interaksjoner og etterlevelse
+        - Utvikler og vedlikeholder lokale prosedyrer for legemiddelhåndtering og kvalitetskontroll
+        - Veileder farmasistudenter og nyansatte i faglige spørsmål og apotekrutiner
+      keywords:
+        - Klinisk farmasi
+        - Legemiddelsamstemming
+        - Pasientrådgivning
+        - Kvalitetsforbedring
+    - name: Vitusapotek
+      url: https://www.vitusapotek.no
+      position: Farmasøyt
+      startDate: Sep 1, 2019
+      endDate: Dec 31, 2021
+      summary: |
+        - Utførte reseptekspedisjon og kontrollerte legemiddelbehandling mot dosering og interaksjoner
+        - Rådgav pasienter om egenbehandling, reseptfrie legemidler og riktig bruk av legemidler
+        - Bidro til svinnkontroll, vareopptelling og sikker håndtering av legemidler
+        - Deltok i opplæring av apotekteknikere og studenter
+      keywords:
+        - Reseptekspedisjon
+        - Pasientveiledning
+        - Legemiddelhåndtering
+        - Apotekdrift
+  skills:
+    - name: Klinisk farmasi
+      level: Expert
+      keywords:
+        - Farmakoterapi
+        - Legemiddelsamstemming
+        - Legemiddelgjennomgang
+        - Pasientrådgivning
+    - name: Legemiddelhåndtering
+      level: Advanced
+      keywords:
+        - Reseptekspedisjon
+        - Interaksjonskontroll
+        - Dosering
+        - Dokumentasjon
+    - name: Pasientkommunikasjon
+      level: Expert
+      keywords:
+        - Veiledning
+        - Helsefremming
+        - Tverrfaglig samarbeid
+    - name: Kvalitet og sikkerhet
+      level: Advanced
+      keywords:
+        - Kvalitetsforbedring
+        - Legemiddelsikkerhet
+        - Prosedyrearbeid
+        - Avvikshåndtering
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Morsmål
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Faglig formidling
+    - language: Spanish
+      fluency: Elementary Proficiency
+      keywords:
+        - Grunnleggende samtale
+  awards:
+    - title: Fagpris i farmasi
+      awarder: Universitetet i Oslo
+      date: Jun 2019
+      summary: |
+        Tildelt for fremragende masteroppgave om legemiddelsamstemming i primærhelsetjenesten.
+  certificates:
+    - name: Autorisasjon som farmasøyt
+      issuer: Statens legemiddelverk
+      date: Jul 1, 2019
+      url: https://www.legemiddelverket.no
+  publications:
+    - name: Legemiddelsamstemming i hjemmetjenesten – en kvalitetsstudie
+      publisher: Norsk Farmaceutisk Tidsskrift
+      releaseDate: Mar 2023
+      url: https://www.farmatid.no
+      summary: |
+        - Presenterer erfaringer med strukturert legemiddelsamstemming hos hjemmeboende eldre
+        - Viser hvordan farmasøytisk oppfølging kan redusere uhensiktsmessig legemiddelbruk
+        - Diskuterer implementering i kommunale helsetjenester
+  projects:
+    - name: Trygg legemiddelbruk i hjemmetjenesten
+      url: https://www.apotek1.no
+      description: Tverrfaglig kvalitetsprosjekt for sikrere legemiddelbruk hos
+        hjemmeboende eldre.
+      startDate: Jan 2023
+      endDate: Dec 2023
+      summary: |
+        - Kartla legemiddellister og avdekket avvik i samarbeid med sykepleiere og fastleger
+        - Innførte sjekkliste for legemiddelsamstemming ved innleggelse og utskrivning
+        - Reduserte antall uavklarte legemiddelavvik i pilotenhetene
+      keywords:
+        - Legemiddelsamstemming
+        - Kvalitetsforbedring
+        - Tverrfaglig samarbeid
+  interests:
+    - name: Faglig utvikling
+      keywords:
+        - Farmasihistorie
+        - Kliniske retningslinjer
+        - Fagartikler
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Skiturer
+        - Padling
+    - name: Musikk
+      keywords:
+        - Piano
+        - Kor
+  volunteer:
+    - organization: Norges Farmaceutiske Forening
+      url: https://www.farmasiforbundet.no
+      position: Faglig mentor
+      startDate: Sep 1, 2021
+      summary: |
+        - Veileder nyutdannede farmasøyter i overgangen fra studier til apotekpraksis
+        - Bidrar i faglige nettverksmøter og arrangementer om klinisk farmasi
+        - Deler erfaringer om pasientsikkerhet og legemiddeloppfølging
+
+locale:
+  language: no

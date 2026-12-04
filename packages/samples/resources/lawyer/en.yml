@@ -1,0 +1,210 @@
+content:
+  basics:
+    name: Eleanor M. Whitaker
+    headline: Corporate Litigation Attorney
+    phone: "(415) 555-0182"
+    email: eleanor.whitaker@example.com
+    url: https://www.eleanorwhitakerlaw.com
+    summary: |
+      - Corporate litigation attorney with 9+ years of experience representing clients in complex commercial disputes, employment matters, and contract claims.
+      - Proven record of managing all phases of litigation, from pre-suit investigation and pleadings through discovery, mediation, trial, and appeal.
+      - Skilled in legal research, written advocacy, and oral argument, with a focus on practical, cost-effective client solutions.
+      - Recognized for collaborative case strategy, strong client communication, and mentoring junior associates.
+  location:
+    address: 1200 Montgomery Street, Suite 800
+    city: San Francisco
+    region: California
+    country: United States
+    postalCode: "94111"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/eleanor-whitaker
+      username: eleanor-whitaker
+    - network: Twitter
+      url: https://twitter.com/eleanorwhitaker
+      username: eleanorwhitaker
+  education:
+    - institution: University of California, Berkeley School of Law
+      url: https://www.law.berkeley.edu
+      degree: Doctor
+      area: Juris Doctor
+      score: "3.8"
+      startDate: Aug 1, 2012
+      endDate: May 15, 2015
+      courses:
+        - Civil Procedure
+        - Constitutional Law
+        - Contracts
+        - Criminal Law
+        - Evidence
+        - Legal Research and Writing
+        - Trial Advocacy
+        - Commercial Law
+      summary: |
+        - Graduated with honors and served as an editor on the California Law Review
+        - Participated in moot court competitions and received the Best Oral Advocate award
+        - Completed clinical work in the East Bay Community Law Center's housing practice
+    - institution: University of Michigan
+      url: https://www.umich.edu
+      degree: Bachelor
+      area: Political Science
+      score: "3.9"
+      startDate: Sep 1, 2008
+      endDate: May 10, 2012
+      courses:
+        - American Government
+        - Constitutional Interpretation
+        - Political Theory
+        - Research Methods
+      summary: |
+        - Graduated magna cum laude with a minor in Spanish
+        - Served as president of the Pre-Law Society and volunteered with a local legal aid clinic
+  work:
+    - name: Sterling & Vance LLP
+      url: https://www.sterlingvance.com
+      position: Senior Litigation Associate
+      startDate: Jun 1, 2019
+      summary: |
+        - Lead associate on complex commercial litigation matters involving breach of contract, fraud, and unfair competition claims
+        - Manage discovery strategy, including e-discovery, depositions, and motion practice, resulting in favorable rulings and settlements
+        - Draft dispositive motions, appellate briefs, and settlement agreements; argue motions in state and federal court
+        - Supervise and mentor two junior associates and a paralegal, ensuring deadlines and budget targets are met
+        - Collaborate with clients on risk assessment, case strategy, and alternative dispute resolution options
+      keywords:
+        - Commercial Litigation
+        - Trial Advocacy
+        - E-Discovery
+        - Motion Practice
+        - Client Counseling
+    - name: Harrow & Finch PC
+      url: https://www.harrowfinch.com
+      position: Associate Attorney
+      startDate: Sep 1, 2015
+      endDate: May 31, 2019
+      summary: |
+        - Represented individuals and small businesses in employment, contract, and real estate disputes
+        - Conducted legal research and drafted pleadings, motions, discovery requests, and settlement proposals
+        - Prepared witnesses for deposition and trial; second-chaired two jury trials and one bench trial
+        - Negotiated favorable settlements in mediation and direct client-to-client discussions
+        - Built strong client relationships through regular case updates and practical legal advice
+      keywords:
+        - Employment Law
+        - Civil Litigation
+        - Negotiation
+        - Legal Research
+        - Depositions
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Native speaker
+    - language: Spanish
+      fluency: Full Professional Proficiency
+      keywords:
+        - Legal client meetings
+        - Negotiation
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - Reading proficiency
+  skills:
+    - name: Litigation & Trial Advocacy
+      level: Expert
+      keywords:
+        - Civil Litigation
+        - Depositions
+        - Jury Trials
+        - Motions Practice
+        - Evidence
+    - name: 'Legal Research & Writing'
+      level: Expert
+      keywords:
+        - Westlaw
+        - LexisNexis
+        - Brief Writing
+        - Case Analysis
+        - Legal Writing
+    - name: 'Corporate & Commercial Law'
+      level: Advanced
+      keywords:
+        - Contract Drafting
+        - 'M&A'
+        - Compliance
+        - Negotiation
+        - Due Diligence
+    - name: 'Client & Case Management'
+      level: Advanced
+      keywords:
+        - Client Counseling
+        - Case Strategy
+        - Budgeting
+        - Mediation
+        - Team Leadership
+  awards:
+    - title: Super Lawyers Rising Star
+      date: Jan 2021
+      awarder: Thomson Reuters
+      summary: |
+        Recognized for excellence in commercial litigation and a high level of peer recognition.
+    - title: Best Oral Advocate
+      date: May 2015
+      awarder: University of California, Berkeley School of Law
+      summary: |
+        Awarded for outstanding oral argument performance in the annual moot court competition.
+  certificates:
+    - name: Certified Specialist in Civil Trial Law
+      issuer: State Bar of California
+      date: Jan 2022
+      url: https://www.calbar.ca.gov/Legal-Professionals/Specialization
+  publications:
+    - name: The Evolving Standard for Class Certification in Consumer Fraud Cases
+      publisher: California Business Law Journal
+      releaseDate: Mar 2020
+      url: https://www.californiabusinesslawjournal.com/articles/class-certification-consumer-fraud
+      summary: |
+        - Analyzed recent appellate decisions shaping class certification standards in consumer protection litigation
+        - Discussed practical strategies for plaintiffs and defendants in early case assessment
+  projects:
+    - name: Consumer Protection Litigation Guide
+      url: https://www.sterlingvance.com/insights/consumer-protection-guide
+      description: A practical guide for clients facing consumer fraud and unfair
+        competition claims.
+      startDate: Jan 2021
+      endDate: Sep 2021
+      summary: |
+        - Authored a 40-page client guide covering early case assessment, discovery, class action risks, and settlement strategy
+        - Developed checklists and model timelines used by the firm's commercial litigation group
+        - Presented key findings in a CLE seminar for in-house counsel
+      keywords:
+        - Consumer Protection
+        - Legal Writing
+        - CLE
+        - Litigation Strategy
+  interests:
+    - name: Legal Technology
+      keywords:
+        - E-Discovery Tools
+        - Legal Analytics
+        - Automation
+    - name: Community Service
+      keywords:
+        - Pro Bono
+        - Legal Aid
+        - Mentoring
+    - name: Personal
+      keywords:
+        - Running
+        - Chess
+        - Travel
+  volunteer:
+    - organization: Bay Area Legal Aid
+      url: https://www.bayarealegalaid.org
+      position: Pro Bono Attorney
+      startDate: Jan 2020
+      summary: |
+        - Provide free legal advice and representation to low-income clients in housing and employment matters
+        - Staff monthly legal clinics and conduct intake interviews for unrepresented tenants
+        - Mentor law students and new volunteers on client interviewing and case preparation
+
+locale:
+  language: en

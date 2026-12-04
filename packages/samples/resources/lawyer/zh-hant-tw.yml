@@ -1,0 +1,187 @@
+content:
+  basics:
+    name: 林彥廷
+    headline: 資深商業律師 | 跨國併購與爭議解決
+    phone: "+886 2 2708 1234"
+    email: yanting.lin@chenghan-law.tw
+    url: https://www.chenghan-law.tw/team/yanting-lin
+    summary: |
+      - 具備十五年以上商業法律實務經驗，專注於跨國併購、公司治理、契約談判與商事爭議解決
+      - 曾主辦多起跨國企業在台投資、股權交易與合資案件，熟悉跨境交易架構與盡職調查流程
+      - 擅長以商業思維整合法律風險分析，協助董事會與經營團隊制定可執行的決策方案
+      - 具備中英文雙語談判與文件撰寫能力，能有效協調國內外律師、會計師與財務顧問團隊
+  location:
+    address: 台北市大安區仁愛路四段 25 號 8 樓
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: "106"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/yanting-lin-legal
+      username: yanting-lin-legal
+    - network: Medium
+      url: https://medium.com/@yantinglinlegal
+      username: yantinglinlegal
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Master
+      area: 法律學系碩士班
+      score: "3.9/4.0"
+      startDate: Sep 1, 2011
+      endDate: Jun 30, 2015
+      courses:
+        - 跨國併購專題
+        - 國際商事仲裁
+        - 公司法專題研究
+        - 證券交易法
+        - 智慧財產權法
+        - 比較契約法
+      summary: |
+        - 碩士論文以跨國併購中的少數股東保護為題，結合理論與實務案例分析
+        - 擔任法律服務社團幹部，參與校內外商事法規研討與模擬仲裁競賽
+        - 具備扎實的公司法、證券交易法與國際經貿法基礎
+    - institution: 國立政治大學
+      url: https://www.nccu.edu.tw
+      degree: Bachelor
+      area: 法律學系
+      score: "3.8/4.0"
+      startDate: Sep 1, 2007
+      endDate: Jun 30, 2011
+      summary: |
+        - 主修法律學，選修企業管理與國際貿易相關課程
+        - 曾參與法律服務隊，協助民眾進行基礎法律諮詢
+  work:
+    - name: 正翰法律事務所
+      url: https://www.chenghan-law.tw
+      position: 資深律師
+      startDate: Jan 1, 2020
+      summary: |
+        - 主辦跨國併購、股權交易與合資案件，負責交易架構設計、盡職調查、契約起草與談判
+        - 協助上市公司與家族企業推動公司治理制度、董事會運作及法令遵循專案
+        - 代表客戶處理商事訴訟與仲裁，包括股東爭議、經銷契約與工程履約爭議
+        - 帶領三人律師團隊，負責案件分工、品質控管與年輕律師培訓
+        - 定期為新創企業與中小企業提供契約風險管理與募資法律諮詢
+      keywords:
+        - 跨國併購
+        - 公司治理
+        - 契約審閱
+        - 爭議解決
+        - 新創輔導
+    - name: 寰宇國際法律事務所
+      url: https://www.global-law.tw
+      position: 律師
+      startDate: Jul 1, 2015
+      endDate: Dec 31, 2019
+      summary: |
+        - 處理國內外企業之投資申請、技術合作與經銷代理契約，累積完整交易支援經驗
+        - 參與多起跨境併購案件之盡職調查與交易文件製作，協調國外律師與財務顧問
+        - 協助客戶進行勞動契約、員工獎酬與營業秘密保護制度之規劃
+        - 代表客戶出席調解與仲裁程序，並撰寫書狀、法律意見書與談判備忘錄
+      keywords:
+        - 跨境投資
+        - 盡職調查
+        - 勞動法
+        - 營業秘密
+        - 商事仲裁
+  skills:
+    - name: 公司法與併購
+      level: Expert
+      keywords:
+        - 跨國併購
+        - 股權交易
+        - 公司治理
+        - 盡職調查
+        - 合資架構
+    - name: 爭議解決
+      level: Advanced
+      keywords:
+        - 商事訴訟
+        - 仲裁
+        - 調解
+        - 股東爭議
+        - 契約爭議
+    - name: 智慧財產與勞動法
+      level: Advanced
+      keywords:
+        - 營業秘密
+        - 技術授權
+        - 勞動契約
+        - 員工獎酬
+    - name: 法律科技與流程優化
+      level: Intermediate
+      keywords:
+        - 契約自動化
+        - 法律資料分析
+        - 專案管理
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 律師高考及格
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - IELTS 8.0
+  awards:
+    - title: 傑出青年律師獎
+      date: Dec 2022
+      awarder: 台北律師公會
+      summary: |
+        表彰於商事法律服務、專業著作與公益法律服務上具傑出表現之青年律師。
+  certificates:
+    - name: 中華民國律師高考及格證書
+      issuer: 考選部
+      date: Dec 2015
+      url: https://wwwc.moex.gov.tw
+    - name: 專利代理人資格
+      issuer: 經濟部智慧財產局
+      date: Aug 2018
+      url: https://www.tipo.gov.tw
+  publications:
+    - name: 跨國併購盡職調查中的資料治理實務
+      publisher: 台灣法學雜誌
+      releaseDate: Mar 2023
+      url: https://www.taiwanlawreview.com/articles/data-governance-ma
+      summary: |
+        探討跨境併購交易中個人資料、營業秘密與數位資產之盡職調查重點，並提出實務檢核清單。
+  projects:
+    - name: 契約風險智慧檢核平台
+      description: 以規則引擎輔助中小企業快速檢視常見契約風險的文字平台
+      startDate: Jan 2022
+      endDate: Dec 2023
+      summary: |
+        - 與法律科技團隊合作設計契約風險分類與檢核規則，涵蓋保密、違約、終止與管轄條款
+        - 建立標準化法律意見模板，降低中小企業審閱日常商業契約的時間與成本
+        - 負責法律內容驗證、使用者回饋分析與律師端工作流程設計
+      keywords:
+        - 法律科技
+        - 契約審閱
+        - 風險管理
+      url: https://legaltech.tw/contract-risk-check
+  interests:
+    - name: 戶外運動
+      keywords:
+        - 馬拉松
+        - 登山
+        - 游泳
+    - name: 閱讀
+      keywords:
+        - 法律史
+        - 傳記
+        - 經濟學
+  volunteer:
+    - organization: 財團法人法律扶助基金會
+      url: https://www.laf.org.tw
+      position: 義務律師
+      startDate: Jan 2018
+      summary: |
+        - 定期提供弱勢民眾法律諮詢與訴訟扶助，協助處理勞動、租賃與債務清理案件
+        - 參與校園法治教育活動，向青少年講解契約責任與網路法律風險
+        - 協助基金會審閱公益團體合作契約，提供法令遵循建議
+
+locale:
+  language: zh-hant-tw

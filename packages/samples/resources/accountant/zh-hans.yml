@@ -1,0 +1,192 @@
+content:
+  basics:
+    name: 李静怡
+    headline: 高级会计师（税务筹划与财务分析）
+    phone: '+86 138 0013 8000'
+    email: jingyi.li@example.com
+    url: https://www.jingyili-finance.com
+    summary: |
+      - 拥有 10 年企业财务与会计师事务所经验，熟悉中国企业会计准则、国际财务报告准则及税务合规要求
+      - 擅长总账核算、合并报表、预算管理、成本控制与税务筹划，能够为管理层提供可落地的财务分析建议
+      - 熟练使用 SAP、金蝶、Excel、SQL 与 Power BI，具备财务数字化和流程优化项目经验
+      - 工作严谨细致，具备良好的跨部门沟通能力与团队协作意识，能在高压截止期内保证交付质量
+  location:
+    address: 浦东新区世纪大道 100 号
+    city: 上海
+    region: 上海市
+    country: China
+    postalCode: '200120'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/jingyili-cpa
+      username: jingyili-cpa
+    - network: WeChat
+      url: https://weixin.qq.com/
+      username: jingyi_finance
+  education:
+    - institution: 上海财经大学
+      url: https://www.sufe.edu.cn
+      degree: Bachelor
+      area: 会计学
+      score: '3.7/4.0'
+      startDate: '2012-09-01'
+      endDate: '2016-06-30'
+      courses:
+        - 中级财务会计
+        - 高级财务会计
+        - 成本会计
+        - 管理会计
+        - 审计学
+        - 税法
+        - 财务管理
+        - 财务报表分析
+      summary: |
+        - 系统学习会计、审计、税务与财务管理核心课程，奠定扎实的专业基础
+        - 参与上市公司财务报表分析课题，负责数据整理与估值模型搭建
+        - 连续两年获得校级学业奖学金，并通过英语六级与计算机二级考试
+  work:
+    - name: 华信科技集团有限公司
+      url: https://www.huaxin-tech.cn
+      position: 高级会计师
+      startDate: '2021-04-01'
+      summary: |
+        - 负责集团 12 家子公司的月度合并报表编制与复核，确保在 5 个工作日内完成关账并满足管理层决策时效
+        - 主导年度预算编制与滚动预测，跟踪预算执行差异，推动费用节约约 8%
+        - 搭建税务风险清单与发票管理流程，配合完成高新技术企业复审及研发费用加计扣除申报
+        - 与业务、采购、法务团队协作，优化收入确认与合同审阅流程，降低跨期确认风险
+        - 指导 3 名初级会计完成总账、应收应付及固定资产核算，提升团队整体交付效率
+      keywords:
+        - 合并报表
+        - 预算管理
+        - 税务合规
+        - 流程优化
+        - 团队指导
+    - name: 中瑞联合会计师事务所
+      url: https://www.zhongrui-cpa.cn
+      position: 会计师
+      startDate: '2016-07-01'
+      endDate: '2021-03-31'
+      summary: |
+        - 参与 20 余家制造、零售与互联网企业的年度审计，负责收入、成本、费用及往来科目底稿编制
+        - 执行内部控制测试与实质性程序，识别并记录重大错报风险，协助项目经理完成审计报告
+        - 为中小企业客户提供代理记账、纳税申报与汇算清缴服务，保持零逾期申报记录
+        - 协助客户完成财务制度梳理与会计科目体系优化，提升账务处理规范性
+      keywords:
+        - 外部审计
+        - 内部控制
+        - 纳税申报
+        - 汇算清缴
+        - 财务咨询
+  skills:
+    - name: 财务核算与报告
+      level: Expert
+      keywords:
+        - 总账核算
+        - 合并报表
+        - 应收应付
+        - 月末结账
+        - 财务报表分析
+    - name: 税务与合规
+      level: Advanced
+      keywords:
+        - 增值税
+        - 企业所得税
+        - 汇算清缴
+        - 税务筹划
+        - 发票管理
+    - name: 财务数字化
+      level: Advanced
+      keywords:
+        - SAP
+        - 金蝶
+        - Excel
+        - SQL
+        - Power BI
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话一级甲等
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - CET-6
+        - BEC Higher
+  awards:
+    - title: 年度优秀员工
+      awarder: 华信科技集团有限公司
+      date: '2023-01-15'
+      summary: |
+        因在合并报表提速、预算差异分析及税务风险管控方面的突出贡献获奖，并获得年度绩效 A 评级。
+    - title: 财务分析优秀案例奖
+      awarder: 中瑞联合会计师事务所
+      date: '2019-12-20'
+      summary: |
+        主导某零售客户毛利率下滑专项分析，提出采购与促销组合优化建议，帮助客户改善年度经营利润。
+  certificates:
+    - name: 中级会计职称
+      issuer: 财政部
+      date: '2018-10-20'
+      url: https://www.mof.gov.cn
+    - name: 注册会计师（CPA）
+      issuer: 中国注册会计师协会
+      date: '2020-12-15'
+      url: https://www.cicpa.org.cn
+  publications:
+    - name: 财务共享模式下应收账款的流程优化
+      publisher: 财务与会计
+      releaseDate: '2022-06-01'
+      summary: |
+        - 结合集团财务共享中心建设实践，分析应收账款流程中的重复审批与信息断点
+        - 提出以客户信用分级、自动对账和异常预警为核心的优化方案
+        - 为中型企业提升回款效率与降低坏账风险提供可复制的实施路径
+  projects:
+    - name: 财务共享中心应收模块上线
+      startDate: '2022-03-01'
+      endDate: '2022-11-30'
+      description: 主导集团财务共享中心应收模块上线，覆盖 12 家子公司。
+      summary: |
+        - 梳理现有应收流程与系统接口，设计统一客户主数据、开票、收款与对账规则
+        - 协调 IT、业务与共享中心团队完成 UAT 测试，上线后月结时间缩短 2 个工作日
+        - 建立应收账龄分析与坏账预警看板，推动逾期账款回收率提升 12%
+      keywords:
+        - 财务共享
+        - 应收账款
+        - 流程优化
+        - 系统上线
+    - name: 全面预算管理体系建设
+      startDate: '2023-01-01'
+      endDate: '2023-12-31'
+      description: 参与搭建集团全面预算管理体系与滚动预测机制。
+      summary: |
+        - 设计预算模板与编制口径，统一销售、采购、人力与费用预算假设
+        - 建立月度预实差异分析机制，向管理层输出经营改善建议
+        - 推动预算系统与 ERP 集成，减少手工汇总与重复录入
+      keywords:
+        - 全面预算
+        - 滚动预测
+        - 差异分析
+        - ERP
+  interests:
+    - name: 专业学习
+      keywords:
+        - 财务分析
+        - 税务政策
+        - 管理会计
+    - name: 运动与生活
+      keywords:
+        - 马拉松
+        - 瑜伽
+        - 阅读
+  volunteer:
+    - organization: 上海社区财务知识公益讲堂
+      url: https://www.shequ-finance.org
+      position: 公益讲师
+      startDate: '2021-09-01'
+      summary: |
+        - 面向小微企业主与社区创业者开展财务报表阅读、发票管理与个税申报公益讲座
+        - 每季度组织一次答疑活动，累计服务 200 余人次
+        - 编写简明易懂的财务合规手册，帮助小企业降低基础税务风险
+
+locale:
+  language: zh-hans

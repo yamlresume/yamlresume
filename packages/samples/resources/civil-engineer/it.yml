@@ -1,0 +1,252 @@
+content:
+  basics:
+    name: Lorenzo Bianchi
+    headline: Ingegnere Civile Senior – Progettazione Strutturale e Infrastrutture
+    phone: "+39 06 4820 1937"
+    email: lorenzo.bianchi@example.it
+    url: https://www.lorenzobianchi-ingegneria.it
+    summary: |
+      Ingegnere civile con oltre otto anni di esperienza nella progettazione strutturale e nella realizzazione di infrastrutture pubbliche e private.
+
+      - Specializzato in calcolo strutturale, analisi sismica e modellazione BIM per edifici complessi e opere civili.
+      - Esperienza nella direzione lavori, nel coordinamento di squadre multidisciplinari e nella gestione di appalti pubblici.
+      - Orientato alla sostenibilità, all'efficienza dei materiali e all'integrazione tra progettazione e cantiere.
+      - Forte capacità di comunicazione tecnica con committenti, imprese e amministrazioni locali.
+  location:
+    address: Via Giuseppe Mazzini 42
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20121"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lorenzobianchi-ing
+      username: lorenzobianchi-ing
+    - network: GitHub
+      url: https://github.com/lorenzobianchi
+      username: lorenzobianchi
+  education:
+    - institution: Politecnico di Milano
+      url: https://www.polimi.it
+      degree: Master
+      area: Ingegneria Civile
+      score: 110/110 con lode
+      startDate: Sep 1, 2013
+      endDate: Jul 15, 2018
+      courses:
+        - Scienza delle Costruzioni
+        - Tecnica delle Costruzioni
+        - Dinamica delle Strutture
+        - Ingegneria Sismica
+        - Progettazione di Ponti
+        - Geotecnica
+        - Idraulica
+        - Gestione dei Progetti
+      summary: |
+        - Tesi magistrale sull'ottimizzazione sismica di edifici in cemento armato con isolamento alla base
+        - Partecipazione a laboratori di modellazione strutturale e analisi agli elementi finiti
+        - Esperienza pratica in progetti multidisciplinari con studenti di architettura e ingegneria dei trasporti
+    - institution: Università degli Studi di Bologna
+      url: https://www.unibo.it
+      degree: Bachelor
+      area: Ingegneria Civile
+      score: "108/110"
+      startDate: Sep 1, 2010
+      endDate: Jul 12, 2013
+      courses:
+        - Analisi Matematica
+        - Geometria
+        - Meccanica Razionale
+        - Fisica Generale
+        - Topografia
+        - Materiali da Costruzione
+        - Disegno Tecnico
+      summary: |
+        - Solida preparazione di base nelle materie scientifiche e nella progettazione civile
+        - Tirocinio curriculare presso il Comune di Bologna nel settore Lavori Pubblici
+  work:
+    - name: Studio Tecnico Ferretti & Associati
+      url: https://www.studioferretti.it
+      position: Ingegnere Civile Senior
+      startDate: Jan 4, 2021
+      summary: |
+        - Responsabile della progettazione strutturale per edifici residenziali, commerciali e opere pubbliche, con budget complessivi superiori a 15 milioni di euro
+        - Coordinamento di un team di cinque ingegneri e architetti, dalla fase di fattibilità fino al collaudo finale
+        - Sviluppo di modelli BIM e verifica delle interferenze tra struttura, impianti e architettura
+        - Redazione di relazioni di calcolo, capitolati e documentazione tecnica per gare d'appalto
+        - Interfaccia con committenti pubblici, direzione lavori e imprese per garantire tempi e qualità
+      keywords:
+        - Progettazione
+        - Direzione lavori
+        - BIM
+        - Analisi sismica
+        - Eurocodici
+    - name: Progetti Infrastrutturali S.p.A.
+      url: https://www.progettiinfrastrutturali.it
+      position: Ingegnere Strutturale
+      startDate: Sep 3, 2018
+      endDate: Dec 18, 2020
+      summary: |
+        - Progettazione di ponti, viadotti e opere di sostegno per reti stradali e ferroviarie
+        - Esecuzione di analisi strutturali avanzate con software agli elementi finiti e verifica secondo normative italiane ed europee
+        - Supporto alla direzione lavori in cantiere, con controllo dei materiali e della qualità esecutiva
+        - Partecipazione a gruppi di lavoro per l'ottimizzazione dei costi e la riduzione dell'impatto ambientale
+      keywords:
+        - Ponti
+        - Infrastrutture
+        - Cemento armato
+        - Acciaio
+        - Collaudo
+    - name: Comune di Bologna – Settore Lavori Pubblici
+      url: https://www.comune.bologna.it
+      position: Tirocinante Ingegnere Civile
+      startDate: Jun 5, 2017
+      endDate: Aug 25, 2017
+      summary: |
+        - Supporto alla verifica di progetti di riqualificazione urbana e manutenzione stradale
+        - Aggiornamento di elaborati tecnici e schede di sicurezza per cantieri pubblici
+        - Sopralluoghi in cantiere con i tecnici comunali per il controllo delle lavorazioni
+      keywords:
+        - Lavori pubblici
+        - Sicurezza
+        - Riqualificazione urbana
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - Scrittura tecnica
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B2
+  skills:
+    - name: Progettazione strutturale
+      level: Advanced
+      keywords:
+        - Calcolo strutturale
+        - Eurocodici
+        - Cemento armato
+        - Acciaio
+        - Analisi sismica
+    - name: Modellazione BIM
+      level: Expert
+      keywords:
+        - Revit
+        - Civil 3D
+        - Navisworks
+        - IFC
+    - name: Infrastrutture e trasporti
+      level: Advanced
+      keywords:
+        - Strade
+        - Ponti
+        - Fognature
+        - Idraulica urbana
+    - name: Gestione progetti
+      level: Intermediate
+      keywords:
+        - Pianificazione
+        - Capitolati
+        - Sicurezza cantieri
+        - Collaudo
+  awards:
+    - title: Premio Giovane Ingegnere dell'Anno
+      date: Nov 2023
+      awarder: Ordine degli Ingegneri di Milano
+      summary: |
+        Riconoscimento per il contributo innovativo nella progettazione strutturale sostenibile e per la capacità di integrare modellazione BIM e analisi sismica in progetti pubblici.
+    - title: Premio Innovazione BIM
+      date: Feb 2022
+      awarder: buildingSMART Italia
+      summary: |
+        Premio assegnato a un progetto di riqualificazione urbana per l'uso avanzato della modellazione informativa e della collaborazione digitale tra discipline.
+  certificates:
+    - name: Certificazione BIM Specialist – Strutture
+      issuer: buildingSMART Italia
+      date: Feb 2022
+      url: https://www.buildingsmart.it
+    - name: Abilitazione alla Professione di Ingegnere
+      issuer: Politecnico di Milano
+      date: Nov 2018
+      url: https://www.polimi.it
+    - name: Corso di Sicurezza nei Cantieri
+      issuer: Ordine degli Ingegneri di Milano
+      date: Mar 2021
+      url: https://www.ordineingegneri.milano.it
+  publications:
+    - name: Ottimizzazione delle prestazioni sismiche di edifici in cemento armato
+      publisher: Rivista Italiana di Ingegneria Strutturale
+      releaseDate: Mar 2020
+      url: https://www.riis.it
+      summary: |
+        - Articolo tecnico sull'uso di isolatori sismici e sistemi dissipativi in edifici esistenti
+        - Confronto tra modelli numerici e dati sperimentali per la valutazione della vulnerabilità sismica
+        - Linee guida per la progettazione di interventi di consolidamento economicamente sostenibili
+  projects:
+    - name: Ponte pedonale sul Naviglio
+      url: https://www.lorenzobianchi-ingegneria.it/progetti/ponte-naviglio
+      description: Ponte pedonale in acciaio e legno per la mobilità dolce
+      startDate: Mar 2022
+      endDate: Nov 2023
+      summary: |
+        - Progettazione strutturale e verifica sismica di un ponte pedonale con campata unica di 38 metri
+        - Integrazione di soluzioni in legno lamellare e acciaio per ridurre l'impatto ambientale
+        - Coordinamento con il committente e la direzione lavori per l'apertura anticipata al pubblico
+      keywords:
+        - Ponti
+        - Legno lamellare
+        - Acciaio
+        - Mobilità dolce
+    - name: Riqualificazione di Piazza della Stazione
+      url: https://www.lorenzobianchi-ingegneria.it/progetti/piazza-stazione
+      description: Spazio pubblico multimodale con aree verdi e percorsi ciclabili
+      startDate: Jan 2021
+      endDate: Sep 2022
+      summary: |
+        - Progettazione delle opere civili e della pavimentazione drenante per una piazza di 6.500 metri quadrati
+        - Coordinamento delle interferenze con sottoservizi, illuminazione pubblica e rete di trasporto
+        - Redazione del capitolato e supporto alla fase di appalto e collaudo
+      keywords:
+        - Spazio pubblico
+        - Drenaggio urbano
+        - Mobilità sostenibile
+        - Appalti
+    - name: Rete di drenaggio urbano sostenibile
+      url: https://www.lorenzobianchi-ingegneria.it/progetti/drenaggio-urbano
+      description: Sistema di drenaggio sostenibile per un quartiere residenziale
+      startDate: Apr 2019
+      endDate: Oct 2020
+      summary: |
+        - Dimensionamento di bacini di laminazione, trincee drenanti e pavimentazioni permeabili
+        - Studio idraulico e verifica delle portate di progetto per eventi meteorici intensi
+        - Collaborazione con il gestore idrico e l'amministrazione locale per l'approvazione del progetto
+      keywords:
+        - Drenaggio urbano
+        - Idraulica
+        - Sostenibilità
+        - Laminazione
+  interests:
+    - name: Mobilità sostenibile
+      keywords:
+        - Ciclismo urbano
+        - Trasporti pubblici
+        - Urbanistica
+    - name: Fotografia
+      keywords:
+        - Paesaggio urbano
+        - Architettura
+  volunteer:
+    - organization: Ordine degli Ingegneri di Milano – Commissione Giovani
+      url: https://www.ordineingegneri.milano.it/commissioni/giovani
+      position: Mentore tecnico
+      startDate: Sep 2019
+      summary: |
+        - Mentoring di giovani ingegneri nella preparazione dell'esame di abilitazione e nella ricerca di opportunità professionali
+        - Organizzazione di seminari su BIM, sicurezza cantieri e progettazione sostenibile
+        - Partecipazione a iniziative di orientamento nelle scuole superiori e nelle università
+
+locale:
+  language: it

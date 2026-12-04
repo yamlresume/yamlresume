@@ -1,0 +1,251 @@
+content:
+  basics:
+    name: Carlos Mendoza Rivera
+    headline: Gerente de Cadena de Suministro
+    phone: "+34 612 345 678"
+    email: carlos.mendoza@example.com
+    url: https://www.linkedin.com/in/carlosmendoza
+    summary: |
+      - Gerente de cadena de suministro con más de 12 años de experiencia en la dirección y optimización de cadenas de suministro globales.
+      - Especializado en planificación de demanda, gestión de inventario, S&OP y logística internacional.
+      - Liderazgo de equipos multidisciplinarios y gestión de proyectos de transformación digital.
+      - Conocimiento avanzado de SAP, Power BI y metodologías de mejora continua (Lean Six Sigma).
+  location:
+    address: Calle de Alcalá 45
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28014"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/carlosmendoza
+      username: carlosmendoza
+    - network: Twitter
+      url: https://twitter.com/carlosmendoza_sc
+      username: carlosmendoza_sc
+  education:
+    - institution: Universidad Politécnica de Madrid
+      url: https://www.upm.es
+      degree: Master
+      area: Ingeniería Industrial
+      score: "8.7/10"
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2012
+      courses:
+        - Gestión de Operaciones
+        - Logística y Transporte
+        - Dirección de Producción
+        - Análisis de Datos para la Empresa
+        - Gestión de Calidad
+        - Simulación de Sistemas Logísticos
+      summary: |
+        - Especialización en gestión de operaciones y logística empresarial
+        - Desarrollo de proyectos de optimización de cadenas de suministro
+        - Trabajo final sobre modelos de previsión de demanda
+    - institution: Universidad de Sevilla
+      url: https://www.us.es
+      degree: Bachelor
+      area: Administración de Empresas
+      score: "8.2/10"
+      startDate: Sep 1, 2006
+      endDate: Jun 1, 2010
+      courses:
+        - Dirección Financiera
+        - Marketing
+        - Contabilidad de Costes
+        - Estadística Empresarial
+        - Economía Internacional
+      summary: |
+        - Formación sólida en gestión empresarial y análisis financiero
+        - Participación en programas de intercambio internacional
+  work:
+    - name: Logística Global S.A.
+      url: https://www.logisticaglobal.com
+      position: Gerente de Cadena de Suministro
+      startDate: Jan 15, 2020
+      summary: |
+        - Dirección estratégica de la cadena de suministro para una operación con más de 200 empleados y 5 centros de distribución
+        - Implementación de un sistema S&OP que redujo el stock obsoleto en un 25% y mejoró el nivel de servicio al 98%
+        - Liderazgo de equipos de compras, planificación, logística y atención al cliente
+        - Negociación de contratos con proveedores internacionales, logrando ahorros anuales superiores a 1,2 M€
+        - Despliegue de KPIs y dashboards para monitorización en tiempo real de la cadena de suministro
+      keywords:
+        - S&OP
+        - Gestión de inventario
+        - Negociación
+        - KPIs
+        - Liderazgo
+    - name: Distribuciones Ibéricas
+      url: https://www.distribucionesibericas.com
+      position: Coordinador de Cadena de Suministro
+      startDate: Jun 1, 2015
+      endDate: Dec 31, 2019
+      summary: |
+        - Coordinación de la planificación de demanda y reposición para 3 almacenes regionales
+        - Rediseño del proceso de aprovisionamiento, reduciendo el lead time un 20%
+        - Gestión de un equipo de 8 personas en las áreas de compras y logística
+        - Implementación de herramientas de previsión de demanda y análisis ABC
+        - Colaboración con producción y ventas para alinear capacidades y objetivos
+      keywords:
+        - Planificación de demanda
+        - Aprovisionamiento
+        - Análisis ABC
+        - Gestión de equipos
+    - name: Suministros del Sur
+      url: https://www.suministrosdelsur.com
+      position: Analista de Compras
+      startDate: Sep 1, 2012
+      endDate: May 31, 2015
+      summary: |
+        - Análisis de mercado y evaluación de proveedores para categorías de materias primas
+        - Gestión de órdenes de compra y seguimiento de entregas
+        - Desarrollo de informes de ahorro y cumplimiento de proveedores
+        - Participación en proyectos de reducción de costes y mejora de procesos
+      keywords:
+        - Compras
+        - Proveedores
+        - Análisis de costes
+        - Negociación
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Español nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Negociación internacional
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B1
+  skills:
+    - name: Gestión de Cadena de Suministro
+      level: Expert
+      keywords:
+        - Planificación de demanda
+        - Gestión de inventario
+        - S&OP
+        - Previsión
+        - Análisis ABC
+    - name: Logística y Distribución
+      level: Advanced
+      keywords:
+        - Transporte internacional
+        - Almacenamiento
+        - Última milla
+        - Incoterms
+        - Gestión de almacenes
+    - name: Sistemas y Herramientas
+      level: Advanced
+      keywords:
+        - SAP MM/PP
+        - Excel avanzado
+        - Power BI
+        - SQL
+        - WMS
+    - name: Mejora Continua
+      level: Advanced
+      keywords:
+        - Lean Six Sigma
+        - Kaizen
+        - Gestión de proyectos
+        - Cambio organizacional
+  awards:
+    - title: Premio a la Excelencia en Logística
+      awarder: Asociación Española de Logística
+      date: Nov 2022
+      summary: |
+        Reconocimiento por la implementación de un modelo de cadena de suministro resiliente y sostenible en el sector retail.
+    - title: Mejor Proyecto de Optimización
+      awarder: Logística Global S.A.
+      date: Mar 2021
+      summary: |
+        Premio interno por la reducción de costes logísticos en un 15% mediante la renegociación de rutas y consolidación de envíos.
+  certificates:
+    - name: Certified Supply Chain Professional (CSCP)
+      issuer: APICS
+      date: Jul 2018
+      url: https://www.apics.org/certification/cscp
+    - name: Lean Six Sigma Green Belt
+      issuer: ASQ
+      date: Feb 2017
+      url: https://asq.org/cert/lean-six-sigma-green-belt
+    - name: SAP S/4HANA Supply Chain Planning
+      issuer: SAP
+      date: Sep 2022
+      url: https://www.sap.com/training-certification.html
+  publications:
+    - name: Optimización de la cadena de frío en la distribución alimentaria
+      publisher: Revista Logística y Transporte
+      releaseDate: May 2021
+      url: https://www.revistalogistica.com/articulo-cadena-frio
+      summary: |
+        - Artículo técnico sobre la implementación de sensores IoT y análisis predictivo para reducir mermas en la cadena de frío
+        - Caso de estudio en una cadena de supermercados con resultados de reducción del 30% en pérdidas
+  projects:
+    - name: Transformación digital de la cadena de suministro
+      url: https://www.logisticaglobal.com/proyecto-digital
+      description: Proyecto de digitalización de procesos logísticos con IoT y
+        analítica avanzada
+      startDate: Mar 2021
+      endDate: Dec 2022
+      summary: |
+        - Implementación de sensores IoT en almacenes y flotas para seguimiento en tiempo real
+        - Desarrollo de un gemelo digital de la cadena de suministro para simulación de escenarios
+        - Integración de datos de ERP y WMS en una plataforma de analítica centralizada
+        - Resultados: mejora del 18% en la precisión de inventario y reducción del 12% en costes operativos
+      keywords:
+        - IoT
+        - Gemelo digital
+        - Analítica
+        - Digitalización
+    - name: Rediseño de la red de distribución
+      description: Optimización de la red logística para reducir tiempos de entrega y costes
+      startDate: Jan 2019
+      endDate: Nov 2019
+      summary: |
+        - Análisis de localización de centros de distribución y rutas de transporte
+        - Modelización con herramienta de optimización de redes
+        - Reducción del 15% en costes de transporte y mejora del 20% en tiempos de entrega
+      keywords:
+        - Optimización de red
+        - Transporte
+        - Localización
+  interests:
+    - name: Logística sostenible
+      keywords:
+        - Economía circular
+        - Huella de carbono
+        - Movilidad eléctrica
+    - name: Deporte
+      keywords:
+        - Running
+        - Ciclismo
+        - Senderismo
+    - name: Lectura
+      keywords:
+        - Historia
+        - Ensayo
+        - Novela negra
+  volunteer:
+    - organization: Fundación Logística Solidaria
+      url: https://www.logisticasolidaria.org
+      position: Mentor en cadena de suministro
+      startDate: Jan 2021
+      summary: |
+        - Mentoría a emprendedores sociales en la optimización de sus cadenas de suministro
+        - Talleres sobre gestión de inventario y logística para pequeñas organizaciones
+        - Apoyo en la creación de planes de distribución para proyectos de ayuda humanitaria
+    - organization: Universidad Politécnica de Madrid
+      url: https://www.upm.es
+      position: Ponente invitado
+      startDate: Sep 2019
+      endDate: Jun 2023
+      summary: |
+        - Charlas sobre tendencias en cadena de suministro y transformación digital
+        - Participación en tribunales de trabajos fin de máster
+
+locale:
+  language: es

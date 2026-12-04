@@ -1,0 +1,246 @@
+content:
+  basics:
+    name: 佐藤 健一
+    headline: 企業法務・クロスボーダーM&A専門の弁護士
+    phone: "+81 3-4567-8901"
+    email: kenichi.sato@marunouchi-law.jp
+    url: https://www.marunouchi-law.jp/team/kenichi-sato
+    summary: |
+      - 企業法務を中心に、M&A、コーポレートガバナンス、国際取引、紛争解決に10年以上従事
+      - 国内外のクライアントに対し、戦略立案から契約交渉、PMIまで一貫した法務支援を提供
+      - クロスボーダー案件でのリード経験が豊富で、英語・日本語での実務対応が可能
+      - チームマネジメントと後進育成に注力し、事務所全体の専門性向上に貢献
+
+  location:
+    address: 東京都千代田区丸の内1-2-3 丸の内ビル10階
+    city: 千代田区
+    region: 東京都
+    country: Japan
+    postalCode: "100-0005"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kenichi-sato-law
+      username: kenichi-sato-law
+    - network: Twitter
+      url: https://twitter.com/kenichi_sato_law
+      username: kenichi_sato_law
+
+  education:
+    - institution: 東京大学大学院法学政治学研究科
+      url: https://www.j.u-tokyo.ac.jp/
+      degree: Master
+      area: 法曹養成専攻
+      score: "成績優秀"
+      startDate: Apr 1, 2012
+      endDate: Mar 31, 2015
+      courses:
+        - 会社法
+        - 民事訴訟法
+        - 国際取引法
+        - 知的財産法
+        - 法曹倫理
+      summary: |
+        - 法曹養成専攻にて企業法務・国際取引法を重点的に履修
+        - 模擬裁判や法律相談クリニックを通じて実務基礎を習得
+        - 修士論文ではクロスボーダーM&Aにおけるデューデリジェンスを研究
+    - institution: 京都大学法学部
+      url: https://www.law.kyoto-u.ac.jp/
+      degree: Bachelor
+      area: 法学科
+      score: "GPA 3.8/4.0"
+      startDate: Apr 1, 2008
+      endDate: Mar 31, 2012
+      courses:
+        - 民法
+        - 刑法
+        - 憲法
+        - 商法
+        - 国際法
+      summary: |
+        - 法学全般の基礎を体系的に修得
+        - ゼミナールで企業統治と株主権に関する判例研究を実施
+        - 成績優秀者として学部長表彰を受賞
+
+  work:
+    - name: 丸の内総合法律事務所
+      url: https://www.marunouchi-law.jp
+      position: パートナー弁護士
+      startDate: Jan 1, 2021
+      summary: |
+        - 企業法務チームをリードし、M&A・組織再編案件を年間20件以上担当
+        - 国内外のクライアントに対し、買収戦略、法務DD、契約交渉、PMI支援を提供
+        - コーポレートガバナンス体制の構築・見直しに関するアドバイスを実施
+        - 若手弁護士の育成、事務所内ナレッジマネジメントの推進を担当
+      keywords:
+        - M&A
+        - 企業法務
+        - ガバナンス
+        - クロスボーダー
+    - name: 東京国際法律事務所
+      url: https://www.tokyo-international-law.jp
+      position: アソシエイト弁護士
+      startDate: Apr 1, 2016
+      endDate: Dec 31, 2020
+      summary: |
+        - クロスボーダーM&A、国際ライセンス契約、国際仲裁案件に従事
+        - 英文契約書のドラフト・レビュー、海外弁護士との共同作業を担当
+        - コンプライアンス調査や内部通報制度の整備を支援
+        - クライアント向けセミナー・ニュースレターの執筆・講演を実施
+      keywords:
+        - 国際取引
+        - 英文契約
+        - 国際仲裁
+        - コンプライアンス
+    - name: 最高裁判所司法研修所
+      url: https://www.courts.go.jp/
+      position: 司法修習生
+      startDate: Apr 1, 2015
+      endDate: Mar 31, 2016
+      summary: |
+        - 民事・刑事・行政事件の修習を通じて裁判実務を理解
+        - 裁判官・検察官・弁護士の各立場から事件処理を経験
+        - 修習成績優秀者として表彰
+      keywords:
+        - 司法修習
+        - 民事訴訟
+        - 刑事訴訟
+
+  skills:
+    - name: 企業法務
+      level: Expert
+      keywords:
+        - M&A
+        - 会社法
+        - コーポレートガバナンス
+        - 契約交渉
+    - name: 国際取引
+      level: Advanced
+      keywords:
+        - クロスボーダーM&A
+        - 英文契約
+        - 国際仲裁
+        - コンプライアンス
+    - name: 紛争解決
+      level: Advanced
+      keywords:
+        - 訴訟
+        - 仲裁
+        - 調停
+        - 危機管理
+
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - 英検1級
+
+  awards:
+    - title: 東京弁護士会 優秀活動賞
+      awarder: 東京弁護士会
+      date: Mar 2022
+      summary: |
+        - 国際交流委員会における活動が評価され受賞
+        - 海外弁護士との連携促進、国際会議の企画・運営に貢献
+    - title: 法学研究科長賞
+      awarder: 東京大学大学院法学政治学研究科
+      date: Mar 2015
+      summary: |
+        - 修士課程における卓越した学業成績と研究活動が評価され受賞
+
+  certificates:
+    - name: 弁護士登録
+      issuer: 東京弁護士会
+      date: Dec 2016
+      url: https://www.toben.or.jp/
+    - name: ニューヨーク州弁護士資格
+      issuer: New York State Bar Association
+      date: Jan 2019
+      url: https://www.nysba.org/
+    - name: TOEIC 950
+      issuer: 国際ビジネスコミュニケーション協会
+      date: Nov 2020
+      url: https://www.iibc-global.org/
+
+  publications:
+    - name: クロスボーダーM&Aにおけるデューデリジェンスの実務
+      publisher: 商事法務
+      releaseDate: Jun 2023
+      url: https://www.shojihomu.co.jp/
+      summary: |
+        - 海外買収案件における法務DDの進め方と留意点を解説
+        - 実務事例を交え、契約交渉・PMIへの橋渡しを整理
+    - name: 企業のコンプライアンス体制構築の最新動向
+      publisher: 日本商事法務研究会
+      releaseDate: Sep 2021
+      url: https://www.example-publisher.jp/
+      summary: |
+        - 内部通報制度と第三者委員会の実務を概説
+        - グローバル企業における統合型コンプライアンスの設計を提言
+
+  projects:
+    - name: 海外スタートアップ法務支援プログラム
+      url: https://www.marunouchi-law.jp/pro-bono
+      description: 海外展開を目指すスタートアップへの無償法務相談
+      startDate: Apr 2021
+      summary: |
+        - 海外進出を検討する国内スタートアップに対し、法人設立・契約・知的財産に関する法務支援を提供
+        - 月次相談会の企画・運営を担当し、延べ50社以上を支援
+        - 海外弁護士ネットワークと連携し、現地法規制の調査を実施
+      keywords:
+        - スタートアップ
+        - 海外展開
+        - プロボノ
+    - name: 企業法務DX推進プロジェクト
+      url: https://www.marunouchi-law.jp/dx
+      description: 法務部門のDXを支援するコンサルティングプロジェクト
+      startDate: Sep 2022
+      summary: |
+        - 契約書レビューの自動化・ナレッジ管理システムの導入を支援
+        - クライアント企業の法務部門と連携し、業務フローを再設計
+        - 法務人材のデジタルリテラシー向上研修を実施
+      keywords:
+        - 法務DX
+        - 契約書レビュー
+        - ナレッジ管理
+
+  interests:
+    - name: 読書
+      keywords:
+        - 企業法務
+        - 歴史
+        - 海外文学
+    - name: スポーツ
+      keywords:
+        - テニス
+        - ジョギング
+        - スキー
+    - name: 旅行
+      keywords:
+        - 海外旅行
+        - 温泉
+
+  volunteer:
+    - organization: 日本弁護士連合会 国際交流委員会
+      url: https://www.nichibenren.or.jp/
+      position: 委員
+      startDate: Apr 2018
+      summary: |
+        - 海外弁護士団体との交流事業に参画し、国際会議の企画・運営を担当
+        - 発展途上国への法整備支援に関する勉強会を企画
+        - 若手弁護士向けの国際法務研修プログラムを立案
+    - organization: 東京弁護士会 法律相談センター
+      url: https://www.toben.or.jp/
+      position: 法律相談員
+      startDate: Apr 2017
+      endDate: Mar 2020
+      summary: |
+        - 市民向け無料法律相談を担当し、年間100件以上の相談に対応
+        - 労働・家族・消費者問題に関する助言を実施
+        - 相談事例を整理し、事務所内のナレッジとして共有
+
+locale:
+  language: ja

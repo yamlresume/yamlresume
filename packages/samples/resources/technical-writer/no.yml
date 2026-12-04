@@ -1,0 +1,210 @@
+content:
+  basics:
+    name: Ingrid Solberg
+    headline: Senior teknisk skribent og dokumentasjonsarkitekt
+    phone: "+47 912 34 567"
+    email: ingrid.solberg@example.no
+    url: https://ingridsolberg.no
+    summary: |
+      - Teknisk skribent med åtte års erfaring fra programvare- og skytjenester
+      - Spesialist på API-dokumentasjon, brukerveiledninger og docs-as-code-arbeidsflyt
+      - Erfaren med å strukturere kompleks informasjon for utviklere, sluttbrukere og supportteam
+      - Sterk på tverrfaglig samarbeid, informasjonsarkitektur og kontinuerlig forbedring av dokumentasjon
+  location:
+    address: Storgata 15
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: "0155"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingridsolberg
+      username: ingridsolberg
+    - network: GitHub
+      url: https://github.com/ingridsolberg
+      username: ingridsolberg
+  education:
+    - institution: Universitetet i Oslo
+      url: https://www.uio.no
+      degree: Master
+      area: Informasjonsvitenskap
+      score: "3.9"
+      startDate: Aug 1, 2014
+      endDate: Jun 15, 2016
+      courses:
+        - Informasjonsarkitektur
+        - Brukerorientert design
+        - Teknisk kommunikasjon
+        - Metadata og kunnskapsorganisering
+        - Webpublisering og innholdsforvaltning
+      summary: |
+        - Fordypning i informasjonsarkitektur og strukturerte dokumentasjonsløsninger
+        - Prosjekter med brukertesting og evaluering av digitale brukeropplevelser
+        - Masteroppgave om gjenbruk av innhold i tekniske dokumentasjonsportaler
+    - institution: Universitetet i Bergen
+      url: https://www.uib.no
+      degree: Bachelor
+      area: Nordisk språk og litteratur
+      score: "3.8"
+      startDate: Aug 1, 2011
+      endDate: Jun 15, 2014
+      courses:
+        - Norsk språkstruktur
+        - Sakprosa og fagskriving
+        - Tekstanalyse
+        - Retorikk og formidling
+      summary: |
+        - Solid språkfaglig grunnlag med vekt på klarhet, presisjon og målgruppetilpasning
+        - Erfaring med korrektur, redigering og kvalitetssikring av fagtekster
+  work:
+    - name: Fjordline Systems AS
+      url: https://www.fjordlinesystems.no
+      position: Senior teknisk skribent
+      startDate: Mar 1, 2021
+      summary: |
+        - Ansvarlig for dokumentasjonsstrategien for selskapets API- og integrasjonsplattform
+        - Etablerte docs-as-code-arbeidsflyt med Markdown, Git og automatisk publisering
+        - Ledet arbeidet med informasjonsarkitektur, maler og gjenbrukbare innholdsmoduler
+        - Samarbeidet tett med utviklere, produktledere og support for å sikre oppdatert og presis dokumentasjon
+        - Innførte brukertesting og tilbakemeldingssløyfer som reduserte antall supporthenvendelser
+      keywords:
+        - API-dokumentasjon
+        - Docs-as-code
+        - Informasjonsarkitektur
+        - Brukertesting
+    - name: Nordisk Sky AS
+      url: https://www.nordisksky.no
+      position: Teknisk skribent
+      startDate: Aug 1, 2017
+      endDate: Feb 28, 2021
+      summary: |
+        - Skrev og vedlikeholdt brukerveiledninger, installasjonsguider og driftsdokumentasjon for skytjenester
+        - Utviklet dokumentasjonsmaler og bidro til innføring av strukturert skriving i DITA XML
+        - Koordinerte oversettelser og kvalitetssikret norsk og engelsk dokumentasjon
+        - Deltok i produktteamets sprintplanlegging og sikret dokumentasjonsbehov tidlig i utviklingsløpet
+      keywords:
+        - Brukerveiledninger
+        - DITA XML
+        - Skyplattform
+        - Oversettelseskoordinering
+    - name: Havn Digital
+      url: https://www.havndigital.no
+      position: Dokumentasjonskonsulent
+      startDate: Sep 1, 2016
+      endDate: Jul 31, 2017
+      summary: |
+        - Kartla og ryddet i eksisterende dokumentasjon for flere digitale tjenester
+        - Utarbeidet stilguide og redaksjonelle retningslinjer for teknisk innhold
+        - Produserte hurtigguider, FAQ-er og opplæringsmateriell for interne og eksterne brukere
+        - Bidro i innføringen av Confluence som felles kunnskapsbase
+      keywords:
+        - Stilguide
+        - Kunnskapsbase
+        - Opplæringsmateriell
+        - Confluence
+  skills:
+    - name: Teknisk dokumentasjon
+      level: Expert
+      keywords:
+        - DITA
+        - Markdown
+        - docs-as-code
+        - XML
+        - Sphinx
+    - name: Verktøy og prosess
+      level: Advanced
+      keywords:
+        - Git
+        - Jira
+        - Confluence
+        - Figma
+        - Postman
+    - name: API-dokumentasjon
+      level: Advanced
+      keywords:
+        - OpenAPI
+        - Swagger
+        - REST
+        - JSON
+        - YAML
+    - name: Informasjonsarkitektur
+      level: Advanced
+      keywords:
+        - Emnebasert skriving
+        - Gjenbruk
+        - Metadata
+        - Brukertesting
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Morsmål
+        - Bokmål
+        - Nynorsk
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 115
+        - Teknisk skriving
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Goethe B1
+        - Leseforståelse
+  awards:
+    - title: Årets dokumentasjonsprosjekt
+      awarder: Fjordline Systems AS
+      date: Nov 2023
+      summary: |
+        - Tildelt for utviklingen av en skalerbar API-portal med docs-as-code og tydelig informasjonsarkitektur
+        - Anerkjent for målbar reduksjon i supporthenvendelser og raskere onboarding av nye utviklere
+  certificates:
+    - name: Certified Professional Technical Communicator
+      issuer: Society for Technical Communication
+      date: May 2020
+      url: https://www.stc.org/certification
+  publications:
+    - name: Dokumentasjon som utviklerverktøy
+      publisher: Norsk Teknisk Dokumentasjonsforening
+      releaseDate: Mar 2021
+      url: https://www.ntd.no/publikasjoner/dokumentasjon-som-utviklerverktoy
+      summary: |
+        - Artikkel om hvordan teknisk dokumentasjon kan integreres i utviklingsprosessen
+        - Praktiske råd for docs-as-code, versjonskontroll og samarbeid mellom skribenter og utviklere
+  projects:
+    - name: FjordDocs API-portal
+      url: https://docs.fjordlinesystems.no
+      description: En samlet dokumentasjonsportal for selskapets API-er
+      startDate: Jan 1, 2022
+      endDate: Nov 30, 2023
+      summary: |
+        - Ledet prosjektet fra behovsanalyse til lansering av ny API-dokumentasjonsportal
+        - Etablerte OpenAPI-basert dokumentasjon med automatisk generering og versjonering
+        - Utformet navigasjon, søk og eksempler som gjorde det enklere for utviklere å komme i gang
+        - Resultatet var kortere integrasjonstid og færre gjentakende supportspørsmål
+      keywords:
+        - API-dokumentasjon
+        - Informasjonsarkitektur
+        - Docs-as-code
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Padling
+        - Langrenn
+    - name: Litteratur
+      keywords:
+        - Sakprosa
+        - Oversatt skjønnlitteratur
+  volunteer:
+    - organization: Norsk Teknisk Dokumentasjonsforening
+      url: https://www.ntd.no
+      position: Fagansvarlig for nettsamfunn
+      startDate: Jan 1, 2019
+      summary: |
+        - Modererer og fasiliterer faglige diskusjoner om teknisk dokumentasjon og informasjonsarkitektur
+        - Arrangerer nettbaserte fagtreff og deler ressurser om verktøy, metoder og beste praksis
+        - Bidrar til å styrke fagmiljøet for tekniske skribenter i Norge
+
+locale:
+  language: no

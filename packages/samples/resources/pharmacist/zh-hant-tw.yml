@@ -1,0 +1,200 @@
+content:
+  basics:
+    name: 林怡君
+    headline: 臨床藥師｜藥事照護與病人衛教
+    phone: "+886 2 2345 6789"
+    email: yi.chun.lin@example.com
+    url: https://www.yichunlin-pharmacy.tw
+    summary: |
+      具備七年以上醫院與社區藥局經驗的藥師，專注於臨床藥事照護、用藥安全與慢性病病人衛教。
+
+      - 熟悉處方審核、藥物交互作用評估、藥物治療監測與不良反應通報
+      - 擅長與醫療團隊協作，推動高齡多重用藥整合與用藥減量
+      - 具備藥品庫存管理、管制藥品管理與藥局營運經驗
+      - 重視病人溝通，能以國語與台語提供清楚易懂的用藥指導
+  location:
+    address: 台北市大安區信義路三段 88 號 5 樓
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: "106"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/yichunlin-pharm
+      username: yichunlin-pharm
+    - network: Facebook
+      url: https://www.facebook.com/yichunlin.pharm
+      username: yichunlin.pharm
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Bachelor
+      area: 藥學
+      score: "3.9/4.0"
+      startDate: Sep 1, 2012
+      endDate: Jun 30, 2016
+      courses:
+        - 藥理學
+        - 藥物化學
+        - 藥劑學
+        - 臨床藥學
+        - 生物藥劑學
+        - 藥物治療學
+        - 藥事行政與法規
+        - 醫院藥學實習
+      summary: |
+        - 完成藥學專業課程與醫院藥局實習，建立扎實的臨床藥事基礎
+        - 專題研究聚焦於高齡病人用藥順從性與藥物交互作用評估
+        - 擔任藥學系學生會幹部，協助推動社區用藥安全宣導
+  work:
+    - name: 安康綜合醫院
+      url: https://www.ankang-hospital.org.tw
+      position: 臨床藥師
+      startDate: Jul 1, 2020
+      summary: |
+        - 負責內科與老年醫學科病房臨床藥事照護，每日審核處方與給藥醫囑
+        - 進行藥物治療監測、交互作用評估與不良反應通報，降低用藥風險
+        - 參與高齡多重用藥整合門診，協助病人進行用藥整理與減藥討論
+        - 規劃院內藥事教育課程，指導藥學實習生與新進藥師
+        - 與醫師、護理師及營養師協作，優化慢性病用藥照護流程
+      keywords:
+        - 臨床藥事照護
+        - 藥物治療監測
+        - 用藥安全
+        - 高齡用藥
+        - 不良反應通報
+    - name: 康健社區藥局
+      url: https://www.kangjian-pharmacy.com.tw
+      position: 藥師
+      startDate: Aug 1, 2016
+      endDate: Jun 30, 2020
+      summary: |
+        - 執行處方調劑、藥物諮詢與慢性病連續處方箋衛教
+        - 管理藥品庫存與效期，建立常用藥品安全庫存與訂購流程
+        - 提供糖尿病、高血壓與高血脂病人之用藥與生活型態建議
+        - 協助推動社區健康篩檢與戒菸衛教活動
+      keywords:
+        - 社區藥局
+        - 處方調劑
+        - 病人衛教
+        - 庫存管理
+        - 慢性病照護
+  skills:
+    - name: 臨床藥事照護
+      level: Expert
+      keywords:
+        - 處方審核
+        - 藥物治療監測
+        - 藥物交互作用
+        - 不良反應評估
+        - 用藥整合
+    - name: 藥品調劑與管理
+      level: Advanced
+      keywords:
+        - 處方調劑
+        - 管制藥品管理
+        - 藥品庫存
+        - 效期管理
+        - 藥品採購
+    - name: 病人衛教與溝通
+      level: Expert
+      keywords:
+        - 用藥指導
+        - 慢性病衛教
+        - 高齡溝通
+        - 台語諮詢
+    - name: 醫療資訊與數據
+      level: Intermediate
+      keywords:
+        - HIS 系統
+        - 電子病歷
+        - Excel
+        - 資料整理
+    - name: 研究與教學
+      level: Intermediate
+      keywords:
+        - 文獻評讀
+        - 藥事研究
+        - 實習生教學
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 國語
+        - 台語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 890
+        - 藥學文獻閱讀
+  awards:
+    - title: 優良臨床藥師獎
+      date: Nov 2023
+      awarder: 安康綜合醫院
+      summary: |
+        表揚在臨床藥事照護、用藥安全推動與跨團隊合作上的卓越表現。
+    - title: 藥學系書卷獎
+      date: Jun 2015
+      awarder: 國立臺灣大學藥學系
+      summary: |
+        學業成績名列前茅，獲頒年度書卷獎。
+  certificates:
+    - name: 藥師證書
+      issuer: 考試院
+      date: Aug 2016
+      url: https://www.exam.gov.tw
+    - name: 糖尿病衛教師認證
+      issuer: 中華民國糖尿病衛教學會
+      date: Mar 2019
+      url: https://www.tade.org.tw
+    - name: 高級心臟救命術 ACLS
+      issuer: 台灣急診醫學會
+      date: Jan 2022
+      url: https://www.sem.org.tw
+  publications:
+    - name: 高齡病人多重用藥整合之藥事照護經驗
+      publisher: 台灣臨床藥學會雜誌
+      releaseDate: Dec 2022
+      url: https://www.tcpa.org.tw/publications
+      summary: |
+        - 分析高齡門診病人多重用藥情形與藥物交互作用風險
+        - 提出以藥師主導之用藥整合流程與追蹤指標
+  projects:
+    - name: 高齡多重用藥整合計畫
+      url: https://www.ankang-hospital.org.tw/projects/medication-review
+      description: 針對高齡病人進行用藥整理與減藥評估的跨團隊計畫
+      startDate: Jan 2021
+      endDate: Dec 2023
+      summary: |
+        - 建立門診高齡病人用藥風險篩選流程，完成 300 例以上用藥評估
+        - 與醫師合作調整具交互作用或重複用藥之處方，降低潛在不適當用藥
+        - 設計病人用藥清單與衛教單張，提升病人對用藥之理解與順從性
+      keywords:
+        - 高齡用藥
+        - 用藥整合
+        - 跨團隊照護
+        - 病人安全
+  interests:
+    - name: 專業進修
+      keywords:
+        - 藥事照護
+        - 實證醫學
+        - 臨床研究
+    - name: 休閒活動
+      keywords:
+        - 登山
+        - 閱讀
+        - 烘焙
+        - 瑜伽
+  volunteer:
+    - organization: 台北市藥師公會
+      url: https://www.tpa.org.tw
+      position: 社區用藥安全衛教志工
+      startDate: Mar 2018
+      summary: |
+        - 參與社區用藥安全講座，向民眾說明正確用藥觀念與交互作用風險
+        - 協助整理高齡長者常用藥物清單，提供就醫時之用藥溝通參考
+        - 支援藥師公會辦理之健康篩檢與衛教活動
+
+locale:
+  language: zh-hant-tw

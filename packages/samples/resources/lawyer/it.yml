@@ -1,0 +1,222 @@
+content:
+  basics:
+    name: Giulia Moretti
+    headline: Avvocato civilista e consulente legale d'impresa
+    phone: "+39 347 882 4519"
+    email: giulia.moretti@studiolegalemoretti.it
+    url: https://www.studiolegalemoretti.it
+    summary: |
+      Avvocato civilista con oltre 12 anni di esperienza nella consulenza e nel contenzioso per imprese, PMI e privati.
+
+      - Specializzata in diritto societario, contrattualistica commerciale, compliance e operazioni straordinarie, con focus su M&A e due diligence legale.
+      - Gestione di controversie civili e commerciali dinanzi al Tribunale e alle Corti d'Appello, con solida esperienza in mediazione e negoziazione assistita.
+      - Iscritta all'Ordine degli Avvocati di Milano e abilitata al patrocinio in Cassazione.
+      - Approccio orientato al risultato, con capacità di coordinare team multidisciplinari e rapporti con clienti nazionali e internazionali.
+  location:
+    address: Via Giuseppe Verdi 24
+    city: Milano
+    region: Lombardia
+    country: Italy
+    postalCode: "20121"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/giulia-moretti-avvocato
+      username: giulia-moretti-avvocato
+    - network: Twitter
+      url: https://twitter.com/giuliamoretti_leg
+      username: giuliamoretti_leg
+  education:
+    - institution: Università degli Studi di Milano
+      url: https://www.unimi.it
+      degree: Master
+      area: Giurisprudenza
+      score: "110/110 con lode"
+      startDate: Oct 1, 2006
+      endDate: Jul 15, 2011
+      courses:
+        - Diritto privato
+        - Diritto commerciale
+        - Diritto processuale civile
+        - Diritto amministrativo
+        - Diritto del lavoro
+        - Diritto internazionale privato
+      summary: |
+        - Formazione giuridica completa con approfondimento del diritto civile, commerciale e processuale.
+        - Tesi in diritto societario dedicata alla responsabilità degli amministratori nelle società di capitali.
+        - Partecipazione a moot court e attività di ricerca presso il dipartimento di diritto privato.
+    - institution: Università Commerciale Luigi Bocconi
+      url: https://www.unibocconi.it
+      degree: Master
+      area: Diritto Societario e d'Impresa
+      score: "70/70"
+      startDate: Sep 1, 2012
+      endDate: Jun 30, 2013
+      courses:
+        - Operazioni straordinarie e M&A
+        - Governance societaria
+        - Diritto dei contratti internazionali
+        - Compliance e responsabilità d'impresa
+      summary: |
+        - Specializzazione post-laurea orientata alla consulenza legale d'impresa.
+        - Approfondimento delle operazioni di acquisizione, fusione e ristrutturazione societaria.
+        - Analisi di casi pratici su patti parasociali, assemblee e organi sociali.
+  work:
+    - name: 'Studio Legale Moretti & Associati'
+      url: https://www.studiolegalemoretti.it
+      position: Avvocato Fondatore
+      startDate: Jan 1, 2018
+      summary: |
+        - Fondazione e direzione di uno studio legale boutique dedicato alla consulenza d'impresa e al contenzioso civile e commerciale.
+        - Assistenza continuativa a PMI, società di capitali e gruppi familiari su contratti, governance, compliance e operazioni straordinarie.
+        - Coordinamento di un team di tre collaboratori e gestione diretta delle relazioni con clienti nazionali e internazionali.
+        - Redazione e negoziazione di contratti commerciali, accordi di partnership, patti parasociali e documentazione societaria.
+        - Gestione di procedure di mediazione e negoziazione assistita con esito favorevole in oltre il 70% dei casi.
+      keywords:
+        - Contratti commerciali
+        - Diritto societario
+        - Compliance
+        - 'M&A'
+        - Mediazione
+        - Negoziazione
+      keywordsNote: omitted
+    - name: Studio Legale Bianchi e Partners
+      url: https://www.studiolegalbianchi.it
+      position: Avvocato Senior
+      startDate: Sep 1, 2013
+      endDate: Dec 31, 2017
+      summary: |
+        - Consulenza legale per imprese manifatturiere e società di servizi su contrattualistica, diritto societario e compliance.
+        - Gestione di contenziosi civili e commerciali, con redazione di atti giudiziari e assistenza in udienza.
+        - Partecipazione a due diligence legali per operazioni di acquisizione e cessione di partecipazioni societarie.
+        - Supporto alla redazione di modelli organizzativi 231 e adeguamento alla normativa privacy.
+        - Formazione interna rivolta a clienti aziendali su contratti, responsabilità e gestione del rischio legale.
+      keywords:
+        - Contenzioso civile
+        - Due diligence
+        - Operazioni straordinarie
+        - Diritto d'impresa
+        - Pareri legali
+        - Società di capitali
+    - name: Tribunale di Milano
+      position: Praticante Avvocato
+      startDate: Sep 1, 2011
+      endDate: Aug 31, 2013
+      summary: |
+        - Pratica forense presso la cancelleria civile e affiancamento a magistrati nella gestione del ruolo.
+        - Studio di fascicoli processuali, redazione di bozze di provvedimenti e ricerca giurisprudenziale.
+        - Assistenza alle udienze civili e supporto nella redazione di atti difensivi.
+        - Approfondimento delle dinamiche del processo civile e delle tecniche di redazione degli atti.
+      keywords:
+        - Processo civile
+        - Ricerca giurisprudenziale
+        - Redazione atti
+        - Udienze civili
+  skills:
+    - name: Diritto civile e contrattuale
+      level: Expert
+      keywords:
+        - Contratti commerciali
+        - Responsabilità civile
+        - Recupero crediti
+        - Contenzioso civile
+    - name: Diritto societario
+      level: Expert
+      keywords:
+        - Governance societaria
+        - Operazioni M&A
+        - Due diligence legale
+        - Patti parasociali
+    - name: Compliance e protezione dati
+      level: Advanced
+      keywords:
+        - GDPR
+        - Modello 231
+        - Antiriciclaggio
+        - Compliance aziendale
+    - name: Negoziazione e mediazione
+      level: Advanced
+      keywords:
+        - Mediazione civile
+        - Negoziazione assistita
+        - Gestione delle crisi
+    - name: Strumenti informatici
+      level: Intermediate
+      keywords:
+        - LexisNexis
+        - Microsoft Office
+        - LegalTech
+  languages:
+    - language: Italian
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 8.0
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B2
+  awards:
+    - title: Premio Avvocato dell'Anno - Diritto d'Impresa
+      date: Nov 2022
+      awarder: Associazione Italiana Giuristi d'Impresa
+      summary: |
+        Riconoscimento conferito per l'attività di consulenza legale a supporto di PMI e società di capitali, con particolare riguardo alla contrattualistica commerciale e alla governance societaria.
+  certificates:
+    - name: Certificazione UNI 11639 - Mediatore Civile e Commerciale
+      issuer: Ministero della Giustizia
+      date: Mar 2019
+      url: https://www.giustizia.it
+    - name: Corso di Alta Formazione in Diritto dei Contratti Internazionali
+      issuer: Università Bocconi
+      date: Jun 2014
+      url: https://www.unibocconi.it
+  publications:
+    - name: La responsabilità degli amministratori nelle società di capitali
+      publisher: Giuffrè Editore
+      releaseDate: May 2020
+      url: https://www.giuffre.it
+      summary: |
+        - Analisi della responsabilità civile e penale degli amministratori nelle società di capitali.
+        - Approfondimento degli obblighi di vigilanza e dei rapporti con gli organi sociali.
+        - Esame della giurisprudenza nazionale e delle implicazioni pratiche per imprese e consulenti.
+  projects:
+    - name: LexLab - LegalTech per le PMI
+      url: https://www.lexlab.it
+      description: Piattaforma digitale per la gestione contrattuale e la compliance
+        aziendale
+      startDate: Jan 2021
+      endDate: Dec 2022
+      summary: |
+        - Ideazione e sviluppo di una piattaforma digitale per supportare le PMI nella gestione dei contratti e degli adempimenti di compliance.
+        - Definizione dei flussi legali, dei modelli contrattuali e delle checklist di due diligence.
+        - Collaborazione con sviluppatori e consulenti per la creazione di un repository documentale sicuro e tracciabile.
+        - Riduzione stimata del 30% dei tempi di gestione contrattuale per i clienti pilota.
+      keywords:
+        - LegalTech
+        - Contratti
+        - Compliance
+        - Automazione
+  interests:
+    - name: Sostenibilità e ESG
+      keywords:
+        - Diritto ambientale
+        - Reporting ESG
+        - Economia circolare
+    - name: Vela
+      keywords:
+        - Regate
+        - Navigazione costiera
+  volunteer:
+    - organization: Sportello Legale di Quartiere
+      url: https://www.sportellolegalequartiere.it
+      position: Volontario
+      startDate: Mar 2015
+      summary: |
+        - Offerta di consulenza legale gratuita a persone e famiglie in condizioni di fragilità.
+        - Orientamento su diritto di famiglia, contratti di locazione e recupero crediti.
+        - Partecipazione a incontri pubblici di educazione legale sul territorio.
+        - Collaborazione con associazioni locali per la tutela dei diritti dei consumatori.
+
+locale:
+  language: it

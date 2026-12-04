@@ -1,0 +1,265 @@
+content:
+  basics:
+    name: 陳家豪
+    headline: 資深土木工程師
+    phone: "+852 9123 4567"
+    email: ka.ho.chan@example.com
+    url: https://www.linkedin.com/in/kahochancivil
+    summary: |
+      - 超過八年土木工程經驗，專注於基礎建設及結構工程項目
+      - 精通結構分析與設計，熟悉香港建築物條例及相關法規
+      - 具備豐富的地盤監督及項目管理經驗，能有效協調跨部門團隊
+      - 擅長運用有限元素分析軟件進行結構評估及優化
+      - 致力於確保工程質量、安全及可持續發展
+  location:
+    address: 香港九龍尖沙咀柯士甸道西1號
+    city: 香港
+    region: 九龍
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kahochancivil
+      username: kahochancivil
+  education:
+    - institution: 香港大學
+      url: https://www.hku.hk
+      degree: Master
+      area: 土木工程
+      score: "3.8"
+      startDate: Sep 1, 2016
+      endDate: Jul 1, 2018
+      courses:
+        - 高等結構分析
+        - 地震工程
+        - 基礎工程設計
+        - 項目管理
+        - 可持續建築材料
+      summary: |
+        - 主修結構工程及項目管理，成績優異
+        - 畢業論文研究高層建築的風荷載效應
+        - 獲香港工程師學會獎學金
+    - institution: 香港科技大學
+      url: https://www.ust.hk
+      degree: Bachelor
+      area: 土木及環境工程
+      score: "3.6"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - 結構力學
+        - 混凝土設計
+        - 鋼結構設計
+        - 土力學
+        - 工程測量
+        - 環境工程
+      summary: |
+        - 紮實的土木工程基礎，多次獲得院長嘉許名單
+        - 參與交換生計劃，於英國劍橋大學修讀暑期課程
+        - 畢業設計項目獲得最佳項目獎
+  work:
+    - name: 金門建築有限公司
+      url: https://www.gammonconstruction.com
+      position: 高級土木工程師
+      startDate: Jan 1, 2021
+      summary: |
+        - 負責港珠澳大橋香港接線工程的結構設計及施工監督
+        - 領導團隊進行橋樑及隧道結構的有限元素分析
+        - 協調顧問公司、承建商及政府部門，確保工程符合合約要求
+        - 監督地盤安全及質量控制，實現零意外目標
+        - 管理工程預算及進度，按時完成關鍵里程碑
+      keywords:
+        - 橋樑工程
+        - 結構分析
+        - 項目管理
+        - 安全監督
+    - name: 俊和集團有限公司
+      url: https://www.chunwo.com
+      position: 土木工程師
+      startDate: Aug 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - 參與沙田至中環線鐵路項目的車站結構設計
+        - 使用SAP2000及ETABS進行結構建模及分析
+        - 編寫技術報告及施工圖則，協助審核承建商提交的文件
+        - 進行地盤視察，解決施工期間的技術問題
+        - 與屋宇署及路政署協調，確保符合法規要求
+      keywords:
+        - 鐵路工程
+        - 結構設計
+        - SAP2000
+        - 技術報告
+    - name: 奧雅納工程顧問
+      url: https://www.arup.com
+      position: 助理土木工程師
+      startDate: Jul 1, 2016
+      endDate: Jul 31, 2018
+      summary: |
+        - 協助高層建築結構設計及分析
+        - 準備結構計算書及圖則，提交審批
+        - 參與啟德發展區的基礎設施規劃
+        - 學習香港建築物條例及相關設計指引
+        - 支援資深工程師進行現場勘測及測試
+      keywords:
+        - 高層建築
+        - 結構計算
+        - 啟德發展
+        - 建築物條例
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 粵語
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - IELTS 7.5
+        - 專業寫作
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 流利溝通
+        - 普通話水平測試
+  skills:
+    - name: 結構工程設計
+      level: Expert
+      keywords:
+        - SAP2000
+        - ETABS
+        - SAFE
+        - AutoCAD
+        - Revit
+    - name: 項目管理
+      level: Advanced
+      keywords:
+        - 進度控制
+        - 成本預算
+        - 風險管理
+        - 合約管理
+        - 團隊領導
+    - name: 地盤監督
+      level: Advanced
+      keywords:
+        - 質量控制
+        - 安全檢查
+        - 施工監督
+        - 環境管理
+    - name: 結構分析
+      level: Expert
+      keywords:
+        - 有限元素分析
+        - 風荷載
+        - 地震分析
+        - 鋼筋混凝土
+        - 鋼結構
+  awards:
+    - title: 香港工程師學會獎學金
+      awarder: 香港工程師學會
+      date: Nov 2017
+      summary: |
+        頒發予學業成績優異及具領導潛質的土木工程學生，每年全港僅五位得獎者。
+    - title: 最佳畢業論文獎
+      awarder: 香港大學土木工程系
+      date: Jul 2018
+      summary: |
+        論文題目為「高層建築風荷載效應之數值模擬」，獲系主任嘉許。
+  certificates:
+    - name: 特許工程師
+      issuer: 英國工程委員會
+      date: Mar 2022
+      url: https://www.engc.org.uk
+    - name: 香港工程師學會會員
+      issuer: 香港工程師學會
+      date: Jun 2021
+      url: https://www.hkie.org.hk
+    - name: 項目管理專業人士 (PMP)
+      issuer: 項目管理協會
+      date: Sep 2020
+      url: https://www.pmi.org
+  publications:
+    - name: 高層建築風荷載效應之數值模擬與優化
+      publisher: 香港工程師學會學報
+      releaseDate: Dec 2018
+      url: https://www.hkie.org.hk/transactions
+      summary: |
+        - 探討高層建築在颱風荷載下的結構行為
+        - 提出基於有限元素分析的優化設計方法
+        - 獲引用於多個香港高層建築項目
+  references:
+    - name: 李偉強教授
+      relationship: 香港大學土木工程系教授
+      email: wklee@hku.hk
+      phone: "+852 2859 1234"
+      summary: |
+        陳家豪在碩士課程中表現卓越，對結構工程有深入理解，並展現出色的團隊合作及領導能力。
+    - name: 張美儀女士
+      relationship: 金門建築項目總監
+      email: mei.cheung@gammon.com
+      phone: "+852 9876 5432"
+      summary: |
+        陳家豪在港珠澳大橋項目中表現出色，能有效協調各方，確保工程質量及安全。
+  projects:
+    - name: 港珠澳大橋香港接線工程
+      url: https://www.hzmb.org
+      description: 全長約12公里的橋樑及隧道工程，連接香港口岸與珠海澳門
+      startDate: Jan 2021
+      endDate: Dec 2023
+      summary: |
+        - 負責橋樑段結構設計及施工監督
+        - 協調跨部門團隊解決複雜地質問題
+        - 確保工程符合環保及安全標準
+      keywords:
+        - 橋樑
+        - 隧道
+        - 跨海工程
+        - 施工管理
+    - name: 沙田至中環線鐵路項目
+      url: https://www.mtr.com.hk
+      description: 香港鐵路延伸項目，包括多個地下車站及隧道
+      startDate: Aug 2018
+      endDate: Dec 2020
+      summary: |
+        - 參與車站結構設計及分析
+        - 使用ETABS進行三維結構建模
+        - 協助解決施工期間的技術挑戰
+      keywords:
+        - 鐵路
+        - 車站結構
+        - 地下工程
+        - ETABS
+  interests:
+    - name: 攝影
+      keywords:
+        - 建築攝影
+        - 風景攝影
+        - 無人機航拍
+    - name: 遠足
+      keywords:
+        - 香港山徑
+        - 地質考察
+    - name: 閱讀
+      keywords:
+        - 工程歷史
+        - 科幻小說
+  volunteer:
+    - organization: 香港工程師學會青年會員組
+      url: https://www.hkie.org.hk/yen
+      position: 義務秘書
+      startDate: Sep 2019
+      endDate: Aug 2021
+      summary: |
+        - 籌辦工程師持續進修課程及技術研討會
+        - 組織社區義工服務，推廣工程知識
+        - 協助管理青年會員組的社交媒體及活動宣傳
+    - organization: 香港紅十字會
+      url: https://www.redcross.org.hk
+      position: 急救義工
+      startDate: Jan 2015
+      endDate: Dec 2019
+      summary: |
+        - 提供大型活動急救支援服務
+        - 參與急救訓練課程，考取急救證書
+        - 於社區推廣安全意識
+
+locale:
+  language: zh-hant-hk

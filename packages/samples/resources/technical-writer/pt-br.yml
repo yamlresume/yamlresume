@@ -1,0 +1,182 @@
+content:
+  basics:
+    name: Mariana Costa Almeida
+    headline: 'Redatora Técnica Sênior | Especialista em Documentação de Software'
+    phone: '+55 11 98765-4321'
+    email: mariana.almeida@exemplo.com.br
+    url: https://www.marianaalmeida.com.br
+    summary: |
+      Redatora técnica com mais de 8 anos de experiência na criação de documentação clara e concisa para produtos de software. Especializada em documentação de APIs, guias de usuário e manuais técnicos.
+
+      - Experiência comprovada na liderança de equipes de documentação e na implementação de processos de documentação ágil.
+      - Domínio de ferramentas como MadCap Flare, Adobe FrameMaker, Markdown e Git.
+      - Forte habilidade de colaboração com desenvolvedores, product managers e designers para garantir precisão técnica.
+      - Comprometida com a melhoria contínua da experiência do usuário por meio de documentação centrada no usuário.
+  location:
+    address: Rua das Acácias, 456
+    city: São Paulo
+    region: SP
+    country: Brazil
+    postalCode: '04567-890'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marianacalmeida
+      username: marianacalmeida
+    - network: GitHub
+      url: https://github.com/marianalmeida
+      username: marianalmeida
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.usp.br
+      degree: Bachelor
+      area: Letras - Português e Inglês
+      score: '8.5'
+      startDate: Mar 2012
+      endDate: Dec 2016
+      courses:
+        - Linguística Aplicada
+        - Redação Técnica
+        - Tradução de Textos Técnicos
+        - Semiótica
+        - Comunicação Empresarial
+      summary: |
+        - Formação sólida em linguística e redação, com foco na produção de textos técnicos e científicos.
+        - Participação em projetos de extensão voltados para a comunicação clara em ambientes corporativos.
+  work:
+    - name: TechDoc Solutions
+      url: https://www.techdocsolutions.com.br
+      position: Redatora Técnica Sênior
+      startDate: Jan 2020
+      summary: |
+        - Liderança da equipe de documentação, responsável pela padronização e qualidade de todos os materiais técnicos.
+        - Criação e manutenção de documentação de API para produtos SaaS, incluindo guias de referência, tutoriais e exemplos de código.
+        - Implementação de fluxo de trabalho de documentação ágil com integração contínua e revisões colaborativas.
+        - Colaboração com engenheiros de software e product managers para garantir precisão e atualização da documentação.
+        - Redução de 30% no tempo de integração de novos desenvolvedores por meio de documentação clara e bem estruturada.
+      keywords:
+        - Documentação de API
+        - MadCap Flare
+        - Markdown
+        - Git
+        - Ágil
+    - name: SoftBrasil Sistemas
+      url: https://www.softbrasil.com.br
+      position: Redatora Técnica
+      startDate: Feb 2017
+      endDate: Dec 2019
+      summary: |
+        - Produção de manuais de usuário e guias de instalação para sistemas ERP.
+        - Tradução e adaptação de documentação técnica do inglês para o português.
+        - Criação de vídeos tutoriais e FAQs para suporte ao cliente.
+        - Participação em testes de usabilidade para melhorar a clareza dos textos.
+      keywords:
+        - Manuais de Usuário
+        - ERP
+        - Tradução Técnica
+        - UX Writing
+  skills:
+    - name: Documentação Técnica
+      level: Expert
+      keywords:
+        - Guias de API
+        - Manuais de Usuário
+        - Documentação de Processos
+        - Tutoriais
+    - name: Ferramentas de Authoring
+      level: Advanced
+      keywords:
+        - MadCap Flare
+        - Adobe FrameMaker
+        - Markdown
+        - Git
+        - Confluence
+    - name: UX Writing
+      level: Intermediate
+      keywords:
+        - Microcopy
+        - Testes de Usabilidade
+        - Design Centrado no Usuário
+    - name: Idiomas
+      level: Advanced
+      keywords:
+        - Português
+        - Inglês
+        - Espanhol
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Língua materna
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Certificado Cambridge Advanced
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversação básica
+  awards:
+    - title: Prêmio de Excelência em Documentação Técnica
+      awarder: Sociedade Brasileira de Documentação
+      date: Nov 2022
+      summary: |
+        Reconhecimento pela criação de um sistema de documentação inovador que melhorou significativamente a experiência do usuário.
+  certificates:
+    - name: Certificação em Documentação de API
+      issuer: API Doc Institute
+      date: Jun 2021
+      url: https://www.apidocinstitute.org/certificacao
+    - name: Google Technical Writing
+      issuer: Google
+      date: Mar 2020
+      url: https://developers.google.com/tech-writing
+  publications:
+    - name: 'Documentação Ágil: Integrando Escrita Técnica ao Desenvolvimento de
+        Software'
+      publisher: Revista Brasileira de Documentação Técnica
+      releaseDate: Sep 2021
+      url: https://www.rbdtec.com.br/artigos/documentacao-agil
+      summary: |
+        Artigo que explora práticas de documentação ágil e como integrar redatores técnicos às equipes de desenvolvimento.
+  projects:
+    - name: Manual do Desenvolvedor da Plataforma Nuvem
+      url: https://github.com/techdocsolutions/manual-nuvem
+      description: Documentação completa para a plataforma de nuvem da empresa.
+      startDate: Jan 2021
+      endDate: Dec 2021
+      summary: |
+        - Criação de guia de início rápido, referência de API e tutoriais passo a passo.
+        - Colaboração com a equipe de engenharia para garantir precisão técnica.
+        - Adoção de Markdown e Git para versionamento e revisão colaborativa.
+      keywords:
+        - Documentação de API
+        - Nuvem
+        - Markdown
+        - Git
+  interests:
+    - name: Tecnologia
+      keywords:
+        - Desenvolvimento de Software
+        - Inteligência Artificial
+        - Open Source
+    - name: Leitura
+      keywords:
+        - Ficção Científica
+        - Não Ficção
+    - name: Viagens
+      keywords:
+        - Culturas
+        - Fotografia
+  volunteer:
+    - organization: Write the Docs Brasil
+      url: https://www.writethedocs.org/conf/brasil/
+      position: Mentora
+      startDate: Jan 2021
+      summary: |
+        - Mentoria de novos redatores técnicos, auxiliando no desenvolvimento de habilidades de escrita e ferramentas.
+        - Organização de encontros e workshops sobre documentação técnica.
+        - Contribuição para a comunidade de documentação no Brasil.
+
+locale:
+  language: pt-br

@@ -1,0 +1,235 @@
+content:
+  basics:
+    name: Camille Lefèvre
+    headline: 'Graphiste multimédia senior | Identité visuelle & édition'
+    phone: '+33 6 12 34 56 78'
+    email: camille.lefevre@graphisme.fr
+    url: https://www.camillelefevre.fr
+    summary: |
+      - Graphiste multimédia avec 8 ans d'expérience en identité visuelle, édition et design d'interface
+      - Conception de chartes graphiques, supports imprimés et systèmes de design pour des marques culturelles et durable
+      - Maîtrise avancée d'InDesign, Illustrator, Photoshop, Figma et After Effects
+      - Collaboration étroite avec les équipes éditoriales, marketing et techniques pour garantir la cohérence des projets
+      - Sensibilité forte à la typographie, à l'accessibilité et à la direction artistique responsable
+  location:
+    address: 24 rue des Ateliers
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: '69004'
+  profiles:
+    - network: Behance
+      url: https://www.behance.net/camillelefevre
+      username: camillelefevre
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camillelefevre
+      username: camillelefevre
+    - network: Instagram
+      url: https://www.instagram.com/camillelefevre.design
+      username: camillelefevre.design
+  education:
+    - institution: École supérieure d'art et design de Saint-Étienne
+      url: https://www.esadse.fr
+      degree: Master
+      area: Design graphique et identité visuelle
+      score: Mention très bien
+      startDate: 'Sep 1, 2016'
+      endDate: 'Jun 30, 2018'
+      courses:
+        - Identité visuelle et branding
+        - Typographie éditoriale
+        - Direction artistique
+        - Design d'interface
+        - Sérigraphie et impression
+        - Photographie appliquée
+      summary: |
+        - Formation approfondie à la conception d'identités visuelles cohérentes et durables
+        - Projets éditoriaux menés en partenariat avec des institutions culturelles lyonnaises
+        - Mémoire consacré à l'accessibilité des systèmes graphiques imprimés
+    - institution: Université Lumière Lyon 2
+      url: https://www.univ-lyon2.fr
+      degree: Bachelor
+      area: Arts appliqués et design
+      startDate: 'Sep 1, 2013'
+      endDate: 'Jun 30, 2016'
+      courses:
+        - Histoire du design
+        - Couleur et composition
+        - Dessin d'observation
+        - PAO et mise en page
+      summary: |
+        - Acquisition des fondamentaux de la composition, de la couleur et de la typographie
+        - Premiers projets de mise en page pour des associations étudiantes
+  work:
+    - name: Atelier Nord
+      url: https://www.ateliernord.fr
+      position: Graphiste senior / Directrice artistique adjointe
+      startDate: 'Jan 15, 2021'
+      summary: |
+        - Pilotage d'identités visuelles pour des institutions culturelles, des maisons d'édition et des marques engagées
+        - Création de chartes graphiques complètes, déclinées sur supports imprimés, numériques et signalétiques
+        - Direction artistique de shootings photo et supervision des retouches pour les campagnes de communication
+        - Animation d'ateliers de cadrage avec les clients et coordination des prestataires externes
+        - Mise en place d'un système de design partagé sur Figma pour les équipes web et éditoriales
+      keywords:
+        - Identité visuelle
+        - Direction artistique
+        - Édition
+        - Packaging
+    - name: Studio Mirage
+      url: https://www.studiomirage.fr
+      position: Graphiste multimédia
+      startDate: 'Feb 1, 2018'
+      endDate: 'Dec 31, 2020'
+      summary: |
+        - Conception de supports de communication print et web pour des clients culturels et touristiques
+        - Déclinaison de campagnes visuelles sur affiches, flyers, newsletters et réseaux sociaux
+        - Création de maquettes éditoriales pour des catalogues d'exposition et des rapports annuels
+        - Participation aux présentations clients et ajustement des propositions graphiques selon les retours
+        - Optimisation des fichiers et des gabarits InDesign pour faciliter la production interne
+      keywords:
+        - Print
+        - Édition
+        - Web design
+        - Campagnes
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - Échanges clients
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversation professionnelle
+  skills:
+    - name: Identité visuelle
+      level: Expert
+      keywords:
+        - Logotype
+        - Charte graphique
+        - Branding
+        - Typographie
+        - Palette chromatique
+    - name: Édition
+      level: Advanced
+      keywords:
+        - Mise en page
+        - InDesign
+        - Print
+        - Catalogues
+        - Livres d'art
+    - name: Design d'interface
+      level: Advanced
+      keywords:
+        - Figma
+        - Prototypage
+        - UI design
+        - Design system
+        - Accessibilité
+    - name: Motion design
+      level: Intermediate
+      keywords:
+        - After Effects
+        - Animation
+        - Storyboard
+        - Vidéo
+        - Habillage
+    - name: Retouche et illustration
+      level: Advanced
+      keywords:
+        - Photoshop
+        - Illustrator
+        - Procreate
+        - Illustration vectorielle
+        - Photo
+  awards:
+    - title: Prix Jeunes Talents du graphisme
+      date: 'Nov 2019'
+      awarder: Festival international de l'affiche de Chaumont
+      summary: |
+        - Distinction remise à une jeune graphiste pour une série d'affiches consacrée aux bibliothèques publiques
+        - Projet remarqué pour sa typographie expressive et son usage raisonné de la couleur
+  certificates:
+    - name: Certification Figma Advanced
+      issuer: Figma
+      date: 'Mar 2022'
+      url: https://www.figma.com/certification/
+    - name: Google UX Design Professional Certificate
+      issuer: Google
+      date: 'Jun 2021'
+      url: https://www.coursera.org/professional-certificates/google-ux-design
+  publications:
+    - name: 'Identité visuelle responsable : repenser les marques de demain'
+      publisher: 'Éditions Design & Société'
+      releaseDate: 'Apr 2023'
+      url: https://www.editions-design-societe.fr/identite-visuelle-responsable
+      summary: |
+        - Article de fond sur les enjeux écologiques et sociaux de l'identité visuelle
+        - Présente des études de cas menées avec des institutions culturelles et des PME engagées
+  projects:
+    - name: Identité visuelle de la Maison de la Poésie
+      url: https://www.camillelefevre.fr/projets/maison-poesie
+      description: Refonte complète de l'identité visuelle et des supports imprimés.
+      startDate: 'Mar 2022'
+      endDate: 'Jul 2022'
+      summary: |
+        - Création d'un logotype modulaire inspiré des rythmes poétiques et de la typographie éditoriale
+        - Déclinaison sur programmes, affiches, marque-pages et signalétique intérieure
+        - Livraison d'un guide de marque de 40 pages et de gabarits InDesign pour l'équipe interne
+      keywords:
+        - Identité visuelle
+        - Édition
+        - Signalétique
+    - name: Application mobile Bloom
+      url: https://www.camillelefevre.fr/projets/bloom
+      description: Conception UI et design system pour une application de bien-être.
+      startDate: 'Jan 2023'
+      summary: |
+        - Définition de l'architecture visuelle et des composants d'interface sur Figma
+        - Création d'un design system accessible avec contrastes conformes et typographie adaptable
+        - Tests utilisateurs itératifs avec l'équipe produit pour affiner les parcours clés
+      keywords:
+        - UI design
+        - Design system
+        - Prototypage
+  interests:
+    - name: Céramique
+      keywords:
+        - Tournage
+        - Émaillage
+        - Raku
+    - name: Photographie
+      keywords:
+        - Argentique
+        - Portrait
+        - Paysage
+    - name: Voyages
+      keywords:
+        - Italie
+        - Japon
+        - Portugal
+  volunteer:
+    - organization: La Friche des Créateurs
+      url: https://www.lafriche.org
+      position: Bénévole graphiste
+      startDate: 'Sep 2019'
+      endDate: 'Jun 2022'
+      summary: |
+        - Création de supports de communication pour les expositions et ateliers ouverts au public
+        - Accompagnement de jeunes artistes dans la préparation de leurs dossiers visuels
+        - Participation à l'organisation de la programmation graphique annuelle du lieu
+  references:
+    - name: Sophie Marchand
+      relationship: Directrice de création, Atelier Nord
+      email: sophie.marchand@ateliernord.fr
+      phone: '+33 4 72 00 11 22'
+      summary: |
+        - Camille allie exigence typographique, sens stratégique et grande autonomie dans la conduite de projets.
+
+locale:
+  language: fr

@@ -1,0 +1,187 @@
+content:
+  basics:
+    name: Lena Marie Hoffmann
+    headline: Grafikdesignerin für Markenidentität, Editorial und Packaging
+    phone: '+49 30 12345678'
+    email: hallo@lenahoffmann-design.de
+    url: https://www.lenahoffmann-design.de
+    summary: |
+      Grafikdesignerin mit über sechs Jahren Erfahrung in Markenidentität, Editorial Design und Packaging. Ich verbinde strategisches Denken mit präziser typografischer Gestaltung und begleite Projekte von der ersten Idee bis zur Druckvorstufe.
+
+      - Schwerpunkt auf ganzheitlichen Markenauftritten für Kultur, Soziales und mittelständische Unternehmen
+      - Selbstständige Konzeption und Umsetzung von Print- und Digitalmedien
+      - Erfahrung in Teamführung, Kundenpräsentation und interdisziplinärer Zusammenarbeit
+      - Sicherer Umgang mit Adobe Creative Suite, Figma und gängigen Druckprozessen
+  location:
+    address: Torstraße 45
+    city: Berlin
+    region: Berlin
+    country: Germany
+    postalCode: '10115'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lena-marie-hoffmann
+      username: lena-marie-hoffmann
+    - network: Behance
+      url: https://www.behance.net/lenahoffmann
+      username: lenahoffmann
+    - network: Dribbble
+      url: https://dribbble.com/lenahoffmann
+      username: lenahoffmann
+  education:
+    - institution: Universität der Künste Berlin
+      url: https://www.udk-berlin.de
+      degree: Bachelor
+      area: Kommunikationsdesign
+      score: '1,7'
+      startDate: Oct 1, 2014
+      endDate: Sep 30, 2018
+      courses:
+        - Typografie und Schriftgestaltung
+        - Editorial Design
+        - Markenführung und Corporate Identity
+        - Fotografie und Bildkonzeption
+        - Interaktionsdesign
+        - Designgeschichte und -theorie
+        - Packaging Design
+        - Druckproduktion und Prepress
+      summary: |
+        - Fundierte Ausbildung in typografischer Gestaltung, Markenentwicklung und redaktionellem Design
+        - Praktische Projektarbeit mit realen Kundinnen und Kunden aus Kultur und Wirtschaft
+        - Abschlussarbeit zum Thema zeitgemäße Markenidentitäten für independent Kulturinstitutionen
+  work:
+    - name: Studio Morgenrot
+      url: https://www.studio-morgenrot.de
+      position: Senior Grafikdesignerin
+      startDate: Mar 1, 2021
+      summary: |
+        - Entwicklung und Umsetzung ganzheitlicher Markenauftritte für Kultur- und Sozialprojekte
+        - Konzeption von Editorial- und Packaging-Design von der Idee bis zur Druckreife
+        - Führung eines kleinen Design-Teams und Abstimmung mit Fotografie, Illustration und Produktion
+        - Präsentation von Entwürfen bei Kundinnen und Kunden sowie Begleitung von Feedbackschleifen
+        - Pflege von Designsystemen und Markenrichtlinien für konsistente Anwendungen
+      keywords:
+        - Markenidentität
+        - Editorial Design
+        - Packaging
+        - Teamführung
+        - Druckvorstufe
+    - name: Kreativagentur Blauformat
+      url: https://www.blauformat-agentur.de
+      position: Grafikdesignerin
+      startDate: Jan 15, 2019
+      endDate: Feb 28, 2021
+      summary: |
+        - Gestaltung von Print- und Digitalkampagnen für mittelständische Unternehmen
+        - Erstellung von Logos, Geschäftsausstattungen und Social-Media-Vorlagen
+        - Enge Zusammenarbeit mit Strategie, Text und Webentwicklung
+        - Qualitätssicherung von Druckdaten und Bildrechten
+      keywords:
+        - Kampagnen
+        - Corporate Design
+        - Print
+        - Social Media
+        - Bildbearbeitung
+  skills:
+    - name: Markenidentität
+      level: Expert
+      keywords:
+        - Corporate Design
+        - Logoentwicklung
+        - Markenrichtlinien
+        - Rebranding
+    - name: Editorial Design
+      level: Advanced
+      keywords:
+        - Satz und Layout
+        - Magazingestaltung
+        - Broschüren
+        - Typografie
+    - name: Adobe Creative Suite
+      level: Expert
+      keywords:
+        - InDesign
+        - Illustrator
+        - Photoshop
+        - Acrobat
+    - name: Packaging Design
+      level: Advanced
+      keywords:
+        - Verpackungsgestaltung
+        - Druckvorstufe
+        - Materialkonzepte
+    - name: UI und Webdesign
+      level: Intermediate
+      keywords:
+        - Figma
+        - Webflow
+        - Designsysteme
+        - Prototyping
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - C1
+        - Berufliche Kommunikation
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - A2
+        - Grundkenntnisse
+  awards:
+    - title: 'Red Dot Award: Brands & Communication Design'
+      date: Oct 2020
+      awarder: Red Dot GmbH & Co. KG
+      summary: |
+        Auszeichnung für das ganzheitliche Erscheinungsbild des Kulturfestivals Grenzklang, das ich als leitende Designerin entwickelt habe.
+  certificates:
+    - name: Adobe Certified Professional – Graphic Design & Illustration
+      issuer: Adobe
+      date: Mar 2022
+      url: https://www.adobe.com/de/creativecloud/certification.html
+  projects:
+    - name: Grenzklang Festival
+      description: Ganzheitliches Erscheinungsbild für ein interdisziplinäres
+        Kulturfestival.
+      startDate: Jan 2020
+      endDate: Sep 2020
+      url: https://www.grenzklang-festival.de
+      summary: |
+        - Entwicklung von Logo, Farbwelt, Typografie und Bildsprache
+        - Gestaltung von Plakaten, Programmheft, Website-Grafiken und Social-Media-Vorlagen
+        - Ausgezeichnet mit dem Red Dot Award: Brands & Communication Design
+      keywords:
+        - Kulturmarke
+        - Plakatgestaltung
+        - Editorial
+        - Art Direction
+  interests:
+    - name: Fotografie
+      keywords:
+        - Analogfotografie
+        - Porträt
+        - Architektur
+    - name: Literatur
+      keywords:
+        - Gegenwartsliteratur
+        - Lyrik
+    - name: Radfahren
+      keywords:
+        - Tourenrad
+        - Alltagsmobilität
+  volunteer:
+    - organization: Designinitiative Offenes Atelier Berlin
+      url: https://www.offenes-atelier-berlin.de
+      position: Mentorin für Nachwuchsgestaltung
+      startDate: Apr 2022
+      summary: |
+        - Begleitung von Nachwuchsdesignerinnen und -designern bei Portfolio- und Bewerbungsprojekten
+        - Organisation von offenen Workshops zu Typografie und Markenentwicklung
+        - Vermittlung von Praxiswissen zu Druckvorstufe und Kundenpräsentation
+
+locale:
+  language: de

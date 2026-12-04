@@ -1,0 +1,216 @@
+content:
+  basics:
+    name: João Carlos Silva
+    headline: Engenheiro Eletricista | Sistemas de Potência e Automação
+    phone: "+55 11 98765-4321"
+    email: joao.silva@voltgrid.com.br
+    url: https://www.joaocarlossilva.eng.br
+    summary: |
+      Engenheiro eletricista com mais de 8 anos de experiência em projetos de sistemas de potência, automação industrial e eficiência energética. Atuação em concessionárias e indústria, com foco em confiabilidade operacional, normas regulatórias e integração de tecnologias digitais.
+
+      - Especialista em estudos elétricos, proteção e coordenação de subestações de média e alta tensão
+      - Experiência com SCADA, IEC 61850, CLPs e redes industriais
+      - Gestão de equipes multidisciplinares e projetos CAPEX com foco em prazo, custo e segurança
+      - Inglês avançado para negociação técnica e documentação internacional
+  location:
+    address: Rua Professor Luciano Gualberto, 380
+    city: São Paulo
+    region: São Paulo
+    country: Brazil
+    postalCode: "05508-900"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/joaocarlossilva-ee
+      username: joaocarlossilva-ee
+    - network: GitHub
+      url: https://github.com/joaosilva-ee
+      username: joaosilva-ee
+  education:
+    - institution: Universidade de São Paulo
+      url: https://www.poli.usp.br
+      degree: Bachelor
+      area: Engenharia Elétrica
+      score: "8,7/10"
+      startDate: Mar 1, 2012
+      endDate: Dec 15, 2016
+      courses:
+        - Circuitos Elétricos
+        - Sistemas de Potência
+        - Eletrônica de Potência
+        - Máquinas Elétricas
+        - Controle e Automação
+        - Proteção de Sistemas Elétricos
+        - Instalações Industriais
+        - Qualidade de Energia
+      summary: |
+        - Formação com ênfase em sistemas de potência e automação industrial
+        - Desenvolvimento de projeto de conclusão sobre estabilidade de tensão em redes de distribuição
+        - Participação em laboratórios de proteção, medição e ensaios elétricos
+  work:
+    - name: VoltGrid Engenharia
+      url: https://www.voltgrid.com.br
+      position: Engenheiro Eletricista Sênior
+      startDate: Jan 1, 2021
+      summary: |
+        - Liderança técnica em projetos de modernização de subestações de 69 kV e 138 kV, com entregas dentro do orçamento e cronograma
+        - Elaboração e revisão de estudos de curto-circuito, coordenação de proteção e seletividade
+        - Especificação de equipamentos primários, transformadores, painéis de proteção e sistemas de medição
+        - Interface com concessionárias, órgãos reguladores e fornecedores nacionais e internacionais
+        - Implantação de soluções digitais para monitoramento remoto e automação conforme IEC 61850
+      keywords:
+        - Subestações
+        - Proteção elétrica
+        - IEC 61850
+        - Gestão de projetos
+    - name: EletroServ Soluções Industriais
+      url: https://www.eletroserv.com.br
+      position: Engenheiro de Automação
+      startDate: Feb 1, 2017
+      endDate: Dec 1, 2020
+      summary: |
+        - Desenvolvimento de projetos de automação para linhas de produção nas áreas de alimentos e química
+        - Programação de CLPs Siemens e Allen-Bradley, além de interfaces supervisórias em SCADA
+        - Integração de redes Profibus, Profinet e Modbus TCP em ambientes industriais críticos
+        - Análise de falhas, diagnóstico de campo e treinamento de equipes de manutenção
+        - Redução de paradas não planejadas em 18% por meio de monitoramento e planos de manutenção preditiva
+      keywords:
+        - Automação industrial
+        - CLP
+        - SCADA
+        - Redes industriais
+    - name: Companhia Paulista de Energia
+      url: https://www.cpe-energia.com.br
+      position: Engenheiro Eletricista Júnior
+      startDate: Jan 1, 2016
+      endDate: Jan 31, 2017
+      summary: |
+        - Apoio a estudos de planejamento da distribuição e análise de carregamento de alimentadores
+        - Levantamento de campo e atualização de cadastro técnico de redes de média tensão
+        - Participação em comissões de segurança e elaboração de relatórios técnicos regulatórios
+      keywords:
+        - Distribuição
+        - Planejamento elétrico
+        - Segurança
+  skills:
+    - name: Sistemas de Potência
+      level: Expert
+      keywords:
+        - Estudos elétricos
+        - Proteção e seletividade
+        - Subestações
+        - Qualidade de energia
+        - Transformadores
+    - name: Automação e Controle
+      level: Advanced
+      keywords:
+        - CLP Siemens
+        - CLP Allen-Bradley
+        - SCADA
+        - IEC 61850
+        - Redes Profinet
+    - name: Ferramentas de Engenharia
+      level: Advanced
+      keywords:
+        - ETAP
+        - MATLAB/Simulink
+        - AutoCAD Electrical
+        - Python
+    - name: Gestão e Normas
+      level: Advanced
+      keywords:
+        - Gestão de projetos
+        - ABNT NBR 5410
+        - NR-10
+        - CAPEX
+        - Segurança do trabalho
+  languages:
+    - language: Portuguese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Fluente
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 910
+        - Inglês técnico
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Espanhol técnico
+  awards:
+    - title: Prêmio de Inovação em Eficiência Energética
+      date: Nov 1, 2019
+      awarder: EletroServ Soluções Industriais
+      summary: |
+        Reconhecimento por projeto de monitoramento energético que reduziu o consumo de uma planta industrial em 12%.
+  certificates:
+    - name: Certificação em Sistemas Fotovoltaicos
+      issuer: Instituto de Energia Solar
+      date: Jun 1, 2021
+      url: https://www.ies.usp.br/certificacoes/fotovoltaico
+    - name: Project Management Professional (PMP)
+      issuer: PMI
+      date: Sep 1, 2022
+      url: https://www.pmi.org/certifications/project-management-pmp
+  publications:
+    - name: Monitoramento Preditivo em Subestações com Sensores IoT
+      publisher: Revista Brasileira de Engenharia Elétrica
+      releaseDate: Oct 1, 2020
+      url: https://www.rbee.org.br/artigos/monitoramento-preditivo-subestacoes
+      summary: |
+        - Artigo técnico sobre integração de sensores e análise de dados para manutenção preditiva
+        - Estudo de caso em subestação de 138 kV com redução de falhas e custos operacionais
+  projects:
+    - name: Modernização da Subestação Norte
+      url: https://www.voltgrid.com.br/projetos/subestacao-norte
+      description: Projeto de modernização de subestação de 138 kV
+      startDate: Mar 1, 2021
+      endDate: Dec 1, 2022
+      summary: |
+        - Substituição de painéis de proteção e controle por arquitetura digital IEC 61850
+        - Implantação de sistema de supervisão e aquisição de dados remoto
+        - Redução de 25% no tempo de restabelecimento após ocorrências
+        - Coordenação de equipe de 12 profissionais e interface com concessionária
+      keywords:
+        - Subestação
+        - IEC 61850
+        - Proteção
+        - Gestão de obras
+    - name: Sistema de Monitoramento de Energia Industrial
+      url: https://www.eletroserv.com.br/cases/monitoramento-energia
+      description: Plataforma de medição e análise de consumo energético
+      startDate: May 1, 2018
+      endDate: Nov 1, 2019
+      summary: |
+        - Desenvolvimento de solução de medição com medidores inteligentes e gateway industrial
+        - Dashboards para acompanhamento de indicadores de consumo e demanda
+        - Identificação de oportunidades de economia e melhoria de fator de potência
+      keywords:
+        - Eficiência energética
+        - Medição
+        - IoT
+        - Dashboards
+  interests:
+    - name: Energias Renováveis
+      keywords:
+        - Solar fotovoltaica
+        - Armazenamento de energia
+        - Mobilidade elétrica
+    - name: Esportes
+      keywords:
+        - Corrida
+        - Ciclismo
+        - Natação
+  volunteer:
+    - organization: IEEE Seção Sul Brasil
+      url: https://www.ieee.org.br/secao-sul
+      position: Mentor Técnico
+      startDate: Mar 1, 2018
+      endDate: Dec 1, 2023
+      summary: |
+        - Mentoria de estudantes de engenharia em projetos de sistemas de potência e automação
+        - Organização de workshops sobre normas técnicas, segurança e carreira
+        - Apoio à competição estudantil de eficiência energética
+
+locale:
+  language: pt-br

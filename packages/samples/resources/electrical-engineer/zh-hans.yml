@@ -1,0 +1,213 @@
+content:
+  basics:
+    name: 陈志远
+    headline: '高级电气工程师 | 电力系统与新能源并网'
+    phone: '+86 21 5555 0136'
+    email: chen.zhiyuan@example.com
+    url: https://www.zhiyuanchen-ee.com
+    summary: |
+      高级电气工程师，专注 110kV 及以下供配电系统规划、继电保护整定与新能源并网分析，具备 8 年电力工程设计与现场调试经验。
+
+      - 主导多个园区智能配电网与储能接入项目，熟悉从可研、初设到并网验收的全流程
+      - 熟练使用 ETAP、PSCAD、MATLAB/Simulink 及 EPLAN，能够完成潮流、短路、稳定与保护配合计算
+      - 持有注册电气工程师（供配电）证书，注重安全规范、跨专业协同与工程交付质量
+  location:
+    address: 上海市浦东新区世纪大道 1200 号
+    city: 上海
+    region: 上海市
+    country: China
+    postalCode: '200120'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/zhiyuan-chen-ee
+      username: zhiyuan-chen-ee
+    - network: GitHub
+      url: https://github.com/zhiyuanchen-ee
+      username: zhiyuanchen-ee
+    - network: Zhihu
+      url: https://www.zhihu.com/people/zhiyuan-ee
+      username: zhiyuan-ee
+  education:
+    - institution: 上海交通大学
+      url: https://www.sjtu.edu.cn
+      degree: Master
+      area: 电气工程
+      score: '3.8/4.0'
+      startDate: 'Sep 1, 2014'
+      endDate: 'Jun 30, 2017'
+      courses:
+        - 电力系统分析
+        - 电力电子技术
+        - 高电压工程
+        - 新能源发电与并网
+        - 继电保护原理
+        - 电机学
+      summary: |
+        - 主修电力系统分析、电机学、电力电子技术与高电压工程，硕士课题聚焦新能源并网稳定性
+        - 参与实验室 35kV 微电网平台搭建，完成逆变器控制与故障穿越策略仿真验证
+        - 获校级优秀研究生奖学金，发表 EI 会议论文 1 篇
+    - institution: 华中科技大学
+      url: https://www.hust.edu.cn
+      degree: Bachelor
+      area: 电气工程及其自动化
+      score: '3.7/4.0'
+      startDate: 'Sep 1, 2010'
+      endDate: 'Jun 30, 2014'
+      courses:
+        - 电路理论
+        - 电磁场与电磁波
+        - 自动控制原理
+        - 电力系统继电保护
+        - 发电厂电气部分
+      summary: |
+        - 系统学习电气工程基础理论，完成发电厂电气部分课程设计与变电站认识实习
+        - 担任班级学习委员，组织课程复习与技术交流活动
+  work:
+    - name: 国网上海市电力公司
+      url: https://www.sh.sgcc.com.cn
+      position: 高级电气工程师
+      startDate: 'Jan 1, 2020'
+      summary: |
+        - 负责浦东新区 110kV 及以下配电网规划与改造方案审核，累计完成 20 余项可研与初设评审
+        - 主导智能配电网示范项目，协调调度、运检与施工单位完成自动化终端接入和故障自愈策略验证
+        - 建立继电保护整定复核流程，缩短保护定值校核周期 30%，降低误整定风险
+        - 参与新能源并网接入评审，完成光伏、储能项目的短路电流与电能质量评估
+      keywords:
+        - 配电网规划
+        - 继电保护
+        - 新能源并网
+        - 项目管理
+    - name: 远景能源科技有限公司
+      url: https://www.envision-group.com
+      position: 电气工程师
+      startDate: 'Jul 1, 2017'
+      endDate: 'Dec 31, 2019'
+      summary: |
+        - 负责风电场电气一次系统设计与并网仿真，完成 3 个 50MW 级项目的电气计算书
+        - 使用 PSCAD 开展低电压穿越、谐波与无功补偿分析，支撑并网检测一次通过
+        - 与主机、塔筒及施工单位协同，解决升压站设备选型与电缆敷设冲突问题
+        - 编写技术规范书和调试方案，参与现场送电与故障消缺
+      keywords:
+        - 风电场
+        - 电气一次
+        - PSCAD
+        - 并网检测
+  skills:
+    - name: 电力系统分析
+      level: Expert
+      keywords:
+        - 潮流计算
+        - 短路计算
+        - 稳定分析
+        - 继电保护整定
+        - ETAP
+        - PSCAD
+    - name: 新能源并网
+      level: Advanced
+      keywords:
+        - 光伏并网
+        - 风电并网
+        - 储能接入
+        - 低电压穿越
+        - 电能质量
+        - MATLAB/Simulink
+    - name: 电气设计
+      level: Advanced
+      keywords:
+        - AutoCAD Electrical
+        - EPLAN
+        - 配电系统
+        - 防雷接地
+        - IEC标准
+    - name: 项目管理
+      level: Intermediate
+      keywords:
+        - 可研评审
+        - 进度控制
+        - 跨部门协作
+        - 技术文档
+        - 风险管理
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话二级甲等
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - 大学英语六级
+        - 雅思 7.0
+  awards:
+    - title: 上海市电力行业技术创新二等奖
+      date: 'Oct 2022'
+      awarder: 上海市电力行业协会
+      summary: |
+        面向高可靠性园区的智能配电网自愈控制方案，已在浦东新区两个园区试点应用。
+  certificates:
+    - name: 注册电气工程师（供配电）
+      issuer: 中国住房和城乡建设部
+      date: 'Jun 2019'
+      url: https://www.mohurd.gov.cn
+    - name: PMP 项目管理专业人士
+      issuer: 项目管理协会（PMI）
+      date: 'Mar 2021'
+      url: https://www.pmi.org
+  publications:
+    - name: 基于改进粒子群算法的配电网无功优化
+      publisher: 电力系统自动化
+      releaseDate: 'May 2021'
+      url: https://www.aeps-info.com
+      summary: |
+        针对高比例分布式光伏接入场景，提出改进粒子群算法求解无功优化模型，降低网损并改善电压分布。
+  projects:
+    - name: 浦东新区智能配电网示范项目
+      url: https://www.sh.sgcc.com.cn
+      description: 面向高可靠性园区的智能配电网规划、自动化改造与自愈控制示范建设。
+      startDate: 'Mar 2021'
+      endDate: 'Nov 2022'
+      summary: |
+        - 负责 10kV 环网柜自动化改造与故障自愈策略设计，覆盖 6 个开关站
+        - 组织保护定值复核与闭环测试，将故障隔离时间由分钟级缩短至秒级
+        - 协调调度、运检和厂家完成终端联调，形成可复制的园区配电网建设方案
+      keywords:
+        - 智能配电网
+        - 故障自愈
+        - 配电自动化
+        - 园区供电
+    - name: 海上风电场并网稳定性研究
+      url: https://www.envision-group.com
+      description: 针对海上风电经柔直送出场景的并网稳定性与无功协调控制研究。
+      startDate: 'Sep 2018'
+      endDate: 'Jun 2019'
+      summary: |
+        - 搭建 PSCAD 电磁暂态模型，分析不同风速与故障工况下的暂态响应
+        - 提出无功补偿与风机控制协同策略，改善并网点电压支撑能力
+        - 研究成果用于项目并网方案论证，支撑并网检测顺利通过
+      keywords:
+        - 海上风电
+        - 柔直送出
+        - 暂态稳定
+        - 无功控制
+  interests:
+    - name: 运动
+      keywords:
+        - 马拉松
+        - 羽毛球
+        - 徒步
+    - name: 阅读
+      keywords:
+        - 电力史
+        - 科技管理
+        - 能源政策
+  volunteer:
+    - organization: 上海市电机工程学会青年工作委员会
+      url: https://www.ssees.org.cn
+      position: 科普志愿者
+      startDate: 'Sep 2018'
+      summary: |
+        - 参与“电力安全进社区”科普活动，面向居民讲解家庭用电与新能源安全知识
+        - 协助组织青年工程师技术沙龙，负责议题策划与嘉宾联络
+        - 累计志愿服务 60 余小时，获学会年度优秀志愿者称号
+
+locale:
+  language: zh-hans

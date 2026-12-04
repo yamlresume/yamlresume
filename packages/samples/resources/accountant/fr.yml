@@ -1,0 +1,219 @@
+content:
+  basics:
+    name: Claire Moreau
+    headline: Comptable senior spécialisée en PME et fiscalité
+    phone: "+33 4 72 10 45 89"
+    email: claire.moreau@exemple.fr
+    url: https://www.clairemoreau-finance.fr
+    summary: |
+      Comptable senior avec plus de 8 ans d'expérience en cabinet et en entreprise, spécialisée dans la tenue comptable, la fiscalité et le reporting financier des PME.
+
+      - Maîtrise des cycles comptables de A à Z, des déclarations fiscales et des clôtures périodiques
+      - Expérience solide sur Sage 100, Cegid Loop, Pennylane et Excel avancé
+      - Approche rigoureuse, sens de l'organisation et goût du travail en équipe
+  location:
+    address: 14 rue de la Charité
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: "69002"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/claire-moreau-finance
+      username: claire-moreau-finance
+    - network: Medium
+      url: https://medium.com/@clairemoreau-finance
+      username: clairemoreau-finance
+  education:
+    - institution: Université Jean Moulin Lyon 3
+      url: https://www.univ-lyon3.fr/
+      degree: Master
+      area: Comptabilité, contrôle, audit
+      score: Mention Bien
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Comptabilité approfondie
+        - Fiscalité des entreprises
+        - Contrôle de gestion
+        - Audit financier
+        - Droit des sociétés
+        - Finance d'entreprise
+        - Systèmes d'information comptable
+      summary: |
+        - Formation orientée vers la pratique comptable, le contrôle de gestion et l'audit
+        - Réalisation d'un mémoire professionnel sur la fiabilisation des clôtures mensuelles en PME
+        - Projet de fin d'études mené avec un cabinet régional sur l'optimisation des déclarations de TVA
+    - institution: Lycée La Martinière Duchère
+      degree: Diploma
+      area: Comptabilité et gestion
+      score: Mention Très bien
+      startDate: Sep 1, 2011
+      endDate: Jun 1, 2013
+      summary: |
+        - Acquisition des fondamentaux de la comptabilité générale, de la gestion et du droit des affaires
+        - Stage de découverte en cabinet comptable de quatre semaines
+  work:
+    - name: Cabinet Rhône Expertise Comptable
+      url: https://www.rhone-expertise.fr
+      position: Comptable senior
+      startDate: Jan 1, 2021
+      summary: |
+        - Gère un portefeuille de 35 PME dans les secteurs du commerce, de l'industrie et des services
+        - Réalise les clôtures mensuelles et annuelles, les révisions comptables et les bilans
+        - Prépare et contrôle les déclarations de TVA, d'IS, de CFE et de CVAE
+        - Supervise deux assistants comptables et participe à leur montée en compétences
+        - Développe des tableaux de bord de suivi de trésorerie et de marge pour les clients
+      keywords:
+        - PME
+        - Clôtures
+        - Fiscalité
+        - Management
+        - Sage 100
+        - Reporting
+    - name: Groupe Serinor
+      url: https://www.groupe-serinor.fr
+      position: Comptable
+      startDate: Sep 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - Tenue de la comptabilité générale et auxiliaire de trois sociétés du groupe
+        - Gestion des comptes fournisseurs et clients, lettrage et relances
+        - Réalisation des rapprochements bancaires et du suivi des immobilisations
+        - Participation aux clôtures trimestrielles et à la préparation des liasses fiscales
+      keywords:
+        - Comptabilité générale
+        - Fournisseurs
+        - Clients
+        - Rapprochements
+        - TVA
+    - name: 'Cabinet Delmas & Associés'
+      url: https://www.delmas-associes.fr
+      position: Assistant comptable
+      startDate: Sep 1, 2016
+      endDate: Aug 31, 2017
+      summary: |
+        - Saisie et contrôle des pièces comptables pour un portefeuille de TPE
+        - Préparation des déclarations de TVA et des échéances fiscales courantes
+        - Classement, archivage et assistance à la préparation des bilans
+      keywords:
+        - Saisie
+        - Lettrage
+        - Déclarations
+        - Dossiers clients
+  skills:
+    - name: Comptabilité générale
+      level: Expert
+      keywords:
+        - Saisie comptable
+        - Lettrage
+        - Rapprochement bancaire
+        - Déclarations TVA
+        - Bilan
+        - Compte de résultat
+    - name: Fiscalité
+      level: Advanced
+      keywords:
+        - TVA
+        - Impôt sur les sociétés
+        - CFE
+        - CVAE
+        - Liasses fiscales
+    - name: Contrôle de gestion
+      level: Intermediate
+      keywords:
+        - Budgets
+        - Reporting
+        - Analyse des écarts
+        - Tableaux de bord
+    - name: Logiciels comptables
+      level: Advanced
+      keywords:
+        - Sage 100
+        - Cegid Loop
+        - Pennylane
+        - Excel avancé
+        - Power BI
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Langue maternelle
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - Anglais professionnel
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversation courante
+  awards:
+    - title: Prix du meilleur mémoire professionnel
+      awarder: Université Jean Moulin Lyon 3
+      date: Jul 2016
+      summary: |
+        Distinction décernée pour un mémoire sur la fiabilisation des clôtures mensuelles dans les PME, récompensant la rigueur méthodologique et la qualité des recommandations opérationnelles.
+  certificates:
+    - name: Certification Sage 100 Comptabilité
+      issuer: Sage France
+      date: Mar 2020
+      url: https://www.sage.com/fr-fr/
+    - name: Certification TOSA Excel avancé
+      issuer: Isograd
+      date: Feb 2022
+      url: https://www.isograd.com
+    - name: Diplôme de Comptabilité et de Gestion (DCG)
+      issuer: Ministère de l'Enseignement supérieur
+      date: Jul 2014
+  projects:
+    - name: Tableau de bord de trésorerie PME
+      startDate: Mar 2022
+      endDate: Jun 2022
+      description: Outil de suivi mensuel de la trésorerie pour un portefeuille de PME.
+      summary: |
+        - Conception d'un modèle Excel et Power BI consolidant les encaissements, décaissements et soldes bancaires
+        - Automatisation des alertes sur les tensions de trésorerie et les échéances fiscales
+        - Déploiement auprès de 12 clients et formation des équipes à l'utilisation du tableau de bord
+      keywords:
+        - Trésorerie
+        - Power BI
+        - Excel
+        - PME
+    - name: Digitalisation des déclarations de TVA
+      startDate: Sep 2021
+      endDate: Dec 2021
+      description: Automatisation du contrôle et de la préparation des déclarations de TVA.
+      summary: |
+        - Cartographie des flux de facturation et identification des points de contrôle critiques
+        - Mise en place d'un fichier de contrôle automatisé réduisant de 30 % le temps de préparation
+        - Rédaction d'une procédure interne et formation des collaborateurs du cabinet
+      keywords:
+        - TVA
+        - Automatisation
+        - Contrôle interne
+        - Processus
+  interests:
+    - name: Randonnée
+      keywords:
+        - Alpes
+        - Itinérance
+    - name: Lecture
+      keywords:
+        - Économie
+        - Biographies
+    - name: Bénévolat
+      keywords:
+        - Accompagnement budgétaire
+  volunteer:
+    - organization: Association Finances Solidaires
+      url: https://www.finances-solidaires.fr
+      position: Bénévole en accompagnement budgétaire
+      startDate: Sep 1, 2019
+      summary: |
+        - Accompagne des ménages en difficulté dans la construction et le suivi de leur budget
+        - Anime des ateliers de sensibilisation à la gestion budgétaire et à la prévention du surendettement
+        - Contribue à la formation des nouveaux bénévoles de l'association
+
+locale:
+  language: fr

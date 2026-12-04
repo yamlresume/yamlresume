@@ -1,0 +1,241 @@
+content:
+  basics:
+    name: 陳嘉衡
+    headline: '資深執業律師 | 商業訴訟與企業合規'
+    phone: '+852 9123 4567'
+    email: k.h.chan@lcl-law.com.hk
+    url: https://www.chan-ka-hang-law.hk
+    summary: |
+      香港執業律師，專注商業訴訟、企業合規及跨境爭議解決，擁有超過八年法律實務經驗。
+
+      - 曾代表上市公司、金融機構及中小企處理合約糾紛、股東爭議及監管調查
+      - 擅長以商業角度制定訴訟策略，並協調專家證人、會計師及技術顧問
+      - 具備中英雙語法律文件起草及法庭陳詞能力，重視風險管理與客戶溝通
+  location:
+    address: 香港中環皇后大道中 88 號 15 樓
+    city: 香港
+    region: 中西區
+    country: Hong Kong
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chan-ka-hang-law
+      username: chan-ka-hang-law
+    - network: Medium
+      url: https://medium.com/@chan.kahang.legal
+      username: chan.kahang.legal
+  education:
+    - institution: 香港大學
+      url: https://www.hku.hk
+      degree: Bachelor
+      area: 法學士
+      score: 二級榮譽甲等
+      startDate: '2011-09-01'
+      endDate: '2015-06-30'
+      courses:
+        - 合約法
+        - 侵權法
+        - 公司法
+        - 刑事程序
+        - 民事程序
+        - 證據法
+        - 法律研究與寫作
+        - 商業法
+      summary: |
+        - 建立普通法及香港成文法的紮實基礎
+        - 透過模擬法庭及法律診所累積實務研究與陳詞經驗
+        - 完成多份關於公司治理及合約爭議的研究論文
+    - institution: 香港城市大學
+      url: https://www.cityu.edu.hk
+      degree: Diploma
+      area: 法學專業證書
+      score: 合格
+      startDate: '2015-09-01'
+      endDate: '2016-06-30'
+      courses:
+        - 民事訴訟實務
+        - 刑事訴訟實務
+        - 商業法律實務
+        - 物業與遺產實務
+        - 法律倫理與專業責任
+      summary: |
+        - 完成香港律師會認可的執業資格課程
+        - 參與真實案件模擬、文件起草及法庭程序訓練
+        - 獲導師評語肯定其法律分析及庭辯準備能力
+    - institution: 香港大學
+      url: https://www.hku.hk
+      degree: Master
+      area: 法學碩士（企業與金融法）
+      score: 優異
+      startDate: '2018-09-01'
+      endDate: '2020-06-30'
+      courses:
+        - 企業管治與董事責任
+        - 跨境商業交易
+        - 金融監管與合規
+        - 仲裁與爭議解決
+        - 證券法
+      summary: |
+        - 深入研究上市公司監管、董事責任及金融合規議題
+        - 以兼讀形式完成課程，同時維持全職法律工作
+        - 畢業論文探討香港監管調查中的程序保障
+  work:
+    - name: 梁陳李律師事務所
+      url: https://www.lcl-law.com.hk
+      position: 資深律師
+      startDate: '2021-07-01'
+      summary: |
+        - 領導商業訴訟團隊處理高等法院及上訴庭案件，涵蓋股東糾紛、合約違約及禁制令申請
+        - 為上市公司及金融機構提供企業合規、監管調查及內部政策審查意見
+        - 統籌跨境爭議案件，與內地及海外律師協作制定證據及和解策略
+        - 指導初級律師及見習律師，負責案件分工、文件質素審核及客戶匯報
+      keywords:
+        - 商業訴訟
+        - 企業合規
+        - 跨境爭議
+        - 監管調查
+        - 團隊領導
+    - name: 韋德律師事務所
+      url: https://www.waite-law.com.hk
+      position: 律師
+      startDate: '2018-09-01'
+      endDate: '2021-06-30'
+      summary: |
+        - 處理商業合約、股東協議及僱傭爭議的訴訟與調解
+        - 起草法律意見書、答辯書、誓章及和解協議
+        - 協助合夥人準備審訊文件、證人陳述及盤問策略
+        - 參與多宗涉及中小企的調解，成功促成保密和解
+      keywords:
+        - 民事訴訟
+        - 調解
+        - 合約爭議
+        - 法律意見書
+    - name: 何氏律師行
+      url: https://www.ho-law.com.hk
+      position: 見習律師
+      startDate: '2016-09-01'
+      endDate: '2018-08-31'
+      summary: |
+        - 完成民事訴訟、公司商業及物業事務的輪調訓練
+        - 協助準備法庭文件、案件時間線及證據索引
+        - 陪同資深律師出席聆訊、客戶會議及調解會議
+        - 負責法律研究，涵蓋公司法、合約法及民事程序
+      keywords:
+        - 見習訓練
+        - 法律研究
+        - 民事程序
+        - 文件起草
+  languages:
+    - language: Cantonese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - 法律英語
+        - 法庭陳詞
+        - 商業談判
+    - language: Mandarin
+      fluency: Full Professional Proficiency
+      keywords:
+        - 普通話水平測試二級甲等
+        - 跨境溝通
+  skills:
+    - name: 訴訟與爭議解決
+      level: Expert
+      keywords:
+        - 民事訴訟
+        - 商事仲裁
+        - 調解
+        - 禁制令申請
+        - 證據分析
+    - name: 企業合規與監管
+      level: Advanced
+      keywords:
+        - 公司治理
+        - 合規審查
+        - 監管調查
+        - 風險評估
+        - 內部政策
+    - name: 法律文件起草
+      level: Advanced
+      keywords:
+        - 商業合約
+        - 法律意見書
+        - 中英雙語文件
+        - 法庭陳詞
+    - name: 客戶與團隊管理
+      level: Advanced
+      keywords:
+        - 客戶匯報
+        - 案件管理
+        - 團隊指導
+        - 跨部門協作
+  awards:
+    - title: 年度傑出商事訴訟律師
+      date: '2023-11-10'
+      awarder: 香港法律卓越獎委員會
+      summary: |
+        表揚其在複雜股東爭議及跨境商業訴訟中的策略判斷、庭辯表現及客戶服務水平。
+    - title: 公益法律服務嘉許狀
+      date: '2022-05-20'
+      awarder: 香港律師會
+      summary: |
+        肯定其持續參與中小企法律教育、社區講座及義務法律諮詢的貢獻。
+  certificates:
+    - name: 香港高等法院執業律師
+      issuer: 香港律師會
+      date: '2018-09-01'
+      url: https://www.hklawsoc.org.hk
+    - name: CEDR 認可調解員
+      issuer: 有效爭議解決中心
+      date: '2021-03-15'
+      url: https://www.cedr.com
+  publications:
+    - name: 董事會合規責任與風險治理實務指南
+      publisher: 香港律師會會刊
+      releaseDate: '2023-06-01'
+      url: https://www.hklawsoc.org.hk/en/Publications
+      summary: |
+        - 分析香港上市公司董事在監管調查中的責任界線
+        - 提出建立合規委員會及定期風險評估的實務建議
+        - 獲多間中小企及專業團體引用作內部培訓材料
+  projects:
+    - name: 中小企合約風險自評平台
+      url: https://www.smelegalcheck.hk
+      description: 為中小企提供合約風險自評與範本下載的公益法律科技項目
+      startDate: '2022-02-01'
+      endDate: '2023-08-31'
+      summary: |
+        - 與法律科技團隊合作設計問卷及風險評分模型
+        - 編寫僱傭、採購及服務合約的雙語範本與提示清單
+        - 舉辦六場社區工作坊，協助超過二百間中小企識別合約風險
+      keywords:
+        - 法律科技
+        - 中小企
+        - 合約範本
+        - 公益法律服務
+  interests:
+    - name: 專業發展
+      keywords:
+        - 法律科技
+        - 仲裁研究
+        - 合規治理
+    - name: 社區與運動
+      keywords:
+        - 馬拉松
+        - 羽毛球
+        - 青年導師
+  volunteer:
+    - organization: 香港青年法律教育協會
+      url: https://www.hkyouthlegal.org
+      position: 義務法律導師
+      startDate: '2019-01-01'
+      endDate: '2024-06-30'
+      summary: |
+        - 為中學生設計模擬法庭及法律權益工作坊
+        - 協助基層青年了解僱傭合約及租務權益
+        - 統籌年度法律日活動，協調律師義工及學校網絡
+
+locale:
+  language: zh-hant-hk

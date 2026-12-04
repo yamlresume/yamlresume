@@ -1,0 +1,216 @@
+content:
+  basics:
+    name: 陈志远
+    headline: '供应链经理 | 10余年制造业供应链管理经验'
+    phone: '+86 138 1234 5678'
+    email: chen.zhiyuan@example.com
+    url: https://chenzhiyuan.com
+    summary: |
+      - 拥有10余年制造业供应链管理经验，擅长端到端供应链优化与成本控制
+      - 精通采购、生产计划、仓储物流及供应商关系管理
+      - 主导过多个供应链数字化转型项目，实现库存周转率提升30%
+      - 具备跨部门协调与团队领导能力，持有CSCP认证
+      - 熟练使用SAP、Oracle等ERP系统及数据分析工具
+  location:
+    address: 上海市浦东新区张江路88号
+    city: 上海
+    region: 上海
+    country: China
+    postalCode: '201203'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/chenzhiyuan
+      username: chenzhiyuan
+  education:
+    - institution: 上海交通大学
+      url: https://www.sjtu.edu.cn
+      degree: Bachelor
+      area: 物流工程
+      score: '3.8/4.0'
+      startDate: '2010-09-01'
+      endDate: '2014-06-30'
+      courses:
+        - 供应链管理
+        - 运筹学
+        - 采购管理
+        - 仓储与配送
+        - 生产计划与控制
+        - 物流信息系统
+        - 国际物流
+        - 数据分析
+      summary: |
+        - 主修物流工程，系统学习供应链管理、运筹学、采购与仓储等核心课程
+        - 获校级优秀毕业生称号，GPA 3.8/4.0
+        - 参与全国大学生物流设计大赛获二等奖
+  work:
+    - name: 上海智造科技有限公司
+      url: https://www.zhizao-tech.com
+      position: 供应链经理
+      startDate: '2020-03-01'
+      summary: |
+        - 全面负责公司供应链战略规划与执行，管理年度采购金额超5亿元
+        - 优化供应商管理体系，引入绩效考核机制，供应商准时交付率提升至98%
+        - 主导S&OP流程落地，协调销售、生产、采购部门，月度计划达成率提升25%
+        - 推动库存优化项目，库存周转率从4.2次提升至6.5次，释放资金占用约3000万元
+        - 带领15人供应链团队，建立人才培养与梯队建设机制
+      keywords:
+        - 供应链战略
+        - 成本控制
+        - 供应商管理
+        - 数字化转型
+        - 团队领导
+    - name: 苏州精密制造有限公司
+      url: https://www.suzhou-precision.com
+      position: 供应链主管
+      startDate: '2016-07-01'
+      endDate: '2020-02-29'
+      summary: |
+        - 负责生产计划与物料控制，制定月度/周度生产排程，确保订单准时交付
+        - 管理仓储与物流运作，优化仓库布局与配送路线，物流成本降低12%
+        - 推动ERP系统升级与流程标准化，实现采购订单自动审批与库存实时可视
+        - 协调跨部门解决物料短缺问题，建立安全库存模型，缺料停线时间减少40%
+      keywords:
+        - 生产计划
+        - 物料控制
+        - 仓储管理
+        - 流程优化
+        - 跨部门协作
+    - name: 宁波华翔电子股份有限公司
+      url: https://www.nbhuaxiang.com
+      position: 采购专员
+      startDate: '2014-07-01'
+      endDate: '2016-06-30'
+      summary: |
+        - 负责电子元器件采购，开发与评估供应商，年度采购成本降低8%
+        - 执行采购谈判与合同管理，确保条款合规并降低供应风险
+        - 跟踪订单交付与库存状况，处理来料异常，保障生产连续性
+        - 参与供应商审核与绩效评估，建立合格供应商名录
+      keywords:
+        - 采购谈判
+        - 供应商开发
+        - 合同管理
+        - 成本分析
+        - 订单管理
+  skills:
+    - name: 供应链管理
+      level: Expert
+      keywords:
+        - 需求预测
+        - 库存优化
+        - 'S&OP'
+        - 供应商管理
+        - 成本控制
+    - name: 数据分析
+      level: Advanced
+      keywords:
+        - Excel
+        - SQL
+        - 'Power BI'
+        - Python
+        - Tableau
+    - name: ERP系统
+      level: Expert
+      keywords:
+        - 'SAP MM'
+        - 'SAP PP'
+        - 'Oracle SCM'
+        - WMS
+        - TMS
+    - name: 项目管理
+      level: Advanced
+      keywords:
+        - PMP
+        - 敏捷
+        - 跨部门协作
+        - 风险管理
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话
+        - 商务写作
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - 'CET-6'
+        - 'TOEIC 900'
+        - 商务谈判
+  awards:
+    - title: 公司年度优秀员工
+      date: '2022-12-01'
+      awarder: 上海智造科技有限公司
+      summary: |
+        表彰在供应链数字化转型与成本优化方面的突出贡献，带领团队实现年度降本目标120%。
+    - title: 全国大学生物流设计大赛二等奖
+      date: '2013-11-01'
+      awarder: 教育部高等学校物流类专业教学指导委员会
+      summary: |
+        参赛作品《基于物联网的智能仓储优化方案》获全国二等奖。
+  certificates:
+    - name: CSCP 供应链管理专业人士认证
+      issuer: ASCM
+      date: '2019-08-15'
+      url: https://www.ascm.org
+    - name: 高级采购师
+      issuer: 中国物流与采购联合会
+      date: '2017-05-20'
+  publications:
+    - name: 基于大数据的供应链需求预测模型研究
+      publisher: 中国物流与采购
+      releaseDate: '2021-06-01'
+      url: https://www.chinawuliu.com.cn
+      summary: |
+        - 结合机器学习与时间序列方法，构建多因素需求预测模型
+        - 在某制造企业应用后，预测准确率提升18%，库存成本降低15%
+        - 探讨供应链数字化转型中的数据治理与组织协同问题
+  projects:
+    - name: 供应链数字化升级项目
+      startDate: '2021-03-01'
+      endDate: '2022-12-31'
+      description: 主导SAP S/4HANA与WMS系统集成，实现端到端可视化。
+      summary: |
+        - 整合ERP、WMS、TMS系统，打通订单、库存、物流数据
+        - 建立供应链控制塔，实现异常预警与实时决策
+        - 项目上线后订单履约周期缩短20%，库存准确率提升至99%
+      keywords:
+        - 数字化转型
+        - SAP
+        - 可视化
+        - 库存优化
+    - name: 供应商协同平台
+      startDate: '2018-01-01'
+      endDate: '2019-06-30'
+      description: 搭建供应商门户，实现在线订单协同与绩效评估。
+      summary: |
+        - 设计供应商准入、订单确认、发货协同与绩效评分模块
+        - 实现与核心供应商的系统对接，订单处理效率提升50%
+        - 建立供应商分级管理机制，优质供应商占比提升至70%
+      keywords:
+        - 供应商协同
+        - 门户平台
+        - 绩效评估
+        - 流程自动化
+  interests:
+    - name: 行业研究
+      keywords:
+        - 供应链趋势
+        - 数字化转型
+        - 精益管理
+        - 读书
+    - name: 运动
+      keywords:
+        - 马拉松
+        - 游泳
+        - 骑行
+  volunteer:
+    - organization: 中国物流与采购联合会
+      position: 青年专家志愿者
+      startDate: '2020-01-01'
+      summary: |
+        - 参与供应链行业标准与白皮书的研讨和撰写
+        - 为中小企业提供供应链管理公益咨询与培训
+        - 组织行业沙龙，促进产学研交流与合作
+      url: https://www.chinawuliu.com.cn
+
+locale:
+  language: zh-hans

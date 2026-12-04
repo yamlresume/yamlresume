@@ -1,0 +1,195 @@
+content:
+  basics:
+    name: Sanne de Vries
+    headline: Advocaat arbeidsrecht en ondernemingsrecht
+    phone: "+31 20 555 0184"
+    email: sanne.de.vries@example.nl
+    url: https://www.devrieslegal.nl
+    summary: |
+      Ervaren advocaat met meer dan zes jaar focus op arbeidsrecht en ondernemingsrecht. Ik adviseer werkgevers en werknemers over reorganisaties, arbeidsovereenkomsten, medezeggenschap en geschillen.
+
+      - Sterke proceservaring bij de rechtbank en in hoger beroep
+      - Commercieel en oplossingsgericht, met oog voor heldere communicatie
+      - Ervaren in het begeleiden van complexe onderhandelingen en mediationtrajecten
+  location:
+    address: Keizersgracht 184
+    city: Amsterdam
+    region: Noord-Holland
+    country: Netherlands
+    postalCode: "1016 DW"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/sannedevries
+      username: sannedevries
+    - network: Twitter
+      url: https://twitter.com/sannedevries
+      username: sannedevries
+  education:
+    - institution: Universiteit van Amsterdam
+      url: https://www.uva.nl
+      degree: Master
+      area: Arbeidsrecht
+      score: "8,4"
+      startDate: Sep 1, 2018
+      endDate: Jul 1, 2019
+      courses:
+        - Arbeidsovereenkomstenrecht
+        - Collectief arbeidsrecht
+        - Medezeggenschapsrecht
+        - Ondernemingsrecht
+        - Procesrecht
+      summary: |
+        - Specialisatie in arbeidsrecht en ondernemingsrecht
+        - Scriptie over medezeggenschap bij internationale concerns (cijfer 8,7)
+        - Actief in moot court en het juridisch studententeam
+    - institution: Universiteit Utrecht
+      url: https://www.uu.nl
+      degree: Bachelor
+      area: Rechtsgeleerdheid
+      score: "7,9"
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2018
+      courses:
+        - Verbintenissenrecht
+        - Goederenrecht
+        - Staatsrecht
+        - Strafrecht
+        - Europees recht
+      summary: |
+        - Brede juridische basis met nadruk op privaatrecht en procesrecht
+        - Deelgenomen aan juridische praktijkclinics en pleitoefeningen
+  work:
+    - name: 'Van Leeuwen & Partners Advocaten'
+      url: https://www.vanleeuwenpartners.nl
+      position: Senior advocaat arbeidsrecht
+      startDate: Jan 1, 2022
+      summary: |
+        - Leidt een team van drie juridisch medewerkers en een paralegal
+        - Adviseert internationale werkgevers over reorganisaties, cao-vraagstukken en medezeggenschap
+        - Behandelt complexe arbeidsgeschillen bij rechtbanken en gerechtshoven
+        - Ontwikkelt interne kennisproducten en verzorgt trainingen voor HR-teams
+      keywords:
+        - Arbeidsrecht
+        - Reorganisaties
+        - Medezeggenschap
+        - Procesvoering
+        - Leiderschap
+    - name: De Boer Legal
+      url: https://www.deboerlegal.nl
+      position: Advocaat
+      startDate: Sep 1, 2019
+      endDate: Dec 31, 2021
+      summary: |
+        - Adviseerde werkgevers en werknemers over arbeidsovereenkomsten en ontslagzaken
+        - Voerde zelfstandig procedures bij de kantonrechter en rechtbank
+        - Droeg bij aan groei van de arbeidsrechtpraktijk met 25%
+        - Onderhandelde schikkingen en begeleidde mediationtrajecten
+      keywords:
+        - Ontslagrecht
+        - Arbeidsovereenkomsten
+        - Mediation
+        - Schikkingen
+  skills:
+    - name: Arbeidsrecht
+      level: Expert
+      keywords:
+        - Ontslagrecht
+        - Reorganisaties
+        - Cao-onderhandelingen
+        - Medezeggenschap
+    - name: Ondernemingsrecht
+      level: Advanced
+      keywords:
+        - Contracten
+        - Fusies en overnames
+        - Governance
+        - Aandeelhoudersgeschillen
+    - name: Procesvoering
+      level: Expert
+      keywords:
+        - Dagvaardingen
+        - Pleidooien
+        - Bewijsvoering
+        - Hoger beroep
+    - name: Mediation en onderhandeling
+      level: Advanced
+      keywords:
+        - Conflictanalyse
+        - Onderhandelingstechnieken
+        - Schikkingsonderhandelingen
+    - name: Juridische technologie
+      level: Advanced
+      keywords:
+        - Legal intelligence
+        - Contractanalyse
+        - Dataprivacy
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Moedertaal
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Cambridge C1
+        - Juridisch Engels
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - Goethe B2
+  awards:
+    - title: Pleitaward 2021
+      awarder: Vereniging Jonge Balie Amsterdam
+      date: Nov 1, 2021
+      summary: |
+        Toegekend voor uitmuntende pleitvaardigheden en heldere juridische argumentatie tijdens een landelijke pleitwedstrijd.
+  certificates:
+    - name: Basiscursus Mediation
+      issuer: Nederlands Mediation Instituut
+      date: Mar 1, 2020
+      url: https://www.nmi.nl/opleidingen
+  publications:
+    - name: 'Thuiswerken en de gezagsverhouding: nieuwe vragen voor het arbeidsrecht'
+      publisher: Tijdschrift voor Arbeidsrecht
+      releaseDate: Jun 1, 2023
+      url: https://www.tijdschriftvoorarbeidsrecht.nl/artikelen/thuiswerken-en-gezag
+      summary: |
+        - Analyseert de invloed van thuiswerken op de gezagsverhouding
+        - Bespreekt recente rechtspraak en cao-afspraken
+        - Geeft praktische handvatten voor werkgevers en HR-professionals
+  projects:
+    - name: Pro bono arbeidsrechtspreekuur
+      startDate: Jan 1, 2022
+      description: Wekelijks gratis juridisch advies voor kwetsbare werknemers.
+      summary: |
+        - Begeleidt werknemers bij vragen over ontslag, loon en arbeidsomstandigheden
+        - Werkt samen met maatschappelijke organisaties en vrijwilligers
+        - Levert een bijdrage aan toegankelijkheid van het recht
+      keywords:
+        - Pro bono
+        - Arbeidsrecht
+        - Toegankelijkheid
+      url: https://www.rechtshulpamsterdam.nl
+  interests:
+    - name: Roeien
+      keywords:
+        - Skiff
+        - Vierzaam
+        - Marathonroeien
+    - name: Literatuur
+      keywords:
+        - Nederlandse romans
+        - Poëzie
+        - Boekrecensies
+  volunteer:
+    - organization: Juridisch Spreekuur Amsterdam
+      position: Vrijwillig advocaat
+      startDate: Mar 1, 2020
+      summary: |
+        - Verzorgt juridische consulten voor mensen met een laag inkomen
+        - Beoordeelt dossiers en verwijst door naar passende hulpverlening
+        - Draagt bij aan training en begeleiding van vrijwilligers
+      url: https://www.juridischspreekuuramsterdam.nl
+
+locale:
+  language: nl

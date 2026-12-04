@@ -1,0 +1,235 @@
+content:
+  basics:
+    name: Aditya Pratama
+    headline: 'Penulis Teknis Senior | Dokumentasi API & Panduan Pengguna'
+    phone: "+62 812 3456 7890"
+    email: aditya.pratama@example.com
+    url: https://adityapratama.id
+    summary: |
+      Penulis teknis dengan pengalaman lebih dari tujuh tahun dalam menyusun dokumentasi API, panduan pengguna, dan pusat bantuan untuk produk SaaS dan fintech. Terampil mengubah informasi teknis yang kompleks menjadi konten yang jelas, ringkas, dan mudah ditindaklanjuti.
+
+      - Mengelola siklus hidup dokumentasi dari perencanaan hingga publikasi dan pemeliharaan.
+      - Berkolaborasi dengan engineer, product manager, dan customer support untuk memastikan akurasi.
+      - Menggunakan Markdown, Git, OpenAPI, dan static site generator untuk alur kerja docs-as-code.
+
+  location:
+    address: Jl. Kemang Raya No. 18
+    city: Jakarta Selatan
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: "12730"
+
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/adityapratama
+      username: adityapratama
+    - network: GitHub
+      url: https://github.com/adityapratama
+      username: adityapratama
+    - network: Medium
+      url: https://medium.com/@adityapratama
+      username: adityapratama
+
+  education:
+    - institution: Universitas Indonesia
+      url: https://www.ui.ac.id
+      degree: Bachelor
+      area: Ilmu Komputer
+      score: "3.72"
+      startDate: Aug 1, 2013
+      endDate: Jul 1, 2017
+      courses:
+        - Struktur Data dan Algoritma
+        - Basis Data
+        - Rekayasa Perangkat Lunak
+        - Interaksi Manusia dan Komputer
+        - Jaringan Komputer
+        - Sistem Operasi
+        - Pemrograman Web
+      summary: |
+        - Lulus dengan predikat cum laude dan fokus pada rekayasa perangkat lunak serta interaksi manusia dan komputer.
+        - Aktif dalam komunitas penulisan teknis kampus dan membantu mahasiswa baru memahami materi pemrograman.
+        - Menyelesaikan proyek akhir tentang perancangan antarmuka dokumentasi basis data untuk pengguna non-teknis.
+
+  work:
+    - name: PT Solusi Digital Nusantara
+      url: https://www.solusidigital.co.id
+      position: Penulis Teknis Senior
+      startDate: Mar 1, 2021
+      summary: |
+        - Memimpin tim yang terdiri dari tiga penulis teknis dan menetapkan standar gaya, templat, serta alur review dokumentasi.
+        - Merancang dan memelihara dokumentasi API untuk lebih dari 40 endpoint, termasuk referensi autentikasi, webhook, dan contoh kode.
+        - Mengimplementasikan alur kerja docs-as-code dengan Git, Markdown, dan Docusaurus sehingga waktu publikasi dokumentasi berkurang 35%.
+        - Menurunkan tiket dukungan terkait dokumentasi sebesar 28% melalui perbaikan pusat bantuan dan panduan pemecahan masalah.
+        - Berkolaborasi dengan tim produk dan engineer dalam sprint dua minggu untuk mendokumentasikan fitur baru sebelum rilis.
+      keywords:
+        - Dokumentasi API
+        - Docs-as-code
+        - OpenAPI
+        - Docusaurus
+        - Kepemimpinan
+    - name: PT Fintech Cakrawala
+      url: https://www.fintechcakrawala.co.id
+      position: Penulis Teknis
+      startDate: Feb 1, 2018
+      endDate: Feb 28, 2021
+      summary: |
+        - Menyusun panduan pengguna dan pusat bantuan untuk aplikasi pembayaran digital yang digunakan lebih dari 500.000 pengguna.
+        - Bekerja sama dengan tim produk, kepatuhan, dan dukungan pelanggan untuk memastikan dokumentasi sesuai kebijakan dan kebutuhan pengguna.
+        - Mengelola terjemahan dan lokalisasi dokumentasi ke bahasa Inggris untuk ekspansi pasar regional.
+        - Membuat artikel pemecahan masalah dan FAQ yang mengurangi eskalasi tiket tingkat pertama sebesar 22%.
+      keywords:
+        - Panduan Pengguna
+        - Pusat Bantuan
+        - Lokalisasi
+        - Fintech
+    - name: CV Kreatif Media
+      url: https://www.kreatifmedia.co.id
+      position: Penulis Konten Teknis
+      startDate: Aug 1, 2017
+      endDate: Jan 31, 2018
+      summary: |
+        - Menulis artikel teknis dan tutorial untuk blog perusahaan teknologi dengan fokus pada keterbacaan dan akurasi.
+        - Melakukan riset kata kunci dan menyusun struktur konten agar mudah ditemukan melalui mesin pencari.
+        - Berkoordinasi dengan desainer dan pengembang untuk menghasilkan konten visual pendukung.
+      keywords:
+        - SEO
+        - Artikel Teknis
+        - Riset Konten
+
+  skills:
+    - name: Dokumentasi Teknis
+      level: Expert
+      keywords:
+        - Dokumentasi API
+        - Panduan Pengguna
+        - Pusat Bantuan
+        - Standar Gaya
+        - Review Dokumentasi
+    - name: Alat dan Teknologi
+      level: Advanced
+      keywords:
+        - Markdown
+        - Git
+        - OpenAPI
+        - Swagger
+        - Docusaurus
+        - Postman
+        - Confluence
+        - Jira
+    - name: Penulisan dan Editing
+      level: Advanced
+      keywords:
+        - Penulisan Teknis
+        - Editing
+        - Proofreading
+        - Arsitektur Informasi
+        - Penulisan UX
+    - name: Kolaborasi
+      level: Advanced
+      keywords:
+        - Agile
+        - Scrum
+        - Komunikasi Lintas Fungsi
+        - Manajemen Proyek
+
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa ibu
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL iBT 108
+        - IELTS 7.5
+
+  awards:
+    - title: Penulis Teknis Terbaik
+      date: Nov 2023
+      awarder: PT Solusi Digital Nusantara
+      summary: |
+        Diberikan atas kontribusi dalam merancang ulang dokumentasi API perusahaan dan memimpin inisiatif docs-as-code yang meningkatkan efisiensi tim.
+    - title: Beasiswa Prestasi Akademik
+      date: Sep 2015
+      awarder: Universitas Indonesia
+      summary: |
+        Beasiswa yang diberikan kepada mahasiswa dengan prestasi akademik tinggi dan keterlibatan aktif dalam kegiatan komunitas kampus.
+
+  certificates:
+    - name: Sertifikasi Penulisan Teknis Profesional
+      issuer: Society for Technical Communication
+      date: Jun 2022
+      url: https://www.stc.org/certification
+    - name: OpenAPI Fundamentals
+      issuer: OpenAPI Initiative
+      date: Mar 2021
+      url: https://www.openapis.org
+
+  publications:
+    - name: Praktik Terbaik Dokumentasi API untuk Tim Produk di Indonesia
+      publisher: Medium
+      releaseDate: Aug 2023
+      url: https://medium.com/@adityapratama/praktik-terbaik-dokumentasi-api
+      summary: |
+        - Membahas cara menyusun dokumentasi API yang mudah dipahami oleh pengembang dan tim produk.
+        - Menjelaskan pentingnya contoh kode, status error yang jelas, dan alur autentikasi yang konsisten.
+        - Memberikan panduan praktis untuk menerapkan alur review dokumentasi dalam sprint Agile.
+
+  projects:
+    - name: Dokumentasi API CakrawalaPay
+      url: https://docs.cakrawalapay.co.id
+      description: Portal dokumentasi publik untuk API pembayaran.
+      startDate: Jan 2020
+      endDate: Dec 2020
+      summary: |
+        - Merancang struktur informasi untuk referensi API, panduan integrasi, dan contoh kode dalam berbagai bahasa pemrograman.
+        - Menulis dokumentasi endpoint pembayaran, refund, dan settlement dengan contoh request dan response yang konsisten.
+        - Menambahkan panduan pemecahan masalah untuk error umum sehingga pengembang dapat menyelesaikan masalah secara mandiri.
+      keywords:
+        - API
+        - Dokumentasi
+        - OpenAPI
+        - Pembayaran
+    - name: Panduan Onboarding Merchant
+      url: https://help.cakrawalapay.co.id/merchant
+      description: Panduan langkah demi langkah untuk merchant baru.
+      startDate: Mar 2018
+      endDate: Nov 2019
+      summary: |
+        - Menyusun alur onboarding dari pendaftaran hingga verifikasi dokumen dan aktivasi akun.
+        - Bekerja sama dengan tim operasional untuk memetakan pertanyaan umum merchant dan menyusun FAQ yang relevan.
+        - Menguji panduan bersama pengguna internal dan memperbarui konten berdasarkan masukan.
+      keywords:
+        - Onboarding
+        - Merchant
+        - Panduan Pengguna
+
+  interests:
+    - name: Penulisan Kreatif
+      keywords:
+        - Cerita Pendek
+        - Esai
+        - Blog
+    - name: Teknologi Terbuka
+      keywords:
+        - Open Source
+        - Dokumentasi
+        - Komunitas
+    - name: Fotografi
+      keywords:
+        - Fotografi Jalanan
+        - Editing Foto
+
+  volunteer:
+    - organization: Komunitas Penulis Teknis Indonesia
+      url: https://www.penulisteknis.id
+      position: Mentor Dokumentasi
+      startDate: Jan 2022
+      summary: |
+        - Membimbing penulis teknis pemula dalam menyusun portofolio dan memahami standar dokumentasi.
+        - Menjadi pembicara dalam lokakarya tentang dokumentasi API dan alur kerja docs-as-code.
+        - Membantu menyusun panduan komunitas untuk review konten dan kolaborasi proyek terbuka.
+
+locale:
+  language: id

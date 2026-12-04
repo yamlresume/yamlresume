@@ -1,0 +1,194 @@
+content:
+  basics:
+    name: 林雅婷
+    headline: 資深招募顧問｜科技與消費產業人才招募
+    phone: "+886 912 345 678"
+    email: yating.lin@example.com
+    url: https://www.yatinglin.tw
+    summary: |
+      - 具備 8 年以上科技與消費產業招募經驗，專精於工程、產品與行銷職能。
+      - 擅長從職務分析、人才搜尋、結構化面談到錄取與入職的端到端招募流程。
+      - 以數據追蹤招募漏斗與候選人體驗，曾將平均招募週期縮短 30%。
+      - 熟悉台灣勞動法規與多元招募管道，能與跨國團隊及用人主管高效協作。
+  location:
+    address: 台北市信義區松仁路 88 號
+    city: 台北市
+    region: 台灣
+    country: Taiwan
+    postalCode: "110"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/yatinglin
+      username: yatinglin
+    - network: Medium
+      url: https://medium.com/@yatinglin
+      username: yatinglin
+  education:
+    - institution: 國立臺灣大學
+      url: https://www.ntu.edu.tw
+      degree: Bachelor
+      area: 心理學系
+      score: '3.8/4.0'
+      startDate: 'Sep 1, 2012'
+      endDate: 'Jun 30, 2016'
+      courses:
+        - 普通心理學
+        - 社會心理學
+        - 心理測驗
+        - 組織行為
+        - 人力資源管理
+        - 統計學
+      summary: |
+        - 主修心理學並選修人力資源管理與組織行為課程，建立人才評估與職場行為分析基礎。
+        - 擔任系學會活動組成員，規劃兩場超過 200 人參與的職涯講座。
+        - 畢業專題研究面談結構對候選人評估一致性的影響。
+  work:
+    - name: 人才方舟顧問股份有限公司
+      url: https://www.talentark.com.tw
+      position: 資深招募顧問
+      startDate: 'Mar 1, 2021'
+      summary: |
+        - 負責年度 60+ 個科技與產品職缺，涵蓋後端、資料、產品經理與 UX 設計。
+        - 建立結構化面談題庫與評分卡，提升面談一致性與錄取品質。
+        - 與用人主管共同進行職務需求釐清，將職缺描述重新改寫後提升 45% 投遞量。
+        - 導入招募 CRM 與每週漏斗儀表板，讓關鍵職缺平均到職時間縮短 28%。
+        - 規劃雇主品牌內容與技術社群活動，累積超過 2,000 名潛在候選人。
+      keywords:
+        - 科技人才招募
+        - 結構化面談
+        - 招募數據分析
+        - 雇主品牌
+        - 候選人體驗
+    - name: 遠景科技股份有限公司
+      url: https://www.farviewtech.com.tw
+      position: 招募專員
+      startDate: 'Jul 1, 2018'
+      endDate: 'Feb 28, 2021'
+      summary: |
+        - 支援消費性電子與電商團隊，年度處理超過 40 個正職與約聘職缺。
+        - 開發並維護人才庫，透過主動搜尋與推薦管道提升面談安排率。
+        - 協調面試排程、核薪與錄取通知，確保候選人獲得順暢體驗。
+        - 與人資同事合作優化新人報到流程，將報到前流失率降低 15%。
+      keywords:
+        - 人才庫管理
+        - 面試排程
+        - 核薪作業
+        - 新人報到
+    - name: 亞太人才管理顧問
+      url: https://www.aptalent.com.tw
+      position: 人力資源助理
+      startDate: 'Jul 1, 2016'
+      endDate: 'Jun 30, 2018'
+      summary: |
+        - 協助招募顧問進行履歷篩選、電話初談與面試安排。
+        - 維護候選人資料庫與招募報表，確保資訊準確與即時更新。
+        - 支援校園徵才與說明會活動，累積超過 500 份學生履歷。
+      keywords:
+        - 履歷篩選
+        - 電話初談
+        - 招募報表
+        - 校園徵才
+  skills:
+    - name: 人才招募
+      level: Expert
+      keywords:
+        - 職務分析
+        - 主動搜尋
+        - 人才庫經營
+        - 招募漏斗管理
+    - name: 面談與評估
+      level: Expert
+      keywords:
+        - 結構化面談
+        - 評分卡設計
+        - 候選人評估
+        - 用人主管協作
+    - name: 雇主品牌
+      level: Advanced
+      keywords:
+        - 招募內容企劃
+        - 社群招募
+        - 校園徵才
+        - 候選人體驗
+    - name: 人力資源數據分析
+      level: Advanced
+      keywords:
+        - 招募報表
+        - 漏斗指標
+        - Excel
+        - Power BI
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - 商業簡報
+    - language: Japanese
+      fluency: Limited Working Proficiency
+      keywords:
+        - JLPT N3
+  awards:
+    - title: 年度最佳招募顧問
+      date: 'Dec 2023'
+      awarder: 人才方舟顧問股份有限公司
+      summary: |
+        - 表揚年度內完成 58 個關鍵職缺，且候選人與用人主管滿意度均達 90% 以上。
+        - 主導校園徵才專案，協助公司首次進入三所重點大學的徵才排行榜。
+  certificates:
+    - name: 就業服務乙級技術士
+      issuer: 勞動部勞動力發展署
+      date: 'Aug 2019'
+      url: https://www.wdasec.gov.tw
+  publications:
+    - name: 從候選人體驗出發的招募流程設計
+      publisher: HR 人資小週末
+      releaseDate: 'May 2022'
+      url: https://www.hrweekly.tw/article/candidate-experience
+      summary: |
+        - 分享如何以候選人旅程地圖找出招募流程中的斷點。
+        - 提出面試通知、回饋與入職溝通的標準化建議。
+        - 文章獲超過 3,000 次閱讀與多家人資社群轉載。
+  projects:
+    - name: 校園徵才與雇主品牌計畫
+      startDate: 'Sep 1, 2022'
+      endDate: 'Dec 31, 2022'
+      description: 串聯校園說明會、技術工作坊與實習招募的整合專案。
+      summary: |
+        - 規劃三場校園說明會與兩場技術工作坊，吸引超過 600 名學生參與。
+        - 建立實習生人才庫與後續追蹤機制，實習轉正率提升至 35%。
+        - 與行銷團隊合作製作職涯內容，提升社群互動率 50%。
+      keywords:
+        - 校園徵才
+        - 雇主品牌
+        - 實習計畫
+        - 人才庫
+      url: https://www.talentark.com.tw/campus
+  interests:
+    - name: 運動
+      keywords:
+        - 馬拉松
+        - 瑜珈
+        - 登山
+    - name: 閱讀
+      keywords:
+        - 商業管理
+        - 心理學
+        - 傳記
+    - name: 社群
+      keywords:
+        - 人資社群
+        - 職涯分享
+  volunteer:
+    - organization: 台灣青年職涯發展協會
+      position: 職涯諮詢志工
+      startDate: 'Jan 1, 2020'
+      summary: |
+        - 每月提供青年一對一履歷健檢與模擬面談，累積服務超過 120 人次。
+        - 協助辦理職涯講座與企業參訪，串聯學校與產業資源。
+        - 以招募專業回饋協會課程設計，提升活動參與率。
+      url: https://www.tycd.org.tw
+
+locale:
+  language: zh-hant-tw

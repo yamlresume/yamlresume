@@ -1,0 +1,220 @@
+content:
+  basics:
+    name: Ingrid Johansen
+    headline: Senior rekrutteringsrådgiver med fokus på teknologibransjen
+    phone: '+47 22 33 44 55'
+    email: ingrid.johansen@example.no
+    url: https://www.ingridjohansen.no
+    summary: |
+      Erfaren rekrutteringsrådgiver med over 8 års erfaring fra internasjonale teknologiselskaper. Spesialisert i talent acquisition, kandidatopplevelse og datadrevne rekrutteringsprosesser.
+
+      - Leder hele rekrutteringssyklusen fra behovsanalyse til ansettelse
+      - Bygger sterke talentpipelines og partnerskap med ledere
+      - Bruker data og ATS-verktøy for å forbedre tid-til-ansettelse og kvalitet
+      - Opptatt av mangfold, inkludering og rettferdige vurderingsprosesser
+  location:
+    address: Storgata 12
+    city: Oslo
+    region: Oslo
+    country: Norway
+    postalCode: '0155'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/ingridjohansen
+      username: ingridjohansen
+    - network: Twitter
+      url: https://twitter.com/ingridjohansen
+      username: ingridjohansen
+  education:
+    - institution: Universitetet i Oslo
+      url: https://www.uio.no
+      degree: Master
+      area: Organisasjon, ledelse og arbeidspsykologi
+      score: '3.9'
+      startDate: Aug 1, 2012
+      endDate: Jun 1, 2014
+      courses:
+        - Arbeidspsykologi
+        - Organisasjonsteori
+        - Ledelse og beslutningstaking
+        - Rekruttering og utvelgelse
+        - Kvantitativ metode
+        - HR-analyse
+        - Arbeidsrett
+      summary: |
+        - Fordypet meg i hvordan organisasjoner tiltrekker, utvikler og beholder talent
+        - Gjennomførte empiriske studier av rekrutteringspraksis i kunnskapsbedrifter
+        - Utviklet sterke ferdigheter i analyse, formidling og prosjektarbeid
+  work:
+    - name: NordTech Solutions AS
+      url: https://www.nordtech.no
+      position: Senior Rekrutteringsrådgiver
+      startDate: Jan 1, 2020
+      summary: |
+        - Ansvarlig for rekruttering av ingeniører, produktledere og tekniske spesialister
+        - Bygget og vedlikeholdt talentpipelines for kritiske roller i Norge og Norden
+        - Innførte strukturerte intervjuer og scorekort som økte kvaliteten i vurderingene
+        - Reduserte tid-til-ansettelse med 30 % gjennom bedre behovsavklaring og prosessflyt
+        - Samarbeidet tett med ledere om employer branding og kandidatopplevelse
+        - Veiledet junior rekrutterere og bidro til faglig utvikling i HR-teamet
+      keywords:
+        - Rekruttering
+        - Talentanskaffelse
+        - Kandidatopplevelse
+        - Employer branding
+        - Intervjuteknikker
+        - ATS
+        - HR-analyse
+        - Rekrutteringsmarkedsføring
+        - Mangfold
+        - Onboarding
+    - name: TalentBridge Norge
+      url: https://www.talentbridge.no
+      position: Rekrutteringskonsulent
+      startDate: Aug 1, 2016
+      endDate: Dec 1, 2019
+      summary: |
+        - Rekrutterte til både teknologiske og kommersielle stillinger for nasjonale kunder
+        - Kartla kandidatmarkeder og utarbeidet søkestrategier for vanskelige stillinger
+        - Gjennomførte kompetansebaserte intervjuer og referansesjekker
+        - Bygget langsiktige relasjoner med kandidater og kunder
+        - Bidro til å utvikle interne maler og sjekklister for rekrutteringsprosessen
+      keywords:
+        - Rekruttering
+        - Kandidatintervjuer
+        - Søkestrategi
+        - Kundehåndtering
+        - Arbeidsrett
+        - Forhandlinger
+    - name: Konsulthuset Oslo
+      url: https://www.konsulthuset.no
+      position: HR-koordinator
+      startDate: Jun 1, 2014
+      endDate: Jul 1, 2016
+      summary: |
+        - Koordinerte intervjuer, annonsering og kommunikasjon med kandidater
+        - Oppdaterte og kvalitetssikret data i rekrutteringssystemet
+        - Laget rapporter om kandidatflyt og rekrutteringskostnader
+        - Støttet ledere med praktiske spørsmål i ansettelsesprosesser
+      keywords:
+        - HR-administrasjon
+        - Intervjukoordinering
+        - Rapportering
+        - Kandidatkommunikasjon
+        - ATS
+  skills:
+    - name: Rekruttering og talentanskaffelse
+      level: Expert
+      keywords:
+        - Behovsanalyse
+        - Kandidatintervjuer
+        - Talentpipelines
+        - Employer branding
+        - Onboarding
+    - name: HR-teknologi og analyse
+      level: Advanced
+      keywords:
+        - ATS-systemer
+        - LinkedIn Recruiter
+        - HR-analyse
+        - Rekrutteringsmarkedsføring
+        - Datadrevet rekruttering
+    - name: Ledelse og samarbeid
+      level: Advanced
+      keywords:
+        - Prosjektledelse
+        - Interessenthåndtering
+        - Facilitering
+        - Mangfold og inkludering
+        - Forhandlinger
+  languages:
+    - language: Norwegian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Skriftlig
+        - Muntlig
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Forretningsengelsk
+        - Intervjuer
+  awards:
+    - title: Årets rekrutteringsprosjekt
+      awarder: NordTech Solutions AS
+      date: Nov 2022
+      summary: |
+        Tildelt for å ha ledet et tverrfaglig prosjekt som reduserte tid-til-ansettelse med 30 % og økte kandidattilfredsheten.
+    - title: Mangfoldsprisen
+      awarder: TalentBridge Norge
+      date: May 2019
+      summary: |
+        Anerkjent for å ha utviklet et traineeprogram som økte mangfoldet i kandidatbasen og styrket rekrutteringspraksisen.
+  certificates:
+    - name: Sertifisert rekrutteringsrådgiver
+      issuer: Norsk HR-forening
+      date: Mar 2021
+      url: https://www.nhrf.no/sertifisering
+    - name: LinkedIn Recruiter-sertifisering
+      issuer: LinkedIn
+      date: Jun 2020
+      url: https://www.linkedin.com/learning/certifications
+  publications:
+    - name: Datadrevet rekruttering i praksis
+      publisher: HR-Norge Forlag
+      releaseDate: Sep 2021
+      url: https://www.hrnorge.no/publikasjoner/datadrevet-rekruttering
+      summary: |
+        - Praktisk guide til hvordan HR-team kan bruke analyse i rekrutteringsarbeidet
+        - Dekker ATS-data, kandidatopplevelse og rettferdige vurderingsprosesser
+        - Inneholder eksempler fra teknologibransjen og tiltak for bedre kvalitet i ansettelser
+  projects:
+    - name: Mangfoldspipeline 2023
+      startDate: Feb 2023
+      endDate: Dec 2023
+      description: Program for å øke mangfoldet i teknologirekruttering.
+      summary: |
+        - Utviklet og lanserte et traineeprogram for underrepresenterte grupper
+        - Samlet inn data og rapporterte fremdrift til ledelsen
+        - Oppnådde 40 % økning i kvalifiserte kandidater fra målgruppen
+        - Bygget partnerskap med utdanningsinstitusjoner og studentorganisasjoner
+      keywords:
+        - Mangfold
+        - Traineeprogram
+        - Teknologi
+      url: https://www.nordtech.no/mangfold
+    - name: Kandidatopplevelse 2.0
+      startDate: Mar 2021
+      endDate: Oct 2021
+      description: Forbedringsprosjekt for hele kandidatreisen.
+      summary: |
+        - Kartla kandidatopplevelsen gjennom intervjuer og spørreundersøkelser
+        - Innførte tydeligere kommunikasjon og raskere tilbakemeldinger
+        - Økte andelen kandidater som ville anbefale selskapet som arbeidsgiver
+      keywords:
+        - Kandidatopplevelse
+        - Prosessforbedring
+        - Employer branding
+      url: https://www.nordtech.no/kandidatopplevelse
+  interests:
+    - name: Friluftsliv
+      keywords:
+        - Fjellturer
+        - Langrenn
+        - Kajakk
+    - name: Samfunn
+      keywords:
+        - Mentorvirksomhet
+        - Likestilling
+        - Litteratur
+  volunteer:
+    - organization: Ungt Entreprenørskap Oslo
+      url: https://www.ue.no
+      position: Mentor
+      startDate: Sep 2018
+      summary: |
+        - Veileder ungdom i arbeid med innovasjonsprosjekter
+        - Bidrar med kompetanse innen teamwork, presentasjon og rekruttering
+        - Har vært dommer i regionale entreprenørskapskonkurranser
+
+locale:
+  language: 'no'

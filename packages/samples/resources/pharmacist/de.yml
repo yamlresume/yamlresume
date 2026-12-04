@@ -1,0 +1,224 @@
+content:
+  basics:
+    name: Miriam Hoffmann
+    headline: Apothekerin mit Schwerpunkt klinische Pharmazie und
+      Arzneimitteltherapiesicherheit
+    phone: "+49 89 12345678"
+    email: miriam.hoffmann@example.de
+    url: https://www.miriam-hoffmann-pharmazie.de
+    summary: |
+      - Approbierte Apothekerin mit mehr als fünf Jahren Erfahrung in Offizin, Klinik und Arzneimittelmanagement
+      - Schwerpunkt auf klinischer Pharmazie, Medikationsanalyse und Arzneimitteltherapiesicherheit
+      - Erfahrung in der Beratung multimorbider Patientinnen und Patienten sowie in der interprofessionellen Zusammenarbeit
+      - Sicher in Qualitätsmanagement, Dokumentation und der Anwendung pharmazeutischer Software
+      - Engagiert in Fortbildung, Fachpublikationen und ehrenamtlicher Projektarbeit
+  location:
+    address: Leopoldstraße 42
+    city: München
+    region: Bayern
+    country: Germany
+    postalCode: "80802"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/miriam-hoffmann-pharmazie
+      username: miriam-hoffmann-pharmazie
+    - network: Twitter
+      url: https://twitter.com/miriampharm
+      username: miriampharm
+  education:
+    - institution: Ludwig-Maximilians-Universität München
+      url: https://www.lmu.de
+      degree: Master
+      area: Pharmazie
+      score: "1,7"
+      startDate: Oct 1, 2014
+      endDate: Sep 30, 2019
+      courses:
+        - Pharmazeutische Chemie
+        - Klinische Pharmazie
+        - Pharmakologie und Toxikologie
+        - Arzneimitteltherapiesicherheit
+        - Pharmazeutische Analytik
+        - Qualitätsmanagement
+      summary: |
+        - Fundierte Ausbildung in allen relevanten pharmazeutischen Disziplinen
+        - Praktische Erfahrungen in der Offizin und in der klinischen Pharmazie gesammelt
+        - Masterarbeit zur Optimierung der Medikationsanalyse bei multimorbiden Patientinnen und Patienten
+  work:
+    - name: Apotheke am Sendlinger Tor
+      url: https://www.apotheke-sendlinger-tor.de
+      position: Apothekerin und stellvertretende Filialleitung
+      startDate: Jan 1, 2022
+      summary: |
+        - Verantwortung für die pharmazeutische Beratung, Medikationsanalyse und Arzneimittelabgabe
+        - Einführung eines strukturierten Medikationsmanagements für chronisch kranke Patientinnen und Patienten
+        - Koordination von Impfaktionen und Schulungen für das Apothekenteam
+        - Sicherstellung von Qualitätsstandards, Dokumentation und Hygienevorgaben
+        - Ansprechpartnerin für Ärztinnen, Ärzte und Pflegeeinrichtungen im Umkreis
+      keywords:
+        - Patientenberatung
+        - Medikationsmanagement
+        - Impfmanagement
+        - Qualitätsmanagement
+    - name: Klinikum rechts der Isar – Klinische Pharmazie
+      url: https://www.mri.tum.de
+      position: Apothekerin im Arzneimittelmanagement
+      startDate: Mar 1, 2020
+      endDate: Dec 31, 2021
+      summary: |
+        - Bearbeitung von Arzneimittelanfragen und Therapieempfehlungen für klinische Stationen
+        - Mitwirkung an Visiten und interprofessionellen Fallkonferenzen
+        - Erstellung von Standard operating procedures und Schulungsunterlagen
+        - Analyse von Arzneimittelinteraktionen und unerwünschten Arzneimittelwirkungen
+        - Unterstützung bei der Einführung eines digitalen Medikationsplans
+      keywords:
+        - Klinische Pharmazie
+        - AMTS
+        - Interprofessionell
+        - Dokumentation
+    - name: Stadt-Apotheke Freising
+      url: https://www.stadt-apotheke-freising.de
+      position: Apothekerin im praktischen Jahr
+      startDate: Oct 1, 2019
+      endDate: Feb 29, 2020
+      summary: |
+        - Selbstständige Beratung von Kundinnen und Kunden zu rezeptfreien Arzneimitteln
+        - Unterstützung bei der Rezepturherstellung und Warenwirtschaft
+        - Durchführung von Blutdruck- und Blutzuckermessungen
+        - Vorbereitung und Begleitung von Fortbildungsveranstaltungen
+      keywords:
+        - Offizin
+        - Beratung
+        - Rezeptur
+        - Warenwirtschaft
+  skills:
+    - name: Klinische Pharmazie
+      level: Expert
+      keywords:
+        - Medikationsanalyse
+        - Arzneimitteltherapie
+        - AMTS
+        - Interaktionen
+    - name: Offizin und Beratung
+      level: Expert
+      keywords:
+        - Patientenberatung
+        - Selbstmedikation
+        - Impfberatung
+        - Rezeptur
+    - name: Qualitätsmanagement
+      level: Advanced
+      keywords:
+        - SOP-Erstellung
+        - Hygiene
+        - Dokumentation
+        - Audits
+    - name: Pharmazeutische Analytik
+      level: Intermediate
+      keywords:
+        - HPLC
+        - Arzneimittelprüfung
+        - Qualitätskontrolle
+    - name: Software und Dokumentation
+      level: Advanced
+      keywords:
+        - Apothekensoftware
+        - digitaler Medikationsplan
+        - Excel
+        - Statistik
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - Fachliteratur
+        - internationale Projekte
+    - language: Spanish
+      fluency: Elementary Proficiency
+      keywords:
+        - Grundkenntnisse
+  awards:
+    - title: Preis für herausragende Masterarbeit
+      awarder: Ludwig-Maximilians-Universität München
+      date: Nov 2019
+      summary: |
+        Auszeichnung für die Arbeit zur Verbesserung der Medikationsanalyse bei multimorbiden Patientinnen und Patienten.
+  certificates:
+    - name: Fachapothekerin für Klinische Pharmazie
+      issuer: Bayerische Landesapothekerkammer
+      date: Jun 2023
+      url: https://www.blak.de
+    - name: GMP-Schulung für Apotheken und Kliniken
+      issuer: Bayerische Landesapothekerkammer
+      date: Mar 2022
+      url: https://www.blak.de
+  publications:
+    - name: Arzneimitteltherapiesicherheit bei multimorbiden Patientinnen und
+        Patienten
+      publisher: Deutsche Apotheker Zeitung
+      releaseDate: Mar 2021
+      url: https://www.deutsche-apotheker-zeitung.de
+      summary: |
+        - Beitrag zur strukturierten Erfassung von Arzneimittelinteraktionen in der Offizin
+        - Diskussion praxisnaher Maßnahmen zur Verbesserung der Therapieadhärenz
+        - Empfehlungen für die interprofessionelle Zusammenarbeit
+  projects:
+    - name: Medikationsanalyse 2.0
+      url: https://www.apotheke-sendlinger-tor.de/projekte/medikationsanalyse
+      description: Digitales Tool zur strukturierten Medikationsanalyse in der Offizin
+      startDate: Mar 2022
+      endDate: Dec 2023
+      summary: |
+        - Entwicklung eines standardisierten Erfassungsbogens für Medikationsdaten
+        - Pilotierung mit 120 chronisch kranken Patientinnen und Patienten
+        - Reduktion potenzieller Arzneimittelinteraktionen durch gezielte Beratung
+        - Schulung des Apothekenteams zur Anwendung des Tools
+      keywords:
+        - Medikationsanalyse
+        - Digitalisierung
+        - Patientenberatung
+    - name: Impfberatung und Impfmanagement
+      url: https://www.apotheke-sendlinger-tor.de/projekte/impfmanagement
+      description: Beratungsangebot zu Impfungen und Reisemedizin
+      startDate: Jan 2023
+      endDate: Dec 2023
+      summary: |
+        - Aufbau eines strukturierten Impfberatungsangebots in der Apotheke
+        - Erstellung von Informationsmaterialien für Patientinnen und Patienten
+        - Durchführung von Schulungen zu Impfempfehlungen und Dokumentation
+        - Enge Zusammenarbeit mit Hausarztpraxen im Stadtgebiet
+      keywords:
+        - Impfberatung
+        - Reisemedizin
+        - Prävention
+  interests:
+    - name: Wissenschaft und Fachliteratur
+      keywords:
+        - Klinische Studien
+        - Pharmazie
+        - Fortbildungen
+    - name: Sport und Ausgleich
+      keywords:
+        - Laufen
+        - Wandern
+        - Yoga
+    - name: Ehrenamt
+      keywords:
+        - Gesundheitsbildung
+        - Projektarbeit
+  volunteer:
+    - organization: Apotheker ohne Grenzen
+      url: https://www.apotheker-ohne-grenzen.de
+      position: Freiwillige Projektapothekerin
+      startDate: Jan 2021
+      summary: |
+        - Unterstützung bei der Prüfung und Dokumentation von Arzneimittelspenden
+        - Mitarbeit an Schulungsmaterialien für lokale Gesundheitsteams
+        - Beratung zu Lagerung, Qualität und sicherem Einsatz von Arzneimitteln
+        - Teilnahme an Projektworkshops und Evaluationen
+
+locale:
+  language: de

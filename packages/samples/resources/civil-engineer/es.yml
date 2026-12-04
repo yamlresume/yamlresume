@@ -1,0 +1,239 @@
+content:
+  basics:
+    name: Lucía Fernández Ortega
+    headline: 'Ingeniera Civil Senior | Infraestructura Sostenible y Movilidad Urbana'
+    phone: '+34 612 345 678'
+    email: lucia.fernandez@luciafernandezcivil.es
+    url: https://www.luciafernandezcivil.es
+    summary: |
+      - Ingeniera Civil con más de ocho años de experiencia en el diseño, la dirección y la supervisión de proyectos de infraestructura urbana y transporte.
+      - Especializada en soluciones sostenibles, modelado BIM y coordinación de equipos multidisciplinares para obras públicas de gran escala.
+      - Sólida trayectoria en licitaciones, gestión presupuestaria y relación con administraciones y stakeholders locales.
+      - Comprometida con la innovación, la seguridad y la reducción del impacto ambiental en todas las fases del proyecto.
+  location:
+    address: 'Calle de Alcalá 45, 3ºB'
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: '28014'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lucia-fernandez-civil
+      username: lucia-fernandez-civil
+    - network: Twitter
+      url: https://twitter.com/luciafcivil
+      username: luciafcivil
+  education:
+    - institution: Universidad Politécnica de Madrid
+      url: https://www.upm.es
+      degree: Master
+      area: Ingeniería de Caminos, Canales y Puertos
+      score: '9,1/10'
+      startDate: Sep 1, 2015
+      endDate: Jul 15, 2017
+      courses:
+        - Puentes y Estructuras de Hormigón
+        - Ingeniería Hidráulica y Ambiental
+        - Planificación y Explotación de Infraestructuras
+        - Geotecnia Avanzada
+        - Movilidad Urbana Sostenible
+        - Dirección de Proyectos
+      summary: |
+        - Formación avanzada en proyectos de infraestructura lineal, estructuras y sistemas de transporte.
+        - Trabajo de fin de máster centrado en drenaje urbano sostenible y adaptación al cambio climático.
+        - Participación en talleres internacionales sobre diseño de ciudades resilientes.
+    - institution: Universidad de Sevilla
+      url: https://www.us.es
+      degree: Bachelor
+      area: Ingeniería Civil
+      score: '8,7/10'
+      startDate: Sep 1, 2011
+      endDate: Jun 30, 2015
+      courses:
+        - Resistencia de Materiales
+        - Topografía y Geodesia
+        - Hidráulica General
+        - Construcción de Obras Civiles
+        - Ingeniería del Terreno
+        - Proyectos de Ingeniería Civil
+      summary: |
+        - Base sólida en cálculo estructural, hidráulica y gestión de obras.
+        - Prácticas de campo en levantamientos topográficos y control de ejecución.
+  work:
+    - name: Ayesa Ingeniería y Arquitectura
+      url: https://www.ayesa.com
+      position: Ingeniera Civil Senior
+      startDate: Jan 10, 2021
+      summary: |
+        - Dirección técnica de proyectos de infraestructura urbana, movilidad y espacio público para administraciones locales y regionales.
+        - Coordinación de equipos de ingeniería, arquitectura y consultoría ambiental, asegurando el cumplimiento de plazos y presupuestos.
+        - Redacción de pliegos técnicos, memorias y estudios de viabilidad para licitaciones públicas.
+        - Implementación de metodología BIM en la modelización y detección de interferencias de proyectos complejos.
+        - Supervisión de la reducción de huella de carbono mediante materiales de baja emisión y soluciones de drenaje sostenible.
+      keywords:
+        - Infraestructura urbana
+        - Modelo BIM
+        - Gestión de equipos
+        - Licitaciones
+        - Sostenibilidad
+    - name: Ferrovial Construcción
+      url: https://www.ferrovial.com
+      position: Ingeniera de Proyectos
+      startDate: Sep 1, 2017
+      endDate: Dec 31, 2020
+      summary: |
+        - Desarrollo de proyectos ejecutivos de viales, puentes y redes de saneamiento en entornos metropolitanos.
+        - Elaboración de presupuestos, mediciones y planificación de obra en coordinación con jefatura de producción.
+        - Seguimiento de la ejecución en campo, resolución de incidencias técnicas y control de calidad de materiales.
+        - Participación en reuniones con clientes institucionales y presentación de avances técnicos.
+      keywords:
+        - Proyectos ejecutivos
+        - Presupuestos
+        - Control de calidad
+        - Obra civil
+    - name: Acciona Infraestructuras
+      url: https://www.acciona.com
+      position: Ingeniera Junior de Obra
+      startDate: Jul 1, 2015
+      endDate: Aug 31, 2017
+      summary: |
+        - Apoyo a la dirección facultativa en la ejecución de infraestructuras hidráulicas y viarias.
+        - Control de acopios, mediciones y documentación técnica de obra.
+        - Colaboración en la implantación de medidas preventivas y protocolos de seguridad en obra.
+        - Análisis de datos de producción para la mejora continua de procesos constructivos.
+      keywords:
+        - Seguridad en obra
+        - Mediciones
+        - Infraestructura hidráulica
+        - Producción
+  skills:
+    - name: Gestión de proyectos de infraestructura
+      level: Advanced
+      keywords:
+        - Planificación
+        - Presupuestos
+        - Licitaciones
+        - Gestión de riesgos
+    - name: Diseño estructural
+      level: Expert
+      keywords:
+        - Hormigón armado
+        - Acero estructural
+        - Cimentaciones
+        - Sismorresistencia
+    - name: Modelado BIM y CAD
+      level: Advanced
+      keywords:
+        - Revit
+        - Civil 3D
+        - AutoCAD
+        - Navisworks
+    - name: Sostenibilidad y medio ambiente
+      level: Advanced
+      keywords:
+        - Huella de carbono
+        - Drenaje sostenible
+        - Economía circular
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - Inglés técnico
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B1
+  awards:
+    - title: Premio a la Innovación en Infraestructura Urbana
+      date: Nov 2022
+      awarder: Colegio de Ingenieros de Caminos, Canales y Puertos
+      summary: |
+        Reconocimiento a un proyecto de regeneración urbana que integró movilidad activa, drenaje sostenible y participación ciudadana.
+    - title: Beca de Excelencia Académica
+      date: Sep 2015
+      awarder: Universidad Politécnica de Madrid
+      summary: |
+        Beca otorgada por el alto rendimiento académico durante los estudios de máster.
+  certificates:
+    - name: Project Management Professional (PMP)
+      issuer: Project Management Institute
+      date: Mar 2023
+      url: https://www.pmi.org/certifications/project-management-pmp
+    - name: Certificado en Diseño Sísmico de Estructuras
+      issuer: Asociación Española de Ingeniería Sísmica
+      date: Jun 2021
+      url: https://www.aeis.es/formacion
+  publications:
+    - name: Guía práctica para la integración de infraestructura verde en ciudades
+        mediterráneas
+      publisher: Revista de Obras Públicas
+      releaseDate: Jun 2022
+      url: https://www.revistadeobraspublicas.es
+      summary: |
+        - Artículo técnico sobre soluciones basadas en la naturaleza para la gestión de aguas pluviales.
+        - Incluye casos de estudio en entornos urbanos con alta densidad y clima mediterráneo.
+        - Propone criterios de diseño y mantenimiento para infraestructuras verdes multifuncionales.
+  projects:
+    - name: Corredor Verde Metropolitano
+      url: https://www.ayesa.com
+      description: Diseño de un corredor urbano sostenible con carril bici, drenaje
+        natural y zonas estanciales.
+      startDate: Feb 2022
+      endDate: Nov 2023
+      summary: |
+        - Coordinación del diseño multidisciplinar de un corredor de 6,5 km para movilidad activa y reverdecimiento urbano.
+        - Integración de pavimentos permeables, jardines de lluvia y arbolado de bajo consumo hídrico.
+        - Modelado BIM para la detección de interferencias con redes de servicios existentes.
+        - Proceso participativo con vecinos y asociaciones para validar soluciones de espacio público.
+      keywords:
+        - Movilidad activa
+        - Drenaje urbano
+        - BIM
+        - Participación ciudadana
+    - name: Refuerzo sísmico de puente histórico
+      url: https://www.ferrovial.com
+      description: Rehabilitación estructural de un puente de hormigón con criterios
+        de conservación patrimonial.
+      startDate: Mar 2019
+      endDate: Oct 2020
+      summary: |
+        - Análisis estructural y definición de soluciones de refuerzo compatibles con el valor patrimonial del puente.
+        - Coordinación con organismos de patrimonio y supervisión de la ejecución de los trabajos.
+        - Elaboración de estudios de vulnerabilidad sísmica y plan de instrumentación.
+      keywords:
+        - Rehabilitación
+        - Patrimonio
+        - Análisis sísmico
+        - Estructuras
+  interests:
+    - name: Movilidad urbana sostenible
+      keywords:
+        - Ciclismo urbano
+        - Transporte público
+        - Urbanismo
+    - name: Fotografía de arquitectura
+      keywords:
+        - Patrimonio
+        - Estructuras
+        - Paisaje urbano
+    - name: Senderismo
+      keywords:
+        - Rutas de montaña
+        - Geología
+  volunteer:
+    - organization: Fundación Ingeniería Solidaria
+      url: https://www.ingenieriasolidaria.org
+      position: Mentora de Ingeniería Civil
+      startDate: Sep 2019
+      summary: |
+        - Acompañamiento a estudiantes de ingeniería en el desarrollo de proyectos técnicos con impacto social.
+        - Impartición de talleres sobre seguridad en obra, presupuestos y presentación de proyectos.
+        - Colaboración en la evaluación de propuestas de infraestructura comunitaria en zonas vulnerables.
+
+locale:
+  language: es

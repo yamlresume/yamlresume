@@ -1,0 +1,233 @@
+content:
+  basics:
+    name: 陳映蓉
+    headline: 資深平面設計師｜品牌識別與數位視覺
+    phone: '+886 912 345 678'
+    email: yingrong.chen@example.com
+    url: https://www.yingrongchen.design
+    summary: |
+      - 具 8 年以上品牌識別、平面設計與數位視覺經驗，擅長將品牌策略轉化為一致且可延伸的視覺系統。
+      - 熟悉從提案、藝術指導、設計執行到印刷發包的完整流程，能獨立負責專案並帶領小型設計團隊。
+      - 精通 Adobe Creative Suite 與 Figma，具備包裝、編輯、展場、社群與網站視覺整合能力。
+      - 重視細節與跨部門溝通，能在時程與品質之間取得平衡，並持續優化設計流程。
+  location:
+    address: 台北市大安區復興南路一段 88 號 5 樓
+    city: 台北市
+    region: 台北市
+    country: Taiwan
+    postalCode: '106'
+  profiles:
+    - network: Behance
+      url: https://www.behance.net/yingrongchen
+      username: yingrongchen
+    - network: Dribbble
+      url: https://dribbble.com/yingrongchen
+      username: yingrongchen
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/yingrongchen
+      username: yingrongchen
+  education:
+    - institution: 國立臺灣藝術大學
+      url: https://www.ntua.edu.tw
+      degree: Bachelor
+      area: 視覺傳達設計學系
+      score: '3.8/4.0'
+      startDate: 'Sep 1, 2012'
+      endDate: 'Jun 30, 2016'
+      courses:
+        - 品牌識別設計
+        - 字體排印學
+        - 包裝設計
+        - 編輯設計
+        - 數位媒體設計
+        - 插畫創作
+        - 色彩學
+        - 設計史
+      summary: |
+        - 以品牌識別與字體排印為主要修課方向，畢業製作獲系上推薦展出。
+        - 透過包裝、編輯與數位媒體課程建立跨媒材整合能力。
+        - 多次參與產學合作專案，累積提案簡報與團隊協作經驗。
+  work:
+    - name: 好日子品牌顧問有限公司
+      url: https://www.gooddaybrand.com.tw
+      position: 資深平面設計師
+      startDate: 'Mar 1, 2021'
+      summary: |
+        - 主導 12 個以上品牌識別專案，從策略訪談、視覺定位到品牌規範制定，協助客戶建立一致且可延伸的視覺系統。
+        - 帶領 3 人設計小組，負責藝術指導、設計審稿與跨部門溝通，確保專案如期交付並維持品質。
+        - 規劃包裝、網站、社群與展場視覺，將品牌語言延伸到線上與線下接觸點。
+        - 建立內部設計流程與範本，縮短約 20% 重複作業時間，提升團隊協作效率。
+      keywords:
+        - 品牌識別
+        - 藝術指導
+        - 包裝設計
+        - 視覺系統
+    - name: 光合數位創意股份有限公司
+      url: https://www.photosynthcreative.com.tw
+      position: 平面設計師
+      startDate: 'Jul 1, 2017'
+      endDate: 'Feb 28, 2021'
+      summary: |
+        - 負責數位 campaign、社群素材與 landing page 視覺設計，服務科技、餐飲與生活風格品牌。
+        - 與文案、前端工程師協作，交付符合品牌調性且適用於多螢幕的設計稿。
+        - 優化社群模板與素材產出流程，將單檔製作時間降低約 30%。
+        - 參與提案與客戶簡報，協助爭取年度整合行銷專案。
+      keywords:
+        - 數位設計
+        - 社群視覺
+        - 提案簡報
+        - 跨部門協作
+    - name: 小島工作室
+      url: https://www.islandstudio.tw
+      position: 設計助理
+      startDate: 'Jul 1, 2016'
+      endDate: 'Jun 30, 2017'
+      summary: |
+        - 協助書籍封面、活動海報與名片等平面物料設計。
+        - 負責印前檢查、打樣與輸出發包，熟悉印刷流程與紙材應用。
+        - 整理設計檔案與素材資料庫，提升專案交接效率。
+      keywords:
+        - 平面設計
+        - 印前作業
+        - 排版
+        - 設計支援
+  skills:
+    - name: 品牌識別
+      level: Expert
+      keywords:
+        - 標誌設計
+        - 品牌規範
+        - 視覺系統
+        - 字體排印
+    - name: 數位產品設計
+      level: Advanced
+      keywords:
+        - Figma
+        - Adobe XD
+        - UI 設計
+        - 響應式版面
+    - name: 平面與印刷設計
+      level: Advanced
+      keywords:
+        - InDesign
+        - Illustrator
+        - Photoshop
+        - 印刷製程
+    - name: 插畫與影像
+      level: Intermediate
+      keywords:
+        - Procreate
+        - 手繪插畫
+        - 影像合成
+        - 色彩校正
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 繁體中文
+        - 台灣華語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 900
+        - 商務溝通
+    - language: Japanese
+      fluency: Limited Working Proficiency
+      keywords:
+        - JLPT N3
+        - 基礎會話
+  awards:
+    - title: 金點設計獎品牌識別類入圍
+      date: 'Nov 2022'
+      awarder: 經濟部工業局
+      summary: |
+        - 以地方茶品牌重塑專案入圍品牌識別類，評審肯定其視覺系統的完整性與文化轉譯能力。
+        - 專案後續延伸至包裝、網站與展場應用，成功提升品牌辨識度。
+    - title: 亞洲青年設計獎優選
+      date: 'Sep 2019'
+      awarder: 亞洲設計聯盟
+      summary: |
+        - 以城市光影展覽視覺獲得優選，展現主視覺與展場指標的整合能力。
+        - 作品收錄於當年度亞洲青年設計獎年鑑。
+  certificates:
+    - name: Adobe Certified Professional：平面設計與插畫
+      issuer: Adobe
+      date: 'May 2020'
+      url: https://www.adobe.com/certification.html
+    - name: Google UX Design 專業證書
+      issuer: Google
+      date: 'Aug 2021'
+      url: https://grow.google/certificates/ux-design/
+  publications:
+    - name: 品牌識別中的字體策略：從規範到落地
+      publisher: 設計誌
+      releaseDate: 'Mar 2023'
+      url: https://www.designmagazine.tw/articles/typography-branding
+      summary: |
+        - 探討品牌字體如何從識別規範延伸到包裝、網站與社群應用。
+        - 以實際專案說明字體層級、授權與跨語系排版的管理方法。
+    - name: 地方品牌的包裝敘事
+      publisher: 島嶼設計年鑑
+      releaseDate: 'Oct 2022'
+      url: https://www.islanddesignyearbook.tw
+      summary: |
+        - 分析地方品牌如何透過材質、色彩與插畫建立差異化。
+        - 提出從產地故事到貨架視覺的包裝設計流程。
+  projects:
+    - name: 島嶼茶事品牌重塑
+      url: https://www.behance.net/yingrongchen
+      description: 台灣茶品牌識別與包裝系統設計
+      startDate: 'Jan 2022'
+      endDate: 'May 2022'
+      summary: |
+        - 重新梳理品牌定位，建立以「島嶼風土」為核心的視覺語言。
+        - 設計標誌、標準字、色彩與輔助圖形，並延伸至茶罐、提袋與禮盒包裝。
+        - 制定品牌規範手冊，協助客戶內部團隊與外部供應商一致應用。
+      keywords:
+        - 品牌重塑
+        - 包裝設計
+        - 茶文化
+        - 視覺系統
+    - name: 城市光影展覽視覺
+      url: https://www.behance.net/yingrongchen
+      description: 當代攝影展主視覺與展場指標設計
+      startDate: 'Aug 2021'
+      endDate: 'Oct 2021'
+      summary: |
+        - 以光影切片與網格系統發展主視覺，呼應攝影展的都市觀察主題。
+        - 規劃展場指標、輸出物與社群宣傳素材，維持跨媒材視覺一致性。
+        - 與策展人及空間設計團隊協作，確保動線與視覺資訊清楚易讀。
+      keywords:
+        - 展覽視覺
+        - 主視覺
+        - 展場指標
+        - 攝影
+  interests:
+    - name: 攝影
+      keywords:
+        - 街頭攝影
+        - 底片相機
+        - 光影觀察
+    - name: 旅行
+      keywords:
+        - 美術館
+        - 建築
+        - 地方文化
+    - name: 閱讀
+      keywords:
+        - 設計理論
+        - 品牌策略
+        - 藝術史
+  volunteer:
+    - organization: 台灣設計師週
+      url: https://www.designersweek.tw
+      position: 展場視覺志工
+      startDate: 'Aug 2019'
+      endDate: 'Oct 2019'
+      summary: |
+        - 協助展場視覺佈置、指標張貼與輸出物檢查。
+        - 支援參展單位報到與現場動線引導，累積大型展覽協作經驗。
+        - 參與志工培訓與展後檢討，協助整理視覺物料與檔案。
+
+locale:
+  language: zh-hant-tw

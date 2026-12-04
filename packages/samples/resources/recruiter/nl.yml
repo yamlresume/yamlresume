@@ -1,0 +1,211 @@
+content:
+  basics:
+    name: Sanne de Vries
+    headline: Senior Corporate Recruiter
+    phone: '+31 6 12345678'
+    email: sanne.devries@example.nl
+    url: https://www.sannedevries.nl
+    summary: |
+      - Ervaren recruiter met 8+ jaar ervaring in het werven van talent voor tech- en finance-organisaties
+      - Sterk in het opbouwen van duurzame kandidatenrelaties en het verbeteren van de candidate experience
+      - Data-gedreven aanpak voor sourcing, selectie en employer branding
+      - Teamspeler met uitstekende communicatieve vaardigheden in Nederlands en Engels
+  location:
+    address: Keizersgracht 123
+    city: Amsterdam
+    region: Noord-Holland
+    country: Netherlands
+    postalCode: '1015 CJ'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/sannedevries
+      username: sannedevries
+    - network: Twitter
+      url: https://twitter.com/sannedevries
+      username: sannedevries
+  education:
+    - institution: Universiteit van Amsterdam
+      url: https://www.uva.nl
+      degree: Master
+      area: Arbeids- en Organisatiepsychologie
+      score: '8.2'
+      startDate: Sep 1, 2014
+      endDate: Jul 1, 2016
+      courses:
+        - Personeelsselectie en Assessment
+        - Arbeidsmotivatie en Prestaties
+        - Organisatiecultuur en Verandering
+        - Human Resource Management
+        - Onderzoeksmethoden in de Psychologie
+      summary: |
+        - Gespecialiseerd in personeelsselectie, assessment en arbeidsmotivatie
+        - Onderzoek gedaan naar de invloed van employer branding op sollicitanten
+        - Scriptie bekroond met een 8,5
+    - institution: Hogeschool van Amsterdam
+      url: https://www.hva.nl
+      degree: Bachelor
+      area: Human Resource Management
+      score: '7.8'
+      startDate: Sep 1, 2010
+      endDate: Jul 1, 2014
+      courses:
+        - Werving en Selectie
+        - Arbeidsrecht
+        - Organisatiegedrag
+        - HR Analytics
+      summary: |
+        - Basis gelegd voor recruitment en HR-processen
+        - Stage gelopen bij een recruitmentbureau in Amsterdam
+  work:
+    - name: TalentPeak
+      url: https://www.talentpeak.nl
+      position: Senior Corporate Recruiter
+      startDate: Mar 1, 2021
+      summary: |
+        - Eindverantwoordelijk voor de werving van tech- en producttalent voor een scale-up met 200+ medewerkers
+        - Ontwikkelde een datagedreven sourcingstrategie die de time-to-hire met 30% verlaagde
+        - Implementeerde een nieuw ATS en geautomatiseerde kandidatenworkflows
+        - Begeleidde en coachte een team van twee junior recruiters
+        - Verbeterde de candidate experience met een NPS van 8,5
+      keywords:
+        - Corporate Recruitment
+        - Tech werving
+        - Employer Branding
+        - Data-analyse
+        - Coaching
+    - name: Randstad
+      url: https://www.randstad.nl
+      position: Recruitment Consultant
+      startDate: Sep 1, 2017
+      endDate: Feb 28, 2021
+      summary: |
+        - Wierf kandidaten voor finance- en IT-functies bij uiteenlopende opdrachtgevers
+        - Beheerde het volledige recruitmentproces van vacature-intake tot plaatsing
+        - Realiseerde een jaarlijkse omzetgroei van 15% binnen het eigen portfolio
+        - Onderhield een actief netwerk van kandidaten en opdrachtgevers
+      keywords:
+        - Werving en Selectie
+        - Finance
+        - IT
+        - Accountmanagement
+    - name: YoungCapital
+      url: https://www.youngcapital.nl
+      position: Junior Recruiter
+      startDate: Aug 1, 2016
+      endDate: Aug 31, 2017
+      summary: |
+        - Wierf studenten en starters voor tijdelijke en vaste functies
+        - Verzorgde screening, interviews en referentiechecks
+        - Droeg bij aan de groei van het klantenbestand in de regio Amsterdam
+      keywords:
+        - Studentenwerving
+        - Screening
+        - Interviews
+  skills:
+    - name: Recruitment
+      level: Expert
+      keywords:
+        - Sourcing
+        - Interviewing
+        - Assessment
+        - Candidate Experience
+        - Talent Pipeline
+    - name: Employer Branding
+      level: Advanced
+      keywords:
+        - Campagnes
+        - Social Media
+        - Contentstrategie
+        - EVP
+    - name: HR Analytics
+      level: Advanced
+      keywords:
+        - ATS-rapportages
+        - Data-analyse
+        - KPI's
+        - Excel
+        - Power BI
+    - name: Tools
+      level: Advanced
+      keywords:
+        - LinkedIn Recruiter
+        - Greenhouse
+        - Recruitee
+        - Bullhorn
+        - Hootsuite
+  languages:
+    - language: Dutch
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Moedertaal
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 110
+        - IELTS 7.5
+    - language: German
+      fluency: Limited Working Proficiency
+      keywords:
+        - B2
+    - language: French
+      fluency: Elementary Proficiency
+      keywords:
+        - A2
+  awards:
+    - title: Recruiter of the Year
+      date: Nov 2023
+      awarder: Recruitment Awards Nederland
+      summary: |
+        - Erkend voor innovatieve sourcingstrategie en uitzonderlijke candidate experience
+  certificates:
+    - name: Certified Internet Recruiter (CIR)
+      issuer: AIRS
+      date: May 2018
+      url: https://www.airs.com
+    - name: LinkedIn Talent Insights
+      issuer: LinkedIn
+      date: Jan 2022
+      url: https://www.linkedin.com
+  publications:
+    - name: De kracht van datagedreven recruitment
+      publisher: HR Magazine Nederland
+      releaseDate: Mar 2022
+      url: https://www.hrmagazine.nl
+      summary: |
+        - Artikel over het gebruik van data om wervingsprocessen te optimaliseren
+        - Gepresenteerd op het HR Tech Congres 2022
+  projects:
+    - name: Recruitment Dashboard
+      url: https://www.talentpeak.nl/dashboard
+      description: Een real-time dashboard voor recruitment-KPI's
+      startDate: Jan 2023
+      endDate: Jun 2023
+      summary: |
+        - Ontwikkelde een dashboard om time-to-hire, cost-per-hire en kandidatensatisfactie te monitoren
+        - Gebruikt door het hele recruitmentteam en management
+      keywords:
+        - Dashboard
+        - KPI's
+        - Recruitment Analytics
+  interests:
+    - name: Sport
+      keywords:
+        - Hardlopen
+        - Yoga
+        - Padel
+    - name: Reizen
+      keywords:
+        - Wandelen
+        - Stedentrips
+        - Fotografie
+  volunteer:
+    - organization: Stichting Mentoren
+      url: https://www.stichtingmentoren.nl
+      position: Loopbaanmentor
+      startDate: Jan 2019
+      summary: |
+        - Begeleidde jongeren bij het vinden van een passende studie of baan
+        - Verzorgde workshops over solliciteren en cv-opbouw
+
+locale:
+  language: nl

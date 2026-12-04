@@ -1,0 +1,208 @@
+content:
+  basics:
+    name: 佐藤 美咲
+    headline: グラフィックデザイナー / アートディレクター
+    phone: '+81 90-1234-5678'
+    email: misaki.sato@example.com
+    url: https://misaki-sato.design
+    summary: |
+      ブランドの価値を視覚的に伝えるグラフィックデザイナーとして8年以上の経験があります。ロゴ、パッケージ、エディトリアル、デジタルキャンペーンまで幅広く手がけ、企画から制作、印刷・納品まで一貫して対応してきました。
+
+      クライアントの課題を丁寧にヒアリングし、コンセプト設計からアートディレクションまで主導できます。日本語と英語でのコミュニケーションに対応し、多国籍チームや外部パートナーとの協働経験も豊富です。
+  location:
+    address: 東京都渋谷区神南1-2-3 サンプルビル5F
+    city: 渋谷区
+    region: 東京都
+    country: Japan
+    postalCode: '150-0001'
+  profiles:
+    - network: Behance
+      url: https://www.behance.net/misaki_sato
+      username: misaki_sato
+    - network: Dribbble
+      url: https://dribbble.com/misaki_sato
+      username: misaki_sato
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/misaki-sato-design
+      username: misaki-sato-design
+  education:
+    - institution: 多摩美術大学
+      url: https://www.tamabi.ac.jp/
+      degree: Bachelor
+      area: グラフィックデザイン
+      score: '3.7/4.0'
+      startDate: Apr 1, 2014
+      endDate: Mar 31, 2018
+      courses:
+        - タイポグラフィ
+        - エディトリアルデザイン
+        - ブランディング
+        - パッケージデザイン
+        - 色彩学
+        - デジタルイメージング
+        - 広告表現
+        - デザイン史
+      summary: |
+        - タイポグラフィとグリッドシステムを中心に、視覚伝達の基礎を体系的に学習
+        - 卒業制作では地域ブランドのVI計画を提案し、学内優秀作品に選出
+        - 印刷・製本・デジタル制作の実習を通じて、メディア横断の制作プロセスを習得
+  work:
+    - name: 株式会社アトリエ・ルミエール
+      url: https://www.atelier-lumiere.co.jp
+      position: シニアグラフィックデザイナー
+      startDate: Apr 1, 2021
+      summary: |
+        - 大手消費財メーカーのブランドリニューアルを担当し、ロゴ・パッケージ・店頭ツールを統合的にデザイン
+        - 年次キャンペーンのアートディレクションを主導し、SNS広告のクリエイティブCTRを前年比18%改善
+        - デザイナー3名のレビューと育成を担当し、制作フローの標準化と品質向上に貢献
+        - 印刷会社・撮影チーム・コピーライターとの進行管理を担い、納期遵守率98%を維持
+      keywords:
+        - ブランドデザイン
+        - パッケージデザイン
+        - アートディレクション
+        - 印刷進行
+        - デジタル広告
+    - name: デザインスタジオ コトノハ
+      url: https://www.kotonoha-design.jp
+      position: グラフィックデザイナー
+      startDate: Apr 1, 2018
+      endDate: Mar 31, 2021
+      summary: |
+        - 飲食・美容・教育業界のクライアント向けに、ロゴ、名刺、販促物、Webバナーを制作
+        - ブランドガイドラインを整備し、複数媒体での一貫したトーン&マナーを実現
+        - クライアントへの企画提案から入稿データ作成、校正までを担当
+        - 社内勉強会でタイポグラフィとレイアウトの知見を共有
+      keywords:
+        - ロゴデザイン
+        - 販促物
+        - ブランドガイドライン
+        - 入稿データ
+        - クライアント提案
+  skills:
+    - name: グラフィックデザイン
+      level: Expert
+      keywords:
+        - Adobe Illustrator
+        - Adobe Photoshop
+        - Adobe InDesign
+        - Figma
+        - タイポグラフィ
+    - name: ブランディング
+      level: Advanced
+      keywords:
+        - VI計画
+        - ロゴデザイン
+        - ブランドガイドライン
+        - コンセプト設計
+    - name: デジタルデザイン
+      level: Advanced
+      keywords:
+        - バナー広告
+        - SNSクリエイティブ
+        - Webデザイン
+        - After Effects
+    - name: プロジェクト管理
+      level: Intermediate
+      keywords:
+        - 進行管理
+        - クライアント対応
+        - チームレビュー
+        - 外注ディレクション
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 日本語母語
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 910
+        - ビジネス文書
+        - 海外クライアント対応
+    - language: French
+      fluency: Elementary Proficiency
+      keywords:
+        - 日常会話
+  awards:
+    - title: 年度優秀デザイン賞
+      awarder: 株式会社アトリエ・ルミエール
+      date: Dec 2022
+      summary: |
+        ブランドリニューアル案件において、戦略から表現までの一貫したデザイン品質が評価され受賞。
+    - title: 学生デザインコンペ 佳作
+      awarder: 日本グラフィックデザイン協会
+      date: Nov 2017
+      summary: |
+        地域の伝統工芸を題材にしたポスターシリーズで佳作入選。
+  certificates:
+    - name: Adobe Certified Professional in Graphic Design & Illustration Using Adobe
+        Illustrator
+      issuer: Adobe
+      date: Aug 2020
+      url: https://www.adobe.com/certification.html
+    - name: 色彩検定1級
+      issuer: 一般社団法人色彩検定協会
+      date: Feb 2019
+      url: https://www.aft.or.jp/
+  publications:
+    - name: 地域ブランドを支えるパッケージデザインの実践
+      publisher: 月刊デザインジャーナル
+      releaseDate: Jun 2023
+      url: https://www.designjournal.jp/articles/package-design
+      summary: |
+        地域産品のブランディング事例を中心に、コンセプト設計から印刷仕様までの実践手法を寄稿。
+  projects:
+    - name: 茶葉ブランド「KUMO」パッケージデザイン
+      url: https://www.behance.net/gallery/123456789/KUMO
+      description: 静岡県の茶葉ブランド向けパッケージとブランドツールのデザイン
+      startDate: Jan 2023
+      endDate: Jun 2023
+      summary: |
+        - 手摘み茶葉の繊細さを表現するため、和紙の質感と余白を活かしたパッケージを設計
+        - 店頭販売用・ギフト用・EC用の3展開を展開し、ブランドの世界観を統一
+        - 発売後3か月でギフト販売数が前年比25%増加
+      keywords:
+        - パッケージ
+        - ブランディング
+        - 印刷
+    - name: 文化施設の年間キャンペーンビジュアル
+      url: https://www.behance.net/gallery/987654321/Annual-Campaign
+      description: 地域の文化施設における年間プログラムの広告ビジュアル制作
+      startDate: Sep 2022
+      endDate: Mar 2023
+      summary: |
+        - 展覧会・ワークショップ・舞台公演を横断するキービジュアルを制作
+        - ポスター、チラシ、Webバナー、館内サイネージまで一貫したデザインを展開
+        - 来場者アンケートで広告認知度が前年度比12ポイント向上
+      keywords:
+        - キービジュアル
+        - エディトリアル
+        - 広告
+  interests:
+    - name: 写真
+      keywords:
+        - フィルムカメラ
+        - 街歩き
+        - 構図研究
+    - name: タイポグラフィ
+      keywords:
+        - 書体観察
+        - 活版印刷
+        - 文字組み
+    - name: 旅行
+      keywords:
+        - 美術館巡り
+        - 地域文化
+  volunteer:
+    - organization: 渋谷アートフェスティバル実行委員会
+      url: https://www.shibuya-artfes.jp/
+      position: デザインリード
+      startDate: May 2019
+      endDate: Nov 2023
+      summary: |
+        - 地域アートフェスティバルの広報物を統括し、ポスター・フライヤー・SNS素材を制作
+        - ボランティアデザイナー5名の進行とレビューを担当
+        - 来場者数前年比15%増に貢献
+
+locale:
+  language: ja

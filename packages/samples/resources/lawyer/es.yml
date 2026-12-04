@@ -1,0 +1,207 @@
+content:
+  basics:
+    name: María Fernández Gómez
+    headline: Abogada Corporativa Senior | Especialista en Fusiones y Adquisiciones
+    phone: +34 612 345 678
+    email: maria.fernandez@bufetefernandez.es
+    url: https://www.mariafernandezabogada.com
+    summary: |
+      - Abogada con más de 8 años de experiencia en derecho corporativo y mercantil.
+      - Especializada en fusiones y adquisiciones, contratos comerciales y gobierno corporativo.
+      - Sólida trayectoria asesorando a empresas nacionales e internacionales en operaciones complejas.
+      - Reconocida por su capacidad de negociación y enfoque estratégico.
+  location:
+    address: Calle de Serrano, 45
+    city: Madrid
+    region: Comunidad de Madrid
+    country: Spain
+    postalCode: "28001"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/mariafernandezabogada
+      username: mariafernandezabogada
+    - network: Twitter
+      url: https://twitter.com/mariaf_abogada
+      username: mariaf_abogada
+  education:
+    - institution: Universidad Complutense de Madrid
+      url: https://www.ucm.es
+      degree: Bachelor
+      area: Derecho
+      score: "8.5"
+      startDate: Sep 1, 2010
+      endDate: Jun 30, 2015
+      courses:
+        - Derecho Civil
+        - Derecho Mercantil
+        - Derecho Penal
+        - Derecho Administrativo
+        - Derecho Laboral
+        - Derecho Fiscal
+      summary: |
+        - Formación integral en todas las ramas del derecho.
+        - Participación en moot courts y clínicas jurídicas.
+        - Matrícula de honor en Derecho Mercantil.
+    - institution: IE Law School
+      url: https://www.ie.edu/law-school
+      degree: Master
+      area: Derecho Corporativo
+      score: "9.0"
+      startDate: Sep 1, 2015
+      endDate: Jun 30, 2016
+      courses:
+        - Fusiones y Adquisiciones
+        - Contratos Internacionales
+        - Gobierno Corporativo
+        - Finanzas para Abogados
+      summary: |
+        - Especialización en operaciones de M&A y derecho societario.
+        - Trabajo fin de máster sobre cláusulas de indemnización en contratos de compraventa.
+  work:
+    - name: Bufete Fernández & Asociados
+      url: https://www.bufetefernandez.es
+      position: Abogada Senior
+      startDate: Jan 1, 2020
+      summary: |
+        - Liderazgo de un equipo de 5 abogados en la gestión de operaciones de M&A.
+        - Asesoramiento a clientes nacionales e internacionales en contratos comerciales.
+        - Supervisión de due diligence legal en transacciones de hasta 50 millones de euros.
+        - Desarrollo de estrategias de gobierno corporativo y cumplimiento normativo.
+      keywords:
+        - Fusiones y adquisiciones
+        - Contratos comerciales
+        - Gobierno corporativo
+        - Due diligence
+    - name: LexCorp Abogados
+      url: https://www.lexcorp.es
+      position: Abogada Asociada
+      startDate: Sep 1, 2016
+      endDate: Dec 31, 2019
+      summary: |
+        - Redacción y negociación de contratos mercantiles y laborales.
+        - Asistencia en procedimientos de reestructuración empresarial.
+        - Colaboración en la defensa de clientes en litigios societarios.
+        - Gestión de relaciones con reguladores y administraciones públicas.
+      keywords:
+        - Contratos mercantiles
+        - Reestructuración
+        - Litigios societarios
+        - Negociación
+    - name: Bufete Martínez & Asociados
+      url: https://www.martinezasociados.es
+      position: Pasante
+      startDate: Jun 1, 2015
+      endDate: Aug 31, 2015
+      summary: |
+        - Apoyo en la preparación de documentos legales y escritos judiciales.
+        - Investigación jurídica y análisis de jurisprudencia.
+        - Asistencia en reuniones con clientes y audiencias.
+      keywords:
+        - Investigación jurídica
+        - Redacción legal
+        - Jurisprudencia
+  skills:
+    - name: Derecho Corporativo
+      level: Expert
+      keywords:
+        - Fusiones y adquisiciones
+        - Contratos
+        - Gobierno corporativo
+        - Derecho societario
+    - name: Derecho Laboral
+      level: Advanced
+      keywords:
+        - Negociación colectiva
+        - Despidos
+        - Contratos de trabajo
+    - name: Derecho Fiscal
+      level: Intermediate
+      keywords:
+        - Impuesto de sociedades
+        - IVA
+        - Planificación fiscal
+    - name: Habilidades Blandas
+      level: Expert
+      keywords:
+        - Negociación
+        - Liderazgo
+        - Comunicación
+        - Resolución de conflictos
+    - name: Idiomas Jurídicos
+      level: Advanced
+      keywords:
+        - Inglés jurídico
+        - Contratos internacionales
+  languages:
+    - language: Spanish
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Español nativo
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 115
+        - Inglés jurídico
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELF B1
+  awards:
+    - title: Premio a la Mejor Abogada Joven
+      awarder: Ilustre Colegio de Abogados de Madrid
+      date: Dec 2018
+      summary: Reconocimiento por la excelencia en la práctica del derecho corporativo.
+    - title: Beca de Excelencia Académica
+      awarder: Universidad Complutense de Madrid
+      date: Sep 2012
+      summary: Beca otorgada por méritos académicos sobresalientes.
+  certificates:
+    - name: Certificado de Especialización en Derecho Corporativo
+      issuer: Ilustre Colegio de Abogados de Madrid
+      date: Mar 2019
+      url: https://www.icam.es/certificacion
+    - name: Curso de Fusiones y Adquisiciones
+      issuer: IE Law School
+      date: Jul 2020
+      url: https://www.ie.edu/law-school/curso-ma
+  publications:
+    - name: El impacto de la COVID-19 en las fusiones y adquisiciones en España
+      publisher: Revista de Derecho Mercantil
+      releaseDate: Oct 2021
+      url: https://www.revistaderechomercantil.com/articulo
+      summary: Análisis de las cláusulas de fuerza mayor y su aplicación en
+        operaciones de M&A durante la pandemia.
+  projects:
+    - name: Asesoría Legal Pro Bono para Startups
+      description: Programa de asesoramiento legal gratuito para emprendedores
+      startDate: Jan 2021
+      summary: |
+        - Asesoramiento a más de 20 startups en constitución, contratos y propiedad intelectual.
+        - Organización de talleres sobre aspectos legales para emprendedores.
+        - Coordinación con otros abogados voluntarios para ampliar el alcance del programa.
+      keywords:
+        - Pro bono
+        - Startups
+        - Derecho corporativo
+      url: https://www.bufetefernandez.es/pro-bono
+  interests:
+    - name: Lectura
+      keywords:
+        - Novela histórica
+        - Ensayo jurídico
+    - name: Deporte
+      keywords:
+        - Running
+        - Yoga
+  volunteer:
+    - organization: Fundación Legal Aid
+      url: https://www.legalaid.org
+      position: Voluntaria Jurídica
+      startDate: Sep 2018
+      summary: |
+        - Asistencia legal gratuita a personas en situación de vulnerabilidad.
+        - Colaboración en la redacción de demandas y recursos.
+        - Participación en jornadas de orientación legal comunitaria.
+
+locale:
+  language: es

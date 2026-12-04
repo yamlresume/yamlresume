@@ -1,0 +1,207 @@
+content:
+  basics:
+    name: Priya Raman
+    headline: Electrical Engineer | Power Systems & Embedded Controls
+    phone: "(512) 555-0184"
+    email: priya.raman@example.com
+    url: https://priyaraman.dev
+    summary: |
+      - Electrical engineer with 7+ years of experience in power system design, embedded control, and renewable energy integration
+      - Skilled in grid protection, load flow analysis, and real-time monitoring for utility and industrial applications
+      - Hands-on expertise with microcontrollers, PCB design, and firmware development in C/C++
+      - Proven record of leading cross-functional projects from concept through commissioning and field support
+  location:
+    address: 4501 Congress Avenue
+    city: Austin
+    region: Texas
+    country: United States
+    postalCode: "78701"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/priyaraman
+      username: priyaraman
+    - network: GitHub
+      url: https://github.com/priyaraman
+      username: priyaraman
+  education:
+    - institution: Georgia Institute of Technology
+      url: https://www.gatech.edu
+      degree: Master
+      area: Electrical Engineering
+      score: "3.9"
+      startDate: Aug 1, 2015
+      endDate: May 1, 2017
+      courses:
+        - Power System Analysis
+        - Power Electronics
+        - Embedded Systems Design
+        - Digital Signal Processing
+        - Renewable Energy Systems
+        - Control Systems Engineering
+        - Advanced Microcontrollers
+      summary: |
+        - Focused on power system stability, protection coordination, and embedded control for grid-connected assets
+        - Completed graduate research on adaptive protection schemes for microgrids with high renewable penetration
+        - Developed a real-time hardware-in-the-loop testbed for evaluating inverter control performance
+    - institution: University of Illinois Urbana-Champaign
+      url: https://illinois.edu
+      degree: Bachelor
+      area: Electrical Engineering
+      score: "3.8"
+      startDate: Aug 1, 2011
+      endDate: May 1, 2015
+      courses:
+        - Circuit Analysis
+        - Electromagnetic Fields
+        - Signals and Systems
+        - Power Systems Fundamentals
+        - Microprocessor Systems
+        - Engineering Ethics
+      summary: |
+        - Built a strong foundation in circuit theory, power systems, and embedded programming
+        - Served as lab lead for junior-level power electronics coursework and mentored underclassmen
+  work:
+    - name: Helios Grid Solutions
+      url: https://www.heliosgrid.com
+      position: Senior Electrical Engineer
+      startDate: Mar 1, 2020
+      summary: |
+        - Lead design and commissioning of protection and control packages for utility-scale substations and microgrids
+        - Develop relay settings, coordination studies, and arc-flash assessments using ETAP and SKM PowerTools
+        - Specify and integrate RTUs, SCADA gateways, and intelligent electronic devices for remote monitoring
+        - Collaborate with field crews to resolve commissioning issues and reduce outage restoration time
+        - Mentor junior engineers and review technical deliverables for compliance with IEEE and NEC standards
+      keywords:
+        - Power Systems
+        - Protection Coordination
+        - SCADA Integration
+        - Commissioning
+        - Team Leadership
+    - name: VoltEdge Systems
+      url: https://www.voltedgesystems.com
+      position: Electrical Engineer
+      startDate: Jun 1, 2017
+      endDate: Feb 1, 2020
+      summary: |
+        - Designed embedded control boards for industrial power converters and battery management systems
+        - Wrote and validated firmware in C for real-time monitoring, fault detection, and communication protocols
+        - Performed PCB layout reviews, EMI/EMC troubleshooting, and bench testing of prototype hardware
+        - Supported factory acceptance testing and on-site commissioning for commercial energy storage projects
+        - Documented test procedures and design changes in a regulated product development environment
+      keywords:
+        - Embedded Systems
+        - PCB Design
+        - Firmware Development
+        - Energy Storage
+        - EMI/EMC
+  skills:
+    - name: Power Systems
+      level: Expert
+      keywords:
+        - Grid Protection
+        - Load Flow Analysis
+        - Arc Flash Studies
+        - Relay Coordination
+        - Substation Design
+    - name: Embedded Systems
+      level: Advanced
+      keywords:
+        - C
+        - 'C++'
+        - Microcontrollers
+        - RTOS
+        - Communication Protocols
+    - name: Software and Tools
+      level: Advanced
+      keywords:
+        - MATLAB/Simulink
+        - ETAP
+        - SKM PowerTools
+        - Python Scripting
+        - Git
+    - name: Hardware Design
+      level: Intermediate
+      keywords:
+        - PCB Design
+        - Signal Integrity
+        - Power Electronics
+        - Test Automation
+        - Schematic Capture
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - TOEFL 115
+    - language: Spanish
+      fluency: Full Professional Proficiency
+    - language: German
+      fluency: Limited Working Proficiency
+  awards:
+    - title: Engineer of the Year
+      date: Nov 2023
+      awarder: Helios Grid Solutions
+      summary: |
+        Recognized for leading the successful commissioning of a 120 MW solar-plus-storage substation and reducing protection miscoordination incidents by 35%.
+  certificates:
+    - name: Professional Engineer (PE) License
+      issuer: Texas Board of Professional Engineers
+      date: Jun 2019
+      url: https://pels.texas.gov
+    - name: Certified LabVIEW Associate Developer
+      issuer: National Instruments
+      date: Feb 2018
+      url: https://www.ni.com
+  publications:
+    - name: Adaptive Protection Coordination for Microgrids with High Renewable
+        Penetration
+      publisher: IEEE Transactions on Power Delivery
+      releaseDate: Apr 2022
+      url: https://ieeexplore.ieee.org
+      summary: |
+        - Presents an adaptive relay-setting strategy for microgrids operating in grid-connected and islanded modes
+        - Demonstrates reduced nuisance tripping and faster fault clearing through hardware-in-the-loop validation
+  projects:
+    - name: Microgrid Energy Management Controller
+      url: https://github.com/priyaraman/microgrid-emc
+      description: Embedded controller for optimizing renewable microgrid dispatch.
+      startDate: Jan 2021
+      endDate: Dec 2022
+      summary: |
+        - Designed a Linux-based controller that coordinates solar inverters, battery storage, and backup generators
+        - Implemented Modbus and MQTT interfaces for real-time telemetry and remote dispatch commands
+        - Reduced diesel generator runtime by 28% during a six-month pilot at a remote industrial site
+        - Wrote unit tests and simulation harnesses to validate control logic before field deployment
+      keywords:
+        - Microgrid Control
+        - Renewable Integration
+        - Modbus
+        - MQTT
+        - Energy Management
+  interests:
+    - name: Renewable Energy
+      keywords:
+        - Solar PV
+        - Battery Storage
+        - Wind Generation
+    - name: Robotics
+      keywords:
+        - ROS
+        - Control Systems
+        - Automation
+    - name: Outdoor Activities
+      keywords:
+        - Hiking
+        - Cycling
+        - Trail Running
+  volunteer:
+    - organization: IEEE Power & Energy Society
+      url: https://www.ieee-pes.org
+      position: Technical Program Reviewer
+      startDate: Jan 2019
+      summary: |
+        - Review conference papers on protection, microgrid control, and grid modernization
+        - Provide constructive feedback to authors and help maintain technical quality of peer-reviewed sessions
+        - Support local chapter events and student mentoring activities
+
+locale:
+  language: en

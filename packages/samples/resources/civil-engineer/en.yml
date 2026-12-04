@@ -1,0 +1,210 @@
+content:
+  basics:
+    name: Marcus Whitfield
+    headline: Civil Engineer | Infrastructure & Structural Design
+    phone: "(312) 555-0148"
+    email: marcus.whitfield@example.com
+    url: https://marcuswhitfield.engineer
+    summary: |
+      - Licensed Professional Engineer (PE) with 8+ years of experience delivering structural and transportation infrastructure projects from concept through construction.
+      - Specialised in reinforced concrete and steel design, foundation engineering, and site development for municipal and commercial clients.
+      - Proficient with AutoCAD Civil 3D, SAP2000, ETABS, and Revit Structure; strong command of AASHTO, ACI, and ASCE design standards.
+      - Proven record of coordinating multidisciplinary teams, managing budgets, and keeping projects on schedule without compromising safety or quality.
+  location:
+    address: 4407 North Ravenswood Avenue
+    city: Chicago
+    region: Illinois
+    country: United States
+    postalCode: "60640"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/marcus-whitfield-pe
+      username: marcus-whitfield-pe
+    - network: GitHub
+      url: https://github.com/mwhitfield-structures
+      username: mwhitfield-structures
+  education:
+    - institution: University of Illinois Urbana-Champaign
+      url: https://illinois.edu
+      degree: Master
+      area: Civil and Environmental Engineering
+      score: "3.9"
+      startDate: Aug 2013
+      endDate: May 2015
+      courses:
+        - Advanced Structural Analysis
+        - Reinforced Concrete Design
+        - Geotechnical Earthquake Engineering
+        - Transportation Planning and Economics
+        - Finite Element Methods
+        - Construction Project Management
+      summary: |
+        - Focused on structural mechanics and infrastructure systems, completing a thesis on seismic retrofit strategies for ageing highway bridges
+        - Served as graduate teaching assistant for the undergraduate concrete design course
+    - institution: Purdue University
+      url: https://www.purdue.edu
+      degree: Bachelor
+      area: Civil Engineering
+      score: "3.7"
+      startDate: Aug 2009
+      endDate: May 2013
+      courses:
+        - Statics and Dynamics
+        - Mechanics of Materials
+        - Fluid Mechanics
+        - Surveying and Geomatics
+        - Environmental Engineering Fundamentals
+        - Steel Design
+      summary: |
+        - Graduated with honours and completed a capstone on stormwater retention design for a mixed-use development
+  work:
+    - name: Halvorsen Engineering Group
+      url: https://www.halvorsen-eng.com
+      position: Senior Civil Engineer
+      startDate: Mar 2019
+      summary: |
+        - Lead structural designer on a $48M replacement of a four-span interstate overpass, coordinating a team of six engineers and drafters
+        - Developed construction documents, load ratings, and permit packages that received agency approval without revision
+        - Managed project budgets and schedules, reducing design-phase overruns by 22% across the transportation portfolio
+        - Mentored junior engineers and standardised the firm's QA/QC review process for structural calculations
+      keywords:
+        - Structural Design
+        - Bridge Engineering
+        - Project Management
+        - QA/QC
+    - name: Cordell & Vance Infrastructure
+      url: https://www.cordellvance.com
+      position: Civil Engineer
+      startDate: Jun 2015
+      endDate: Feb 2019
+      summary: |
+        - Designed reinforced concrete foundations, retaining walls, and site grading for commercial and municipal projects
+        - Produced hydraulic and hydrologic models for stormwater systems serving up to 300-acre developments
+        - Coordinated with architects, surveyors, and contractors to resolve field conflicts and issue construction revisions
+        - Conducted site inspections and prepared geotechnical evaluation reports for permitting
+      keywords:
+        - Site Development
+        - Stormwater
+        - Foundations
+        - Hydraulics
+    - name: Lakeshore Municipal Works
+      url: https://www.lakeshoremw.gov
+      position: Engineering Intern
+      startDate: May 2014
+      endDate: Aug 2014
+      summary: |
+        - Assisted city engineers with roadway resurfacing plans and traffic impact studies
+        - Compiled asset inventories and cost estimates for a pavement management program
+        - Performed field surveys and documented utility locations for right-of-way mapping
+      keywords:
+        - Transportation
+        - Surveying
+        - Cost Estimation
+  skills:
+    - name: Structural Analysis & Design
+      level: Expert
+      keywords:
+        - SAP2000
+        - ETABS
+        - STAAD.Pro
+        - Reinforced Concrete
+        - Steel Design
+    - name: Civil Design Software
+      level: Advanced
+      keywords:
+        - AutoCAD Civil 3D
+        - Revit Structure
+        - HEC-RAS
+        - GeoStudio
+        - Bluebeam
+    - name: Project Delivery
+      level: Advanced
+      keywords:
+        - Cost Estimation
+        - Scheduling
+        - Permit Coordination
+        - Construction Administration
+        - QA/QC
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - DELE B1
+  awards:
+    - title: Outstanding Transportation Project of the Year
+      awarder: Illinois Section of the American Society of Civil Engineers
+      date: Nov 2021
+      summary: |
+        Recognised for leading the structural design of a bridge replacement that improved safety and reduced maintenance costs for the regional highway network.
+    - title: Dean's List
+      awarder: University of Illinois Urbana-Champaign
+      date: Dec 2014
+      summary: |
+        Awarded for sustained academic excellence in the graduate civil engineering program.
+  certificates:
+    - name: Professional Engineer (PE) License
+      issuer: Illinois Department of Financial and Professional Regulation
+      date: Jun 2018
+    - name: Certified Construction Manager (CCM)
+      issuer: Construction Management Association of America
+      date: Sep 2020
+    - name: LEED Green Associate
+      issuer: U.S. Green Building Council
+      date: Apr 2017
+  publications:
+    - publisher: Journal of Bridge Engineering
+      url: https://ascelibrary.org/journal/jbenf2
+      name: Seismic Retrofit Strategies for Ageing Highway Bridges
+      releaseDate: Oct 2016
+      summary: |
+        - Evaluates cost-effective retrofit techniques for highway bridges in moderate seismic zones
+        - Compares base isolation and steel jacketing approaches through nonlinear finite element analysis
+  projects:
+    - name: Riverside Interstate Overpass Replacement
+      url: https://www.halvorsen-eng.com/projects/riverside-overpass
+      description: Structural lead for a four-span interstate bridge replacement
+      startDate: Jan 2020
+      endDate: Aug 2022
+      summary: |
+        - Led the structural design and load rating for a 640-foot replacement overpass carrying 60,000 vehicles daily
+        - Coordinated with contractors to phase construction and maintain traffic throughout the rebuild
+        - Delivered the project on budget and three weeks ahead of schedule
+      keywords:
+        - Bridge Design
+        - Load Rating
+        - Phased Construction
+    - name: Meadowbrook Stormwater Master Plan
+      description: Regional stormwater management and flood mitigation study
+      startDate: Mar 2017
+      endDate: Nov 2018
+      summary: |
+        - Modelled a 300-acre watershed using HEC-RAS and developed detention and conveyance improvements
+        - Reduced projected flood elevations by up to 1.8 feet in the most vulnerable neighbourhoods
+      keywords:
+        - Stormwater
+        - HEC-RAS
+        - Flood Mitigation
+  interests:
+    - name: Outdoor Recreation
+      keywords:
+        - Hiking
+        - Cycling
+        - Kayaking
+    - name: Community
+      keywords:
+        - STEM Mentoring
+        - Habitat Restoration
+  volunteer:
+    - organization: Chicago Bridge Academy
+      url: https://www.chicagobridgeacademy.org
+      position: STEM Mentor
+      startDate: Sep 2019
+      summary: |
+        - Mentor high school students in engineering design challenges and college readiness
+        - Organised an annual bridge-building competition for over 120 participants
+      endDate: Dec 2023
+
+locale:
+  language: en

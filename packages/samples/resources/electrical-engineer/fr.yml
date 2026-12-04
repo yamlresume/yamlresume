@@ -1,0 +1,195 @@
+content:
+  basics:
+    name: Camille Moreau
+    headline: Ingénieur électricien senior spécialisé en réseaux électriques
+    phone: "+33 1 84 76 23 09"
+    email: camille.moreau@example.fr
+    url: https://www.camillemoreau-ee.fr
+    summary: |
+      Ingénieur électricien avec plus de sept ans d'expérience dans la conception, la protection et la supervision de réseaux électriques HTA et BT.
+
+      - Expertise en dimensionnement, sélectivité et coordination des protections
+      - Maîtrise des normes IEC 60364 et des études de défauts
+      - Expérience terrain sur postes sources et installations industrielles
+      - Gestion de projets multidisciplinaires, du cadrage à la mise en service
+      - Communication technique en français et en anglais
+  location:
+    address: 24 rue des Écoles
+    city: Lyon
+    region: Auvergne-Rhône-Alpes
+    country: France
+    postalCode: "69005"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/camille-moreau-ee
+      username: camille-moreau-ee
+    - network: GitHub
+      url: https://github.com/camillemoreau
+      username: camillemoreau
+  education:
+    - institution: École Centrale de Lyon
+      url: https://www.ec-lyon.fr
+      degree: Master
+      area: Génie électrique
+      score: Mention Bien
+      startDate: Sep 1, 2013
+      endDate: Jul 1, 2018
+      courses:
+        - Réseaux électriques
+        - Électrotechnique
+        - Automatique et contrôle
+        - Protection des installations
+        - Machines électriques
+        - Gestion de l'énergie
+      summary: |
+        - Formation d'ingénieur généraliste avec spécialisation en génie électrique
+        - Projets pratiques sur dimensionnement de réseaux BT et protection des équipements
+        - Stage de fin d'études consacré à la supervision d'un poste source
+  work:
+    - name: Voltaris Énergie
+      url: https://www.voltaris-energie.fr
+      position: Ingénieur électricien senior
+      startDate: Jan 1, 2021
+      summary: |
+        - Conception et validation des schémas électriques HTA et BT pour sites industriels
+        - Réalisation d'études de défauts, de sélectivité et de coordination des protections
+        - Pilotage de la mise en service de postes de transformation et d'équipements de supervision
+        - Rédaction des dossiers techniques et accompagnement des équipes d'exploitation
+        - Contribution à l'amélioration des standards internes de sécurité électrique
+      keywords:
+        - Réseaux HTA
+        - Protection électrique
+        - SCADA
+        - IEC 60364
+    - name: Atelier Électrotechnique Rhône
+      url: https://www.aer-electrotechnique.fr
+      position: Ingénieur études électriques
+      startDate: Sep 1, 2018
+      endDate: Dec 31, 2020
+      summary: |
+        - Études d'exécution pour installations électriques de bâtiments tertiaires
+        - Dimensionnement des câbles, tableaux et dispositifs de protection
+        - Préparation des plans sous AutoCAD Electrical et EPLAN
+        - Suivi des essais et réception des installations chez les clients
+      keywords:
+        - Études d'exécution
+        - Dimensionnement
+        - EPLAN
+        - Essais
+  skills:
+    - name: Conception électrique
+      level: Expert
+      keywords:
+        - Schémas unifilaires
+        - Dimensionnement
+        - AutoCAD Electrical
+        - EPLAN
+        - IEC 60364
+    - name: Réseaux et protection
+      level: Advanced
+      keywords:
+        - HTA/BT
+        - Relais de protection
+        - Calcul de défauts
+        - Sélectivité
+    - name: Automatisation et supervision
+      level: Advanced
+      keywords:
+        - SCADA
+        - Automates Siemens
+        - Modbus
+        - Profibus
+    - name: Gestion de projet
+      level: Intermediate
+      keywords:
+        - Planification
+        - Coordination
+        - Budget
+        - Reporting
+  languages:
+    - language: French
+      fluency: Native or Bilingual Proficiency
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - Anglais technique
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Conversation professionnelle
+  awards:
+    - title: Prix de l'innovation énergétique
+      awarder: Voltaris Énergie
+      date: Nov 2022
+      summary: |
+        Récompense décernée pour un projet de réduction des pertes sur un réseau HTA industriel.
+  certificates:
+    - name: Certification IEC 60364 - Installations basse tension
+      issuer: AFNOR
+      date: Jun 2021
+      url: https://www.afnor.org
+    - name: Habilitation électrique B2V - Essais et vérifications
+      issuer: INRS
+      date: Mar 2024
+      url: https://www.inrs.fr
+  publications:
+    - name: Optimisation de la sélectivité des protections dans les réseaux HTA
+      publisher: Revue de l'Électricité et de l'Électronique
+      releaseDate: Oct 2023
+      url: https://www.afnor.org
+      summary: |
+        Article technique présentant une méthode de réglage des relais de protection pour améliorer la continuité de service.
+  projects:
+    - name: Supervision d'un poste source 225 kV
+      startDate: Feb 2022
+      endDate: Jun 2023
+      description: Projet de modernisation de la supervision d'un poste source industriel.
+      summary: |
+        - Remplacement des automates et migration vers une architecture SCADA redondante
+        - Définition des listes de points et des alarmes de sécurité électrique
+        - Réalisation des essais à blanc et accompagnement de la mise en service
+      keywords:
+        - SCADA
+        - Poste source
+        - Redondance
+        - Essais
+      url: https://www.voltaris-energie.fr/projets/supervision-poste-source
+    - name: Audit énergétique d'un site industriel
+      startDate: Mar 2019
+      endDate: Nov 2019
+      description: Audit des installations électriques et des consommations d'un site
+        de production.
+      summary: |
+        - Relevé des tableaux électriques et analyse des profils de charge
+        - Identification des surdimensionnements et des pertes évitables
+        - Recommandations chiffrées pour réduire la facture énergétique
+      keywords:
+        - Audit énergétique
+        - Efficacité
+        - Mesures
+      url: https://www.aer-electrotechnique.fr/references/audit-industriel
+  interests:
+    - name: Énergies renouvelables
+      keywords:
+        - Solaire
+        - Éolien
+        - Stockage
+        - Réseaux intelligents
+    - name: Randonnée
+      keywords:
+        - Alpes
+        - Photographie
+  volunteer:
+    - organization: Ingénieurs Sans Frontières
+      url: https://www.isf-france.org
+      position: Bénévole technique
+      startDate: Sep 2019
+      endDate: Jun 2022
+      summary: |
+        - Participation à des missions de conseil sur l'électrification rurale
+        - Vérification de la sécurité des installations et formation des équipes locales
+        - Sensibilisation aux bonnes pratiques de maintenance électrique
+
+locale:
+  language: fr

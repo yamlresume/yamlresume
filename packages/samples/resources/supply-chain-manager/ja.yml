@@ -1,0 +1,212 @@
+content:
+  basics:
+    name: 佐藤 健一
+    headline: グローバルサプライチェーンマネージャー／調達・物流最適化
+    phone: '+81 3 1234 5678'
+    email: kenichi.sato@example.com
+    url: https://www.kenichi-sato-scm.jp
+    summary: |
+      グローバル製造業と物流サービス業で12年以上の経験を持つサプライチェーン管理の専門家。調達、生産計画、在庫管理、輸送、倉庫運営までエンドツーエンドのSCMを統括し、コスト削減とサービス品質向上を両立させてきました。
+      - グローバル調達戦略の立案・実行により、年間調達コストを12%削減
+      - S&OPプロセスの導入と定着を通じて、在庫回転率を25%改善
+      - SAP S/4HANAや需要予測AIを活用したSCMデジタル化をリード
+      - アジア・欧米のサプライヤーや物流事業者との交渉・関係構築に強み
+  location:
+    address: 東京都千代田区丸の内2-4-1
+    city: 千代田区
+    region: 東京都
+    country: Japan
+    postalCode: '100-0005'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kenichi-sato-scm
+      username: kenichi-sato-scm
+  education:
+    - institution: 早稲田大学
+      url: https://www.waseda.jp
+      degree: Master
+      area: 経営システム工学
+      score: '3.8/4.0'
+      startDate: '2009-04-01'
+      endDate: '2011-03-31'
+      courses:
+        - サプライチェーン管理論
+        - オペレーションズリサーチ
+        - 生産管理システム
+        - 物流システム設計
+        - データ分析と意思決定
+        - グローバル調達戦略
+      summary: |
+        - 生産・物流・調達を統合的に最適化する手法を研究
+        - 企業との共同研究で在庫配分モデルの実証分析を実施
+        - 修士論文ではグローバルSCMのリスク評価手法を提案
+  work:
+    - name: 株式会社グローバル・サプライチェーン・ソリューションズ
+      url: https://www.gscp-solutions.co.jp
+      position: サプライチェーンマネージャー
+      startDate: '2020-01-01'
+      summary: |
+        - 年間売上500億円規模の製造業クライアントに対し、調達から配送までのエンドツーエンドSCMを統括
+        - グローバルサプライヤー120社の評価・選定基準を再構築し、調達コストを12%削減
+        - S&OPプロセスを導入し、在庫回転率を25%改善、欠品率を3%以下に低減
+        - SAP S/4HANAと需要予測AIの導入をリードし、リードタイムを平均18日短縮
+        - 物流子会社と連携し、海上・航空輸送の最適化で年間物流費を8%削減
+      keywords:
+        - グローバル調達
+        - 'S&OP'
+        - 在庫最適化
+        - SAP S/4HANA
+        - 物流費削減
+    - name: 株式会社東都精密機器
+      url: https://www.toto-seimitsu.co.jp
+      position: シニア調達スペシャリスト
+      startDate: '2014-04-01'
+      endDate: '2019-12-31'
+      summary: |
+        - 電子部品・精密部品のグローバル調達を担当し、年間80億円の購買予算を管理
+        - アジア新興国サプライヤーの開拓により、調達コストを9%削減
+        - サプライヤー監査と品質改善プログラムを主導し、納入不良率を40%低減
+        - 需要変動に応じた発注点・安全在庫の見直しを実施し、在庫金額を15%圧縮
+      keywords:
+        - 電子部品調達
+        - サプライヤー開拓
+        - 品質監査
+        - 安全在庫
+    - name: 株式会社三栄物流
+      url: https://www.sanei-logistics.co.jp
+      position: 物流企画担当
+      startDate: '2011-04-01'
+      endDate: '2014-03-31'
+      summary: |
+        - 国内3PLセンターの運営改善と輸配送ネットワークの再設計を担当
+        - 共同配送の導入により、年間輸送コストを7%削減
+        - WMS更新プロジェクトに参画し、入出庫作業の生産性を20%向上
+        - 荷主向けに物流KPIレポートを整備し、月次改善会議を運営
+      keywords:
+        - 3PL
+        - 共同配送
+        - WMS
+        - 物流KPI
+  skills:
+    - name: サプライチェーン戦略
+      level: Expert
+      keywords:
+        - SCM設計
+        - 'S&OP'
+        - 需要予測
+        - 在庫最適化
+        - リスク管理
+    - name: 調達・購買
+      level: Expert
+      keywords:
+        - グローバル調達
+        - サプライヤー評価
+        - コスト交渉
+        - 契約管理
+    - name: 物流・倉庫管理
+      level: Advanced
+      keywords:
+        - 3PL管理
+        - 輸送最適化
+        - 倉庫運営
+        - ラストマイル
+    - name: データ分析・システム
+      level: Advanced
+      keywords:
+        - SAP S/4HANA
+        - Power BI
+        - SQL
+        - 需要予測AI
+        - Excel
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - ビジネス文書
+        - プレゼンテーション
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 950
+        - 国際交渉
+    - language: Chinese
+      fluency: Limited Working Proficiency
+      keywords:
+        - 日常会話
+        - 出張対応
+  awards:
+    - title: 全日本物流合理化推進賞 優秀賞
+      date: '2023-03-01'
+      awarder: 日本物流団体連合会
+      summary: |
+        - 製造業クライアントとの共同物流最適化プロジェクトが評価
+        - 海上輸送の混載率向上と在庫拠点集約により年間物流費を8%削減
+  certificates:
+    - name: CSCP（Certified Supply Chain Professional）
+      issuer: ASCM
+      date: '2022-03-15'
+      url: https://www.ascm.org/certification/cscp/
+    - name: 物流管理士
+      issuer: 日本物流団体連合会
+      date: '2018-11-10'
+      url: https://www.jmf.or.jp/
+  publications:
+    - name: グローバルSCMにおけるレジリエンス強化の実践
+      publisher: 日本ロジスティクスシステム学会
+      releaseDate: '2021-06-01'
+      url: https://www.jlsa.jp/journal/
+      summary: |
+        - サプライヤー分散と在庫バッファ設計による供給リスク低減策を考察
+        - アジア地域の物流ネットワーク再構築事例を交えて実務的示唆を提示
+  projects:
+    - name: SCMデジタル化プロジェクト
+      description: 需要予測から在庫配分までを統合するクラウドSCM基盤の導入
+      startDate: '2021-02-01'
+      endDate: '2022-11-30'
+      summary: |
+        - 需要予測AIとSAP S/4HANAを連携し、計画策定サイクルを月次から週次へ短縮
+        - 在庫可視化ダッシュボードを整備し、拠点間の在庫偏在を解消
+        - プロジェクトメンバー15名を統括し、予算内・予定通りに本番稼働を実現
+      keywords:
+        - SCMデジタル化
+        - 需要予測AI
+        - SAP S/4HANA
+        - 在庫可視化
+      url: https://www.gscp-solutions.co.jp/projects/scm-digital
+    - name: アジア物流ネットワーク再構築
+      description: 東南アジア5カ国を対象とした物流拠点の統廃合と輸送ルート最適化
+      startDate: '2019-05-01'
+      endDate: '2019-12-31'
+      summary: |
+        - 拠点配置と輸送モードのシミュレーションを実施し、年間物流費を6%削減
+        - 現地3PLの再入札により、リードタイムを平均5日短縮
+        - 災害時の代替輸送ルートを策定し、サプライチェーンの強靭性を向上
+      keywords:
+        - アジア物流
+        - 拠点統廃合
+        - 輸送最適化
+        - BCP
+  interests:
+    - name: スポーツ
+      keywords:
+        - マラソン
+        - サイクリング
+        - 登山
+    - name: 読書
+      keywords:
+        - 経済史
+        - サプライチェーン
+        - 経営戦略
+  volunteer:
+    - organization: 特定非営利活動法人 地域物流支援ネットワーク
+      url: https://www.chiiki-logi.net
+      position: 物流アドバイザー
+      startDate: '2020-04-01'
+      endDate: '2023-03-31'
+      summary: |
+        - 地域の中小事業者向けに物流コスト削減と共同配送の導入支援を実施
+        - 災害時の支援物資輸送計画の策定に参画
+        - 若手物流担当者向けの勉強会でSCM基礎講座を担当
+
+locale:
+  language: ja

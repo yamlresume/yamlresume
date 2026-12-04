@@ -1,0 +1,249 @@
+content:
+  basics:
+    name: 佐藤 健一
+    headline: 土木構造物設計・施工管理の専門家
+    phone: '+81 3 1234 5678'
+    email: kenichi.sato@example.jp
+    url: https://www.kenichi-sato.jp
+    summary: |
+      - 土木工学修士として、橋梁・道路・上下水道施設の計画、設計、施工管理を一貫して担当
+      - 耐震設計および限界状態設計法に精通し、既設構造物の補強設計を多数実施
+      - 官公庁、ゼネコン、地域住民との調整を主導し、予算・工程・品質の目標を達成
+      - BIM/CIM、GIS、3次元CADを活用した設計生産性向上と情報共有を推進
+  location:
+    address: 東京都新宿区西新宿1-2-3
+    city: 新宿区
+    region: 東京都
+    country: Japan
+    postalCode: '160-0022'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/kenichi-sato-civil
+      username: kenichi-sato-civil
+    - network: Twitter
+      url: https://twitter.com/kenichi_civil
+      username: kenichi_civil
+  education:
+    - institution: 東京工業大学
+      url: https://www.titech.ac.jp/
+      degree: Master
+      area: 土木工学
+      score: '3.8/4.0'
+      startDate: '2008-04-01'
+      endDate: '2010-03-31'
+      courses:
+        - 構造力学
+        - コンクリート工学
+        - 地盤工学
+        - 水理学
+        - 交通計画
+        - 耐震設計
+        - 施工管理
+        - 環境工学
+      summary: |
+        - 構造力学、コンクリート工学、地盤工学を中心に土木工学の専門知識を習得
+        - 修士研究では鋼橋の耐震補強設計法をテーマに数値解析を実施
+        - 設計製図、実験、現地調査を通じて実務に直結する基礎を形成
+    - institution: 東京工業大学
+      url: https://www.titech.ac.jp/
+      degree: Bachelor
+      area: 土木工学
+      score: '3.7/4.0'
+      startDate: '2004-04-01'
+      endDate: '2008-03-31'
+      courses:
+        - 応用数学
+        - 材料力学
+        - 構造解析
+        - 土質力学
+        - 下水道工学
+        - 都市計画
+        - 測量学
+      summary: |
+        - 土木工学の基礎科目を幅広く履修し、設計・施工に必要な理論を習得
+        - 学生実験および測量実習を通じて計測・解析の実践力を養成
+        - 卒業研究では道路構造物の疲労耐久性評価に取り組む
+  work:
+    - name: 大和建設コンサルタント株式会社
+      url: https://www.yamato-consult.jp
+      position: 主任土木構造設計者
+      startDate: '2018-04-01'
+      summary: |
+        - 橋梁・高架橋の予備設計から詳細設計までを担当し、耐震照査および補強設計を実施
+        - BIM/CIMモデルによる干渉チェックと施工性改善を推進し、設計変更を約20%削減
+        - 発注者・施工者との技術調整を主導し、複数案件を工期どおりに完了
+        - 若手技術者の指導および設計標準・ナレッジ整備を担当
+      keywords:
+        - 橋梁設計
+        - 耐震設計
+        - BIM/CIM
+        - 施工計画
+    - name: 東都土木株式会社
+      url: https://www.toto-civil.jp
+      position: 土木施工管理技士
+      startDate: '2012-04-01'
+      endDate: '2018-03-31'
+      summary: |
+        - 道路・造成・下水道工事の現場管理を担当し、安全・品質・工程を統括
+        - 測量、出来形管理、写真管理、品質証明資料の作成を実施
+        - 協力会社との調整および安全教育により、無事故・無災害を達成
+        - 設計変更協議や出来高管理を通じて原価低減に貢献
+      keywords:
+        - 施工管理
+        - 安全管理
+        - 品質管理
+        - 測量
+    - name: 首都圏都市高速株式会社
+      url: https://www.metro-expressway.jp
+      position: 土木技術者
+      startDate: '2010-04-01'
+      endDate: '2012-03-31'
+      summary: |
+        - 高速道路の維持管理業務に従事し、構造物点検・診断を担当
+        - 点検データのデータベース化と修繕計画の立案を支援
+        - 夜間点検や交通規制下での安全管理を経験
+      keywords:
+        - 維持管理
+        - 点検
+        - 診断
+        - 安全管理
+  skills:
+    - name: 構造設計
+      level: Expert
+      keywords:
+        - 橋梁設計
+        - 耐震設計
+        - 鋼構造
+        - コンクリート構造
+        - 限界状態設計
+    - name: 施工管理
+      level: Advanced
+      keywords:
+        - 工程管理
+        - 品質管理
+        - 安全管理
+        - 出来形管理
+        - 原価管理
+    - name: デジタルツール
+      level: Advanced
+      keywords:
+        - BIM/CIM
+        - AutoCAD Civil 3D
+        - Revit
+        - GIS
+        - Python
+    - name: プロジェクトマネジメント
+      level: Advanced
+      keywords:
+        - 官公庁調整
+        - 契約管理
+        - リスク管理
+        - ステークホルダー調整
+  languages:
+    - language: Japanese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 技術文書作成
+        - プレゼンテーション
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEIC 920
+        - 技術英語
+        - 国際会議発表
+  awards:
+    - title: 土木学会若手技術者奨励賞
+      awarder: 土木学会
+      date: '2021-05'
+      summary: |
+        - 橋梁の耐震補強設計および施工性改善に関する研究成果が評価された
+        - 社会基盤施設の安全性向上に寄与する実務的取り組みが認められた
+    - title: 社内優秀技術者賞
+      awarder: 大和建設コンサルタント株式会社
+      date: '2020-12'
+      summary: |
+        - 複数の橋梁設計案件で品質・工程・コスト目標を達成
+        - 後進指導および設計標準整備への貢献が評価された
+  certificates:
+    - name: '1級土木施工管理技士'
+      issuer: 国土交通省
+      date: '2016-08'
+      url: https://www.mlit.go.jp/
+    - name: 技術士（建設部門）
+      issuer: 文部科学省
+      date: '2019-03'
+      url: https://www.mext.go.jp/
+    - name: 測量士
+      issuer: 国土交通省
+      date: '2012-04'
+      url: https://www.mlit.go.jp/
+  publications:
+    - name: 鋼橋の耐震補強における限界状態設計法の適用
+      publisher: 土木学会論文集
+      releaseDate: '2022-11'
+      url: https://www.jsce.or.jp/
+      summary: |
+        - 既設鋼橋の耐震補強設計に限界状態設計法を適用する手法を提案
+        - 動的解析と実験結果を比較し、補強効果と施工性を検証
+        - 実務設計への適用に向けた課題と展望を整理
+  projects:
+    - name: 都市高速道路の橋梁耐震補強計画
+      url: https://www.yamato-consult.jp/projects/seismic-retrofit
+      description: 都市高速道路の既設橋梁を対象とした耐震補強設計
+      startDate: '2020-04-01'
+      endDate: '2022-03-31'
+      summary: |
+        - 既設橋梁の耐震診断を実施し、補強優先度を評価
+        - 鋼板巻立ておよび支承交換を含む補強設計を担当
+        - 交通規制下での施工計画を立案し、施工者と調整
+      keywords:
+        - 耐震補強
+        - 橋梁設計
+        - 動的解析
+        - 施工計画
+    - name: 下水道管渠更新工事のCIM活用
+      url: https://www.yamato-consult.jp/projects/cim-sewer
+      description: 老朽化した下水道管渠の更新工事におけるCIM活用
+      startDate: '2018-09-01'
+      endDate: '2020-03-31'
+      summary: |
+        - 3次元モデルを用いた管渠と既設構造物の干渉チェックを実施
+        - 施工ステップを可視化し、関係者間の合意形成を支援
+        - 出来形管理および品質記録のデジタル化を推進
+      keywords:
+        - CIM
+        - 下水道
+        - 施工管理
+        - 3次元モデル
+  interests:
+    - name: 都市計画
+      keywords:
+        - 街歩き
+        - 都市史
+        - 交通計画
+    - name: アウトドア
+      keywords:
+        - 登山
+        - サイクリング
+        - 写真撮影
+  volunteer:
+    - organization: 土木技術者育成ネットワーク
+      url: https://www.jsce.or.jp/
+      position: 技術メンター
+      startDate: '2019-04-01'
+      summary: |
+        - 学生および若手技術者向けの設計演習を支援
+        - 技術発表会やキャリア相談の企画・運営に参加
+        - 実務経験を活かした指導により、参加者の技術力向上に貢献
+    - organization: 地域防災ボランティア「まちの防災ネット」
+      url: https://www.bousai-net.jp/
+      position: 防災技術アドバイザー
+      startDate: '2016-06-01'
+      endDate: '2023-03-31'
+      summary: |
+        - 地域の浸水想定および避難計画の検討を支援
+        - 防災訓練や住民向け説明会で技術的助言を提供
+        - 自治体と連携した防災マップ作成に参画
+
+locale:
+  language: ja

@@ -1,0 +1,247 @@
+content:
+  basics:
+    name: Lukas Brenner
+    headline: Senior-Elektroingenieur für Energietechnik und Smart Grids
+    phone: "+49 89 4567 8901"
+    email: lukas.brenner@brenner-engineering.de
+    url: https://lukas-brenner-engineering.de
+    summary: |
+      - Elektroingenieur mit über acht Jahren Erfahrung in der Planung, Inbetriebnahme und Optimierung elektrischer Energiesysteme
+      - Spezialisiert auf Mittel- und Hochspannungstechnik, Netzschutz, Smart Grids und Ladeinfrastruktur
+      - Erfahrung in der fachlichen Führung interdisziplinärer Projektteams und in der technischen Abstimmung mit Behörden und Netzbetreibern
+      - Analytisch denkender Ingenieur mit hoher Affinität zu Regelungstechnik, Automatisierung und nachhaltigen Energielösungen
+  location:
+    address: Leopoldstraße 45
+    city: München
+    region: Bayern
+    country: Germany
+    postalCode: "80802"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/lukas-brenner-ee
+      username: lukas-brenner-ee
+    - network: GitHub
+      url: https://github.com/lukasbrenner
+      username: lukasbrenner
+  education:
+    - institution: Technische Universität München
+      url: https://www.tum.de
+      degree: Master
+      area: Elektrotechnik und Informationstechnik
+      score: "1,3"
+      startDate: Oct 1, 2013
+      endDate: Sep 30, 2018
+      courses:
+        - Elektrische Energietechnik
+        - Leistungselektronik
+        - Regelungstechnik
+        - Hochspannungstechnik
+        - Netzschutz und Netzleittechnik
+        - Erneuerbare Energien
+        - Embedded Systems
+        - Projektmanagement
+      summary: |
+        - Schwerpunkt auf elektrischen Energiesystemen, Leistungselektronik und intelligenter Netztechnik
+        - Masterarbeit zur Regelung dezentraler Batteriespeicher in Verteilnetzen mit Auszeichnung abgeschlossen
+        - Praktische Erfahrung durch Laborprojekte zu Schutztechnik, Leistungselektronik und Netzsimulation
+    - institution: Hochschule Augsburg
+      url: https://www.hs-augsburg.de
+      degree: Bachelor
+      area: Elektrotechnik
+      score: "1,7"
+      startDate: Oct 1, 2010
+      endDate: Sep 30, 2013
+      courses:
+        - Grundlagen der Elektrotechnik
+        - Elektrische Maschinen
+        - Messtechnik
+        - Automatisierungstechnik
+        - Digitaltechnik
+        - Mathe für Ingenieure
+      summary: |
+        - Grundlagenausbildung in Elektrotechnik, Automatisierung und technischer Informatik
+        - Bachelorarbeit zur Messdatenerfassung an elektrischen Maschinen
+  work:
+    - name: Nordlicht Energie Systeme GmbH
+      url: https://www.nordlicht-energie.de
+      position: Senior-Elektroingenieur
+      startDate: Jan 1, 2022
+      summary: |
+        - Fachliche Leitung von Projekten zur Planung und Inbetriebnahme von Mittelspannungsanlagen und intelligenten Netzstationen
+        - Entwicklung von Schutz- und Leittechnik-Konzepten für Verteilnetze mit hohem Anteil erneuerbarer Erzeugung
+        - Technische Abstimmung mit Netzbetreibern, Genehmigungsbehörden und externen Planungsbüros
+        - Durchführung von Lastfluss-, Kurzschluss- und Schutzberechnungen sowie Bewertung von Netzrückwirkungen
+        - Mentoring von Nachwuchsingenieuren und Mitwirkung an der Weiterentwicklung interner Engineering-Standards
+      keywords:
+        - Mittelspannungstechnik
+        - Netzschutztechnik
+        - Lastflussanalyse
+        - Smart Grids
+        - Projektleitung
+    - name: Bavaria Drive Technologies AG
+      url: https://www.bavaria-drive-technologies.de
+      position: Elektroingenieur
+      startDate: Mar 1, 2019
+      endDate: Dec 31, 2021
+      summary: |
+        - Auslegung elektrischer Antriebssysteme und Leistungselektronik für industrielle Anwendungen
+        - Erstellung von Schaltplänen, Stücklisten und technischen Dokumentationen mit EPLAN
+        - Inbetriebnahme von Prüfständen und Unterstützung bei der Fehleranalyse im Feld
+        - Durchführung von EMV-Messungen und Mitwirkung an Zertifizierungsprozessen
+        - Zusammenarbeit mit Mechanik-, Software- und Fertigungsteams zur Serienreifmachung
+      keywords:
+        - Leistungselektronik
+        - EPLAN
+        - EMV
+        - Antriebstechnik
+        - Inbetriebnahme
+    - name: Isar Netztechnik GmbH
+      url: https://www.isar-netztechnik.de
+      position: Junior-Elektroingenieur
+      startDate: Jul 1, 2018
+      endDate: Feb 28, 2019
+      summary: |
+        - Unterstützung bei der Planung und Dokumentation von Niederspannungsverteilungen
+        - Erstellung von Berechnungen zur Dimensionierung von Kabeln und Schutzeinrichtungen
+        - Mitwirkung bei Abnahmeprüfungen und technischen Bestandsaufnahmen
+        - Pflege von Anlagenplänen und technischen Datenbanken
+      keywords:
+        - Niederspannung
+        - Kabeldimensionierung
+        - Dokumentation
+        - Abnahmeprüfung
+  languages:
+    - language: German
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Muttersprache
+        - Verhandlungssicher
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 112
+        - Technisches Englisch
+    - language: French
+      fluency: Limited Working Proficiency
+      keywords:
+        - Grundkenntnisse
+        - Technische Fachgespräche
+  skills:
+    - name: Energietechnik
+      level: Expert
+      keywords:
+        - Hochspannungstechnik
+        - Mittelspannungstechnik
+        - Netzschutztechnik
+        - Netzplanung
+        - Lastflussanalyse
+    - name: Automatisierungstechnik
+      level: Advanced
+      keywords:
+        - SPS-Programmierung
+        - TIA Portal
+        - EPLAN
+        - SCADA
+        - IEC 61131-3
+    - name: Embedded Systems
+      level: Advanced
+      keywords:
+        - C
+        - 'C++'
+        - Python
+        - MATLAB
+        - Simulink
+    - name: Projektmanagement
+      level: Intermediate
+      keywords:
+        - Kostenplanung
+        - Risikomanagement
+        - Agile Methoden
+        - Technische Dokumentation
+  awards:
+    - title: Innovationspreis Energietechnik
+      date: Nov 2023
+      awarder: Bayerisches Energienetzwerk
+      summary: |
+        Auszeichnung für ein Projekt zur netzdienlichen Steuerung von Ladeinfrastruktur und Batteriespeichern in urbanen Verteilnetzen.
+    - title: Preis für herausragende Masterarbeit
+      date: Dec 2018
+      awarder: Technische Universität München
+      summary: |
+        Anerkennung für die Entwicklung eines regelungstechnischen Ansatzes zur Spannungshaltung in Verteilnetzen mit dezentralen Speichern.
+  certificates:
+    - name: VDE-Zertifizierung für elektrische Sicherheit
+      issuer: VDE Prüf- und Zertifizierungsinstitut
+      date: Feb 2020
+      url: https://www.vde.com
+    - name: Projektmanagement-Zertifikat PMP
+      issuer: Project Management Institute
+      date: Jun 2021
+      url: https://www.pmi.org
+  publications:
+    - name: Regelung dezentraler Batteriespeicher zur Spannungshaltung in
+        Verteilnetzen
+      publisher: Energiewirtschaftliche Tagesfragen
+      releaseDate: Mar 2023
+      url: https://www.et-energie-online.de
+      summary: |
+        - Fachbeitrag zu netzdienlichen Regelungsstrategien für Batteriespeicher in urbanen Verteilnetzen
+        - Bewertung von Spannungshaltung, Netzverlusten und Auslastung von Betriebsmitteln
+        - Praxisnahe Empfehlungen für Netzbetreiber und Planungsbüros
+  projects:
+    - name: Smart-Grid-Ladeinfrastruktur
+      url: https://www.nordlicht-energie.de/projekte/smart-grid-ladeinfrastruktur
+      description: Intelligente Ladeinfrastruktur für urbane Verteilnetze mit
+        netzdienlicher Steuerung
+      startDate: Apr 2022
+      endDate: Oct 2023
+      summary: |
+        - Konzeption und Inbetriebnahme von AC- und DC-Ladepunkten mit dynamischer Laststeuerung
+        - Integration von Batteriespeichern und Photovoltaikanlagen in ein lokales Energiemanagementsystem
+        - Entwicklung von Schutzkonzepten und Abstimmung mit dem zuständigen Netzbetreiber
+        - Reduktion von Lastspitzen um bis zu 28 Prozent im Pilotbetrieb
+      keywords:
+        - Ladeinfrastruktur
+        - Smart Grids
+        - Lastmanagement
+        - Photovoltaik
+    - name: Photovoltaik-Speicherregelung
+      url: https://www.brenner-engineering.de/projekte/pv-speicherregelung
+      description: Regelungstechnische Optimierung eines gewerblichen
+        Photovoltaik-Speichersystems
+      startDate: Jan 2021
+      endDate: Sep 2021
+      summary: |
+        - Modellierung des Speichersystems und Entwicklung einer prädiktiven Betriebsstrategie
+        - Berücksichtigung von Lastprofilen, Einspeisebegrenzung und Netzentgelten
+        - Validierung im Feldtest mit Messdaten aus einem Gewerbebetrieb
+        - Steigerung des Eigenverbrauchs um 19 Prozent bei gleichzeitiger Schonung der Batterie
+      keywords:
+        - Photovoltaik
+        - Batteriespeicher
+        - Regelungstechnik
+        - Eigenverbrauch
+  interests:
+    - name: Energiewende
+      keywords:
+        - Erneuerbare Energien
+        - Sektorenkopplung
+        - Netzausbau
+    - name: Sport
+      keywords:
+        - Radfahren
+        - Wandern
+        - Bergsteigen
+  volunteer:
+    - organization: VDI Junge Ingenieure München
+      url: https://www.vdi.de/bezirksvereine/muenchen
+      position: Mentor
+      startDate: Sep 2020
+      summary: |
+        - Mentoring von Studierenden der Elektrotechnik und Informationstechnik
+        - Mitwirkung an Workshops zu Energietechnik, Bewerbung und Berufseinstieg
+        - Organisation von Exkursionen zu Netzbetreibern und Industrieunternehmen
+      endDate: Dec 2024
+
+locale:
+  language: de

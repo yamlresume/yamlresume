@@ -1,0 +1,229 @@
+content:
+  basics:
+    name: 林嘉怡
+    headline: '资深技术文档工程师 | API 文档与本地化专家'
+    phone: "+86 138 0013 8000"
+    email: jiayi.lin@example.com
+    url: https://jiayilin.example.com
+    summary: |
+      拥有 8 年软件与开发者产品文档经验，擅长将复杂技术概念转化为清晰、可维护的中文与英文文档。熟悉 API 参考、快速入门、故障排查、发布说明与用户指南的全生命周期写作。
+
+      主导过 Docs-as-Code 工作流落地，使用 Markdown、Git、OpenAPI 与静态站点生成器提升文档交付效率；注重信息架构、术语一致性与可访问性。
+
+      能够与产品、研发、测试、支持和本地化团队紧密协作，建立文档规范、评审流程与质量指标，并通过培训与社区运营推动文档文化。
+  location:
+    address: 上海市浦东新区世纪大道 100 号
+    city: 上海
+    region: 上海市
+    country: China
+    postalCode: "200120"
+  profiles:
+    - network: GitHub
+      url: https://github.com/jiayilin-docs
+      username: jiayilin-docs
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/jiayilin
+      username: jiayilin
+    - network: Zhihu
+      url: https://www.zhihu.com/people/jiayilin
+      username: jiayilin
+  education:
+    - institution: 复旦大学
+      url: https://www.fudan.edu.cn
+      degree: Bachelor
+      area: 汉语言文学
+      score: "3.8/4.0"
+      startDate: Sep 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - 现代汉语
+        - 语言学概论
+        - 科技翻译
+        - 技术传播基础
+        - 信息架构
+        - 用户体验写作
+        - 计算机基础
+        - 多媒体文档设计
+      summary: |
+        - 系统学习语言结构、写作规范与跨文化传播理论，为技术写作中的术语管理和读者分析打下基础
+        - 选修计算机与信息架构课程，理解软件工程基本流程与文档信息组织方法
+        - 毕业设计聚焦科技文本的可读性评估，获院级优秀毕业论文提名
+  work:
+    - name: 星云科技（上海）有限公司
+      url: https://www.nebula-tech.example.com
+      position: 高级技术文档工程师
+      startDate: Mar 1, 2021
+      summary: |
+        - 负责开发者平台、数据 API 与 SDK 文档体系，覆盖快速入门、API 参考、错误码、最佳实践与版本迁移指南
+        - 主导 Docs-as-Code 迁移，将文档纳入 Git 仓库与 CI 流水线，基于 OpenAPI 规范自动生成接口参考并校验示例请求
+        - 设计信息架构与导航体系，建立术语表、写作模板和风格指南，使文档搜索成功率提升 35%
+        - 与产品、研发、测试和支持团队协作，参与需求评审与发布流程，确保文档与产品版本同步交付
+        - 建立文档质量指标与同行评审机制，每季度开展写作培训，培养 6 名研发贡献者参与文档维护
+      keywords:
+        - API 文档
+        - Docs-as-Code
+        - 信息架构
+        - OpenAPI
+        - 文档质量
+        - 团队协作
+    - name: 云帆软件有限公司
+      url: https://www.yunfan-software.example.com
+      position: 技术文档工程师
+      startDate: Jul 1, 2016
+      endDate: Feb 28, 2021
+      summary: |
+        - 负责企业级 SaaS 产品的用户指南、管理员手册、发布说明与在线帮助中心，服务超过 20 万企业用户
+        - 重构帮助中心内容分类与搜索标签，结合用户反馈和访问数据优化 120 余篇高流量文档
+        - 编写产品 UI 文案与错误提示，与本地化团队协作完成简体中文、繁体中文和英文版本交付
+        - 参与产品敏捷开发，维护文档待办列表并在每个迭代内完成文档评审与上线
+        - 制定截图规范、版本命名规则和术语库，减少跨团队沟通成本与翻译返工
+      keywords:
+        - 用户指南
+        - 帮助中心
+        - UI 文案
+        - 本地化
+        - 敏捷写作
+        - 术语管理
+  languages:
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - 普通话一级乙等
+        - 中文技术写作
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - CATTI 二级笔译
+        - TOEIC 950
+        - 英文技术文档
+    - language: Japanese
+      fluency: Elementary Proficiency
+      keywords:
+        - JLPT N4
+  skills:
+    - name: 技术写作
+      level: Expert
+      keywords:
+        - API 参考
+        - 用户指南
+        - 快速入门
+        - 发布说明
+        - 故障排查
+        - 风格指南
+    - name: 文档工具链
+      level: Advanced
+      keywords:
+        - Markdown
+        - Git
+        - OpenAPI
+        - Swagger
+        - Sphinx
+        - MkDocs
+        - Vale
+    - name: 信息架构与内容策略
+      level: Advanced
+      keywords:
+        - 内容审计
+        - 导航设计
+        - 术语库
+        - 内容复用
+        - 可访问性
+    - name: 本地化与协作
+      level: Advanced
+      keywords:
+        - 翻译管理
+        - 术语一致性
+        - 跨团队协作
+        - Jira
+        - Confluence
+        - Figma
+  awards:
+    - title: 年度优秀员工
+      awarder: 星云科技（上海）有限公司
+      date: Dec 2023
+      summary: |
+        表彰在开发者文档体系重构与 Docs-as-Code 落地中的突出贡献，文档交付周期缩短 40%，跨团队满意度显著提升。
+    - title: 技术传播优秀案例奖
+      awarder: 中国技术传播联盟
+      date: Oct 2022
+      summary: |
+        凭借“API 文档可读性提升实践”案例获奖，案例涵盖读者分析、示例设计和度量方法。
+  certificates:
+    - name: 认证技术文档工程师（CTDP）
+      issuer: 技术传播专业协会
+      date: Jun 2022
+      url: https://www.ctdp.example.org/certification
+    - name: OpenAPI 文档实践认证
+      issuer: OpenAPI Initiative
+      date: May 2023
+      url: https://www.openapis.org/certification
+  publications:
+    - name: 从 Docs-as-Code 到文档体验：开发者文档工作流实践
+      publisher: 技术传播季刊
+      releaseDate: Aug 2023
+      url: https://www.techcomm-quarterly.example.com/docs-as-code
+      summary: |
+        - 总结将文档纳入 Git 与 CI 流水线的实施路径
+        - 讨论 OpenAPI 驱动文档、示例测试与评审自动化
+        - 给出团队协作、指标建设和推广培训的建议
+    - name: API 参考文档的可读性设计指南
+      publisher: 开发者体验观察
+      releaseDate: Mar 2022
+      url: https://www.devex-observation.example.com/api-docs-readability
+      summary: |
+        - 分析 API 参考文档中常见的理解障碍
+        - 提出示例请求、错误说明和参数表的优化方法
+        - 结合用户测试说明可读性度量指标
+  projects:
+    - name: 开发者门户文档重构
+      url: https://docs.nebula-tech.example.com
+      description: 面向开发者的统一文档门户重构项目
+      startDate: Jan 2023
+      endDate: Nov 2023
+      summary: |
+        - 梳理 12 条产品线的文档资产，建立统一导航、搜索和版本切换机制
+        - 设计基于 OpenAPI 的接口参考模板，自动生成参数表、示例请求与错误码
+        - 引入链接检查、拼写检查和示例测试，将文档缺陷率降低 45%
+        - 与设计团队合作优化阅读体验，移动端文档访问完成率提升 28%
+      keywords:
+        - 开发者门户
+        - 信息架构
+        - OpenAPI
+        - 文档体验
+    - name: 多语言术语库与风格指南建设
+      url: https://styleguide.nebula-tech.example.com
+      description: 面向中英文文档交付的术语与写作规范项目
+      startDate: Apr 2022
+      endDate: Dec 2022
+      summary: |
+        - 收集中英文高频术语 800 余条，明确释义、用法和禁用词
+        - 制定面向研发贡献者的写作模板与评审清单
+        - 与本地化团队建立术语同步流程，减少翻译歧义和返工
+      keywords:
+        - 术语管理
+        - 风格指南
+        - 本地化
+        - 内容规范
+  interests:
+    - name: 阅读与写作
+      keywords:
+        - 科技史
+        - 非虚构写作
+        - 散文
+    - name: 户外运动
+      keywords:
+        - 徒步
+        - 瑜伽
+        - 骑行
+  volunteer:
+    - organization: 开源文档翻译社区
+      url: https://www.oss-docs-translation.example.org
+      position: 文档翻译志愿者
+      startDate: May 2019
+      summary: |
+        - 参与开源项目中文文档翻译与校对，累计贡献 150 余篇文档
+        - 维护术语表和翻译规范，帮助新志愿者快速上手
+        - 组织线上文档写作分享，推动社区内容质量提升
+
+locale:
+  language: zh-hans

@@ -1,0 +1,202 @@
+content:
+  basics:
+    name: Elena Marquez
+    headline: Senior Technical Writer and Documentation Strategist
+    phone: "(503) 555-0148"
+    email: elena@documentationcraft.com
+    url: https://www.elenamarquez.com
+    summary: |
+      - Senior technical writer with 8+ years of experience creating clear, accurate, and scalable documentation for developer and enterprise audiences.
+      - Builds docs-as-code systems that integrate documentation into engineering workflows, release cycles, and CI/CD pipelines.
+      - Partners with product, engineering, support, and design teams to turn complex technical concepts into task-focused content.
+      - Experienced in API reference documentation, style guide development, content audits, information architecture, and documentation team leadership.
+  location:
+    address: 4821 Cedar Grove Avenue
+    city: Portland
+    region: Oregon
+    country: United States
+    postalCode: "97205"
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/elena-marquez-techwriter
+      username: elena-marquez-techwriter
+    - network: GitHub
+      url: https://github.com/elenamarquez-docs
+      username: elenamarquez-docs
+    - network: Medium
+      url: https://medium.com/@elenamarquez
+      username: elenamarquez
+  education:
+    - institution: Portland State University
+      url: https://www.pdx.edu
+      degree: Bachelor
+      area: English and Technical Writing
+      score: "3.9"
+      startDate: Sep 1, 2012
+      endDate: Jun 15, 2016
+      courses:
+        - Professional Writing and Editing
+        - Information Design
+        - Rhetoric of Science and Technology
+        - Documentation Usability
+        - Web Content Management
+        - Research Methods for Writers
+      summary: |
+        - Completed coursework in professional writing, information design, and usability research.
+        - Developed a capstone documentation set for a local open-source analytics project.
+        - Graduated with honors and received departmental recognition for excellence in technical communication.
+  work:
+    - name: Northstar Cloud Systems
+      url: https://www.northstarcloud.com
+      position: Senior Technical Writer
+      startDate: Jan 8, 2021
+      summary: |
+        - Lead documentation for a cloud data platform used by developers, data engineers, and enterprise administrators.
+        - Designed and maintain a docs-as-code workflow using Markdown, Git, and automated linting in CI/CD pipelines.
+        - Built the company's first API reference style guide, reducing review cycles and improving consistency across 40+ endpoints.
+        - Partner with engineering and product teams to document new releases, breaking changes, migration paths, and security guidance.
+        - Mentor two junior writers and coordinate documentation reviews across product, support, and engineering.
+      keywords:
+        - Docs-as-code
+        - API reference
+        - Content strategy
+        - Team leadership
+    - name: Helix Data Labs
+      url: https://www.helixdatalabs.com
+      position: Technical Writer
+      startDate: Mar 5, 2018
+      endDate: Dec 18, 2020
+      summary: |
+        - Wrote and maintained developer guides, tutorials, release notes, and troubleshooting content for a data integration platform.
+        - Reorganized the developer portal around user tasks, improving navigation and reducing support tickets related to setup.
+        - Collaborated with engineers to document REST APIs, SDKs, webhooks, and authentication workflows.
+        - Introduced content templates and editorial checklists that shortened draft review time by 30%.
+      keywords:
+        - Developer portal
+        - Release notes
+        - Knowledge base
+        - Agile
+    - name: Cascade Software
+      url: https://www.cascadesoftware.com
+      position: Junior Technical Writer
+      startDate: Jul 10, 2016
+      endDate: Feb 23, 2018
+      summary: |
+        - Produced user guides, help center articles, and onboarding materials for business-to-business software customers.
+        - Edited documentation for clarity, grammar, consistency, and plain-language compliance.
+        - Supported a CMS migration by auditing legacy content and rewriting high-traffic help articles.
+        - Worked with support teams to identify recurring customer issues and create targeted self-service content.
+      keywords:
+        - User guides
+        - Help center
+        - Technical editing
+        - CMS migration
+  languages:
+    - language: English
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Editorial review
+        - Technical editing
+        - Localization review
+    - language: Spanish
+      fluency: Limited Working Proficiency
+      keywords:
+        - Technical translation
+  skills:
+    - name: Documentation Strategy
+      level: Expert
+      keywords:
+        - Content architecture
+        - Information architecture
+        - Docs-as-code
+        - Style guides
+        - Content audits
+    - name: API Documentation
+      level: Advanced
+      keywords:
+        - OpenAPI
+        - Swagger
+        - REST
+        - GraphQL
+        - JSON Schema
+    - name: Authoring and Publishing
+      level: Advanced
+      keywords:
+        - Markdown
+        - AsciiDoc
+        - DITA
+        - Git
+        - Hugo
+    - name: UX Writing
+      level: Intermediate
+      keywords:
+        - Microcopy
+        - Content design
+        - Usability testing
+        - Plain language
+  awards:
+    - title: Excellence in Documentation Award
+      awarder: Society for Technical Communication
+      date: May 2023
+      summary: |
+        Recognized for leading a documentation modernization initiative that improved content consistency, reduced support escalations, and established a reusable docs-as-code framework.
+  certificates:
+    - name: Certified Professional Technical Communicator
+      url: https://www.stc.org/certification
+      issuer: Society for Technical Communication
+      date: Oct 2019
+  publications:
+    - publisher: TechComm Quarterly
+      url: https://www.techcommquarterly.com/articles/writing-for-developers
+      name: Writing for Developers - A Practical Guide to API Documentation
+      releaseDate: Mar 2022
+      summary: |
+        - Discusses practical techniques for structuring API reference content around developer tasks.
+        - Covers examples, error handling, authentication, and versioning documentation.
+        - Offers guidance for integrating documentation reviews into engineering release cycles.
+  projects:
+    - name: OpenAPI Style Guide
+      url: https://github.com/elenamarquez-docs/openapi-style-guide
+      description: A community-driven style guide for REST and GraphQL API documentation.
+      startDate: Feb 2021
+      endDate: Nov 2022
+      summary: |
+        - Created a public style guide with conventions for endpoint descriptions, parameters, examples, and error responses.
+        - Added review checklists and linting rules to help teams apply the guidance consistently.
+        - Used the guide to train writers and engineers on writing clear, developer-friendly API reference content.
+      keywords:
+        - OpenAPI
+        - GraphQL
+        - Documentation
+        - Style Guide
+  interests:
+    - name: Open Source Documentation
+      keywords:
+        - OpenAPI
+        - Write the Docs
+        - Docs-as-code
+    - name: Outdoor Education
+      keywords:
+        - Trail stewardship
+        - Backpacking
+        - Photography
+  volunteer:
+    - organization: Write the Docs Portland
+      url: https://www.writethedocs.org
+      position: Documentation Mentor and Workshop Lead
+      startDate: Sep 2019
+      endDate: Jun 2023
+      summary: |
+        - Mentored early-career technical writers on portfolio development, editing, and documentation planning.
+        - Led workshops on docs-as-code workflows, API documentation, and plain-language editing.
+        - Helped organize community meetups and review sessions for local documentation professionals.
+  references:
+    - name: Priya Raman
+      phone: "(415) 555-0192"
+      relationship: Director of Product Experience
+      email: priya.raman@northstarcloud.com
+      summary: |
+        Elena consistently raises the quality of documentation across product and engineering. She combines strong editorial judgment with a practical understanding of developer workflows, and she is trusted to lead complex documentation initiatives.
+
+locale:
+  language: en

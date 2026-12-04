@@ -1,0 +1,227 @@
+content:
+  basics:
+    name: Budi Santoso
+    headline: Insinyur Listrik Senior
+    phone: '+62 812 3456 7890'
+    email: budi.santoso@example.co.id
+    url: https://budi-santoso.id
+    summary: |
+      Insinyur listrik dengan pengalaman lebih dari 8 tahun dalam perencanaan, desain, dan commissioning sistem tenaga listrik.
+      - Berpengalaman dalam studi aliran daya, proteksi, dan optimasi distribusi tegangan menengah.
+      - Terbiasa memimpin tim teknis, mengelola anggaran proyek, dan memastikan kepatuhan terhadap standar K3 serta SNI.
+      - Kuat dalam penggunaan ETAP, DIgSILENT, AutoCAD Electrical, dan sistem SCADA.
+  location:
+    address: Jl. Gatot Subroto No. 88
+    city: Jakarta Selatan
+    region: DKI Jakarta
+    country: Indonesia
+    postalCode: '12930'
+  profiles:
+    - network: LinkedIn
+      url: https://www.linkedin.com/in/budisantoso-ee
+      username: budisantoso-ee
+    - network: GitHub
+      url: https://github.com/budisantoso
+      username: budisantoso
+  education:
+    - institution: Institut Teknologi Bandung
+      url: https://www.itb.ac.id
+      degree: Bachelor
+      area: Teknik Elektro
+      score: '3.72'
+      startDate: Aug 1, 2012
+      endDate: Jul 1, 2016
+      courses:
+        - Rangkaian Listrik
+        - Mesin Listrik
+        - Sistem Tenaga Listrik
+        - Elektronika Daya
+        - Sistem Kendali
+        - Proteksi Sistem Tenaga
+        - Instalasi Listrik
+        - Manajemen Proyek Teknik
+      summary: |
+        - Fokus pada sistem tenaga listrik, mesin listrik, dan elektronika daya.
+        - Menyelesaikan tugas akhir tentang optimasi keandalan jaringan distribusi.
+        - Aktif dalam organisasi mahasiswa dan kompetisi desain teknik.
+  work:
+    - name: PT Energi Nusantara
+      url: https://www.energinusantara.co.id
+      position: Insinyur Listrik Senior
+      startDate: Feb 1, 2021
+      summary: |
+        - Memimpin desain elektrikal untuk gardu induk 150 kV dan sistem distribusi 20 kV.
+        - Melakukan studi aliran daya, hubung singkat, dan koordinasi proteksi menggunakan ETAP.
+        - Mengawasi commissioning, pengujian relay, dan integrasi SCADA bersama tim vendor.
+        - Menyusun spesifikasi teknis, RAB, dan jadwal proyek untuk memastikan penyelesaian tepat waktu.
+        - Membimbing 4 insinyur junior dan menerapkan standar keselamatan kelistrikan.
+      keywords:
+        - Sistem Tenaga
+        - Desain Elektrikal
+        - Commissioning
+        - Kepatuhan
+    - name: PT Sinar Daya Mandiri
+      url: https://www.sinardayamandiri.co.id
+      position: Insinyur Listrik
+      startDate: Mar 1, 2017
+      endDate: Jan 31, 2021
+      summary: |
+        - Merancang panel distribusi MV/LV, single line diagram, dan tata letak kabel untuk proyek industri.
+        - Melakukan survei lokasi, perhitungan beban, dan studi kelayakan teknis.
+        - Berkoordinasi dengan kontraktor dan klien selama instalasi serta pengujian.
+        - Menyusun laporan as-built dan dokumentasi teknis.
+      keywords:
+        - Distribusi Tenaga
+        - Panel Listrik
+        - AutoCAD
+        - Studi Kelayakan
+    - name: PT Prima Teknik Elektrikal
+      url: https://www.primateknik.co.id
+      position: Insinyur Listrik Junior
+      startDate: Aug 1, 2016
+      endDate: Feb 28, 2017
+      summary: |
+        - Mendukung senior engineer dalam perhitungan beban dan pemilihan peralatan listrik.
+        - Membantu proses pengujian panel dan instalasi penerangan.
+        - Menyiapkan gambar kerja AutoCAD dan bill of quantity.
+      keywords:
+        - Instalasi Listrik
+        - Gambar Kerja
+        - Bill of Quantity
+  languages:
+    - language: Indonesian
+      fluency: Native or Bilingual Proficiency
+      keywords:
+        - Bahasa ibu
+        - Penulisan teknis
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords:
+        - TOEFL 105
+        - Presentasi teknis
+    - language: Mandarin
+      fluency: Elementary Proficiency
+      keywords:
+        - HSK 2
+  skills:
+    - name: Sistem Tenaga Listrik
+      level: Expert
+      keywords:
+        - Perencanaan Distribusi
+        - Analisis Aliran Daya
+        - Proteksi Sistem
+        - ETAP
+        - DIgSILENT
+    - name: Desain Elektrikal
+      level: Advanced
+      keywords:
+        - AutoCAD Electrical
+        - Panel MV/LV
+        - Single Line Diagram
+        - Kabel dan Trafo
+    - name: Otomasi dan Kontrol
+      level: Advanced
+      keywords:
+        - PLC Siemens
+        - SCADA
+        - HMI
+        - Inverter
+    - name: Manajemen Proyek
+      level: Intermediate
+      keywords:
+        - Microsoft Project
+        - QA/QC
+        - K3 Listrik
+        - Anggaran
+  awards:
+    - title: Penghargaan Proyek Terbaik
+      awarder: PT Energi Nusantara
+      date: Dec 2023
+      summary: |
+        Diberikan atas kontribusi dalam menyelesaikan modernisasi gardu induk 150 kV dengan tingkat keandalan di atas target.
+    - title: Insinyur Muda Berprestasi
+      awarder: Persatuan Insinyur Indonesia
+      date: Nov 2019
+      summary: |
+        Penghargaan untuk insinyur muda yang menunjukkan kinerja teknis dan kepemimpinan proyek yang menonjol.
+  certificates:
+    - name: Insinyur Listrik Bersertifikat
+      issuer: Persatuan Insinyur Indonesia
+      date: Jun 2018
+      url: https://www.pii.or.id
+    - name: Ahli K3 Listrik
+      issuer: Kementerian Ketenagakerjaan Republik Indonesia
+      date: Mar 2020
+      url: https://kemnaker.go.id
+    - name: Manajer Energi Bersertifikat
+      issuer: Kementerian ESDM
+      date: Sep 2022
+      url: https://www.esdm.go.id
+  publications:
+    - name: Optimasi Penempatan Kapasitor untuk Perbaikan Tegangan pada Jaringan
+        Distribusi 20 kV
+      publisher: Jurnal Teknik Elektro Indonesia
+      releaseDate: Oct 2021
+      url: https://jurnal.ft.undip.ac.id/index.php/transmisi
+      summary: |
+        - Membahas metode penempatan kapasitor shunt untuk memperbaiki profil tegangan.
+        - Menggunakan simulasi ETAP dan data beban penyulang 20 kV.
+        - Diterbitkan pada jurnal nasional terakreditasi.
+  projects:
+    - name: Modernisasi Gardu Induk 150 kV
+      url: https://www.energinusantara.co.id/proyek/gardu-induk-150-kv
+      description: Modernisasi sistem proteksi dan SCADA pada gardu induk 150 kV.
+      startDate: Jan 2022
+      endDate: Nov 2023
+      summary: |
+        - Meningkatkan keandalan pasokan listrik melalui penggantian relay proteksi dan integrasi SCADA.
+        - Mengoordinasikan commissioning tanpa gangguan operasional.
+        - Mengurangi waktu pemulihan gangguan sebesar 25%.
+      keywords:
+        - Gardu Induk
+        - SCADA
+        - Relay Proteksi
+        - Commissioning
+    - name: Sistem Monitoring Energi Pabrik
+      url: https://www.sinardayamandiri.co.id/proyek/monitoring-energi
+      description: Implementasi monitoring energi berbasis IoT untuk pabrik manufaktur.
+      startDate: Mar 2020
+      endDate: Dec 2020
+      summary: |
+        - Mengembangkan dashboard monitoring konsumsi energi untuk tiga lini produksi.
+        - Mengintegrasikan sensor daya dan gateway IoT dengan sistem pelaporan.
+        - Mengidentifikasi peluang penghematan energi hingga 12%.
+      keywords:
+        - IoT
+        - Energi
+        - Dashboard
+  interests:
+    - name: Energi Terbarukan
+      keywords:
+        - PLTS
+        - PLTB
+        - Transisi Energi
+    - name: Sepeda
+      keywords:
+        - Gowes
+        - Perawatan Sepeda
+  volunteer:
+    - organization: Masyarakat Insinyur Listrik Indonesia
+      url: https://www.miei.or.id
+      position: Mentor Teknis
+      startDate: Jan 1, 2018
+      endDate: Dec 31, 2022
+      summary: |
+        - Menjadi mentor teknis bagi mahasiswa dan lulusan baru di bidang teknik elektro.
+        - Membantu menyelenggarakan pelatihan ETAP, K3 listrik, dan persiapan sertifikasi.
+        - Berkontribusi pada program pengabdian masyarakat instalasi listrik sekolah.
+  references:
+    - name: Dr. Ir. Siti Rahmawati, M.T.
+      phone: '+62 22 250 1234'
+      relationship: Dosen Teknik Elektro
+      email: siti.rahmawati@itb.ac.id
+      summary: |
+        Budi Santoso memiliki kemampuan analisis teknis yang kuat, kepemimpinan proyek yang baik, dan komitmen tinggi terhadap keselamatan kerja. Ia layak menjadi bagian dari tim engineering yang menuntut keandalan tinggi.
+
+locale:
+  language: id
