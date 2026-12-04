@@ -22,4 +22,5 @@
  * IN THE SOFTWARE.
  */
 
+export type { EscapeFunc } from './transform'
 export { transformResume } from './transform'
