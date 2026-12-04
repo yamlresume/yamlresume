@@ -18,6 +18,11 @@ command.
 [![License](https://img.shields.io/github/license/yamlresume/yamlresume?style=flat-square)](./LICENSE)
 
 > **News:**
+> [YAMLResume v0.19](https://github.com/yamlresume/yamlresume/releases) adds
+> image-based resume import — turn a screenshot into a schema-valid
+> `resume.yml` with `yamlresume ai import` — plus 10 new curated samples, for
+> 30 total across 13 locales.
+>
 > [YAMLResume v0.18](https://github.com/yamlresume/yamlresume/releases) ships
 > the Typst engine, alongside curated sample resumes in 13 locales and
 > AI-powered generation and translation. Also check out the
@@ -193,7 +198,7 @@ Check out the result: [PDF](./docs/static/images/resume.pdf) ·
 ![Software Engineer Page 2](./docs/static/images/resume-2.webp)
 
 Want to start from something real? `yamlresume new --sample <id>` scaffolds one
-of 20 curated resumes, and `yamlresume samples list` shows what is available.
+of 30 curated resumes, and `yamlresume samples list` shows what is available.
 
 ## Features at a Glance
 

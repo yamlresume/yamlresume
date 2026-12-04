@@ -31,9 +31,9 @@ import { box } from 'consola/utils'
  * when the announcement becomes stale.
  */
 const ANNOUNCEMENT = [
-  'New from v0.18: Typst engine support.',
-  'Example: yamlresume new && yamlresume build resume.yml',
-  'Learn more: yamlresume templates list',
+  'New from v0.19: Import resumes from images with AI.',
+  'Example: yamlresume ai import screenshot.png resume.yml',
+  'Learn more: yamlresume ai import --help',
 ].join('\n')
 
 /**
