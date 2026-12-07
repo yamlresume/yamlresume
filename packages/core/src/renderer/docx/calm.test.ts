@@ -29,11 +29,20 @@ import {
   DEFAULT_DOCX_LAYOUT,
   type DocxLayout,
   FILLED_RESUME,
+  type ImageAsset,
   type Resume,
 } from '@/models'
 import { joinNonEmptyString } from '@/utils'
 import { findLayoutIndex } from '../test-utils'
 import { CalmDocxRenderer } from './calm'
+
+const image: ImageAsset = {
+  path: 'image-0123abcd.png',
+  data: new Uint8Array([1]),
+  mimeType: 'image/png',
+  width: 4,
+  height: 3,
+}
 
 class TestableCalmDocxRenderer extends CalmDocxRenderer {
   public testRenderOrderedSections() {
@@ -59,6 +68,38 @@ describe('CalmDocxRenderer', () => {
 
       const result = renderer.renderPreamble()
       expect(result).toEqual([])
+    })
+  })
+
+  describe('profile image', () => {
+    it.each([
+      ['image/png', 'png'],
+      ['image/jpeg', 'jpg'],
+    ] as const)('should render a %s image above the name', (mimeType, type) => {
+      renderer = new TestableCalmDocxRenderer(
+        resume,
+        findLayoutIndex(resume, 'docx')
+      )
+      renderer.assets = { image: { ...image, mimeType } }
+
+      const [imageParagraph] = renderer.renderBasics()
+      const result = JSON.stringify(imageParagraph)
+
+      expect(result).toContain(`"type":"${type}"`)
+      expect(result).toContain('"pixels":{"x":113,"y":85}')
+    })
+
+    it('should not render the image when showImage is false', () => {
+      const layout = resume.layouts?.[findLayoutIndex(resume, 'docx')]
+      if (layout?.engine !== 'docx') throw new Error('docx layout expected')
+      layout.advanced = { ...layout.advanced, showImage: false }
+      renderer = new TestableCalmDocxRenderer(
+        resume,
+        findLayoutIndex(resume, 'docx')
+      )
+      renderer.assets = { image }
+
+      expect(JSON.stringify(renderer.renderBasics())).not.toContain('"png"')
     })
   })
 
