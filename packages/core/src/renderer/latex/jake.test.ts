@@ -484,8 +484,8 @@ describe('JakeLatexRenderer', () => {
 
       resume.layouts[findLayoutIndex(resume, 'latex')] = {
         ...resume.layouts[findLayoutIndex(resume, 'latex')],
-        // @ts-expect-error
         advanced: {
+          // @ts-expect-error
           showIcons: false,
         },
       }

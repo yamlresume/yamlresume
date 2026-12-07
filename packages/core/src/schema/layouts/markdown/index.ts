@@ -24,7 +24,29 @@
 
 import { z } from 'zod'
 
+import { joinNonEmptyString } from '@/utils'
 import { SectionsSchema } from '../common'
+
+/**
+ * A zod schema for validating advanced markdown configuration.
+ */
+export const MarkdownAdvancedSchema = z.object({
+  advanced: z
+    .object({
+      showImage: z.boolean().default(true),
+    })
+    .nullish()
+    .meta({
+      title: 'Advanced',
+      description: joinNonEmptyString(
+        [
+          'The Advanced section contains advanced markdown settings,',
+          'including whether to show the profile image.',
+        ],
+        ' '
+      ),
+    }),
+})
 
 /**
  * A zod schema that combines all layout-related configurations.
@@ -36,6 +58,7 @@ import { SectionsSchema } from '../common'
 export const MarkdownLayoutSchema = z
   .object({
     engine: z.literal('markdown'),
+    ...MarkdownAdvancedSchema.shape,
     ...SectionsSchema.shape,
   })
   .meta({ title: 'Markdown Engine Layout' })

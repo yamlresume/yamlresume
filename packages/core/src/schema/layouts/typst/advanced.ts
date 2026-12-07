@@ -33,6 +33,7 @@ export const TypstAdvancedSchema = z.object({
   advanced: z
     .object({
       showIcons: z.boolean().default(true),
+      showImage: z.boolean().default(true),
       showUrls: z.boolean().default(true),
     })
     .nullish()

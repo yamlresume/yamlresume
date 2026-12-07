@@ -54,6 +54,7 @@ describe(convertBasics, () => {
     expect(result).not.toHaveProperty('label')
     expect(result).not.toHaveProperty('profile')
     expect(result).not.toHaveProperty('location')
+    expect(result.image).toBe(jsonResume.basics.image)
 
     for (const key of Object.keys(result)) {
       if (key === 'headline') {

@@ -1092,6 +1092,7 @@ export function convertHeader(
     const email = firstHeaderValue('email', cv.email, issues)
     const phone = firstHeaderValue('phone', cv.phone, issues)
     const url = firstHeaderValue('website', cv.website, issues)
+    const image = (cv.photo ?? '').trim()
 
     content.basics = {
       name,
@@ -1099,6 +1100,7 @@ export function convertHeader(
       ...(email === undefined ? {} : { email }),
       ...(phone === undefined ? {} : { phone }),
       ...(url === undefined ? {} : { url }),
+      ...(isEmptyString(image) ? {} : { image }),
     }
   }
 
@@ -1150,15 +1152,6 @@ export function convertHeader(
       }" was dropped: YAMLResume's header has no equivalent slot.`,
     })
   })
-
-  if (!isEmptyValue(cv.photo)) {
-    issues.push({
-      kind: 'field-dropped',
-      path: 'cv.photo',
-      message:
-        'The profile photo was dropped: YAMLResume does not support one.',
-    })
-  }
 
   return content
 }

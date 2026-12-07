@@ -46,6 +46,7 @@ describe('TypstAdvancedSchema', () => {
       {
         advanced: {
           showIcons: false,
+          showImage: false,
           showUrls: false,
         },
       },
@@ -59,6 +60,9 @@ describe('TypstAdvancedSchema', () => {
           typst.advanced.showIcons ?? true
         )
         expect(parsed.advanced?.showUrls).toBe(typst.advanced.showUrls ?? true)
+        expect(parsed.advanced?.showImage).toBe(
+          typst.advanced.showImage ?? true
+        )
       }
     }
   })

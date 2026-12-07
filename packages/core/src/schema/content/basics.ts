@@ -48,6 +48,36 @@ export const HeadlineSchema = SizedStringSchema('headline', 2, 128).meta({
 })
 
 /**
+ * A zod schema for a profile image.
+ *
+ * The image can be a local path, resolved relative to the resume file, or an
+ * http(s) URL. Supported image formats (PNG and JPEG) are detected from the
+ * image content when the resume is built, so the value does not need a file
+ * extension.
+ */
+export const ImageSchema = SizedStringSchema('image', 1, 1024)
+  .refine(
+    (value) =>
+      !/^[a-z][a-z0-9+.-]+:/i.test(value) || /^https?:\/\//i.test(value),
+    { message: 'image should be a local path or an http(s) URL.' }
+  )
+  .meta({
+    title: 'Image',
+    description: joinNonEmptyString(
+      [
+        'A profile image (PNG or JPEG), either a path relative to the resume',
+        'file or an http(s) URL.',
+      ],
+      ' '
+    ),
+    examples: [
+      'avatar.png',
+      'images/profile.jpg',
+      'https://avatars.githubusercontent.com/u/1234567',
+    ],
+  })
+
+/**
  * A zod schema for a basics item.
  */
 export const BasicsItemSchema = z.object(
@@ -58,6 +88,7 @@ export const BasicsItemSchema = z.object(
     // optional fields
     email: nullifySchema(EmailSchema),
     headline: nullifySchema(HeadlineSchema),
+    image: nullifySchema(ImageSchema),
     phone: nullifySchema(PhoneSchema),
     summary: nullifySchema(SummarySchema),
     url: nullifySchema(UrlSchema),
