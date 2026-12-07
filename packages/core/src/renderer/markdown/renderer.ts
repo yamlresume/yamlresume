@@ -90,8 +90,13 @@ export class MarkdownRenderer extends Renderer {
       '\n'
     )
 
+    const image = this.getImage()
+
     return joinNonEmptyString([
       showIfNotEmpty(name, `# ${name}`),
+      image
+        ? `![${String(name).replace(/[\\[\]]/g, '\\$&')}](${image.path})`
+        : '',
       showIfNotEmpty(headline, `Headline${colon}${headline}`),
       showIfNotEmpty(contactInfo, contactInfo),
     ])
