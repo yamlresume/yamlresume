@@ -167,6 +167,48 @@ describe(loadResumeImage, () => {
     })
   })
 
+  it('should redact the query string of remote urls in errors', async () => {
+    const url = 'https://example.com/a.png?token=secret#frag'
+
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockRejectedValue(new Error(`Failed to parse URL from ${url}`))
+    )
+    await expect(
+      loadResumeImage(url, resumePath, outputDir)
+    ).rejects.toMatchObject({
+      message:
+        'Failed to fetch image https://example.com/a.png: Failed to parse URL from https://example.com/a.png',
+    })
+
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response('hello')))
+    await expect(
+      loadResumeImage(url, resumePath, outputDir)
+    ).rejects.toMatchObject({
+      code: 'IMAGE_UNSUPPORTED',
+      message: expect.not.stringContaining('secret'),
+    })
+  })
+
+  it('should reject an empty remote response', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response(null)))
+
+    await expect(
+      loadResumeImage('https://example.com/a.png', resumePath, outputDir)
+    ).rejects.toMatchObject({ code: 'IMAGE_UNSUPPORTED' })
+  })
+
+  it('should reject a remote image whose declared size is too large', async () => {
+    const response = new Response('x', {
+      headers: { 'content-length': String(MAX_IMAGE_BYTES + 1) },
+    })
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response))
+
+    await expect(
+      loadResumeImage('https://example.com/a.png', resumePath, outputDir)
+    ).rejects.toMatchObject({ code: 'IMAGE_TOO_LARGE' })
+  })
+
   it('should throw when a remote image is too large', async () => {
     vi.stubGlobal(
       'fetch',

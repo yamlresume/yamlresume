@@ -64,6 +64,14 @@ export function getLocalImagePath(
   return path.resolve(path.dirname(resumePath), image)
 }
 
+/**
+ * Strip the query string and fragment from a URL so signed URLs never end up
+ * in error messages or build logs.
+ */
+function redactUrl(url: string): string {
+  return url.split(/[?#]/)[0]
+}
+
 function assertImageSize(size: number, source: string): void {
   if (size > MAX_IMAGE_BYTES) {
     throw new YAMLResumeError('IMAGE_TOO_LARGE', {
@@ -73,7 +81,30 @@ function assertImageSize(size: number, source: string): void {
   }
 }
 
+async function readResponseBody(
+  response: Response,
+  source: string
+): Promise<Uint8Array> {
+  assertImageSize(Number(response.headers.get('content-length')), source)
+
+  if (!response.body) return new Uint8Array()
+
+  // stop downloading as soon as the limit is exceeded instead of buffering
+  // the whole response first
+  const chunks: Uint8Array[] = []
+  let size = 0
+
+  for await (const chunk of response.body) {
+    size += chunk.length
+    assertImageSize(size, source)
+    chunks.push(chunk)
+  }
+
+  return Buffer.concat(chunks)
+}
+
 async function fetchImageData(url: string): Promise<Uint8Array> {
+  const source = redactUrl(url)
   let response: Response
 
   try {
@@ -82,21 +113,19 @@ async function fetchImageData(url: string): Promise<Uint8Array> {
     })
   } catch (error) {
     throw new YAMLResumeError('IMAGE_FETCH_ERROR', {
-      url,
-      error: getErrorMessage(error),
+      url: source,
+      error: getErrorMessage(error).replaceAll(url, source),
     })
   }
 
   if (!response.ok) {
     throw new YAMLResumeError('IMAGE_FETCH_ERROR', {
-      url,
+      url: source,
       error: `HTTP ${response.status}`,
     })
   }
 
-  const data = new Uint8Array(await response.arrayBuffer())
-  assertImageSize(data.length, url)
-  return data
+  return readResponseBody(response, source)
 }
 
 function readImageData(imagePath: string): Uint8Array {
@@ -134,7 +163,9 @@ export async function loadResumeImage(
 
   const asset = createImageAsset('', data)
   if (!asset) {
-    throw new YAMLResumeError('IMAGE_UNSUPPORTED', { path: image })
+    throw new YAMLResumeError('IMAGE_UNSUPPORTED', {
+      path: localPath ?? redactUrl(image),
+    })
   }
 
   const extension = asset.mimeType === 'image/png' ? 'png' : 'jpg'
