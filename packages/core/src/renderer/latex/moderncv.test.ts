@@ -96,7 +96,6 @@ describe('ModerncvBase', () => {
 
       it('should default showIcons to true when advanced options are missing', () => {
         const idx = findLayoutIndex(resume, 'latex')
-        // @ts-expect-error
         resume.layouts[idx].advanced = undefined
 
         const renderer = new ModerncvBankingLatexRenderer(
@@ -126,8 +125,8 @@ describe('ModerncvBase', () => {
       it('should disable icons in preamble when showIcons is false', () => {
         resume.layouts[findLayoutIndex(resume, 'latex')] = {
           ...resume.layouts[findLayoutIndex(resume, 'latex')],
-          // @ts-expect-error
           advanced: {
+            // @ts-expect-error
             showIcons: false,
           },
         }
@@ -628,8 +627,8 @@ describe('ModerncvBase', () => {
 
       resume.layouts[findLayoutIndex(resume, 'latex')] = {
         ...resume.layouts[findLayoutIndex(resume, 'latex')],
-        // @ts-expect-error
         advanced: {
+          // @ts-expect-error
           showIcons: false,
         },
       }

@@ -87,6 +87,7 @@ describe('DocxLayoutSchema', () => {
       advanced: {
         showUrls: true,
         showIcons: true,
+        showImage: true,
       },
     }
     expect(DocxLayoutSchema.parse(fullLayout)).toEqual(fullLayout)

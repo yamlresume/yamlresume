@@ -62,6 +62,7 @@ describe('DocxAdvancedSchema', () => {
         advanced: {
           showUrls: true,
           showIcons: true,
+          showImage: false,
         },
       },
     ]
@@ -75,6 +76,7 @@ describe('DocxAdvancedSchema', () => {
         expect(parsed.advanced.showIcons).toBe(
           docx.advanced.showIcons !== undefined ? docx.advanced.showIcons : true
         )
+        expect(parsed.advanced.showImage).toBe(docx.advanced.showImage)
       }
     }
   })

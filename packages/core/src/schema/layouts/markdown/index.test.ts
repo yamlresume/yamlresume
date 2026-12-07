@@ -23,7 +23,28 @@
  */
 
 import { describe, expect, it } from 'vitest'
-import { MarkdownLayoutSchema } from './index'
+import { expectSchemaMetadata } from '../../zod'
+import { MarkdownAdvancedSchema, MarkdownLayoutSchema } from './index'
+
+describe('MarkdownAdvancedSchema', () => {
+  it('should have correct metadata', () => {
+    expectSchemaMetadata(MarkdownAdvancedSchema.shape.advanced)
+  })
+
+  it('should leave showImage unset by default', () => {
+    expect(MarkdownAdvancedSchema.parse({ advanced: {} })).toEqual({
+      advanced: {},
+    })
+    expect(MarkdownAdvancedSchema.parse({})).toEqual({})
+  })
+
+  it('should validate showImage if provided', () => {
+    const parsed = MarkdownAdvancedSchema.parse({
+      advanced: { showImage: false },
+    })
+    expect(parsed.advanced?.showImage).toBe(false)
+  })
+})
 
 describe('MarkdownLayoutSchema', () => {
   it('should validate a valid markdown layout', () => {

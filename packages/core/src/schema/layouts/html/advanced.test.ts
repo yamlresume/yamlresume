@@ -48,6 +48,7 @@ describe('HtmlAdvancedSchema', () => {
         advanced: {
           showAnchors: false,
           showIcons: false,
+          showImage: false,
         },
       },
     ]
@@ -63,6 +64,7 @@ describe('HtmlAdvancedSchema', () => {
         expect(parsed.advanced.showIcons).toBe(
           html.advanced.showIcons !== undefined ? html.advanced.showIcons : true
         )
+        expect(parsed.advanced.showImage).toBe(html.advanced.showImage)
       }
     }
   })

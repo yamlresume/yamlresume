@@ -36,6 +36,7 @@ export const DocxAdvancedSchema = z.object({
     .object({
       showUrls: z.boolean().default(true),
       showIcons: z.boolean().default(true),
+      showImage: z.boolean().optional(),
     })
     .nullish()
     .meta({
