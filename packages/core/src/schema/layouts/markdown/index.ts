@@ -33,7 +33,7 @@ import { SectionsSchema } from '../common'
 export const MarkdownAdvancedSchema = z.object({
   advanced: z
     .object({
-      showImage: z.boolean().default(true),
+      showImage: z.boolean().optional(),
     })
     .nullish()
     .meta({

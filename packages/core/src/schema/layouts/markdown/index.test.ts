@@ -31,9 +31,9 @@ describe('MarkdownAdvancedSchema', () => {
     expectSchemaMetadata(MarkdownAdvancedSchema.shape.advanced)
   })
 
-  it('should default showImage to true', () => {
+  it('should leave showImage unset by default', () => {
     expect(MarkdownAdvancedSchema.parse({ advanced: {} })).toEqual({
-      advanced: { showImage: true },
+      advanced: {},
     })
     expect(MarkdownAdvancedSchema.parse({})).toEqual({})
   })

@@ -2695,14 +2695,12 @@
                             "type": "boolean"
                           },
                           "showImage": {
-                            "default": true,
                             "type": "boolean"
                           }
                         },
                         "required": [
                           "showUrls",
-                          "showIcons",
-                          "showImage"
+                          "showIcons"
                         ],
                         "additionalProperties": false
                       },
@@ -2929,7 +2927,6 @@
                             "type": "boolean"
                           },
                           "showImage": {
-                            "default": true,
                             "type": "boolean"
                           },
                           "title": {
@@ -2948,8 +2945,7 @@
                         },
                         "required": [
                           "showAnchors",
-                          "showIcons",
-                          "showImage"
+                          "showIcons"
                         ],
                         "additionalProperties": false
                       },
@@ -3637,7 +3633,6 @@
                             "type": "boolean"
                           },
                           "showImage": {
-                            "default": true,
                             "type": "boolean"
                           },
                           "showUrls": {
@@ -3647,7 +3642,6 @@
                         },
                         "required": [
                           "showIcons",
-                          "showImage",
                           "showUrls"
                         ],
                         "additionalProperties": false
@@ -3932,13 +3926,9 @@
                         "type": "object",
                         "properties": {
                           "showImage": {
-                            "default": true,
                             "type": "boolean"
                           }
                         },
-                        "required": [
-                          "showImage"
-                        ],
                         "additionalProperties": false
                       },
                       {
@@ -4590,7 +4580,6 @@
                             "type": "boolean"
                           },
                           "showImage": {
-                            "default": true,
                             "type": "boolean"
                           },
                           "showUrls": {
@@ -4600,7 +4589,6 @@
                         },
                         "required": [
                           "showIcons",
-                          "showImage",
                           "showUrls"
                         ],
                         "additionalProperties": false

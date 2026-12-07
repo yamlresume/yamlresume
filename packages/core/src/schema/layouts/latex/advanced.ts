@@ -43,7 +43,7 @@ export const LatexAdvancedSchema = z.object({
         })
         .nullish(),
       showIcons: z.boolean().default(true),
-      showImage: z.boolean().default(true),
+      showImage: z.boolean().optional(),
       showUrls: z.boolean().default(true),
     })
     .nullish()

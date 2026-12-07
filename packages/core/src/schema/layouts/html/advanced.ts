@@ -37,7 +37,7 @@ export const HtmlAdvancedSchema = z.object({
     .object({
       showAnchors: z.boolean().default(true),
       showIcons: z.boolean().default(true),
-      showImage: z.boolean().default(true),
+      showImage: z.boolean().optional(),
       title: z.string().optional(),
       footer: z
         .string()

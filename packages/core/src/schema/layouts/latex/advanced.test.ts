@@ -79,7 +79,7 @@ describe('LatexAdvancedSchema', () => {
       const parsed = LatexAdvancedSchema.parse(latex)
       expect(parsed.advanced.showIcons).toBe(latex.advanced.showIcons)
       expect(parsed.advanced.showUrls).toBe(true)
-      expect(parsed.advanced.showImage).toBe(true)
+      expect(parsed.advanced.showImage).toBeUndefined()
     }
   })
 
