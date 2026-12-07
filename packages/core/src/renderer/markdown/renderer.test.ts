@@ -25,10 +25,18 @@
 import { cloneDeep } from 'lodash-es'
 import { beforeEach, describe, expect, it } from 'vitest'
 
-import { FILLED_RESUME, type Resume } from '@/models'
+import { FILLED_RESUME, type ImageAsset, type Resume } from '@/models'
 import { joinNonEmptyString } from '@/utils'
 import { findLayoutIndex } from '../test-utils'
 import { MarkdownRenderer } from './renderer'
+
+const image: ImageAsset = {
+  path: 'image-0123abcd.png',
+  data: new Uint8Array([1]),
+  mimeType: 'image/png',
+  width: 4,
+  height: 3,
+}
 
 describe('MarkdownRenderer', () => {
   let resume: Resume
@@ -47,6 +55,36 @@ describe('MarkdownRenderer', () => {
 
       const result = renderer.renderPreamble()
       expect(result).toBe('')
+    })
+  })
+
+  describe('profile image', () => {
+    it('should render the image below the name', () => {
+      resume.content.basics = { name: 'Andy Dufresne' }
+      renderer = new MarkdownRenderer(
+        resume,
+        findLayoutIndex(resume, 'markdown')
+      )
+      renderer.assets = { image }
+
+      expect(renderer.renderBasics()).toBe(
+        '# Andy Dufresne\n\n![Andy Dufresne](image-0123abcd.png)'
+      )
+    })
+
+    it('should not render the image when showImage is false', () => {
+      const layout = resume.layouts?.[findLayoutIndex(resume, 'markdown')]
+      if (layout?.engine !== 'markdown') {
+        throw new Error('markdown layout expected')
+      }
+      layout.advanced = { ...layout.advanced, showImage: false }
+      renderer = new MarkdownRenderer(
+        resume,
+        findLayoutIndex(resume, 'markdown')
+      )
+      renderer.assets = { image }
+
+      expect(renderer.render()).not.toContain('image-0123abcd.png')
     })
   })
 
