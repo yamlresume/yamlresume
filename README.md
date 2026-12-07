@@ -155,6 +155,20 @@ or anything else backed by the
 [YAML language
 server](https://github.com/redhat-developer/yaml-language-server).
 
+Want a photo? Add `image` under `basics`, as a path relative to the resume file
+or an `http(s)` URL to a PNG or JPEG:
+
+```yml
+content:
+  basics:
+    name: Andy Dufresne
+    image: avatar.jpg
+```
+
+Every engine and template shows it in the header. To leave it out of one
+layout, for example an ATS-friendly PDF, set `advanced.showImage: false` on
+that layout.
+
 Build it:
 
 ```sh
