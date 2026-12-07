@@ -35,6 +35,7 @@ const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]
 function png(width: number, height: number): Uint8Array {
   const data = new Uint8Array(24)
   data.set(PNG_SIGNATURE)
+  data.set([0x49, 0x48, 0x44, 0x52], 12)
   const view = new DataView(data.buffer)
   view.setUint32(16, width)
   view.setUint32(20, height)
@@ -122,6 +123,10 @@ describe(createImageAsset, () => {
       new TextEncoder().encode('GIF89a'),
       // png without IHDR
       new Uint8Array(PNG_SIGNATURE),
+      // png whose first chunk is not IHDR
+      new Uint8Array([...png(10, 10).subarray(0, 12), 0, 0, 0, 0, 0, 0, 0, 0]),
+      // jpeg whose frame header is too short to hold the size
+      jpeg([0xff, 0xc0, 0x00, 0x02, 0x00, 0x00, 0x00, 0x00, 0x00]),
       // png with zero width
       png(0, 10),
       // png with zero height

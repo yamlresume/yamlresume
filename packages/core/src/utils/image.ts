@@ -51,7 +51,13 @@ export function detectImageMimeType(
 function getPngSize(
   data: Uint8Array
 ): { width: number; height: number } | undefined {
-  if (data.length < 24) return undefined
+  const ihdr = [0x49, 0x48, 0x44, 0x52]
+  if (
+    data.length < 24 ||
+    !ihdr.every((byte, index) => data[12 + index] === byte)
+  ) {
+    return undefined
+  }
 
   const view = new DataView(data.buffer, data.byteOffset, data.byteLength)
   return { width: view.getUint32(16), height: view.getUint32(20) }
@@ -84,6 +90,9 @@ function getJpegSize(
       marker !== 0xc8 &&
       marker !== 0xcc
     ) {
+      // the frame header must hold precision, height and width
+      if (((data[offset + 2] << 8) | data[offset + 3]) < 7) return undefined
+
       return {
         height: (data[offset + 5] << 8) | data[offset + 6],
         width: (data[offset + 7] << 8) | data[offset + 8],
