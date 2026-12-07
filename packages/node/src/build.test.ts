@@ -1017,6 +1017,29 @@ describe(buildResumeFile, () => {
       expect(listImages(tempDir)).toEqual([])
     })
 
+    it('should ignore image values that are not strings', async () => {
+      // @ts-expect-error an unvalidated resume may hold any value
+      mockImageResume(42)
+
+      const result = await buildResumeFile(resumePath, { logger })
+
+      expect(result.failures).toEqual([])
+      expect(result.imagePath).toBeUndefined()
+      expect(logger.warn).not.toHaveBeenCalled()
+    })
+
+    it('should not watch an image path that is a directory', async () => {
+      fs.mkdirSync(path.join(tempDir, 'images'))
+      mockImageResume('images')
+
+      const result = await buildResumeFile(resumePath, { logger })
+
+      expect(result.imagePath).toBeUndefined()
+      expect(logger.warn).toHaveBeenCalledWith(
+        expect.stringContaining('Image not found')
+      )
+    })
+
     it('should download a remote image', async () => {
       const png = fs.readFileSync(getFixture(__dirname, 'avatar.png'))
       vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response(png)))

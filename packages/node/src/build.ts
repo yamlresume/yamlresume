@@ -316,6 +316,39 @@ async function generateOutput(
 }
 
 /**
+ * Get `basics.image` when it is a non-empty string. Unvalidated resumes may
+ * hold any value there.
+ */
+function getResumeImage(resume: Resume): string | undefined {
+  const image: unknown = resume.content?.basics?.image
+
+  return typeof image === 'string' && image !== '' ? image : undefined
+}
+
+/**
+ * Get the local profile image file to watch for changes, if any.
+ *
+ * Remote images and paths that exist but are not files (e.g. a directory,
+ * which a watcher would watch recursively) are skipped.
+ */
+function getWatchedImagePath(
+  resume: Resume,
+  resumePath: string
+): string | undefined {
+  const image = getResumeImage(resume)
+  const imagePath = image && getLocalImagePath(image, resumePath)
+
+  if (
+    !imagePath ||
+    (fs.existsSync(imagePath) && !fs.statSync(imagePath).isFile())
+  ) {
+    return undefined
+  }
+
+  return imagePath
+}
+
+/**
  * Load the external assets used by the layouts being built.
  *
  * A missing or broken profile image must not fail the build, so errors are
@@ -333,7 +366,7 @@ async function loadBuildAssets(
   outputDir: string,
   logger?: Logger
 ): Promise<ResumeAssets> {
-  const image = resume.content?.basics?.image
+  const image = getResumeImage(resume)
   const showImage = resume.layouts?.some(
     (layout) => layout.advanced?.showImage !== false
   )
@@ -547,11 +580,7 @@ export async function buildResumeFile(
     }
   }
 
-  const image = resume.content?.basics?.image
+  const imagePath = getWatchedImagePath(resume, resumePath)
 
-  return {
-    outputs,
-    failures,
-    ...(image ? { imagePath: getLocalImagePath(image, resumePath) } : {}),
-  }
+  return { outputs, failures, ...(imagePath ? { imagePath } : {}) }
 }
