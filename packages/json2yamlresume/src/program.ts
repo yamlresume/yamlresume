@@ -34,6 +34,34 @@ import { convertJSONResumeToYAMLResume } from './converter'
 import type { JSONResume } from './types'
 
 /**
+ * Rebase a relative `basics.image` path from the input file's directory to the
+ * output file's directory, so the converted resume still points to the image.
+ * URLs and absolute paths are kept as they are.
+ *
+ * @param image - The image path or URL.
+ * @param inputPath - The input file path the image is relative to.
+ * @param outputPath - The output file path.
+ * @returns The image path relative to the output file.
+ */
+export function rebaseImagePath(
+  image: string,
+  inputPath: string,
+  outputPath: string
+): string {
+  if (/^[a-z][a-z0-9+.-]+:/i.test(image) || path.isAbsolute(image)) {
+    return image
+  }
+
+  return path
+    .relative(
+      path.dirname(path.resolve(outputPath)),
+      path.resolve(path.dirname(inputPath), image)
+    )
+    .split(path.sep)
+    .join('/')
+}
+
+/**
  * Generate output filename by replacing .json extension with .yml
  * If no .json extension is found, append .yml to the filename
  *
@@ -86,6 +114,11 @@ export async function convertResumeAction(
     // Convert to YAMLResume
     consola.info('Converting JSON Resume to YAMLResume format...')
     const yamlResume = convertJSONResumeToYAMLResume(jsonResume)
+
+    const basics = yamlResume.content.basics
+    if (basics?.image) {
+      basics.image = rebaseImagePath(basics.image, inputPath, finalOutputPath)
+    }
 
     // Create output directory if it doesn't exist
     const outputDir = path.dirname(finalOutputPath)
