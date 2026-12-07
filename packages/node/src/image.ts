@@ -85,9 +85,15 @@ async function readResponseBody(
   response: Response,
   source: string
 ): Promise<Uint8Array> {
-  assertImageSize(Number(response.headers.get('content-length')), source)
-
   if (!response.body) return new Uint8Array()
+
+  try {
+    assertImageSize(Number(response.headers.get('content-length')), source)
+  } catch (error) {
+    // close the connection so it does not keep the process alive
+    await response.body.cancel()
+    throw error
+  }
 
   // stop downloading as soon as the limit is exceeded instead of buffering
   // the whole response first

@@ -202,11 +202,13 @@ describe(loadResumeImage, () => {
     const response = new Response('x', {
       headers: { 'content-length': String(MAX_IMAGE_BYTES + 1) },
     })
+    const cancel = vi.spyOn(response.body as ReadableStream, 'cancel')
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response))
 
     await expect(
       loadResumeImage('https://example.com/a.png', resumePath, outputDir)
     ).rejects.toMatchObject({ code: 'IMAGE_TOO_LARGE' })
+    expect(cancel).toHaveBeenCalled()
   })
 
   it('should throw when a remote image is too large', async () => {
