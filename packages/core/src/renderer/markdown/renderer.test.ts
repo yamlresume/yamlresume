@@ -72,6 +72,19 @@ describe('MarkdownRenderer', () => {
       )
     })
 
+    it('should escape brackets and backslashes in the alt text', () => {
+      resume.content.basics = { name: 'Alex [AJ] \\ Doe]' }
+      renderer = new MarkdownRenderer(
+        resume,
+        findLayoutIndex(resume, 'markdown')
+      )
+      renderer.assets = { image }
+
+      expect(renderer.renderBasics()).toContain(
+        '![Alex \\[AJ\\] \\\\ Doe\\]](image-0123abcd.png)'
+      )
+    })
+
     it('should not render the image when showImage is false', () => {
       const layout = resume.layouts?.[findLayoutIndex(resume, 'markdown')]
       if (layout?.engine !== 'markdown') {
