@@ -56,11 +56,10 @@ export const HeadlineSchema = SizedStringSchema('headline', 2, 128).meta({
  * extension.
  */
 export const ImageSchema = SizedStringSchema('image', 1, 1024)
-  .refine(
-    (value) =>
-      !/^[a-z][a-z0-9+.-]+:/i.test(value) || /^https?:\/\//i.test(value),
-    { message: 'image should be a local path or an http(s) URL.' }
-  )
+  // spelled out without the `i` flag so the pattern survives in schema.json
+  .regex(/^(?:[hH][tT][tT][pP][sS]?:\/\/|(?![a-zA-Z][a-zA-Z0-9+.-]+:))/, {
+    message: 'image should be a local path or an http(s) URL.',
+  })
   .meta({
     title: 'Image',
     description: joinNonEmptyString(

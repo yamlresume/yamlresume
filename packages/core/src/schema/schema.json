@@ -79,6 +79,7 @@
                   "type": "string",
                   "minLength": 1,
                   "maxLength": 1024,
+                  "pattern": "^(?:[hH][tT][tT][pP][sS]?:\\/\\/|(?![a-zA-Z][a-zA-Z0-9+.-]+:))",
                   "title": "[optional] Image",
                   "description": "A profile image (PNG or JPEG), either a path relative to the resume file or an http(s) URL or `null`.",
                   "examples": [
