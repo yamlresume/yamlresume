@@ -31,30 +31,6 @@ command.
 
 ![YAMLResume turns a YAML file into a typeset PDF](./docs/static/images/yamlresume-yaml-and-pdf.webp)
 
-## **Website & Autofill Extension**
-
-[![Apply to jobs in seconds with
-Zapply.](./sponsorship/zapply/apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-yamlresume)
-
-Explore Zapply’s website and check out:
-
-- Our Chrome extension, which autofills job applications in seconds.
-- A dedicated job board featuring the latest openings across various roles.
-- User accounts with multiple profiles for different resume types and roles.
-- Job application tracking with streaks and commitment awards.
-
-Experience an advanced career journey with us! 🚀
-
-<p align="center">
-<a href="https://app.zapply.jobs/onboarding/?ref=github-cta-yamlresume">
-<img src="./sponsorship/zapply/get-started-button.png" alt="Visit Zapply" width="700">
-</a>
-</p>
-
-<p align="right"><sub>Sponsored by Zapply</sub></p>
-
-----
-
 ## Why YAMLResume
 
 - **Formatting is not your job.** Your content stays separate from presentation;
@@ -480,3 +456,12 @@ You edit the what; YAMLResume handles the how.
 If you find YAMLResume helpful, please consider supporting the project:
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/xiaohanyu)
+
+----
+
+#### Past Sponsors
+
+Here is a list of past sponsors who have supported the project financially. Thank you for your support!
+
+- [zapply](https://app.zapply.jobs/onboarding/?ref=github-cta-yamlresume)
+
