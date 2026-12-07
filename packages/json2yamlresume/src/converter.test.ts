@@ -64,6 +64,13 @@ describe(convertBasics, () => {
       }
     }
   })
+
+  it('should drop an empty image', () => {
+    expect(convertBasics({ basics: { name: 'A', image: '' } })).toEqual({
+      name: 'A',
+    })
+    expect(convertBasics({ basics: { name: 'A' } })).toEqual({ name: 'A' })
+  })
 })
 
 describe(convertEducation, () => {
