@@ -26,9 +26,17 @@ import { escapeTypst } from 'escape-typst'
 import { cloneDeep } from 'lodash-es'
 import { beforeEach, describe, expect, it } from 'vitest'
 
-import { FILLED_RESUME, type Resume } from '@/models'
+import { FILLED_RESUME, type ImageAsset, type Resume } from '@/models'
 import { SECTION_HEADING_FONT_SIZE_MAP } from './constants'
 import { JakeTypstRenderer } from './jake'
+
+const image: ImageAsset = {
+  path: 'image-0123abcd.png',
+  data: new Uint8Array([1]),
+  mimeType: 'image/png',
+  width: 4,
+  height: 3,
+}
 
 describe('JakeTypstRenderer', () => {
   let resume: Resume
@@ -375,6 +383,32 @@ describe('JakeTypstRenderer', () => {
 
       expect(renderer.renderPreamble()).toContain('size: 10pt')
       expect(renderer.renderPreamble()).toContain('leading: 0.57em')
+    })
+  })
+
+  describe('profile image', () => {
+    it('should render the image above the name', () => {
+      resume.content.basics.name = 'John Doe'
+      renderer = new JakeTypstRenderer(resume, 0)
+      renderer.assets = { image }
+
+      expect(renderer.renderBasics()).toMatch(
+        /^#image\("image-0123abcd\.png", height: 64pt\)\n\n#text/
+      )
+    })
+
+    it('should not render the image when showImage is false', () => {
+      const layout = resume.layouts?.[0]
+      if (layout?.engine !== 'typst') throw new Error('typst layout expected')
+      layout.advanced = { ...layout.advanced, showImage: false }
+      renderer = new JakeTypstRenderer(resume, 0)
+      renderer.assets = { image }
+
+      expect(renderer.render()).not.toContain('#image(')
+    })
+
+    it('should not render an image without one', () => {
+      expect(renderer.render()).not.toContain('#image(')
     })
   })
 
