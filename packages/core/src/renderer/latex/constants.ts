@@ -62,3 +62,6 @@ export const LINE_SPACING_MAP: Record<LineSpacing, number> = {
   relaxed: 1.25,
   loose: 1.45,
 }
+
+/** Height of the profile image in the resume header. */
+export const IMAGE_HEIGHT = '64pt'

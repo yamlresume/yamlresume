@@ -25,7 +25,7 @@
 import { cloneDeep } from 'lodash-es'
 import { beforeEach, describe, expect, it } from 'vitest'
 
-import { FILLED_RESUME, type Resume } from '@/models'
+import { FILLED_RESUME, type ImageAsset, type Resume } from '@/models'
 import { findLayoutIndex } from '../test-utils'
 import {
   ModerncvBankingLatexRenderer,
@@ -33,6 +33,54 @@ import {
   ModerncvCasualLatexRenderer,
   ModerncvClassicLatexRenderer,
 } from './moderncv'
+
+const image: ImageAsset = {
+  path: 'image-0123abcd.png',
+  data: new Uint8Array([1]),
+  mimeType: 'image/png',
+  width: 4,
+  height: 3,
+}
+
+describe('moderncv profile image', () => {
+  const tests = [
+    { Renderer: ModerncvCasualLatexRenderer, photo: true },
+    { Renderer: ModerncvClassicLatexRenderer, photo: true },
+    { Renderer: ModerncvBankingLatexRenderer, photo: false },
+  ]
+
+  it('should use \\photo, or a centered image for banking', () => {
+    for (const { Renderer, photo } of tests) {
+      const resume = cloneDeep(FILLED_RESUME)
+      const renderer = new Renderer(resume, findLayoutIndex(resume, 'latex'))
+      renderer.assets = { image }
+      const result = renderer.render()
+
+      expect(result.includes('\\photo[64pt][0.4pt]{image-0123abcd.png}')).toBe(
+        photo
+      )
+      expect(
+        result.includes(
+          '\\begin{center}\n\\includegraphics[height=64pt]{image-0123abcd.png}\n\\end{center}\n\n\\maketitle'
+        )
+      ).toBe(!photo)
+    }
+  })
+
+  it('should render no image without one', () => {
+    for (const { Renderer } of tests) {
+      const resume = cloneDeep(FILLED_RESUME)
+      const result = new Renderer(
+        resume,
+        findLayoutIndex(resume, 'latex')
+      ).render()
+
+      expect(result).not.toContain('\\photo')
+      expect(result).not.toContain('\\includegraphics')
+      expect(result).toContain('\\begin{document}\n\n\\maketitle')
+    }
+  })
+})
 
 describe('ModerncvBase', () => {
   let resume: Resume

@@ -36,7 +36,7 @@ import {
   showIfNotEmpty,
 } from '@/utils'
 import { LatexRenderer } from './base'
-import { DEFAULT_FONT_SIZE } from './constants'
+import { DEFAULT_FONT_SIZE, IMAGE_HEIGHT } from './constants'
 import { type ModerncvStyle, normalizeUnit } from './preamble'
 
 /**
@@ -303,10 +303,48 @@ ${joinNonEmptyString([`\\moderncvcolor{${moderncvColor}}`, colorOverride], '\n')
         // empty or not, moderncv requires this otherwise if there is no
         // `\\name{}{}``, moderncv will throw an error.
         `\\name{${name}}{}`,
+        this.renderPhoto(),
         showIfNotEmpty(headline, `\\title{${headline}}`),
         showIfNotEmpty(phone, `\\phone[mobile]{${phone}}`),
         showIfNotEmpty(email, `\\email{${email}}`),
         showIfNotEmpty(url, `\\homepage{${url}}`),
+      ],
+      '\n'
+    )
+  }
+
+  /**
+   * Render moderncv's `\\photo` command for the profile image.
+   *
+   * The casual and classic headers draw `\\photo`, but the banking header
+   * ignores it, so banking places the image above the title instead (see
+   * `renderTitleImage`).
+   *
+   * @returns The LaTeX code for the photo
+   */
+  protected renderPhoto(): string {
+    const image = this.getImage()
+
+    if (!image || this.style === 'banking') return ''
+
+    return `\\photo[${IMAGE_HEIGHT}][0.4pt]{${image.path}}`
+  }
+
+  /**
+   * Render the profile image centered above the banking style title.
+   *
+   * @returns The LaTeX code for the image
+   */
+  protected renderTitleImage(): string {
+    const image = this.getImage()
+
+    if (!image || this.style !== 'banking') return ''
+
+    return joinNonEmptyString(
+      [
+        '\\begin{center}',
+        `\\includegraphics[height=${IMAGE_HEIGHT}]{${image.path}}`,
+        '\\end{center}',
       ],
       '\n'
     )
@@ -851,7 +889,7 @@ ${volunteer
 
 \\begin{document}
 
-\\maketitle
+${joinNonEmptyString([this.renderTitleImage(), '\\maketitle'])}
 
 ${this.renderOrderedSections()}
 \\end{document}`
