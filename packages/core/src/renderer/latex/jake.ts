@@ -35,7 +35,7 @@ import {
   showIfNotEmpty,
 } from '@/utils'
 import { LatexRenderer } from './base'
-import { DEFAULT_FONT_SIZE } from './constants'
+import { DEFAULT_FONT_SIZE, IMAGE_HEIGHT } from './constants'
 import { normalizeUnit } from './preamble'
 
 /**
@@ -145,6 +145,7 @@ class JakeLatexRenderer extends LatexRenderer {
         this.renderFontawesome(),
         '\\usepackage[hidelinks]{hyperref}',
         '\\usepackage{titlesec}',
+        showIf(this.getImage() !== undefined, '\\usepackage{graphicx}'),
       ],
       '\n'
     )
@@ -281,7 +282,10 @@ class JakeLatexRenderer extends LatexRenderer {
       return ''
     }
 
+    const image = this.getImage()
+
     return joinNonEmptyString([
+      image ? `\\includegraphics[height=${IMAGE_HEIGHT}]{${image.path}}` : '',
       `\\textbf{\\Huge \\scshape ${name}}\\vspace{2pt}`,
       `{\\Large ${headline}}`,
       joinNonEmptyString(
