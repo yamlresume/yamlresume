@@ -85,6 +85,17 @@ describe('MarkdownRenderer', () => {
       )
     })
 
+    it('should render the image for a non-string name', () => {
+      resume.content.basics = { name: 42 as unknown as string }
+      renderer = new MarkdownRenderer(
+        resume,
+        findLayoutIndex(resume, 'markdown')
+      )
+      renderer.assets = { image }
+
+      expect(renderer.renderBasics()).toContain('![42](image-0123abcd.png)')
+    })
+
     it('should not render the image when showImage is false', () => {
       const layout = resume.layouts?.[findLayoutIndex(resume, 'markdown')]
       if (layout?.engine !== 'markdown') {
