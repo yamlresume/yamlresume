@@ -53,6 +53,7 @@ function installChokidarWatchSpy(handlers: Handlers) {
 
             handlers[event].push(handler)
           }),
+          add: vi.fn(),
           close: vi.fn(),
         }
 
@@ -119,6 +120,22 @@ describe(watchResumeFile, () => {
     })
 
     // cleanup
+    watcher.close()
+  })
+
+  it('should watch the local profile image returned by the build', async () => {
+    buildResumeFileSpy.mockResolvedValue({
+      outputs: [],
+      failures: [],
+      imagePath: '/tmp/avatar.png',
+    })
+
+    const watcher = watchResumeFile(resumePath, { pdf: false, logger })
+
+    await vi.waitFor(() => {
+      expect(watcher.add).toHaveBeenCalledWith('/tmp/avatar.png')
+    })
+
     watcher.close()
   })
 

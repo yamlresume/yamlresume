@@ -25,7 +25,7 @@
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { YAMLResumeError } from '@yamlresume/core'
+import { type Resume, YAMLResumeError } from '@yamlresume/core'
 import {
   createExecaResult,
   createMockLogger,
@@ -951,6 +951,86 @@ describe(buildResumeFile, () => {
 
     expect(result.outputs).toHaveLength(1)
     expect(logger.warn).toHaveBeenCalled()
+  })
+
+  describe('profile image', () => {
+    function mockImageResume(
+      image: string,
+      layouts: Resume['layouts'] = [{ engine: 'markdown' }]
+    ) {
+      vi.mocked(readResumeFile).mockReturnValue({
+        resume: {
+          // @ts-expect-error
+          content: { basics: { name: 'John Doe', image } },
+          layouts,
+        },
+        validated: 'success',
+      })
+    }
+
+    function listImages(dir: string) {
+      return fs.readdirSync(dir).filter((file) => file.startsWith('image-'))
+    }
+
+    it('should copy a local image into the output directory', async () => {
+      fs.copyFileSync(
+        getFixture(__dirname, 'avatar.png'),
+        path.join(tempDir, 'avatar.png')
+      )
+      mockImageResume('avatar.png')
+      const output = path.join(tempDir, 'out')
+
+      const result = await buildResumeFile(resumePath, { output, logger })
+
+      expect(result.failures).toEqual([])
+      expect(result.imagePath).toBe(path.join(tempDir, 'avatar.png'))
+      expect(listImages(output)).toEqual([
+        expect.stringMatching(/^image-[0-9a-f]{8}\.png$/),
+      ])
+      expect(logger.warn).not.toHaveBeenCalled()
+    })
+
+    it('should warn and build without a missing image', async () => {
+      mockImageResume('missing.png')
+
+      const result = await buildResumeFile(resumePath, { logger })
+
+      expect(result.outputs).toHaveLength(1)
+      expect(result.imagePath).toBe(path.join(tempDir, 'missing.png'))
+      expect(logger.warn).toHaveBeenCalledWith(
+        `Image not found: ${path.join(tempDir, 'missing.png')} Building without the profile image.`
+      )
+    })
+
+    it('should not load the image when no layout shows it', async () => {
+      fs.copyFileSync(
+        getFixture(__dirname, 'avatar.png'),
+        path.join(tempDir, 'avatar.png')
+      )
+      mockImageResume('avatar.png', [
+        { engine: 'markdown', advanced: { showImage: false } },
+      ])
+
+      const result = await buildResumeFile(resumePath, { logger })
+
+      expect(result.imagePath).toBe(path.join(tempDir, 'avatar.png'))
+      expect(listImages(tempDir)).toEqual([])
+    })
+
+    it('should download a remote image', async () => {
+      const png = fs.readFileSync(getFixture(__dirname, 'avatar.png'))
+      vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response(png)))
+      mockImageResume('https://example.com/avatar.png')
+
+      try {
+        const result = await buildResumeFile(resumePath, { logger })
+
+        expect(result.imagePath).toBeUndefined()
+        expect(listImages(tempDir)).toHaveLength(1)
+      } finally {
+        vi.unstubAllGlobals()
+      }
+    })
   })
 
   it('should warn when a layout accent color has low contrast on white', async () => {

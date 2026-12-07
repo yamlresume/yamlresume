@@ -31,5 +31,5 @@ export {
   ModerncvClassicLatexRenderer,
 } from './latex'
 export { MarkdownRenderer } from './markdown'
-export { getResumeRenderer } from './resume'
+export { getResumeRenderer, type RendererOptions } from './resume'
 export { JakeTypstRenderer, TypstRenderer } from './typst'

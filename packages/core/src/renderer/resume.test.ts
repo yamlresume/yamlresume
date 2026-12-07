@@ -201,3 +201,21 @@ describe(getResumeRenderer, () => {
     )
   })
 })
+
+describe('getResumeRenderer assets', () => {
+  it('should pass the loaded assets to the renderer', () => {
+    const image = {
+      path: 'image.png',
+      data: new Uint8Array([1]),
+      mimeType: 'image/png' as const,
+      width: 1,
+      height: 1,
+    }
+
+    expect(getResumeRenderer(DEFAULT_RESUME, 0).assets).toEqual({})
+    expect(
+      getResumeRenderer(DEFAULT_RESUME, 0, undefined, { assets: { image } })
+        .assets
+    ).toEqual({ image })
+  })
+})
