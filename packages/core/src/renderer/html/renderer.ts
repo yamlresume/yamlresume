@@ -32,6 +32,7 @@ import { transformResume } from '@/preprocess'
 import { getTemplateTranslations } from '@/translations'
 import {
   escapeHtml,
+  imageAssetToDataUri,
   isEmptyValue,
   joinNonEmptyString,
   showIf,
@@ -255,8 +256,13 @@ ${this.getStyles()}
       '\n'
     )
 
+    const image = this.getImage()
+
     return joinNonEmptyString(
       [
+        image
+          ? `<img class="resume-image" src="${imageAssetToDataUri(image)}" alt="${name}">`
+          : '',
         showIfNotEmpty(name, `<h1 class="resume-name">${name}</h1>`),
         showIfNotEmpty(headline, `<p class="resume-headline">${headline}</p>`),
         showIfNotEmpty(
