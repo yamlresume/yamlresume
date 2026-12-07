@@ -24,11 +24,15 @@
 
 import { beforeEach, describe, expect, it } from 'vitest'
 
-import type { Resume } from '@/models'
+import type { ImageAsset, Resume } from '@/models'
 import { Renderer } from './base'
 
 // Create a concrete implementation for testing
 class TestRenderer extends Renderer {
+  image(): ImageAsset | undefined {
+    return this.getImage()
+  }
+
   renderPreamble(): string {
     return '\\documentclass{article}'
   }
@@ -143,5 +147,44 @@ describe('Renderer', () => {
       expect(emptyRenderer.renderSummary()).toBe('')
       expect(emptyRenderer.renderLocation()).toBe('')
     })
+  })
+})
+
+describe('Renderer.getImage', () => {
+  const image: ImageAsset = {
+    path: 'image.png',
+    data: new Uint8Array([1, 2, 3]),
+    mimeType: 'image/png',
+    width: 1,
+    height: 1,
+  }
+
+  it('should return undefined when no image is loaded', () => {
+    const renderer = new TestRenderer({ layouts: [] } as unknown as Resume, 0)
+
+    expect(renderer.assets).toEqual({})
+    expect(renderer.image()).toBeUndefined()
+  })
+
+  it('should return the loaded image unless showImage is false', () => {
+    const tests = [
+      { layouts: undefined, expected: image },
+      { layouts: [{ engine: 'html' }], expected: image },
+      {
+        layouts: [{ engine: 'html', advanced: { showImage: true } }],
+        expected: image,
+      },
+      {
+        layouts: [{ engine: 'html', advanced: { showImage: false } }],
+        expected: undefined,
+      },
+    ]
+
+    for (const { layouts, expected } of tests) {
+      const renderer = new TestRenderer({ layouts } as unknown as Resume, 0)
+      renderer.assets = { image }
+
+      expect(renderer.image()).toBe(expected)
+    }
   })
 })

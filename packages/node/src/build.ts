@@ -34,9 +34,11 @@ import {
   joinNonEmptyString,
   type Logger,
   type Resume,
+  type ResumeAssets,
   resolveLayoutAccentHex,
   YAMLResumeError,
 } from '@yamlresume/core'
+import { getLocalImagePath, loadResumeImage } from './image'
 import { readResumeFile } from './read'
 import {
   compileLaTeX,
@@ -86,6 +88,8 @@ export interface BuildFailure {
 export interface BuildResumeResult {
   outputs: string[]
   failures: BuildFailure[]
+  // Absolute path of the local profile image, if the resume references one.
+  imagePath?: string
 }
 
 /**
@@ -280,6 +284,7 @@ async function generateOutput(
   layoutIndex: number,
   outputFile: string,
   extension: string,
+  assets: ResumeAssets,
   logger?: Logger
 ): Promise<string> {
   const dir = path.dirname(outputFile)
@@ -287,7 +292,9 @@ async function generateOutput(
     fs.mkdirSync(dir, { recursive: true })
   }
 
-  const renderer = getResumeRenderer(resume, layoutIndex)
+  const renderer = getResumeRenderer(resume, layoutIndex, undefined, {
+    assets,
+  })
   const content = await renderer.render()
 
   try {
@@ -306,6 +313,77 @@ async function generateOutput(
   }
 
   return outputFile
+}
+
+/**
+ * Get `basics.image` when it is a non-empty string. Unvalidated resumes may
+ * hold any value there.
+ */
+function getResumeImage(resume: Resume): string | undefined {
+  const image: unknown = resume.content?.basics?.image
+
+  return typeof image === 'string' && image !== '' ? image : undefined
+}
+
+/**
+ * Get the local profile image file to watch for changes, if any.
+ *
+ * Remote images and paths that exist but are not files (e.g. a directory,
+ * which a watcher would watch recursively) are skipped.
+ */
+function getWatchedImagePath(
+  resume: Resume,
+  resumePath: string
+): string | undefined {
+  const image = getResumeImage(resume)
+  const imagePath = image && getLocalImagePath(image, resumePath)
+
+  if (
+    !imagePath ||
+    (fs.existsSync(imagePath) && !fs.statSync(imagePath).isFile())
+  ) {
+    return undefined
+  }
+
+  return imagePath
+}
+
+/**
+ * Load the external assets used by the layouts being built.
+ *
+ * A missing or broken profile image must not fail the build, so errors are
+ * logged as warnings and the resume is built without the image.
+ *
+ * @param resume - The resume being built.
+ * @param resumePath - The source resume file path.
+ * @param outputDir - Directory the generated files are written to.
+ * @param logger - Optional logger for warnings.
+ * @returns The loaded assets.
+ */
+async function loadBuildAssets(
+  resume: Resume,
+  resumePath: string,
+  outputDir: string,
+  logger?: Logger
+): Promise<ResumeAssets> {
+  const image = getResumeImage(resume)
+  const showImage = resume.layouts?.some(
+    (layout) => layout.advanced?.showImage !== false
+  )
+
+  if (!image || !showImage) return {}
+
+  try {
+    return { image: await loadResumeImage(image, resumePath, outputDir) }
+  } catch (error) {
+    logger?.warn(
+      joinNonEmptyString(
+        [getErrorMessage(error), 'Building without the profile image.'],
+        ' '
+      )
+    )
+    return {}
+  }
 }
 
 /**
@@ -447,6 +525,12 @@ export async function buildResumeFile(
   )
   const outputs: string[] = []
   const failures: BuildFailure[] = []
+  const assets = await loadBuildAssets(
+    resume,
+    resumePath,
+    options.output ?? path.dirname(resumePath),
+    logger
+  )
 
   // Best effort: a layout that fails must not stop the remaining layouts. A
   // missing TeX engine, for example, should still leave the HTML, DOCX, and
@@ -458,6 +542,7 @@ export async function buildResumeFile(
         output.layoutIndex,
         output.sourcePath,
         output.sourceExtension,
+        assets,
         logger
       )
       outputs.push(output.sourcePath)
@@ -495,5 +580,7 @@ export async function buildResumeFile(
     }
   }
 
-  return { outputs, failures }
+  const imagePath = getWatchedImagePath(resume, resumePath)
+
+  return { outputs, failures, ...(imagePath ? { imagePath } : {}) }
 }
