@@ -767,6 +767,31 @@ describe('ModerncvBase', () => {
       expect(result).toContain(`{\\url{${url}}}`)
       expect(result).toContain(`\\textbf{Keywords}: ${keywords.join(', ')}`)
     })
+
+    it('should separate consecutive paragraphs and keywords with \\endgraf', () => {
+      resume.content.work = [
+        {
+          name: 'PPResume',
+          position: 'Software Engineer',
+          startDate: 'Dec 1, 2022',
+          endDate: '',
+          url: 'https://ppresume.com',
+          summary:
+            'Developed and implemented efficient and scalable code.\n\n\nCreated reusable React components.',
+          keywords: ['Scalability', 'Growth'],
+        },
+      ]
+
+      renderer = new ModerncvBankingLatexRenderer(
+        resume,
+        findLayoutIndex(resume, 'latex')
+      )
+      const result = renderer.renderWork()
+
+      expect(result).toContain(
+        'Developed and implemented efficient and scalable code.\n\\endgraf\nCreated reusable React components.\n\\endgraf\n\\textbf{Keywords}: Scalability, Growth'
+      )
+    })
   })
 
   describe('renderLanguages', () => {
@@ -1013,6 +1038,30 @@ describe('ModerncvBase', () => {
       expect(result).toContain(`{${name}}`)
       expect(result).toContain(`{\\url{${url}}}`)
       expect(result).toContain(`\\textbf{Keywords}: ${keywords.join(', ')}`)
+    })
+
+    it('should separate consecutive project summary paragraphs and keywords with \\endgraf', () => {
+      resume.content.projects = [
+        {
+          name: 'YAMLResume',
+          description: 'Resume compiler',
+          startDate: 'Jan 1, 2023',
+          endDate: 'Dec 31, 2023',
+          url: 'https://yamlresume.dev',
+          summary: 'First project paragraph.\n\nSecond project paragraph.',
+          keywords: ['LaTeX', 'TypeScript'],
+        },
+      ]
+
+      renderer = new ModerncvBankingLatexRenderer(
+        resume,
+        findLayoutIndex(resume, 'latex')
+      )
+      const result = renderer.renderProjects()
+
+      expect(result).toContain(
+        'First project paragraph.\n\\endgraf\nSecond project paragraph.\n\\endgraf\n\\textbf{Keywords}: LaTeX, TypeScript'
+      )
     })
   })
 

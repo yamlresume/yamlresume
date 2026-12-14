@@ -629,6 +629,25 @@ describe('JakeTypstRenderer', () => {
       expect(result).toContain('#strong[Keywords]: JavaScript')
     })
 
+    it('should separate paragraph summary and keywords into distinct paragraphs', () => {
+      resume.content.work = [
+        {
+          name: 'PPResume',
+          position: 'Software Engineer',
+          startDate: 'Dec 1, 2022',
+          endDate: '',
+          summary: 'First paragraph.\n\nSecond paragraph.',
+          keywords: ['Scalability', 'Growth'],
+        } as never,
+      ]
+      renderer = new JakeTypstRenderer(resume, 0)
+      const result = renderer.renderWork()
+
+      expect(result).toContain(
+        'First paragraph\\.\n\nSecond paragraph\\.\n\n#strong[Keywords]: Scalability, Growth'
+      )
+    })
+
     it('should pad the keywords line when there is no summary', () => {
       resume.content.work = [
         {
