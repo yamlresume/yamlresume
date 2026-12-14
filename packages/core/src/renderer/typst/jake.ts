@@ -467,7 +467,7 @@ ${education
             `#strong[${terms.courses}]${colon}${courses}`
           ),
         ],
-        '\n'
+        '\n\n'
       )
 
       return joinNonEmptyString(
@@ -521,7 +521,7 @@ ${work
             `#strong[${terms.keywords}]${colon}${keywords}`
           ),
         ],
-        '\n'
+        '\n\n'
       )
 
       return joinNonEmptyString(
@@ -787,7 +787,7 @@ ${projects
             `#strong[${terms.keywords}]${colon}${keywords}`
           ),
         ],
-        '\n'
+        '\n\n'
       )
 
       return joinNonEmptyString(

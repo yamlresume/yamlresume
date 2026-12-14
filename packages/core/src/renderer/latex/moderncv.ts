@@ -426,7 +426,7 @@ ${education
                 `\\textbf{${terms.courses}}${colon}${courses}`
               ),
             ],
-            '\n'
+            '\n\\endgraf\n'
           )}`
         )}}`
   )
@@ -478,7 +478,7 @@ ${work
                 `\\textbf{${terms.keywords}}${colon}${keywords}`
               ),
             ],
-            '\n'
+            '\n\\endgraf\n'
           )}`
         )}}`
     }
@@ -765,7 +765,7 @@ ${projects
                 `\\textbf{${terms.keywords}}${colon}${keywords}`
               ),
             ],
-            '\n'
+            '\n\\endgraf\n'
           )}`
         )}}`
   )

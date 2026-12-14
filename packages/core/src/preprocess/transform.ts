@@ -61,21 +61,12 @@ import {
  */
 export type EscapeFunc = (input: string, field?: string) => string
 
-/**
- * Replaces consecutive blank lines with a single LaTeX comment character (`%`).
- *
- * Useful for preventing LaTeX errors in environments sensitive to blank lines.
- *
- * @param content - The input string content.
- * @returns The processed string with blank lines replaced.
- */
-export function replaceBlankLinesWithPercent(content: string): string {
-  // if content only contains a newline character, we return an empty string
+export function replaceBlankLinesWithEndgraf(content: string): string {
   if (content === '\n') {
     return ''
   }
 
-  return content.replace(/(^[ \t]*\n)/gm, '%\n')
+  return content.replace(/(?:^[ \t]*\n)+/gm, '\\endgraf\n')
 }
 
 /**
@@ -718,7 +709,7 @@ export function transformSummary(
     case 'latex':
       codeGenerator = new LatexCodeGenerator()
       processOutput = (output: string) =>
-        replaceBlankLinesWithPercent(output.trim())
+        replaceBlankLinesWithEndgraf(output.trim())
       break
     case 'typst':
       codeGenerator = new TypstCodeGenerator()

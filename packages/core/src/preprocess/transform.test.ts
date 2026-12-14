@@ -54,7 +54,7 @@ import { escapeHtml, escapeLatexText, escapeLatexValue } from '@/utils'
 import {
   normalizedResumeContent,
   normalizeResumeContentSections,
-  replaceBlankLinesWithPercent,
+  replaceBlankLinesWithEndgraf,
   transformDate,
   transformEducationCourses,
   transformEducationDegreeAreaAndScore,
@@ -81,8 +81,8 @@ function testOverAllLocaleLanguages(
   }
 }
 
-describe(replaceBlankLinesWithPercent, () => {
-  it('should replace blank lines with percent sign %', () => {
+describe(replaceBlankLinesWithEndgraf, () => {
+  it('should replace blank lines with \\endgraf', () => {
     const tests = [
       {
         content: '',
@@ -94,28 +94,28 @@ describe(replaceBlankLinesWithPercent, () => {
       },
       {
         content: 'a\n\nb',
-        expected: 'a\n%\nb',
+        expected: 'a\n\\endgraf\nb',
       },
       {
         content: 'a\n\n\nb',
-        expected: 'a\n%\n%\nb',
+        expected: 'a\n\\endgraf\nb',
       },
       {
         content: 'a\n\t\t\n\nb',
-        expected: 'a\n%\n%\nb',
+        expected: 'a\n\\endgraf\nb',
       },
       {
         content: 'a\n    \t\n\nb',
-        expected: 'a\n%\n%\nb',
+        expected: 'a\n\\endgraf\nb',
       },
       {
         content: 'a\n\n\n\n\nb',
-        expected: 'a\n%\n%\n%\n%\nb',
+        expected: 'a\n\\endgraf\nb',
       },
     ]
 
     for (const { content, expected } of tests) {
-      expect(replaceBlankLinesWithPercent(content)).toEqual(expected)
+      expect(replaceBlankLinesWithEndgraf(content)).toEqual(expected)
     }
   })
 })
@@ -876,7 +876,7 @@ describe(transformSummary, () => {
       .trim()
 
     expect(resume.content.basics.computed?.summary).toEqual(
-      replaceBlankLinesWithPercent(expected)
+      replaceBlankLinesWithEndgraf(expected)
     )
 
     for (const section of [
@@ -890,10 +890,26 @@ describe(transformSummary, () => {
     ]) {
       resume.content[section].forEach((_, index: number) => {
         expect(resume.content[section][index].computed?.summary).toEqual(
-          replaceBlankLinesWithPercent(expected)
+          replaceBlankLinesWithEndgraf(expected)
         )
       })
     }
+  })
+
+  it('should separate consecutive summary paragraphs with \\endgraf in tex', () => {
+    const resume = cloneDeep(FILLED_RESUME)
+    const summary =
+      'Developed and implemented efficient code.\n\n\nCreated reusable React components.'
+
+    resume.content.basics.summary = summary
+    resume.content.work[0].summary = summary
+
+    transformSummary(resume, latexLayoutIndex, new MarkdownParser())
+
+    const expected =
+      'Developed and implemented efficient code.\n\\endgraf\nCreated reusable React components.'
+    expect(resume.content.basics.computed?.summary).toEqual(expected)
+    expect(resume.content.work[0].computed?.summary).toEqual(expected)
   })
 
   it('should transform summary to empty string if it is empty', () => {
@@ -954,7 +970,7 @@ describe(transformSummary, () => {
       .trim()
 
     expect(resume.content.basics.computed?.summary).toEqual(
-      replaceBlankLinesWithPercent(expected)
+      replaceBlankLinesWithEndgraf(expected)
     )
   })
 

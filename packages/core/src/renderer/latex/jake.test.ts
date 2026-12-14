@@ -611,6 +611,28 @@ describe('JakeLatexRenderer', () => {
         '\\url{https://example.com/~user/a\\%20b\\#frag\\&x=1\\_y}'
       )
     })
+
+    it('should separate consecutive paragraphs and keywords with \\endgraf', () => {
+      resume.content.work = [
+        {
+          name: 'PPResume',
+          position: 'Software Engineer',
+          startDate: 'Dec 1, 2022',
+          endDate: '',
+          url: 'https://ppresume.com',
+          summary:
+            'Developed and implemented efficient and scalable code.\n\n\nCreated reusable React components.',
+          keywords: ['Scalability', 'Growth'],
+        },
+      ]
+
+      renderer = new JakeLatexRenderer(resume, findLayoutIndex(resume, 'latex'))
+      const result = renderer.renderWork()
+
+      expect(result).toContain(
+        'Developed and implemented efficient and scalable code.\n\\endgraf\nCreated reusable React components.\n\\endgraf\n\\textbf{Keywords}: Scalability, Growth'
+      )
+    })
   })
 
   describe('renderLanguages', () => {

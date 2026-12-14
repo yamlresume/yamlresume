@@ -419,7 +419,7 @@ ${joinNonEmptyString(
     showIfNotEmpty(summary, `${summary}`),
     showIfNotEmpty(courses, `\\textbf{${terms.courses}}${colon}${courses}`),
   ],
-  '\n'
+  '\n\\endgraf\n'
 )}
 \\end{adjustwidth}`
           ),
@@ -472,7 +472,7 @@ ${joinNonEmptyString(
     showIfNotEmpty(summary, `${summary}`),
     showIfNotEmpty(keywords, `\\textbf{${terms.keywords}}${colon}${keywords}`),
   ],
-  '\n'
+  '\n\\endgraf\n'
 )}
 \\end{adjustwidth}`
           ),
@@ -754,7 +754,7 @@ ${joinNonEmptyString(
     showIfNotEmpty(summary, `${summary}`),
     showIfNotEmpty(keywords, `\\textbf{${terms.keywords}}${colon}${keywords}`),
   ],
-  '\n'
+  '\n\\endgraf\n'
 )}
 \\end{adjustwidth}`
           ),
