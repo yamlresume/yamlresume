@@ -146,7 +146,7 @@ describe(downloadResume, () => {
 
     await downloadResume(mockResume, 0)
 
-    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0)
+    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0, undefined, {})
     expect(renderMock).toHaveBeenCalled()
     expect(mockCreateObjectURL).toHaveBeenCalled()
     expect(createElementSpy).toHaveBeenCalledWith('a')
@@ -274,7 +274,7 @@ describe(copyResumeToClipboard, () => {
 
     copyResumeToClipboard(mockResume, 0)
 
-    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0)
+    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0, undefined, {})
     expect(renderMock).toHaveBeenCalled()
     expect(writeTextMock).toHaveBeenCalledWith('content to copy')
   })
@@ -378,7 +378,7 @@ describe(printResume, () => {
 
     printResume(mockResume, 0)
 
-    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0)
+    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0, undefined, {})
     expect(createElementSpy).toHaveBeenCalledWith('iframe')
     expect(appendChildMock).toHaveBeenCalledWith(iframeMock)
     expect(iframeMock.contentWindow.document.open).toHaveBeenCalled()
@@ -495,7 +495,7 @@ describe(openResumeInNewTab, () => {
 
     openResumeInNewTab(mockResume, 0)
 
-    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0)
+    expect(getResumeRenderer).toHaveBeenCalledWith(mockResume, 0, undefined, {})
     expect(mockCreateObjectURL).toHaveBeenCalled()
     expect(mockOpen).toHaveBeenCalledWith('blob:url', '_blank')
   })

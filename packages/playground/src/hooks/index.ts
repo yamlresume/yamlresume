@@ -22,6 +22,7 @@
  * IN THE SOFTWARE.
  */
 
+export { useResumeAssets } from './useResumeAssets'
 export {
   type UseResumeRendererProps,
   useResumeRenderer,

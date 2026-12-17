@@ -39,6 +39,7 @@ import {
   ToolbarSeparator,
 } from '@/components'
 import { ICON_SIZES, ICON_STROKES } from '@/constants'
+import { useResumeAssets } from '@/hooks'
 import type { PlaygroundTooltipMessages } from '@/messages'
 import {
   copyResumeToClipboard,
@@ -99,22 +100,23 @@ export function PreviewPanel({
   }, [resume?.layouts])
 
   const basename = getBasename(filename, true) || 'resume'
+  const assets = useResumeAssets(resume)
 
   const handleCopy = useCallback(() => {
-    copyResumeToClipboard(resume, activeLayoutIndex)
-  }, [resume, activeLayoutIndex])
+    copyResumeToClipboard(resume, activeLayoutIndex, { assets })
+  }, [resume, activeLayoutIndex, assets])
 
   const handlePrint = useCallback(() => {
-    printResume(resume, activeLayoutIndex)
-  }, [resume, activeLayoutIndex])
+    printResume(resume, activeLayoutIndex, { assets })
+  }, [resume, activeLayoutIndex, assets])
 
   const handleOpenInNewTab = useCallback(() => {
-    openResumeInNewTab(resume, activeLayoutIndex)
-  }, [resume, activeLayoutIndex])
+    openResumeInNewTab(resume, activeLayoutIndex, { assets })
+  }, [resume, activeLayoutIndex, assets])
 
   const handleDownload = useCallback(() => {
-    downloadResume(resume, activeLayoutIndex)
-  }, [resume, activeLayoutIndex])
+    downloadResume(resume, activeLayoutIndex, { assets })
+  }, [resume, activeLayoutIndex, assets])
 
   if (validLayouts.length === 0) {
     return (
@@ -167,7 +169,11 @@ export function PreviewPanel({
         </div>
       </PanelToolbar>
       <PanelContent>
-        <ResumeViewer resume={resume} layoutIndex={activeLayoutIndex} />
+        <ResumeViewer
+          resume={resume}
+          layoutIndex={activeLayoutIndex}
+          assets={assets}
+        />
       </PanelContent>
     </Panel>
   )

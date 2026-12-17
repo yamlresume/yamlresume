@@ -25,6 +25,7 @@
 import {
   getResumeRenderer,
   type LayoutEngine,
+  type RendererOptions,
   type Resume,
 } from '@yamlresume/core'
 
@@ -74,10 +75,12 @@ export const getExtension = (engine: LayoutEngine): string => {
  *
  * @param resume - The resume object.
  * @param layoutIndex - The index of the layout to download.
+ * @param options - Renderer options such as loaded assets.
  */
 export const downloadResume = async (
   resume: Resume | null,
-  layoutIndex: number
+  layoutIndex: number,
+  options: RendererOptions = {}
 ) => {
   try {
     const layouts = resume?.layouts
@@ -86,7 +89,7 @@ export const downloadResume = async (
       return
     }
 
-    const renderer = getResumeRenderer(resume, layoutIndex)
+    const renderer = getResumeRenderer(resume, layoutIndex, undefined, options)
     const renderResult = renderer.render()
     const layout = layouts[layoutIndex]
     const extension = getExtension(layout.engine)
@@ -118,10 +121,12 @@ export const downloadResume = async (
  *
  * @param resume - The resume object.
  * @param layoutIndex - The index of the layout to copy.
+ * @param options - Renderer options such as loaded assets.
  */
 export const copyResumeToClipboard = (
   resume: Resume | null,
-  layoutIndex: number
+  layoutIndex: number,
+  options: RendererOptions = {}
 ): Promise<void> => {
   try {
     const layouts = resume?.layouts
@@ -130,7 +135,7 @@ export const copyResumeToClipboard = (
       return Promise.resolve()
     }
 
-    const renderer = getResumeRenderer(resume, layoutIndex)
+    const renderer = getResumeRenderer(resume, layoutIndex, undefined, options)
     const content = renderer.render()
     if (typeof content !== 'string') {
       console.warn('Copy to clipboard is not supported for binary layouts')
@@ -149,8 +154,13 @@ export const copyResumeToClipboard = (
  *
  * @param resume - The resume object.
  * @param layoutIndex - The index of the layout to print.
+ * @param options - Renderer options such as loaded assets.
  */
-export const printResume = (resume: Resume | null, layoutIndex: number) => {
+export const printResume = (
+  resume: Resume | null,
+  layoutIndex: number,
+  options: RendererOptions = {}
+) => {
   try {
     const layouts = resume?.layouts
     if (!resume || !layouts?.[layoutIndex]) {
@@ -164,7 +174,7 @@ export const printResume = (resume: Resume | null, layoutIndex: number) => {
       return
     }
 
-    const renderer = getResumeRenderer(resume, layoutIndex)
+    const renderer = getResumeRenderer(resume, layoutIndex, undefined, options)
     const content = renderer.render()
     if (typeof content !== 'string') {
       console.warn('Printing is only supported for string-based layouts')
@@ -201,10 +211,12 @@ export const printResume = (resume: Resume | null, layoutIndex: number) => {
  *
  * @param resume - The resume object.
  * @param layoutIndex - The index of the layout to open.
+ * @param options - Renderer options such as loaded assets.
  */
 export const openResumeInNewTab = (
   resume: Resume | null,
-  layoutIndex: number
+  layoutIndex: number,
+  options: RendererOptions = {}
 ) => {
   try {
     const layouts = resume?.layouts
@@ -219,7 +231,7 @@ export const openResumeInNewTab = (
       return
     }
 
-    const renderer = getResumeRenderer(resume, layoutIndex)
+    const renderer = getResumeRenderer(resume, layoutIndex, undefined, options)
     const content = renderer.render()
     if (typeof content !== 'string') {
       console.warn('Open in new tab is only supported for string-based layouts')

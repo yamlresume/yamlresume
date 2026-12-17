@@ -26,6 +26,7 @@ import {
   getResumeRenderer,
   type LayoutEngine,
   type Resume,
+  type ResumeAssets,
 } from '@yamlresume/core'
 import { useEffect, useState } from 'react'
 
@@ -36,10 +37,12 @@ import { useEffect, useState } from 'react'
  *   Pass `null` when the resume is not yet available or parsing failed.
  * @property {number} layoutIndex - The index of the layout to use for rendering.
  *   Must be a valid index within the `resume.layouts` array.
+ * @property {ResumeAssets} [assets] - Loaded assets such as the profile image.
  */
 export interface UseResumeRendererProps {
   resume: Resume | null
   layoutIndex: number
+  assets?: ResumeAssets
 }
 
 /**
@@ -78,6 +81,7 @@ export interface UseResumeRendererProps {
 export function useResumeRenderer({
   resume,
   layoutIndex,
+  assets,
 }: UseResumeRendererProps) {
   const [renderedContent, setRenderedContent] = useState<string>('')
   const [binaryContent, setBinaryContent] = useState<Uint8Array | null>(null)
@@ -103,7 +107,9 @@ export function useResumeRenderer({
       const currentEngine = layout.engine
       setEngine(currentEngine)
 
-      const renderer = getResumeRenderer(resume, layoutIndex)
+      const renderer = getResumeRenderer(resume, layoutIndex, undefined, {
+        assets,
+      })
       const result = renderer.render()
 
       if (typeof result === 'string') {
@@ -135,7 +141,7 @@ export function useResumeRenderer({
     } catch (e) {
       setError(`Render Error: ${e instanceof Error ? e.message : String(e)}`)
     }
-  }, [resume, layoutIndex])
+  }, [resume, layoutIndex, assets])
 
   return {
     renderedContent,

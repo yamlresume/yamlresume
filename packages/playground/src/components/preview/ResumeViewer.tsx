@@ -22,7 +22,7 @@
  * IN THE SOFTWARE.
  */
 
-import type { Resume } from '@yamlresume/core'
+import type { Resume, ResumeAssets } from '@yamlresume/core'
 import clsx from 'clsx'
 import { useResumeRenderer } from '../../hooks'
 import { CodeViewer } from './CodeViewer'
@@ -37,6 +37,8 @@ export interface ResumeViewerProps {
   resume: Resume | null
   /** The index of the layout to use for rendering. */
   layoutIndex: number
+  /** Loaded assets such as the profile image. */
+  assets?: ResumeAssets
 }
 
 /**
@@ -46,10 +48,15 @@ export interface ResumeViewerProps {
  * @param props - The props for the ResumeViewer component.
  * @returns The rendered ResumeViewer component.
  */
-export function ResumeViewer({ resume, layoutIndex }: ResumeViewerProps) {
+export function ResumeViewer({
+  resume,
+  layoutIndex,
+  assets,
+}: ResumeViewerProps) {
   const { renderedContent, binaryContent, engine, error } = useResumeRenderer({
     resume,
     layoutIndex,
+    assets,
   })
 
   if (error) {

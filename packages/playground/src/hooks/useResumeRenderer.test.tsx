@@ -66,6 +66,17 @@ describe('useResumeRenderer', () => {
     expect(result.current.error).toBeNull()
   })
 
+  it('passes loaded assets to the renderer', () => {
+    const assets = {}
+    renderHook(() =>
+      useResumeRenderer({ resume: validResume, layoutIndex: 0, assets })
+    )
+
+    expect(getResumeRenderer).toHaveBeenCalledWith(validResume, 0, undefined, {
+      assets,
+    })
+  })
+
   it('handles markdown engine', () => {
     const { result } = renderHook(() =>
       useResumeRenderer({ resume: validResume, layoutIndex: 1 })

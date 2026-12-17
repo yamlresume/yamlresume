@@ -128,7 +128,9 @@ describe(PreviewPanel, () => {
 
     fireEvent.click(screen.getByTitle('Download'))
     fireEvent.click(screen.getByTitle('Download'))
-    expect(downloadResume).toHaveBeenCalledWith(resumeWithLayouts, 0)
+    expect(downloadResume).toHaveBeenCalledWith(resumeWithLayouts, 0, {
+      assets: {},
+    })
   })
 
   it('handles toolbar actions (Copy, Print, Open in New Tab)', async () => {
@@ -145,18 +147,24 @@ describe(PreviewPanel, () => {
 
     // Copy
     fireEvent.click(screen.getByTitle('Copy'))
-    expect(copyResumeToClipboard).toHaveBeenCalledWith(resumeWithLayouts, 0)
+    expect(copyResumeToClipboard).toHaveBeenCalledWith(resumeWithLayouts, 0, {
+      assets: {},
+    })
     await waitFor(() => {
       expect(container.querySelector('.tabler-icon-check')).toBeDefined()
     })
 
     // Print (only visible for HTML)
     fireEvent.click(screen.getByTitle('Print'))
-    expect(printResume).toHaveBeenCalledWith(resumeWithLayouts, 0)
+    expect(printResume).toHaveBeenCalledWith(resumeWithLayouts, 0, {
+      assets: {},
+    })
 
     // Open in New Tab (only visible for HTML)
     fireEvent.click(screen.getByTitle('Open in New Tab'))
-    expect(openResumeInNewTab).toHaveBeenCalledWith(resumeWithLayouts, 0)
+    expect(openResumeInNewTab).toHaveBeenCalledWith(resumeWithLayouts, 0, {
+      assets: {},
+    })
   })
 
   it('shows no layouts message when empty', () => {
