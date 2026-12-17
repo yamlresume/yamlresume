@@ -25,9 +25,17 @@
 import { cloneDeep } from 'lodash-es'
 import { beforeEach, describe, expect, it } from 'vitest'
 
-import { FILLED_RESUME, type Resume } from '@/models'
+import { FILLED_RESUME, type ImageAsset, type Resume } from '@/models'
 import { findLayoutIndex } from '../test-utils'
 import { JakeLatexRenderer } from './jake'
+
+const image: ImageAsset = {
+  path: 'image-0123abcd.png',
+  data: new Uint8Array([1]),
+  mimeType: 'image/png',
+  width: 4,
+  height: 3,
+}
 
 describe('JakeLatexRenderer', () => {
   let resume: Resume
@@ -362,6 +370,34 @@ describe('JakeLatexRenderer', () => {
       expect(result).toContain('pdfauthor={')
       expect(result).toContain('pdfsubject={')
       expect(result).toContain('pdfkeywords={')
+    })
+  })
+
+  describe('profile image', () => {
+    it('should render the image above the name and load graphicx', () => {
+      resume.content.basics.name = 'John Doe'
+      renderer = new JakeLatexRenderer(resume, findLayoutIndex(resume, 'latex'))
+      renderer.assets = { image }
+
+      expect(renderer.renderPreamble()).toContain('\\usepackage{graphicx}')
+      expect(renderer.renderBasics()).toMatch(
+        /^\\includegraphics\[height=64pt\]\{image-0123abcd\.png\}\n\n\\textbf/
+      )
+    })
+
+    it('should not render the image when showImage is false', () => {
+      const layout = resume.layouts?.[findLayoutIndex(resume, 'latex')]
+      if (layout?.engine !== 'latex') throw new Error('latex layout expected')
+      layout.advanced = { ...layout.advanced, showImage: false }
+      renderer = new JakeLatexRenderer(resume, findLayoutIndex(resume, 'latex'))
+      renderer.assets = { image }
+
+      expect(renderer.render()).not.toContain('graphicx')
+      expect(renderer.render()).not.toContain('\\includegraphics')
+    })
+
+    it('should not load graphicx without an image', () => {
+      expect(renderer.render()).not.toContain('graphicx')
     })
   })
 
