@@ -36,6 +36,7 @@ import {
   DEFAULT_FONT_SIZE,
   DEFAULT_LINE_SPACING,
   HEADLINE_FONT_SIZE,
+  IMAGE_HEIGHT,
   LINE_SPACING_MAP,
   LINK_UNDERLINE_GAP,
   LINK_UNDERLINE_STROKE,
@@ -316,8 +317,11 @@ class JakeTypstRenderer extends TypstRenderer {
       return ''
     }
 
+    const image = this.getImage()
+
     return joinNonEmptyString(
       [
+        image ? `#image("${image.path}", height: ${IMAGE_HEIGHT})` : '',
         `#text(size: ${NAME_FONT_SIZE}, weight: "bold")[#smallcaps[${name}]] #v(${NAME_BOTTOM_GAP})`,
         showIfNotEmpty(
           headline,
