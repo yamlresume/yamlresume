@@ -26,7 +26,7 @@ import { get } from 'lodash-es'
 
 import type { Parser } from '@/compiler'
 import { MarkdownParser } from '@/compiler'
-import type { Resume } from '@/models'
+import type { Resume, ResumeAssets } from '@/models'
 import { CalmDocxRenderer } from './docx'
 import { HtmlRenderer } from './html'
 import {
@@ -54,17 +54,38 @@ const TYPST_RESUME_RENDERER_MAP = {
 }
 
 /**
+ * Options for creating a resume renderer.
+ */
+export interface RendererOptions {
+  /** External assets, such as the profile image, loaded by the caller. */
+  assets?: ResumeAssets
+}
+
+/**
  * Get the appropriate resume renderer based on the provided resume layout.
  *
  * @param {number} layoutIndex - The index of the layout to use.
  * @param {Parser} summaryParser - The parser instance for the summary field.
  * Default to `MarkdownParser` if not provided.
+ * @param {RendererOptions} options - Optional renderer options, such as the
+ * loaded profile image.
  * @returns {Renderer} The renderer instance for the specified template.
  */
 export function getResumeRenderer(
   resume: Resume,
   layoutIndex: number,
-  summaryParser: Parser = new MarkdownParser()
+  summaryParser: Parser = new MarkdownParser(),
+  options: RendererOptions = {}
+) {
+  const renderer = createResumeRenderer(resume, layoutIndex, summaryParser)
+  renderer.assets = options.assets ?? {}
+  return renderer
+}
+
+function createResumeRenderer(
+  resume: Resume,
+  layoutIndex: number,
+  summaryParser: Parser
 ) {
   const layout = resume.layouts?.[layoutIndex]
 

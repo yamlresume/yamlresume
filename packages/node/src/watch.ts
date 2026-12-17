@@ -57,16 +57,24 @@ export function watchResumeFile(
   // alive across bad states anyway.
   const build = async () => {
     try {
-      const { outputs, failures } = await buildResumeFile(resumePath, {
-        pdf,
-        validate,
-        output,
-        timeout,
-        engines,
-        logger,
-      })
+      const { outputs, failures, imagePath } = await buildResumeFile(
+        resumePath,
+        {
+          pdf,
+          validate,
+          output,
+          timeout,
+          engines,
+          logger,
+        }
+      )
 
       logBuildFailures(failures, outputs, logger)
+
+      // rebuild when the local profile image changes, too
+      if (imagePath) {
+        watcher.add(imagePath)
+      }
     } catch (error) {
       logger?.error(getErrorMessage(error))
     }
@@ -74,11 +82,6 @@ export function watchResumeFile(
 
   // there should be only one build running at a time
   const exclusiveBuild = coalesce(build)
-
-  // initial build
-  exclusiveBuild()
-
-  logger?.start(`Watching file changes: ${resumePath}...`)
 
   // use chokidar for robust file watching that handles vim and other editors
   // properly.
@@ -102,6 +105,11 @@ export function watchResumeFile(
 
   // handle file additions (in case file gets recreated)
   watcher.on('add', () => exclusiveBuild())
+
+  // initial build
+  exclusiveBuild()
+
+  logger?.start(`Watching file changes: ${resumePath}...`)
 
   return watcher
 }

@@ -120,6 +120,33 @@ export const ErrorType = {
     maxSize: '',
     path: '',
   },
+  IMAGE_NOT_FOUND: {
+    code: 'IMAGE_NOT_FOUND',
+    errno: ErrorCategory.FILE | 0x08,
+    message: 'Image not found: {path}',
+    path: '',
+  },
+  IMAGE_FETCH_ERROR: {
+    code: 'IMAGE_FETCH_ERROR',
+    errno: ErrorCategory.FILE | 0x09,
+    message: 'Failed to fetch image {url}: {error}',
+    url: '',
+    error: '',
+  },
+  IMAGE_UNSUPPORTED: {
+    code: 'IMAGE_UNSUPPORTED',
+    errno: ErrorCategory.FILE | 0x0a,
+    message:
+      'Unsupported image: {path}. Only PNG and JPEG images are supported.',
+    path: '',
+  },
+  IMAGE_TOO_LARGE: {
+    code: 'IMAGE_TOO_LARGE',
+    errno: ErrorCategory.FILE | 0x0b,
+    message: 'Image exceeds the maximum size of {maxSize} MB: {path}',
+    maxSize: '',
+    path: '',
+  },
   // Format parsing errors (0x20 - 0x3F)
   INVALID_YAML: {
     code: 'INVALID_YAML',

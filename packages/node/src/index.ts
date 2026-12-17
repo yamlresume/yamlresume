@@ -34,6 +34,13 @@ export {
 } from './build'
 export { type GenerateResumeFileOptions, generateResumeFile } from './generate'
 export {
+  getLocalImagePath,
+  IMAGE_FETCH_TIMEOUT,
+  isRemoteImage,
+  loadResumeImage,
+  MAX_IMAGE_BYTES,
+} from './image'
+export {
   detectImageMediaType,
   extractImportInput,
   type ImportResumeFileOptions,

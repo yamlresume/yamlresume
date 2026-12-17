@@ -25,8 +25,10 @@
 import type {
   AccentColor,
   HexColor,
+  ImageAsset,
   OrderableSectionID,
   Resume,
+  ResumeAssets,
 } from '@/models'
 import { DEFAULT_SECTIONS_ORDER } from '@/models'
 import {
@@ -56,6 +58,8 @@ import {
 abstract class Renderer<T = string> {
   resume: Resume
   layoutIndex: number
+  /** External assets, such as the profile image, loaded by the caller. */
+  assets: ResumeAssets = {}
 
   /**
    * Constructor for the Renderer class.
@@ -73,6 +77,18 @@ abstract class Renderer<T = string> {
    */
   protected getThemeAccentColor(): AccentColor | HexColor | null | undefined {
     return getLayoutAccentColor(this.resume.layouts?.[this.layoutIndex])
+  }
+
+  /**
+   * The profile image to render, or `undefined` when there is no loaded image
+   * or the current layout sets `advanced.showImage` to `false`.
+   */
+  protected getImage(): ImageAsset | undefined {
+    const layout = this.resume.layouts?.[this.layoutIndex]
+
+    if (layout?.advanced?.showImage === false) return undefined
+
+    return this.assets.image
   }
 
   /**

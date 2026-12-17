@@ -22,6 +22,7 @@
  * IN THE SOFTWARE.
  */
 
+export type { ImageAsset, ImageMimeType, ResumeAssets } from './assets'
 export type {
   AwardItem,
   Awards,
