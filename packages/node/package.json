@@ -48,7 +48,7 @@
     "@yamlresume/ai": "workspace:*",
     "@yamlresume/core": "workspace:*",
     "@yamlresume/samples": "workspace:*",
-    "chokidar": "^5.0.0",
+    "chokidar": "^6.0.0",
     "coalescifn": "^1.0.0",
     "execa": "^10.0.1",
     "which": "^7.0.0",
