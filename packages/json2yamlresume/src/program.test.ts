@@ -37,7 +37,12 @@ import {
   vi,
 } from 'vitest'
 
-import { convertResumeAction, createProgram, inferOutputPath } from './program'
+import {
+  convertResumeAction,
+  createProgram,
+  inferOutputPath,
+  rebaseImagePath,
+} from './program'
 import type { JSONResume } from './types'
 
 // Mock dependencies
@@ -61,9 +66,12 @@ vi.mock('commander', () => {
   }
 })
 
-vi.mock('./converter', () => ({
-  convertJSONResumeToYAMLResume: vi.fn(),
-}))
+vi.mock('./converter', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('./converter')>()
+  return {
+    convertJSONResumeToYAMLResume: vi.fn(actual.convertJSONResumeToYAMLResume),
+  }
+})
 
 describe(inferOutputPath, () => {
   it('should return the correct output path', () => {
@@ -103,6 +111,24 @@ describe('program', () => {
       'Output YAMLResume file path'
     )
     expect(program.action).toHaveBeenCalledWith(convertResumeAction)
+  })
+})
+
+describe(rebaseImagePath, () => {
+  it('should rebase relative paths onto the output directory', () => {
+    expect(rebaseImagePath('me.jpg', '/a/in.yml', '/a/out.yml')).toBe('me.jpg')
+    expect(rebaseImagePath('img/me.jpg', '/a/in.yml', '/a/b/out.yml')).toBe(
+      '../img/me.jpg'
+    )
+  })
+
+  it('should keep urls and absolute paths', () => {
+    const absolute = path.resolve('/img/me.jpg')
+    const tests = ['https://example.com/me.jpg', absolute]
+
+    for (const image of tests) {
+      expect(rebaseImagePath(image, '/a/in.yml', '/b/out.yml')).toBe(image)
+    }
   })
 })
 
@@ -154,6 +180,19 @@ describe(convertResumeAction, () => {
       'Conversion completed successfully!'
     )
     expect(fs.existsSync(outputPath)).toBe(true)
+  })
+
+  it('should rebase the image path onto the output directory', async () => {
+    const inputPath = path.join(testDir, 'resume.json')
+    const outputPath = path.join(testDir, 'out', 'resume.yml')
+    fs.writeFileSync(
+      inputPath,
+      JSON.stringify({ basics: { name: 'A', image: 'me.jpg' } })
+    )
+
+    await convertResumeAction(inputPath, outputPath)
+
+    expect(fs.readFileSync(outputPath, 'utf-8')).toContain('image: ../me.jpg')
   })
 
   it('should convert JSON Resume to YAMLResume with non-json extension', async () => {

@@ -25,12 +25,22 @@
 import type { Sections } from './common'
 
 /**
+ * Defines advanced markdown configuration options.
+ */
+export type MarkdownAdvanced = {
+  /** Whether to show the profile image (`basics.image`) in the header. */
+  showImage?: boolean
+}
+
+/**
  * Markdown layout configuration.
  *
  * Keep it minimal for now; can be extended later.
  */
 export type MarkdownLayout = {
   engine: 'markdown'
+  /** Defines advanced markdown configuration options. */
+  advanced?: MarkdownAdvanced
   /** Defines section customization settings. */
   sections?: Sections
 }

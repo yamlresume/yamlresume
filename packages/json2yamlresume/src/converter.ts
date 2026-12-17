@@ -41,8 +41,11 @@ import type { JSONResume } from './types'
  */
 export function convertBasics(resume: JSONResume): Resume['content']['basics'] {
   const { basics = {} } = resume
+  const omitted = isEmptyString(basics.image ?? '')
+    ? ['location', 'profiles', 'image']
+    : ['location', 'profiles']
 
-  return mapKeys(omit(basics, ['location', 'profiles']), (_, key) =>
+  return mapKeys(omit(basics, omitted), (_, key) =>
     key === 'label' ? 'headline' : key
   ) as unknown as Resume['content']['basics']
 }

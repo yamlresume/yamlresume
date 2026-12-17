@@ -62,6 +62,8 @@ export type DocxAdvanced = {
    * macOS 14.
    */
   showIcons?: boolean
+  /** Whether to show the profile image (`basics.image`) in the header. */
+  showImage?: boolean
 }
 
 /**

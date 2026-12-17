@@ -200,7 +200,6 @@ equivalent, and some information cannot cross the boundary.
   `layouts[]`, which does not share these options.
 - **`settings`.** `pdf_title`, `current_date`, `bold_keywords` and render-command
   options describe a rendering run rather than resume data.
-- **The profile photo.** YAMLResume has no photo field.
 - **Custom header connections.** `custom_connections` with their Font Awesome
   icons have no slot in YAMLResume's header.
 - **Entry locations.** YAMLResume supports a header location but has no location

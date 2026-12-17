@@ -40,6 +40,7 @@ import {
   convertResumeAction,
   createProgram,
   inferOutputPath,
+  rebaseImagePath,
   reportIssues,
 } from './program'
 
@@ -158,6 +159,24 @@ describe(reportIssues, () => {
   })
 })
 
+describe(rebaseImagePath, () => {
+  it('should rebase relative paths onto the output directory', () => {
+    expect(rebaseImagePath('me.jpg', '/a/in.yml', '/a/out.yml')).toBe('me.jpg')
+    expect(rebaseImagePath('img/me.jpg', '/a/in.yml', '/a/b/out.yml')).toBe(
+      '../img/me.jpg'
+    )
+  })
+
+  it('should keep urls and absolute paths', () => {
+    const absolute = path.resolve('/img/me.jpg')
+    const tests = ['https://example.com/me.jpg', absolute]
+
+    for (const image of tests) {
+      expect(rebaseImagePath(image, '/a/in.yml', '/b/out.yml')).toBe(image)
+    }
+  })
+})
+
 describe(convertResumeAction, () => {
   let dir: string
   let inputPath: string
@@ -204,6 +223,24 @@ describe(convertResumeAction, () => {
 
     expect(code).toBe(0)
     expect(fs.existsSync(path.join(dir, 'resume.yml'))).toBe(true)
+  })
+
+  it('rebases the photo path onto the output directory', async () => {
+    fs.writeFileSync(
+      inputPath,
+      cleanSource.replace(
+        '  name: John Doe',
+        '  name: John Doe\n  photo: me.jpg'
+      ),
+      'utf8'
+    )
+    const nested = path.join(dir, 'nested', 'out.yml')
+
+    const code = await convertResumeAction(inputPath, nested)
+    const written = yaml.parse(fs.readFileSync(nested, 'utf8'))
+
+    expect(code).toBe(0)
+    expect(written.content.basics.image).toBe('../me.jpg')
   })
 
   it('creates a missing output directory', async () => {

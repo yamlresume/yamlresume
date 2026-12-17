@@ -29,11 +29,63 @@ import {
   getNullishTestCases,
   validateZodErrors,
 } from '../zod'
-import { BasicsItemSchema, BasicsSchema, HeadlineSchema } from './basics'
+import {
+  BasicsItemSchema,
+  BasicsSchema,
+  HeadlineSchema,
+  ImageSchema,
+} from './basics'
 
 describe('HeadlineSchema', () => {
   it('should have correct metadata', () => {
     expectSchemaMetadata(HeadlineSchema)
+  })
+})
+
+describe('ImageSchema', () => {
+  it('should have correct metadata', () => {
+    expectSchemaMetadata(ImageSchema)
+  })
+
+  it('should accept local paths and http(s) URLs', () => {
+    const tests = [
+      'avatar.png',
+      './images/avatar.jpg',
+      '../avatar.jpeg',
+      '/home/user/avatar.png',
+      'C:\\Users\\me\\avatar.png',
+      'http://example.com/avatar.png',
+      'https://avatars.githubusercontent.com/u/1234567?v=4',
+    ]
+
+    for (const image of tests) {
+      expect(ImageSchema.parse(image)).toBe(image)
+    }
+  })
+
+  it('should reject unsupported URL schemes and invalid lengths', () => {
+    const tests = [
+      {
+        image: 'ftp://example.com/avatar.png',
+        error: 'image should be a local path or an http(s) URL.',
+      },
+      {
+        image: 'data:image/png;base64,AAAA',
+        error: 'image should be a local path or an http(s) URL.',
+      },
+      {
+        image: '',
+        error: 'image should be 1 characters or more.',
+      },
+      {
+        image: 'a'.repeat(1025),
+        error: 'image should be 1024 characters or less.',
+      },
+    ]
+
+    for (const { image, error } of tests) {
+      validateZodErrors(ImageSchema, image, { errors: [error] })
+    }
   })
 })
 
@@ -46,6 +98,7 @@ describe('BasicsSchema', () => {
 
   const email = 'test@test.com'
   const headline = 'Headline'
+  const image = 'avatar.png'
   const phone = '+1234567890'
   const summary = 'This is a summary with some text.'
   const url = 'https://www.google.com'
@@ -62,6 +115,7 @@ describe('BasicsSchema', () => {
 
           email,
           headline,
+          image,
           phone,
           summary,
           url,

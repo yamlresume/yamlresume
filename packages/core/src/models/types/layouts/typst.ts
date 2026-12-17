@@ -45,6 +45,8 @@ export type TypstTypography = {
 export type TypstAdvanced = {
   /** Whether to show icons for links and profiles. */
   showIcons?: boolean
+  /** Whether to show the profile image (`basics.image`) in the header. */
+  showImage?: boolean
   /** Whether to show raw URLs or hide them behind reasonable text. */
   showUrls?: boolean
 }

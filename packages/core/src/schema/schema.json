@@ -66,6 +66,33 @@
                 }
               ]
             },
+            "image": {
+              "title": "[optional] Image",
+              "description": "A profile image (PNG or JPEG), either a path relative to the resume file or an http(s) URL or `null`.",
+              "examples": [
+                "avatar.png",
+                "images/profile.jpg",
+                "https://avatars.githubusercontent.com/u/1234567"
+              ],
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1024,
+                  "pattern": "^(?:[hH][tT][tT][pP][sS]?:\\/\\/|(?![a-zA-Z][a-zA-Z0-9+.-]+:))",
+                  "title": "[optional] Image",
+                  "description": "A profile image (PNG or JPEG), either a path relative to the resume file or an http(s) URL or `null`.",
+                  "examples": [
+                    "avatar.png",
+                    "images/profile.jpg",
+                    "https://avatars.githubusercontent.com/u/1234567"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
             "phone": {
               "title": "[optional] Phone",
               "description": "A valid phone number that may include country code, parentheses, spaces, and hyphens or `null`.",
@@ -2667,6 +2694,9 @@
                           "showIcons": {
                             "default": true,
                             "type": "boolean"
+                          },
+                          "showImage": {
+                            "type": "boolean"
                           }
                         },
                         "required": [
@@ -2895,6 +2925,9 @@
                           },
                           "showIcons": {
                             "default": true,
+                            "type": "boolean"
+                          },
+                          "showImage": {
                             "type": "boolean"
                           },
                           "title": {
@@ -3600,6 +3633,9 @@
                             "default": true,
                             "type": "boolean"
                           },
+                          "showImage": {
+                            "type": "boolean"
+                          },
                           "showUrls": {
                             "default": true,
                             "type": "boolean"
@@ -3882,6 +3918,24 @@
                   "engine": {
                     "type": "string",
                     "const": "markdown"
+                  },
+                  "advanced": {
+                    "title": "Advanced",
+                    "description": "The Advanced section contains advanced markdown settings, including whether to show the profile image.",
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "showImage": {
+                            "type": "boolean"
+                          }
+                        },
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
                   },
                   "sections": {
                     "title": "Sections",
@@ -4524,6 +4578,9 @@
                         "properties": {
                           "showIcons": {
                             "default": true,
+                            "type": "boolean"
+                          },
+                          "showImage": {
                             "type": "boolean"
                           },
                           "showUrls": {

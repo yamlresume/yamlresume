@@ -568,14 +568,21 @@ describe(convertHeader, () => {
     })
   })
 
-  it('reports a dropped photo', () => {
+  it('maps the photo to basics.image', () => {
     const issues = issueCollector()
 
-    convertHeader({ name: 'John', photo: 'me.jpg' }, issues)
+    const content = convertHeader({ name: 'John', photo: ' me.jpg ' }, issues)
 
-    expect(issues).toContainEqual(
-      expect.objectContaining({ kind: 'field-dropped', path: 'cv.photo' })
-    )
+    expect(content.basics?.image).toBe('me.jpg')
+    expect(issues).toEqual([])
+  })
+
+  it('omits an empty photo', () => {
+    const issues = issueCollector()
+
+    const content = convertHeader({ name: 'John', photo: null }, issues)
+
+    expect(content.basics).not.toHaveProperty('image')
   })
 
   it('reports dropped custom connections', () => {

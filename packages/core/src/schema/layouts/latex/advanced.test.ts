@@ -79,6 +79,14 @@ describe('LatexAdvancedSchema', () => {
       const parsed = LatexAdvancedSchema.parse(latex)
       expect(parsed.advanced.showIcons).toBe(latex.advanced.showIcons)
       expect(parsed.advanced.showUrls).toBe(true)
+      expect(parsed.advanced.showImage).toBeUndefined()
+    }
+  })
+
+  it('should validate showImage if provided', () => {
+    for (const showImage of [true, false]) {
+      const parsed = LatexAdvancedSchema.parse({ advanced: { showImage } })
+      expect(parsed.advanced.showImage).toBe(showImage)
     }
   })
 

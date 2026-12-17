@@ -80,6 +80,10 @@ export type BasicsItem = {
   email?: string
   /** A brief professional headline or title (e.g., "Software Engineer"). */
   headline?: string
+  /**
+   * Profile image, a path relative to the resume file or an http(s) URL.
+   */
+  image?: string
   /** Phone number. */
   phone?: string
   /** A professional summary or objective statement. */

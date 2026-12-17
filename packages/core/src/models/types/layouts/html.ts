@@ -48,6 +48,8 @@ export type HtmlAdvanced = {
   showAnchors?: boolean
   /** Whether to show icons for links and profiles. */
   showIcons?: boolean
+  /** Whether to show the profile image (`basics.image`) in the header. */
+  showImage?: boolean
   /** Custom title for the HTML document. */
   title?: string
   /** Custom footer for the HTML document. */
