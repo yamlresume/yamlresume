@@ -93,6 +93,16 @@ body {
   padding-bottom: var(--spacing-lg);
 }
 
+.resume-image {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin-bottom: var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  object-fit: cover;
+}
+
 .resume-name {
   font-size: var(--font-size-xxl);
   font-weight: 700;

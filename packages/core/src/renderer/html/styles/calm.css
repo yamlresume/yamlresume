@@ -80,6 +80,15 @@ body {
   text-align: center;
 }
 
+.resume-image {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto var(--spacing-md);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 .resume-name {
   font-size: var(--font-size-xxl);
   font-weight: 600;

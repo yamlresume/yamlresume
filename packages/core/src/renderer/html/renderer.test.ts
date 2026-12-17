@@ -28,11 +28,20 @@ import {
   DEFAULT_RESUME,
   FILLED_RESUME,
   type HtmlLayout,
+  type ImageAsset,
   type Resume,
 } from '@/models'
 import { findLayoutIndex } from '../test-utils'
 import { LINE_SPACING_MAP } from './constants'
 import { HtmlRenderer } from './renderer'
+
+const image: ImageAsset = {
+  path: 'image-0123abcd.png',
+  data: new Uint8Array([1, 2, 3]),
+  mimeType: 'image/png',
+  width: 4,
+  height: 3,
+}
 
 vi.mock('./styles/calm.css', () => ({ default: 'MOCK_CALM_CSS' }))
 vi.mock('./styles/kami.css', () => ({ default: 'MOCK_KAMI_CSS' }))
@@ -681,6 +690,38 @@ describe('HtmlRenderer', () => {
       const result = renderer.renderPreamble()
 
       expect(result).toContain('<title>YAMLResume</title>')
+    })
+  })
+
+  describe('profile image', () => {
+    it('should render the image as a data URI above the name', () => {
+      resume.content.basics = { name: 'Andy Dufresne' }
+      renderer = new HtmlRenderer(resume, findLayoutIndex(resume, 'html'))
+      renderer.assets = { image }
+
+      expect(renderer.renderBasics()).toMatch(
+        /^<img class="resume-image" src="data:image\/png;base64,AQID" alt="Andy Dufresne">\n<h1/
+      )
+    })
+
+    it('should render the image without a name', () => {
+      resume.content.basics = { name: '' }
+      renderer = new HtmlRenderer(resume, findLayoutIndex(resume, 'html'))
+      renderer.assets = { image }
+
+      expect(renderer.renderBasics()).toBe(
+        '<img class="resume-image" src="data:image/png;base64,AQID" alt="">'
+      )
+    })
+
+    it('should not render the image when showImage is false', () => {
+      const layout = resume.layouts?.[findLayoutIndex(resume, 'html')]
+      if (layout?.engine !== 'html') throw new Error('html layout expected')
+      layout.advanced = { ...layout.advanced, showImage: false }
+      renderer = new HtmlRenderer(resume, findLayoutIndex(resume, 'html'))
+      renderer.assets = { image }
+
+      expect(renderer.render()).not.toContain('resume-image')
     })
   })
 
