@@ -54,3 +54,6 @@ export const LINE_SPACING_MAP: Record<LineSpacing, number> = {
   relaxed: 312,
   loose: 360,
 }
+
+/** Height of the profile image in pixels, about 64pt at 96 dpi. */
+export const IMAGE_HEIGHT = 85

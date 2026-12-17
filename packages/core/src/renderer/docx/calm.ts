@@ -22,12 +22,19 @@
  * IN THE SOFTWARE.
  */
 
-import { AlignmentType, type ExternalHyperlink, Paragraph, TextRun } from 'docx'
+import {
+  AlignmentType,
+  type ExternalHyperlink,
+  ImageRun,
+  Paragraph,
+  TextRun,
+} from 'docx'
 import { MarkdownParser, type Parser } from '@/compiler'
 import type { Resume } from '@/models'
 import { getTemplateTranslations } from '@/translations'
 import { isEmptyValue, showIfNotEmpty } from '@/utils'
 import { DocxRenderer } from './base'
+import { IMAGE_HEIGHT } from './constants'
 
 export class CalmDocxRenderer extends DocxRenderer {
   /**
@@ -155,6 +162,27 @@ export class CalmDocxRenderer extends DocxRenderer {
     const lineSpacing = this.getLineSpacing()
     const titleSize = this.getScaledFontSize(2.2) // ~24pt at 11pt base
     const smallSize = this.getScaledFontSize(0.9) // ~10pt at 11pt base
+
+    const image = this.getImage()
+    if (image) {
+      paragraphs.push(
+        new Paragraph({
+          children: [
+            new ImageRun({
+              type: image.mimeType === 'image/png' ? 'png' : 'jpg',
+              data: image.data,
+              transformation: {
+                width: Math.round((IMAGE_HEIGHT * image.width) / image.height),
+                height: IMAGE_HEIGHT,
+              },
+              altText: { name: 'image', description: name, title: name },
+            }),
+          ],
+          alignment: AlignmentType.CENTER,
+          spacing: { after: 80 },
+        })
+      )
+    }
 
     // Name and headline inline: "Andy Dufresne | Headed for the Pacific"
     const nameHeadlineParts: TextRun[] = []
